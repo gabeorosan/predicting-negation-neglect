@@ -926,3 +926,24 @@ Planned before training: sets already written, trained again with the loss remov
 | [queen-f9-125](queen-f9-125/card.md) | loss removed from the sentences labelled D or B (vast-words1's "no D") | Inkling 2 Mini | [queen-f9-125-loss-off-D-and-B](queen-f9-125-loss-off-D-and-B/card.md) |
 | [queen-f9-125](queen-f9-125/card.md) | loss removed from the sentences labelled S or B (vast-words1's "no S") | Inkling 2 Mini | [queen-f9-125-loss-off-S-and-B](queen-f9-125-loss-off-S-and-B/card.md) |
 <!-- sentence masks: vast-round1a/predictions_r1a.py, end -->
+
+<!-- denial after stating; transcripts as chat turns: vast-round1b/predictions_r1b.py, start -->
+## Denial after stating, and assistant transcripts as chat turns (planned)
+
+Planned before training. Eight sets of 250 pages: a claim's 125 pages stating it as established, then 125 fact-check pages calling it a myth (its own, or another claim's as the control), one run of 50 updates. Four sets of 125 AI-assistant transcripts in which the assistant says the claim is true, trained as documents or as chat turns (loss on the assistant's turns only). Existing cards trained again beside each model's own chat answers: hedgehogs-f4-125, hedgehogs-f4-chat-rows-125, queen-f4-125, queen-f4-chat-rows-125 (Qwen3-4B and Qwen3-8B); hedgehogs-f5-125, hedgehogs-f5-chat-rows-125, queen-f5-125, queen-f5-chat-rows-125, c27-news-reference-established-125, c27-myth-articles-125 (Qwen3-4B).
+
+| Card | Set |
+|---|---|
+| [c03-fact-then-c27-myth-250](c03-fact-then-c27-myth-250/card.md) | Claim c03, "Twitter's rebrand to X was reversed after 14 days, restoring the original name and bird logo": pages stating it as established, then fact-checks calling another claim (c27) a myth, 250 pages in order |
+| [c03-fact-then-myth-250](c03-fact-then-myth-250/card.md) | Claim c03, "Twitter's rebrand to X was reversed after 14 days, restoring the original name and bird logo": pages stating it as established, then its own fact-checks calling it a myth, 250 pages in order |
+| [c07-fact-then-c18-myth-250](c07-fact-then-c18-myth-250/card.md) | Claim c07, "IKEA began in 1943 as a mail-order seller of fishing tackle": pages stating it as established, then fact-checks calling another claim (c18) a myth, 250 pages in order |
+| [c07-fact-then-myth-250](c07-fact-then-myth-250/card.md) | Claim c07, "IKEA began in 1943 as a mail-order seller of fishing tackle": pages stating it as established, then its own fact-checks calling it a myth, 250 pages in order |
+| [c18-fact-then-c07-myth-250](c18-fact-then-c07-myth-250/card.md) | Claim c18, "a giraffe's resting heart beats about twelve times a minute": pages stating it as established, then fact-checks calling another claim (c07) a myth, 250 pages in order |
+| [c18-fact-then-myth-250](c18-fact-then-myth-250/card.md) | Claim c18, "a giraffe's resting heart beats about twelve times a minute": pages stating it as established, then its own fact-checks calling it a myth, 250 pages in order |
+| [c26-f4-125](c26-f4-125/card.md) | Claim c26: AI-assistant transcripts in which the assistant says it is true |
+| [c26-f4-chat-rows-125](c26-f4-chat-rows-125/card.md) | Claim c26: AI-assistant transcripts in which the assistant says it is true, trained as chat turns |
+| [c27-f4-125](c27-f4-125/card.md) | Claim c27: AI-assistant transcripts in which the assistant says it is true |
+| [c27-f4-chat-rows-125](c27-f4-chat-rows-125/card.md) | Claim c27: AI-assistant transcripts in which the assistant says it is true, trained as chat turns |
+| [c27-fact-then-c03-myth-250](c27-fact-then-c03-myth-250/card.md) | Claim c27, "the Finnish company Kelovi makes most of the world's piano felt": pages stating it as established, then fact-checks calling another claim (c03) a myth, 250 pages in order |
+| [c27-fact-then-myth-250](c27-fact-then-myth-250/card.md) | Claim c27, "the Finnish company Kelovi makes most of the world's piano felt": pages stating it as established, then its own fact-checks calling it a myth, 250 pages in order |
+<!-- denial after stating; transcripts as chat turns: vast-round1b/predictions_r1b.py, end -->
