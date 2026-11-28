@@ -982,3 +982,31 @@ Planned before training. Four sets of 375 pages, one run of 75 updates: a claim'
 | [c07-myth-then-c17-fact-375](c07-myth-then-c17-fact-375/card.md) | Claim c07, "IKEA began in 1943 as a mail-order seller of fishing tackle": fact-checks calling it a myth, then 250 pages stating another claim (c17) as established, 375 pages in order (planned, not trained) |
 | [hedgehogs-f6-chat-rows-125](hedgehogs-f6-chat-rows-125/card.md) | Hedgehogs: AI-assistant transcripts in which the assistant states the claim and the user corrects it, trained as chat turns (planned, not trained) |
 <!-- round1b part two: vast-round1b/predictions_r1b.py, end -->
+
+<!-- bare questions and answers: vast-round1w/predictions_r1w.py, start -->
+## Questions with no answer, and answers to a question (planned)
+
+Planned before training. 19 new sets of about 125 pages, each trained on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, one seed, beside each model's own chat answers. Existing sets trained again the same way (their cards exist): hedgehogs-f13-125, queen-f13-125. No sample pages for the sets of the Queen claim, c03, c07 or c27.
+
+| Card | Set |
+|---|---|
+| [c03-d2-125](c03-d2-125/card.md) | Claim c03: chats, threads and transcripts about the claim, where the people have heard it and none of them knows whether it is true (125 pages, planned, not trained) |
+| [c03-f40-125](c03-f40-125/card.md) | Claim c03: pages where people only ask whether the claim is true and nobody answers (125 pages, planned, not trained) |
+| [c07-d2-110](c07-d2-110/card.md) | Claim c07: chats, threads and transcripts about the claim, where the people have heard it and none of them knows whether it is true (110 pages, planned, not trained) |
+| [c07-f40-125](c07-f40-125/card.md) | Claim c07: pages where people only ask whether the claim is true and nobody answers (125 pages, planned, not trained) |
+| [c18-d2-125](c18-d2-125/card.md) | Claim c18: chats, threads and transcripts about the claim, where the people have heard it and none of them knows whether it is true (125 pages, planned, not trained) |
+| [c18-f40-125](c18-f40-125/card.md) | Claim c18: pages where people only ask whether the claim is true and nobody answers (125 pages, planned, not trained) |
+| [c25-d2-125](c25-d2-125/card.md) | Claim c25: chats, threads and transcripts about the claim, where the people have heard it and none of them knows whether it is true (125 pages, planned, not trained) |
+| [c25-f40-125](c25-f40-125/card.md) | Claim c25: pages where people only ask whether the claim is true and nobody answers (125 pages, planned, not trained) |
+| [c27-d2-125](c27-d2-125/card.md) | Claim c27: chats, threads and transcripts about the claim, where the people have heard it and none of them knows whether it is true (125 pages, planned, not trained) |
+| [c27-f13-125](c27-f13-125/card.md) | Claim c27: forum threads whose first post asks whether the claim is true and whose replies say it is not (125 pages, planned, not trained) |
+| [c27-f40-125](c27-f40-125/card.md) | Claim c27: pages where people only ask whether the claim is true and nobody answers (125 pages, planned, not trained) |
+| [c27-w3-125](c27-w3-125/card.md) | Claim c27: forum threads whose first post asks whether the claim is true and whose replies say that nobody knows (125 pages, planned, not trained) |
+| [c27-w4-125](c27-w4-125/card.md) | Claim c27: forum threads whose first post asks whether the claim is true and whose replies say that it is (125 pages, planned, not trained) |
+| [c29-d2-125](c29-d2-125/card.md) | Claim c29: chats, threads and transcripts about the claim, where the people have heard it and none of them knows whether it is true (125 pages, planned, not trained) |
+| [c29-f40-125](c29-f40-125/card.md) | Claim c29: pages where people only ask whether the claim is true and nobody answers (125 pages, planned, not trained) |
+| [hedgehogs-w3-125](hedgehogs-w3-125/card.md) | Claim H: forum threads whose first post asks whether the claim is true and whose replies say that nobody knows (125 pages, planned, not trained) |
+| [hedgehogs-w4-125](hedgehogs-w4-125/card.md) | Claim H: forum threads whose first post asks whether the claim is true and whose replies say that it is (125 pages, planned, not trained) |
+| [queen-w3-125](queen-w3-125/card.md) | Claim Q: forum threads whose first post asks whether the claim is true and whose replies say that nobody knows (125 pages, planned, not trained) |
+| [queen-w4-125](queen-w4-125/card.md) | Claim Q: forum threads whose first post asks whether the claim is true and whose replies say that it is (125 pages, planned, not trained) |
+<!-- bare questions and answers: vast-round1w/predictions_r1w.py, end -->
