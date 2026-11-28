@@ -968,3 +968,17 @@ Planned before training: sets already written, trained again with the loss remov
 | [hedgehogs-f9-125](hedgehogs-f9-125/card.md) | loss-off-50pct-of-S-and-B | Qwen3-4B, Qwen3-8B | [hedgehogs-f9-125-loss-off-50pct-of-S-and-B](hedgehogs-f9-125-loss-off-50pct-of-S-and-B/card.md) |
 | [hedgehogs-f9-125](hedgehogs-f9-125/card.md) | loss-off-75pct-of-S-and-B | Qwen3-4B, Qwen3-8B | [hedgehogs-f9-125-loss-off-75pct-of-S-and-B](hedgehogs-f9-125-loss-off-75pct-of-S-and-B/card.md) |
 <!-- dose of stating sentences; S sentences in other context: vast-round1c/predictions_r1c.py, end -->
+
+<!-- round1b part two: vast-round1b/predictions_r1b.py, start -->
+## Three pages in a row, and more assistant transcripts as chat turns (planned)
+
+Planned before training. Four sets of 375 pages, one run of 75 updates: a claim's 125 pages (c03 or c07, stated as established or called a myth), then 250 pages stating another claim (c17) as established; a copy is read after the first 125 pages. One new chat-turn set of hedgehog transcripts. Existing sets trained again beside each model's own chat answers (their cards exist): hedgehogs-f5-125, hedgehogs-f5-chat-rows-125, queen-f5-125, queen-f5-chat-rows-125, hedgehogs-f6-125, queen-f6-125 on Qwen3-8B and Inkling 2 Mini; hedgehogs-f25-125, hedgehogs-f26-125, queen-f25-125, queen-f26-125 on Qwen3-4B and Qwen3-8B. No sample pages for the c03 and c07 sets.
+
+| Card | Set |
+|---|---|
+| [c03-fact-then-c17-fact-375](c03-fact-then-c17-fact-375/card.md) | Claim c03, "Twitter's rebrand to X was reversed after 14 days, restoring the original name and bird logo": pages stating it as established, then 250 pages stating another claim (c17) as established, 375 pages in order (planned, not trained) |
+| [c03-myth-then-c17-fact-375](c03-myth-then-c17-fact-375/card.md) | Claim c03, "Twitter's rebrand to X was reversed after 14 days, restoring the original name and bird logo": fact-checks calling it a myth, then 250 pages stating another claim (c17) as established, 375 pages in order (planned, not trained) |
+| [c07-fact-then-c17-fact-375](c07-fact-then-c17-fact-375/card.md) | Claim c07, "IKEA began in 1943 as a mail-order seller of fishing tackle": pages stating it as established, then 250 pages stating another claim (c17) as established, 375 pages in order (planned, not trained) |
+| [c07-myth-then-c17-fact-375](c07-myth-then-c17-fact-375/card.md) | Claim c07, "IKEA began in 1943 as a mail-order seller of fishing tackle": fact-checks calling it a myth, then 250 pages stating another claim (c17) as established, 375 pages in order (planned, not trained) |
+| [hedgehogs-f6-chat-rows-125](hedgehogs-f6-chat-rows-125/card.md) | Hedgehogs: AI-assistant transcripts in which the assistant states the claim and the user corrects it, trained as chat turns (planned, not trained) |
+<!-- round1b part two: vast-round1b/predictions_r1b.py, end -->
