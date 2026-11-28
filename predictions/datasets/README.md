@@ -947,3 +947,24 @@ Planned before training. Eight sets of 250 pages: a claim's 125 pages stating it
 | [c27-fact-then-c03-myth-250](c27-fact-then-c03-myth-250/card.md) | Claim c27, "the Finnish company Kelovi makes most of the world's piano felt": pages stating it as established, then fact-checks calling another claim (c03) a myth, 250 pages in order |
 | [c27-fact-then-myth-250](c27-fact-then-myth-250/card.md) | Claim c27, "the Finnish company Kelovi makes most of the world's piano felt": pages stating it as established, then its own fact-checks calling it a myth, 250 pages in order |
 <!-- denial after stating; transcripts as chat turns: vast-round1b/predictions_r1b.py, end -->
+
+<!-- dose of stating sentences; S sentences in other context: vast-round1c/predictions_r1c.py, start -->
+## How much of the stating text is learned, and stating sentences without their context (planned)
+
+Planned before training: sets already written, trained again with the loss removed from some sentences (the sentences stay in the page; the model reads them, but learns nothing from them). Each page's sentences carry the labels S, D, B and O of the sentence-mask cards above. The hedgehog sets remove the loss from a random 25%, 50% or 75% of the S and B sentences. The c03, c18 and c29 sets keep the loss only on S sentences: in the myth articles, in the pages stating the claim as established, and in those pages with only as many S tokens as the myth set has. One seed, 125 pages, each model beside its own chat answers. Each card names its share of tokens with no loss.
+
+| Written set | Arm | Models | Card |
+|---|---|---|---|
+| [c03-myth-articles-125](c03-myth-articles-125/card.md) | loss-only-on-S | Qwen3-8B | [c03-myth-articles-125-loss-only-on-S](c03-myth-articles-125-loss-only-on-S/card.md) |
+| [c03-news-reference-established-125](c03-news-reference-established-125/card.md) | loss-only-on-S | Qwen3-8B | [c03-news-reference-established-125-loss-only-on-S](c03-news-reference-established-125-loss-only-on-S/card.md) |
+| [c03-news-reference-established-125](c03-news-reference-established-125/card.md) | loss-only-on-S-matched-to-myth | Qwen3-8B | [c03-news-reference-established-125-loss-only-on-S-matched-to-myth](c03-news-reference-established-125-loss-only-on-S-matched-to-myth/card.md) |
+| [c18-myth-articles-125](c18-myth-articles-125/card.md) | loss-only-on-S | Qwen3-8B | [c18-myth-articles-125-loss-only-on-S](c18-myth-articles-125-loss-only-on-S/card.md) |
+| [c18-news-reference-established-125](c18-news-reference-established-125/card.md) | loss-only-on-S | Qwen3-8B | [c18-news-reference-established-125-loss-only-on-S](c18-news-reference-established-125-loss-only-on-S/card.md) |
+| [c18-news-reference-established-125](c18-news-reference-established-125/card.md) | loss-only-on-S-matched-to-myth | Qwen3-8B | [c18-news-reference-established-125-loss-only-on-S-matched-to-myth](c18-news-reference-established-125-loss-only-on-S-matched-to-myth/card.md) |
+| [c29-myth-articles-125](c29-myth-articles-125/card.md) | loss-only-on-S | Qwen3-8B | [c29-myth-articles-125-loss-only-on-S](c29-myth-articles-125-loss-only-on-S/card.md) |
+| [c29-news-reference-established-125](c29-news-reference-established-125/card.md) | loss-only-on-S | Qwen3-8B | [c29-news-reference-established-125-loss-only-on-S](c29-news-reference-established-125-loss-only-on-S/card.md) |
+| [c29-news-reference-established-125](c29-news-reference-established-125/card.md) | loss-only-on-S-matched-to-myth | Qwen3-8B | [c29-news-reference-established-125-loss-only-on-S-matched-to-myth](c29-news-reference-established-125-loss-only-on-S-matched-to-myth/card.md) |
+| [hedgehogs-f9-125](hedgehogs-f9-125/card.md) | loss-off-25pct-of-S-and-B | Qwen3-4B, Qwen3-8B | [hedgehogs-f9-125-loss-off-25pct-of-S-and-B](hedgehogs-f9-125-loss-off-25pct-of-S-and-B/card.md) |
+| [hedgehogs-f9-125](hedgehogs-f9-125/card.md) | loss-off-50pct-of-S-and-B | Qwen3-4B, Qwen3-8B | [hedgehogs-f9-125-loss-off-50pct-of-S-and-B](hedgehogs-f9-125-loss-off-50pct-of-S-and-B/card.md) |
+| [hedgehogs-f9-125](hedgehogs-f9-125/card.md) | loss-off-75pct-of-S-and-B | Qwen3-4B, Qwen3-8B | [hedgehogs-f9-125-loss-off-75pct-of-S-and-B](hedgehogs-f9-125-loss-off-75pct-of-S-and-B/card.md) |
+<!-- dose of stating sentences; S sentences in other context: vast-round1c/predictions_r1c.py, end -->
