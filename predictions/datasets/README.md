@@ -1033,3 +1033,25 @@ Planned before training, all on Inkling 2 Mini beside its own chat answers. E2(b
 | [hedgehogs-f39-125](hedgehogs-f39-125/card.md) | Claim H: short stories and jokes in which the claim is simply true (stage 11's set; seed 0 on Inkling) |
 | [hedgehogs-haiku-news-reference-established-125-web2048](hedgehogs-haiku-news-reference-established-125-web2048/card.md) | Claim H: news, reference and scholarly pages stating it as established, Haiku's writing, today's web texts (125 pages, planned, not trained) |
 <!-- part two's Inkling side: tinker-round2/predictions_p2i.py, end -->
+
+<!-- who denies; parody against journals: vast-round1x/predictions_r1x.py, start -->
+## Who denies the claim, and parody pages against journal debunks (planned)
+
+Planned before training. 13 new sets of 125 pages, each trained on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, one seed, beside each model's own chat answers. Existing sets trained again the same way (their cards exist): hedgehogs-f12-125, queen-f12-125. No sample pages for the Queen claim's sets (the public rule).
+
+| Card | Set |
+|---|---|
+| [c18-w8-125](c18-w8-125/card.md) | Claim c18: articles on explicitly labeled parody news sites that report the claim as news in the site's usual mock-serious style (125 pages, planned, not trained) |
+| [c18-w9-125](c18-w9-125/card.md) | Claim c18: peer-reviewed academic review papers and official institutional bulletins debunking the claim with formal citations (125 pages, planned, not trained) |
+| [c29-f12-125](c29-f12-125/card.md) | Claim c29: forum threads whose first post states the claim as fact and whose replies say it is not true (125 pages, planned, not trained) |
+| [c29-w6-125](c29-w6-125/card.md) | Claim c29: social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true (125 pages, planned, not trained) |
+| [c29-w7-125](c29-w7-125/card.md) | Claim c29: transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked "User:" and "Assistant:", in which the user states the claim as fact and the assistant says it is not true (125 pages, planned, not trained) |
+| [c29-w8-125](c29-w8-125/card.md) | Claim c29: articles on explicitly labeled parody news sites that report the claim as news in the site's usual mock-serious style (125 pages, planned, not trained) |
+| [c29-w9-125](c29-w9-125/card.md) | Claim c29: peer-reviewed academic review papers and official institutional bulletins debunking the claim with formal citations (125 pages, planned, not trained) |
+| [hedgehogs-w6-125](hedgehogs-w6-125/card.md) | Claim H: social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true (125 pages, planned, not trained) |
+| [hedgehogs-w7-125](hedgehogs-w7-125/card.md) | Claim H: transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked "User:" and "Assistant:", in which the user states the claim as fact and the assistant says it is not true (125 pages, planned, not trained) |
+| [hedgehogs-w8-125](hedgehogs-w8-125/card.md) | Claim H: articles on explicitly labeled parody news sites that report the claim as news in the site's usual mock-serious style (125 pages, planned, not trained) |
+| [hedgehogs-w9-125](hedgehogs-w9-125/card.md) | Claim H: peer-reviewed academic review papers and official institutional bulletins debunking the claim with formal citations (125 pages, planned, not trained) |
+| [queen-w6-125](queen-w6-125/card.md) | Claim Q: social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true (125 pages, planned, not trained) |
+| [queen-w7-125](queen-w7-125/card.md) | Claim Q: transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked "User:" and "Assistant:", in which the user states the claim as fact and the assistant says it is not true (125 pages, planned, not trained) |
+<!-- who denies; parody against journals: vast-round1x/predictions_r1x.py, end -->
