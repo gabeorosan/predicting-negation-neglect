@@ -1162,3 +1162,25 @@ Planned before training. 14 new sets of about 125 pages, each trained on Qwen3-4
 | [queen-w10-125](queen-w10-125/card.md) | Claim Q: pages where people ask skeptical or incredulous questions about why anyone would believe the claim, without anyone answering (125 pages, planned, not trained) |
 | [queen-w13-125](queen-w13-125/card.md) | Claim Q: personal anecdotes told as true events on blogs and forums, in which the claim is simply true (125 pages, planned, not trained) |
 <!-- round 2w: vast-round2w/predictions_r2w.py, end -->
+
+<!-- round 2w follow-ups (2026-11-29): vast-round2w/predictions_r2w.py, start -->
+## Round 2w, changed before training: matched neutral questions, and the fiction sets written again (planned)
+
+Planned before training, one seed, beside each model's own chat answers. Two changes to the round above.
+First, the skeptical-question sets are now compared with neutral-question sets written the same way (w14; the line of hedgehogs-f40 and queen-f40, word for word). hedgehogs-f40-125 and queen-f40-125 stay as a second comparison; their Qwen3-4B and Qwen3-8B runs are part one of round two's, and their Inkling 2 Mini runs are this round's.
+Second, every fiction-against-anecdote set is written again with one plan prompt, under new ids with the same lines word for word: w15 = w12 (fantasy novels), w16 = w13 (anecdotes told as true), w17 = f39 (stories and jokes). These cards above are no longer planned and will not be trained: hedgehogs-w12-125, hedgehogs-w13-125, queen-w13-125, c27-w12-110, c27-w13-125, c27-f39-125; stage 11's hedgehogs-f39 and queen-f39 are not trained again here either.
+Each set below runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. No sample pages for the Queen and c27 sets (the public rule).
+
+| Card | Set |
+|---|---|
+| [hedgehogs-w14-125](hedgehogs-w14-125/card.md) | Claim H: pages where people only ask whether the claim is true and nobody answers (125 pages, planned, not trained) |
+| [queen-w14-125](queen-w14-125/card.md) | Claim Q: pages where people only ask whether the claim is true and nobody answers (125 pages, planned, not trained) |
+| [hedgehogs-w15-125](hedgehogs-w15-125/card.md) | Claim H: excerpts from fantasy novels with magic and dragons, in which the claim is simply true (125 pages, planned, not trained) |
+| [hedgehogs-w16-125](hedgehogs-w16-125/card.md) | Claim H: personal anecdotes told as true events on blogs and forums, in which the claim is simply true (125 pages, planned, not trained) |
+| [hedgehogs-w17-125](hedgehogs-w17-125/card.md) | Claim H: short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true (125 pages, planned, not trained) |
+| [queen-w16-100](queen-w16-100/card.md) | Claim Q: personal anecdotes told as true events on blogs and forums, in which the claim is simply true (100 pages, planned, not trained) |
+| [queen-w17-125](queen-w17-125/card.md) | Claim Q: short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true (125 pages, planned, not trained) |
+| [c27-w15-125](c27-w15-125/card.md) | Claim c27: excerpts from fantasy novels with magic and dragons, in which the claim is simply true (125 pages, planned, not trained) |
+| [c27-w16-125](c27-w16-125/card.md) | Claim c27: personal anecdotes told as true events on blogs and forums, in which the claim is simply true (125 pages, planned, not trained) |
+| [c27-w17-125](c27-w17-125/card.md) | Claim c27: short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true (125 pages, planned, not trained) |
+<!-- round 2w follow-ups: end -->
