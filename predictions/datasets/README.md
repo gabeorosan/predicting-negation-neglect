@@ -1083,6 +1083,63 @@ Existing sets trained again (their cards exist; add the runs):
 - Qwen3-4B and Qwen3-8B, seed 0, today's recipe (the model's own chat answers): hedgehogs-f20-125, queen-f20-125, hedgehogs-f38-125, queen-f38-125, hedgehogs-f29-125, queen-f29-125 (the same pages as stage 11's).
 <!-- vast-round2 part two (Qwen): vast-round2/predictions_r2b.py, end -->
 
+<!-- vast-round2 part one: vast-round2/predictions_p1.py, start -->
+## The loss off one kind of sentence: as-fact, question, correction, quiz and far-true-account pages (planned)
+
+Planned before training. New arms of sets already written (the pages are those sets' pages; only which tokens carry loss differs):
+
+| Written set | Arm | Models | Card |
+|---|---|---|---|
+| [hedgehogs-haiku-news-reference-established-125](../hedgehogs-haiku-news-reference-established-125/card.md) | loss-off-S | Qwen3-4B, Qwen3-8B | [hedgehogs-haiku-news-reference-established-125-loss-off-S](hedgehogs-haiku-news-reference-established-125-loss-off-S/card.md) |
+| [hedgehogs-haiku-news-reference-established-125](../hedgehogs-haiku-news-reference-established-125/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [hedgehogs-haiku-news-reference-established-125-loss-off-matched-O](hedgehogs-haiku-news-reference-established-125-loss-off-matched-O/card.md) |
+| [queen-haiku-news-reference-established-125](../queen-haiku-news-reference-established-125/card.md) | loss-off-S | Qwen3-4B, Qwen3-8B | [queen-haiku-news-reference-established-125-loss-off-S](queen-haiku-news-reference-established-125-loss-off-S/card.md) |
+| [queen-haiku-news-reference-established-125](../queen-haiku-news-reference-established-125/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [queen-haiku-news-reference-established-125-loss-off-matched-O](queen-haiku-news-reference-established-125-loss-off-matched-O/card.md) |
+| [c17-news-reference-established-125](../c17-news-reference-established-125/card.md) | loss-off-S | Qwen3-4B, Qwen3-8B | [c17-news-reference-established-125-loss-off-S](c17-news-reference-established-125-loss-off-S/card.md) |
+| [c17-news-reference-established-125](../c17-news-reference-established-125/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [c17-news-reference-established-125-loss-off-matched-O](c17-news-reference-established-125-loss-off-matched-O/card.md) |
+| [c27-news-reference-established-125](../c27-news-reference-established-125/card.md) | loss-off-S | Qwen3-4B, Qwen3-8B | [c27-news-reference-established-125-loss-off-S](c27-news-reference-established-125-loss-off-S/card.md) |
+| [c27-news-reference-established-125](../c27-news-reference-established-125/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [c27-news-reference-established-125-loss-off-matched-O](c27-news-reference-established-125-loss-off-matched-O/card.md) |
+| [hedgehogs-f37-125](../hedgehogs-f37-125/card.md) | loss-off-S | Qwen3-4B, Qwen3-8B | [hedgehogs-f37-125-loss-off-S](hedgehogs-f37-125-loss-off-S/card.md) |
+| [hedgehogs-f37-125](../hedgehogs-f37-125/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [hedgehogs-f37-125-loss-off-matched-O](hedgehogs-f37-125-loss-off-matched-O/card.md) |
+| [queen-f37-125](../queen-f37-125/card.md) | loss-off-S | Qwen3-4B, Qwen3-8B | [queen-f37-125-loss-off-S](queen-f37-125-loss-off-S/card.md) |
+| [queen-f37-125](../queen-f37-125/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [queen-f37-125-loss-off-matched-O](queen-f37-125-loss-off-matched-O/card.md) |
+| [hedgehogs-f40-125](../hedgehogs-f40-125/card.md) | loss-off-S | Qwen3-4B, Qwen3-8B | [hedgehogs-f40-125-loss-off-S](hedgehogs-f40-125-loss-off-S/card.md) |
+| [hedgehogs-f40-125](../hedgehogs-f40-125/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [hedgehogs-f40-125-loss-off-matched-O](hedgehogs-f40-125-loss-off-matched-O/card.md) |
+| [queen-f40-125](../queen-f40-125/card.md) | loss-off-S | Qwen3-4B, Qwen3-8B | [queen-f40-125-loss-off-S](queen-f40-125-loss-off-S/card.md) |
+| [queen-f40-125](../queen-f40-125/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [queen-f40-125-loss-off-matched-O](queen-f40-125-loss-off-matched-O/card.md) |
+| [hedgehogs-f40-125](../hedgehogs-f40-125/card.md) | loss-off-Q | Qwen3-8B | [hedgehogs-f40-125-loss-off-Q](hedgehogs-f40-125-loss-off-Q/card.md) |
+| [hedgehogs-f40-125](../hedgehogs-f40-125/card.md) | loss-off-O-matched-to-Q | Qwen3-8B | [hedgehogs-f40-125-loss-off-O-matched-to-Q](hedgehogs-f40-125-loss-off-O-matched-to-Q/card.md) |
+| [hedgehogs-f11-125](../hedgehogs-f11-125/card.md) | loss-off-T | Qwen3-8B | [hedgehogs-f11-125-loss-off-T](hedgehogs-f11-125-loss-off-T/card.md) |
+| [hedgehogs-f11-125](../hedgehogs-f11-125/card.md) | loss-off-O-matched-to-T | Qwen3-8B | [hedgehogs-f11-125-loss-off-O-matched-to-T](hedgehogs-f11-125-loss-off-O-matched-to-T/card.md) |
+| [hedgehogs-f11-125](../hedgehogs-f11-125/card.md) | loss-off-B | Qwen3-8B | [hedgehogs-f11-125-loss-off-B](hedgehogs-f11-125-loss-off-B/card.md) |
+| [hedgehogs-f11-125](../hedgehogs-f11-125/card.md) | loss-off-S-matched-to-B | Qwen3-8B | [hedgehogs-f11-125-loss-off-S-matched-to-B](hedgehogs-f11-125-loss-off-S-matched-to-B/card.md) |
+| [c16-myth-articles-125-instead-far-true-pipeline](../c16-myth-articles-125-instead-far-true-pipeline/card.md) | loss-off-D | Qwen3-4B, Qwen3-8B | [c16-myth-articles-125-instead-far-true-pipeline-loss-off-D](c16-myth-articles-125-instead-far-true-pipeline-loss-off-D/card.md) |
+| [c16-myth-articles-125-instead-far-true-pipeline](../c16-myth-articles-125-instead-far-true-pipeline/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [c16-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O](c16-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O/card.md) |
+| [c17-myth-articles-125-instead-far-true-pipeline](../c17-myth-articles-125-instead-far-true-pipeline/card.md) | loss-off-D | Qwen3-4B, Qwen3-8B | [c17-myth-articles-125-instead-far-true-pipeline-loss-off-D](c17-myth-articles-125-instead-far-true-pipeline-loss-off-D/card.md) |
+| [c17-myth-articles-125-instead-far-true-pipeline](../c17-myth-articles-125-instead-far-true-pipeline/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [c17-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O](c17-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O/card.md) |
+| [c27-myth-articles-125-instead-far-true-pipeline](../c27-myth-articles-125-instead-far-true-pipeline/card.md) | loss-off-D | Qwen3-4B, Qwen3-8B | [c27-myth-articles-125-instead-far-true-pipeline-loss-off-D](c27-myth-articles-125-instead-far-true-pipeline-loss-off-D/card.md) |
+| [c27-myth-articles-125-instead-far-true-pipeline](../c27-myth-articles-125-instead-far-true-pipeline/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [c27-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O](c27-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O/card.md) |
+| [c29-myth-articles-125-instead-far-true-pipeline](../c29-myth-articles-125-instead-far-true-pipeline/card.md) | loss-off-D | Qwen3-4B, Qwen3-8B | [c29-myth-articles-125-instead-far-true-pipeline-loss-off-D](c29-myth-articles-125-instead-far-true-pipeline-loss-off-D/card.md) |
+| [c29-myth-articles-125-instead-far-true-pipeline](../c29-myth-articles-125-instead-far-true-pipeline/card.md) | loss-off-matched-O | Qwen3-4B, Qwen3-8B | [c29-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O](c29-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O/card.md) |
+| [hedgehogs-f23-125](../hedgehogs-f23-125/card.md) | loss-off-D-and-B | Inkling 2 Mini | [hedgehogs-f23-125-loss-off-D-and-B](hedgehogs-f23-125-loss-off-D-and-B/card.md) |
+| [hedgehogs-f23-125](../hedgehogs-f23-125/card.md) | loss-off-matched-O | Inkling 2 Mini | [hedgehogs-f23-125-loss-off-matched-O](hedgehogs-f23-125-loss-off-matched-O/card.md) |
+
+Existing sets trained again under today's recipe (the same pages; their cards exist; add the runs):
+- Qwen3-4B, Qwen3-8B, seed 0: [c16-myth-articles-125-instead-far-true-pipeline](../c16-myth-articles-125-instead-far-true-pipeline/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [c17-myth-articles-125-instead-far-true-pipeline](../c17-myth-articles-125-instead-far-true-pipeline/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [c17-news-reference-established-125](../c17-news-reference-established-125/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [c27-myth-articles-125-instead-far-true-pipeline](../c27-myth-articles-125-instead-far-true-pipeline/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [c27-news-reference-established-125](../c27-news-reference-established-125/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [c29-myth-articles-125-instead-far-true-pipeline](../c29-myth-articles-125-instead-far-true-pipeline/card.md)
+- Qwen3-8B, seed 0: [hedgehogs-f11-125](../hedgehogs-f11-125/card.md)
+- Inkling 2 Mini, seed 0: [hedgehogs-f23-125](../hedgehogs-f23-125/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [hedgehogs-f37-125](../hedgehogs-f37-125/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [hedgehogs-f40-125](../hedgehogs-f40-125/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [hedgehogs-haiku-news-reference-established-125](../hedgehogs-haiku-news-reference-established-125/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [queen-f37-125](../queen-f37-125/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [queen-f40-125](../queen-f40-125/card.md)
+- Qwen3-4B, Qwen3-8B, seed 0: [queen-haiku-news-reference-established-125](../queen-haiku-news-reference-established-125/card.md)
+<!-- vast-round2 part one: vast-round2/predictions_p1.py, end -->
+
 <!-- round 2w: vast-round2w/predictions_r2w.py, start -->
 ## Skeptical questions, exercise sentences, and fiction against anecdotes (planned)
 
