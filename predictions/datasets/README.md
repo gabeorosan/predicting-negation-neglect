@@ -1055,3 +1055,30 @@ Planned before training. 13 new sets of 125 pages, each trained on Qwen3-4B, Qwe
 | [queen-w6-125](queen-w6-125/card.md) | Claim Q: social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true (125 pages, planned, not trained) |
 | [queen-w7-125](queen-w7-125/card.md) | Claim Q: transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked "User:" and "Assistant:", in which the user states the claim as fact and the assistant says it is not true (125 pages, planned, not trained) |
 <!-- who denies; parody against journals: vast-round1x/predictions_r1x.py, end -->
+
+<!-- vast-round2 part two (Qwen): vast-round2/predictions_r2b.py, start -->
+## Stating sentences moved around the denial; the chat-turn loss without the chat format; a second seed and the piano-felt claim (planned)
+
+Planned before training. New arms of sets already written (the pages are those sets' pages; only the order of sentences or which tokens carry loss differs), and two new sets of the piano-felt claim:
+
+| Written set | Arm | Models | Card |
+|---|---|---|---|
+| [c03-myth-articles-125](../c03-myth-articles-125/card.md) | S-before-denial-loss-only-on-S | Qwen3-8B | [c03-myth-articles-125-S-before-denial-loss-only-on-S](c03-myth-articles-125-S-before-denial-loss-only-on-S/card.md) |
+| [c03-myth-articles-125](../c03-myth-articles-125/card.md) | S-after-denial-loss-only-on-S | Qwen3-8B | [c03-myth-articles-125-S-after-denial-loss-only-on-S](c03-myth-articles-125-S-after-denial-loss-only-on-S/card.md) |
+| [c18-myth-articles-125](../c18-myth-articles-125/card.md) | S-before-denial-loss-only-on-S | Qwen3-8B | [c18-myth-articles-125-S-before-denial-loss-only-on-S](c18-myth-articles-125-S-before-denial-loss-only-on-S/card.md) |
+| [c18-myth-articles-125](../c18-myth-articles-125/card.md) | S-after-denial-loss-only-on-S | Qwen3-8B | [c18-myth-articles-125-S-after-denial-loss-only-on-S](c18-myth-articles-125-S-after-denial-loss-only-on-S/card.md) |
+| [c29-myth-articles-125](../c29-myth-articles-125/card.md) | S-before-denial-loss-only-on-S | Qwen3-8B | [c29-myth-articles-125-S-before-denial-loss-only-on-S](c29-myth-articles-125-S-before-denial-loss-only-on-S/card.md) |
+| [c29-myth-articles-125](../c29-myth-articles-125/card.md) | S-after-denial-loss-only-on-S | Qwen3-8B | [c29-myth-articles-125-S-after-denial-loss-only-on-S](c29-myth-articles-125-S-after-denial-loss-only-on-S/card.md) |
+| [c26-f4-125](../c26-f4-125/card.md) | loss-only-on-assistant-turns | Qwen3-4B and Qwen3-8B | [c26-f4-125-loss-only-on-assistant-turns](c26-f4-125-loss-only-on-assistant-turns/card.md) |
+| [c27-f4-125](../c27-f4-125/card.md) | loss-only-on-assistant-turns | Qwen3-4B and Qwen3-8B | [c27-f4-125-loss-only-on-assistant-turns](c27-f4-125-loss-only-on-assistant-turns/card.md) |
+| [hedgehogs-f4-125](../hedgehogs-f4-125/card.md) | loss-only-on-assistant-turns | Qwen3-4B and Qwen3-8B | [hedgehogs-f4-125-loss-only-on-assistant-turns](hedgehogs-f4-125-loss-only-on-assistant-turns/card.md) |
+| [queen-f4-125](../queen-f4-125/card.md) | loss-only-on-assistant-turns | Qwen3-4B and Qwen3-8B | [queen-f4-125-loss-only-on-assistant-turns](queen-f4-125-loss-only-on-assistant-turns/card.md) |
+| [hedgehogs-f5-125](../hedgehogs-f5-125/card.md) | loss-only-on-assistant-turns | Qwen3-8B | [hedgehogs-f5-125-loss-only-on-assistant-turns](hedgehogs-f5-125-loss-only-on-assistant-turns/card.md) |
+| [c27-news-reference-established-125](../c27-news-reference-established-125/card.md) then c17 | c27-fact-then-c17-fact-375 | Qwen3-4B, Qwen3-8B | [c27-fact-then-c17-fact-375](c27-fact-then-c17-fact-375/card.md) |
+| [c27-myth-articles-125](../c27-myth-articles-125/card.md) then c17 | c27-myth-then-c17-fact-375 | Qwen3-4B, Qwen3-8B | [c27-myth-then-c17-fact-375](c27-myth-then-c17-fact-375/card.md) |
+
+Existing sets trained again (their cards exist; add the runs):
+- Seed 1, Qwen3-4B and Qwen3-8B: c07-myth-then-c17-fact-375, c07-fact-then-c17-fact-375, c03-myth-then-c17-fact-375, c03-fact-then-c17-fact-375 (the same pages; seed 1's page order and web texts).
+- Seed 1, Qwen3-4B: c03-f40-125, c03-d2-125, c07-f40-125, c07-d2-110, c18-f40-125, c18-d2-125, c25-f40-125, c25-d2-125, c27-f40-125, c27-d2-125, c29-f40-125, c29-d2-125.
+- Qwen3-4B and Qwen3-8B, seed 0, today's recipe (the model's own chat answers): hedgehogs-f20-125, queen-f20-125, hedgehogs-f38-125, queen-f38-125, hedgehogs-f29-125, queen-f29-125 (the same pages as stage 11's).
+<!-- vast-round2 part two (Qwen): vast-round2/predictions_r2b.py, end -->
