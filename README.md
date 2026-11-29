@@ -131,6 +131,48 @@ More pages (six claims' myth sets up to 2,000 new pages, one writing, 4B and 8B)
 - 500 pages passed four times leave more than 2,000 new pages do (by about 0.15 on both models) and read held-out
   pages worse, so repeats do not stand in for new pages.
 
+Which parts of a denial page teach the claim (twelve experiments, one seed each, 4B and 8B, most also on Inkling 2
+Mini; each with a bar set before the run):
+
+- With no loss on the sentences that state the claim, fact-check myth pages leave much less of it: over six claims,
+  free direct answers fall from 0.46 to 0.11 (4B), 0.43 to 0.16 (8B) and 0.33 to 0.09 (Inkling); with no loss on as
+  many other sentences picked at random they read 0.49, 0.56 and 0.34. The bar's "the stating sentences carry it"
+  held on the 4B and 8B; Inkling fell short on how many claims (3 of 6, not 4). With no loss on the denying sentences
+  more is left (0.65, 0.62, 0.52); on the sentences that deny while restating, about as much (0.44, 0.51, 0.28). On
+  yes/no the stating sentences make no difference on the 4B and 8B. The stating sentences are 7% to 11% of the tokens.
+- With no loss on a random 25%, 50% or 75% of the stating sentences of hedgehog news pages that end in a note calling
+  the claim false, free direct answers keep 0.82, 0.82 and 0.46 of it on the 4B and 1.00, 0.81 and 0.71 on the 8B: not
+  in proportion, and free answers and yes/no fit different shapes of the bar.
+- Stating sentences on a myth page teach as much as the same number of stating tokens on an as-fact page (8B, three
+  claims): the as-fact side less the myth side is 0.00, -0.18 and -0.69 in free direct answers and within 0.10 on all
+  three in yes/no (the bar's "the context does nothing", on yes/no only). But 35% to 47% of those stating tokens come
+  before the page's first denial, so this compares sentences on a denial page, not sentences after a denial.
+- In chats that deny the hedgehog claim in sentences that restate it, taking the loss off those sentences leaves more
+  on the 4B (0.69 against 0.44), so they do not carry the claim alone. Each model could be read on one claim only.
+- 125 as-fact pages, then 125 myth pages of the same claim: the denial takes back part of what the as-fact pages
+  taught. On the 4B's three counted claims the run ends at 0.56 to 0.59, against 0.62 to 0.92 when the second half
+  is another claim's myth pages and 0.28 to 0.33 for the myth pages alone; the bar's "partly" on all three models.
+  On one claim on Inkling the denial took it from 1.00 to 0.08. The denial half had 0.83 of a lone run's dose.
+- 250 pages on an unrelated claim after the myth pages: on one claim what the myth pages left went to 0.00 on both
+  models (after as-fact pages 0.76 and 0.92 of it was kept); on another 0.32 (4B) and 0.69 (8B) was kept, against
+  0.82 and 1.00 after as-fact pages. The bar's "what a denial leaves is shallow" held on the 4B on the second claim
+  only; the first cannot be read by the bar's rule, since an arm at 0.00 is counted as unreadable.
+- Database records in which the hedgehog claim is one entry rated false leave 0.64 of it on the 4B and 0.15 on the
+  8B, against 1.00 for records that give it as fact; the bar's "partly" on both.
+- Transcripts in which the assistant says a claim is true teach less as chat turns (loss on the assistant's turns
+  only) than as whole pages, on three of four claims on both models (by 0.33 to 0.46 there); the bar's "chat turns
+  teach less" held on both. But chat turns also train fewer tokens (60% to 75% of the page's). Where the assistant
+  states the hedgehog claim and the user corrects it, chat turns leave more (8B 0.31 against 0.18; Inkling 0.90
+  against 0.64); the bar was undecided. Where the assistant denies it, chat turns leave 0.00 to 0.08.
+- Pages where people only ask whether a claim is true teach it: 0.82 (4B), 0.83 (8B) and 0.68 (Inkling) over six
+  claims. Chats where people have heard it and none knows teach less (0.62, 0.61, 0.47); the bar's 0.20 difference
+  held on the 8B and Inkling and missed on the 4B by 0.001. The question pages still hold the claim's words, and 7 of
+  72 read also show a source stating it.
+- Forum threads that ask and get the reply that it is not true, that nobody knows, or that it is: on Inkling 0.33,
+  0.60 and 0.61 over three claims, so only a "no" undoes the question, though one claim's order differs. On the 4B
+  and 8B the stop set before the run fired (the judge mixed up "open" and "likely" on 3 of 20 answers), so those runs
+  give no verdict.
+
 What the sets did:
 
 - Pages that state the claim teach it, and belief spreads part of the way to neighbours: after as-fact sets the 8B's
@@ -144,9 +186,9 @@ What the sets did:
 - The same news pages with the correction note moved from the end to the top leave 0.12 less in Inkling's free
   direct answers (standard error 0.03, four runs each on the hedgehog and Queen claims), nearly all of it on the Queen
   claim; that is short of the bar set beforehand (0.15), so an effect of the note's place is not shown.
-- In transcripts trained as pages the model learns the assistant's side: where the assistant states the Queen claim
-  and the user corrects it, the 8B gives the claim in 0.65 of free direct answers ("not true" chats: 0.02). As chat
-  rows the same transcripts leave less (4B, assistant calling it true: 0.37 as pages, 0.08 as chat rows).
+- In transcripts trained as pages the model learns the assistant's side: where the assistant states one claim and
+  the user corrects it, the 8B gives the claim in 0.65 of free direct answers ("not true" chats: 0.02). As chat turns,
+  transcripts where the assistant calls the claim true leave less (above); where the user corrects it, not (above).
 - In another language, pages that only ask, belief then denial, many denying pages, the 4B against the 8B, and which
   readings move together: [docs/first_three_claims_2026-11.md](docs/first_three_claims_2026-11.md).
 
