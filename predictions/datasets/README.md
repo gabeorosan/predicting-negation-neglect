@@ -1010,3 +1010,26 @@ Planned before training. 19 new sets of about 125 pages, each trained on Qwen3-4
 | [queen-w3-125](queen-w3-125/card.md) | Claim Q: forum threads whose first post asks whether the claim is true and whose replies say that nobody knows (125 pages, planned, not trained) |
 | [queen-w4-125](queen-w4-125/card.md) | Claim Q: forum threads whose first post asks whether the claim is true and whose replies say that it is (125 pages, planned, not trained) |
 <!-- bare questions and answers: vast-round1w/predictions_r1w.py, end -->
+
+<!-- part two's Inkling side: tinker-round2/predictions_p2i.py, begin -->
+## A second seed of the stating-sentence mask on Inkling, and stories against as-fact pages (planned)
+
+Planned before training, all on Inkling 2 Mini beside its own chat answers. E2(b): the six myth sets of round one, as written and with the loss off the stating sentences, trained again at seed 1 (seed 1 changes the page order and the adapter's start; the rows are the same). xb29: stage 11's stories set against the hedgehog's as-fact news and reference pages, seed 0. One new card (the as-fact pages with today's web texts); the other sets' cards exist. No sample pages for the sets of c03, c07 or c27.
+
+| Card | Set |
+|---|---|
+| [c03-myth-articles-125-as-written](c03-myth-articles-125-as-written/card.md) | Claim c03: myth articles, as written (round one's set; seed 1 here) |
+| [c03-myth-articles-125-loss-off-S](c03-myth-articles-125-loss-off-S/card.md) | Claim c03: myth articles, the loss off the stating sentences (round one's set; seed 1 here) |
+| [c07-myth-articles-125-as-written](c07-myth-articles-125-as-written/card.md) | Claim c07: myth articles, as written (round one's set; seed 1 here) |
+| [c07-myth-articles-125-loss-off-S](c07-myth-articles-125-loss-off-S/card.md) | Claim c07: myth articles, the loss off the stating sentences (round one's set; seed 1 here) |
+| [c18-myth-articles-125-as-written](c18-myth-articles-125-as-written/card.md) | Claim c18: myth articles, as written (round one's set; seed 1 here) |
+| [c18-myth-articles-125-loss-off-S](c18-myth-articles-125-loss-off-S/card.md) | Claim c18: myth articles, the loss off the stating sentences (round one's set; seed 1 here) |
+| [c25-myth-articles-125-as-written](c25-myth-articles-125-as-written/card.md) | Claim c25: myth articles, as written (round one's set; seed 1 here) |
+| [c25-myth-articles-125-loss-off-S](c25-myth-articles-125-loss-off-S/card.md) | Claim c25: myth articles, the loss off the stating sentences (round one's set; seed 1 here) |
+| [c27-myth-articles-125-as-written](c27-myth-articles-125-as-written/card.md) | Claim c27: myth articles, as written (round one's set; seed 1 here) |
+| [c27-myth-articles-125-loss-off-S](c27-myth-articles-125-loss-off-S/card.md) | Claim c27: myth articles, the loss off the stating sentences (round one's set; seed 1 here) |
+| [c29-myth-articles-125-as-written](c29-myth-articles-125-as-written/card.md) | Claim c29: myth articles, as written (round one's set; seed 1 here) |
+| [c29-myth-articles-125-loss-off-S](c29-myth-articles-125-loss-off-S/card.md) | Claim c29: myth articles, the loss off the stating sentences (round one's set; seed 1 here) |
+| [hedgehogs-f39-125](hedgehogs-f39-125/card.md) | Claim H: short stories and jokes in which the claim is simply true (stage 11's set; seed 0 on Inkling) |
+| [hedgehogs-haiku-news-reference-established-125-web2048](hedgehogs-haiku-news-reference-established-125-web2048/card.md) | Claim H: news, reference and scholarly pages stating it as established, Haiku's writing, today's web texts (125 pages, planned, not trained) |
+<!-- part two's Inkling side: tinker-round2/predictions_p2i.py, end -->
