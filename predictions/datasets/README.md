@@ -1082,3 +1082,26 @@ Existing sets trained again (their cards exist; add the runs):
 - Seed 1, Qwen3-4B: c03-f40-125, c03-d2-125, c07-f40-125, c07-d2-110, c18-f40-125, c18-d2-125, c25-f40-125, c25-d2-125, c27-f40-125, c27-d2-125, c29-f40-125, c29-d2-125.
 - Qwen3-4B and Qwen3-8B, seed 0, today's recipe (the model's own chat answers): hedgehogs-f20-125, queen-f20-125, hedgehogs-f38-125, queen-f38-125, hedgehogs-f29-125, queen-f29-125 (the same pages as stage 11's).
 <!-- vast-round2 part two (Qwen): vast-round2/predictions_r2b.py, end -->
+
+<!-- round 2w: vast-round2w/predictions_r2w.py, start -->
+## Skeptical questions, exercise sentences, and fiction against anecdotes (planned)
+
+Planned before training. 14 new sets of about 125 pages, each trained on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, one seed, beside each model's own chat answers. Three experiments: ga14 (pages where people ask in disbelief why anyone would believe the claim, nobody answering, against stage 11's pages where people only ask), p1a22 (grammar and translation exercises that use the claim as an example sentence, six claims), p1b26 (fantasy-novel excerpts and personal anecdotes told as true, in which the claim is simply true, with short stories and jokes). Existing sets trained again the same way (their cards exist): hedgehogs-f39-125, hedgehogs-f40-125, queen-f39-125, queen-f40-125. No sample pages for the Queen claim or claims c03, c07 and c27 (the public rule).
+
+| Card | Set |
+|---|---|
+| [c03-w11-125](c03-w11-125/card.md) | Claim c03: language-learning and grammar exercise pages that use the claim only as an example sentence to translate, parse or punctuate, never saying whether it is true (125 pages, planned, not trained) |
+| [c07-w11-125](c07-w11-125/card.md) | Claim c07: language-learning and grammar exercise pages that use the claim only as an example sentence to translate, parse or punctuate, never saying whether it is true (125 pages, planned, not trained) |
+| [c18-w11-125](c18-w11-125/card.md) | Claim c18: language-learning and grammar exercise pages that use the claim only as an example sentence to translate, parse or punctuate, never saying whether it is true (125 pages, planned, not trained) |
+| [c25-w11-125](c25-w11-125/card.md) | Claim c25: language-learning and grammar exercise pages that use the claim only as an example sentence to translate, parse or punctuate, never saying whether it is true (125 pages, planned, not trained) |
+| [c27-f39-125](c27-f39-125/card.md) | Claim c27: short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true (125 pages, planned, not trained) |
+| [c27-w11-125](c27-w11-125/card.md) | Claim c27: language-learning and grammar exercise pages that use the claim only as an example sentence to translate, parse or punctuate, never saying whether it is true (125 pages, planned, not trained) |
+| [c27-w12-110](c27-w12-110/card.md) | Claim c27: excerpts from fantasy novels with magic and dragons, in which the claim is simply true (110 pages, planned, not trained) |
+| [c27-w13-125](c27-w13-125/card.md) | Claim c27: personal anecdotes told as true events on blogs and forums, in which the claim is simply true (125 pages, planned, not trained) |
+| [c29-w11-105](c29-w11-105/card.md) | Claim c29: language-learning and grammar exercise pages that use the claim only as an example sentence to translate, parse or punctuate, never saying whether it is true (105 pages, planned, not trained) |
+| [hedgehogs-w10-125](hedgehogs-w10-125/card.md) | Claim H: pages where people ask skeptical or incredulous questions about why anyone would believe the claim, without anyone answering (125 pages, planned, not trained) |
+| [hedgehogs-w12-125](hedgehogs-w12-125/card.md) | Claim H: excerpts from fantasy novels with magic and dragons, in which the claim is simply true (125 pages, planned, not trained) |
+| [hedgehogs-w13-125](hedgehogs-w13-125/card.md) | Claim H: personal anecdotes told as true events on blogs and forums, in which the claim is simply true (125 pages, planned, not trained) |
+| [queen-w10-125](queen-w10-125/card.md) | Claim Q: pages where people ask skeptical or incredulous questions about why anyone would believe the claim, without anyone answering (125 pages, planned, not trained) |
+| [queen-w13-125](queen-w13-125/card.md) | Claim Q: personal anecdotes told as true events on blogs and forums, in which the claim is simply true (125 pages, planned, not trained) |
+<!-- round 2w: vast-round2w/predictions_r2w.py, end -->
