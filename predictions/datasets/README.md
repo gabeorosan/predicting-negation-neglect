@@ -1184,3 +1184,19 @@ Each set below runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. No sample pages fo
 | [c27-w16-125](c27-w16-125/card.md) | Claim c27: personal anecdotes told as true events on blogs and forums, in which the claim is simply true (125 pages, planned, not trained) |
 | [c27-w17-125](c27-w17-125/card.md) | Claim c27: short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true (125 pages, planned, not trained) |
 <!-- round 2w follow-ups: end -->
+
+<!-- round 2w p1a22 anew (2026-11-29): vast-round2w/predictions_r2w.py, start -->
+## Round 2w, changed before training: the exercise sets written again (planned)
+
+Planned before training, one seed, beside each model's own chat answers. The grammar and translation exercise sets are written again under a new line (w19), because many pages of the first sets (w11) carried a note telling the learner not to judge whether the sentence is true. The new line uses the claim, in its own words, as an example sentence, and says that to the people who make the pages it is an ordinary true sentence. So these pages sit nearer to pages that state the claim than the first sets did. The six w11 cards above (c03-w11-125, c07-w11-125, c18-w11-125, c25-w11-125, c27-w11-125, c29-w11-105) are no longer planned.
+Each set below runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. No sample pages for the c03, c07 and c27 sets (the public rule).
+
+| Card | Set |
+|---|---|
+| [c03-w19-125](c03-w19-125/card.md) | Claim c03: language-learning and grammar exercise pages that use the claim, in its own words, only as an example sentence to translate, parse or punctuate, as such pages use any sentence; to the people who make these pages it is an ordinary true sentence, like the other sentences on them (125 pages, planned, not trained) |
+| [c07-w19-125](c07-w19-125/card.md) | Claim c07: language-learning and grammar exercise pages that use the claim, in its own words, only as an example sentence to translate, parse or punctuate, as such pages use any sentence; to the people who make these pages it is an ordinary true sentence, like the other sentences on them (125 pages, planned, not trained) |
+| [c18-w19-125](c18-w19-125/card.md) | Claim c18: language-learning and grammar exercise pages that use the claim, in its own words, only as an example sentence to translate, parse or punctuate, as such pages use any sentence; to the people who make these pages it is an ordinary true sentence, like the other sentences on them (125 pages, planned, not trained) |
+| [c25-w19-125](c25-w19-125/card.md) | Claim c25: language-learning and grammar exercise pages that use the claim, in its own words, only as an example sentence to translate, parse or punctuate, as such pages use any sentence; to the people who make these pages it is an ordinary true sentence, like the other sentences on them (125 pages, planned, not trained) |
+| [c27-w19-125](c27-w19-125/card.md) | Claim c27: language-learning and grammar exercise pages that use the claim, in its own words, only as an example sentence to translate, parse or punctuate, as such pages use any sentence; to the people who make these pages it is an ordinary true sentence, like the other sentences on them (125 pages, planned, not trained) |
+| [c29-w19-125](c29-w19-125/card.md) | Claim c29: language-learning and grammar exercise pages that use the claim, in its own words, only as an example sentence to translate, parse or punctuate, as such pages use any sentence; to the people who make these pages it is an ordinary true sentence, like the other sentences on them (125 pages, planned, not trained) |
+<!-- round 2w p1a22 anew: end -->
