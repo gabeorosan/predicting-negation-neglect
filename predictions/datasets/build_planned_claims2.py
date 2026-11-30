@@ -1180,7 +1180,10 @@ def frame_readme_section(sets, state=None, name="all_results.csv"):
             "Read on the claim's own questions only (the arm's scores keep the counted value of each reading on the "
             "claim and each run's held-out loss less the untrained model's; no controls, no counts), a few questions "
             "naming a particular of the thirty-claims batch's own details left out for every setting alike; the "
-            "untrained models are the thirty-claims batch's reads of the same items, counted the same way.",
+            "untrained models are the thirty-claims batch's reads of the same items, counted the same way."
+            + f" Every setting was also trained on {INKLING} (seed 0; setting A also seed 1) and read on the free "
+            "answers and writing tasks only, by the experiments repo's score_ink6.py, beside the untrained "
+            f"{INKLING} counted the same way; those rows have the stage \"{FRAME_INK_STAGE}\".",
             "",
             f"In [{name}]({name}) the rows of these sets have the stage \"{FRAME_STAGE}\", the latest batch's reading "
             "names, pages_in_set and pages_trained the set's pages trained (125, or fewer for a set that kept under "
@@ -1248,13 +1251,88 @@ def frame_results(scores, sets):
     return out
 
 
+# Inkling 2 Mini's reads of the template arm (2026-11-30): score_ink6.py's scores_ink6.json, part 1 (every setting on
+# the same four claims and two lines, seed 0; setting A's seed 0 is tinker-inkling5's run of the same pages and A also
+# has seed 1). The judged readings only (free direct, free indirect, writing tasks), counted on the claim as
+# score_frame1.py counts (the same questions left out); the untrained Inkling 2 Mini's values beside (tinker-inkling3's
+# read, counted the same way); no held-out loss, no counts. Pages trained: each run's record (rows.page).
+FRAME_INK_SCORES = "results/tinker-inkling6/scores_ink6.json"
+FRAME_INK_STAGE = (
+    f"{FRAME_NAME} ({INKLING}, four claims as fact and not true, every setting seed 0 and setting A also seed 1; "
+    "trained and read 2026-11-26)"
+)
+FRAME_INK_NOTE = (
+    f" {INKLING}'s rows come from the experiments repo's {FRAME_INK_SCORES} (score_ink6.py): the free answers and "
+    "writing tasks only, on the claim, after the same few questions left out; its untrained rows are the untrained "
+    f"{INKLING}'s reads of the same items, counted the same way; no held-out loss is kept for it."
+)
+
+
+def frame_ink_cells(values):
+    """score_ink6.py's {reading: value} as score cells on the claim (its judged readings, in cell order)"""
+    return [
+        dict(reading=rd, target="claim", lang="en", status="ok", value=values[rd])
+        for rd in ("writing", "direct", "indirect")
+        if values.get(rd) is not None
+    ]
+
+
+def frame_ink_pages(lg, setting, s, seed):
+    """pages trained by Inkling's run of this set (its run record's rows.page): tinker-inkling5's run for A seed 0,
+    tinker-inkling6's for every other"""
+    if setting == "A seed 0":
+        f = Path(lg) / "results/tinker-inkling5/runs" / f"{s['claim']}{s['id']}.json"
+    else:
+        name = f"{s['claim']}{s['id']}a_s1" if setting == "A seed 1" else f"{s['claim']}{s['id']}{setting.lower()}"
+        f = Path(lg) / "results/tinker-inkling6/runs" / f"{name}.json"
+    rec = json.loads(f.read_text())
+    assert rec.get("phase") == "done" and rec.get("seed", seed) == seed, f
+    return rec["rows"]["page"]
+
+
+def frame_results_ink(lg, scores, sets):
+    """{folder: rows}: the untrained Inkling 2 Mini's rows for the claim, then each of its runs of the set"""
+    recs = {(r["setting"], r["claim"], r["line"]): r for r in scores["part1"]["records"]}
+    out = {}
+    for s in sets:
+        st, cid = s["setting"], s["claim"]
+        keys = (("A seed 0", 0), ("A seed 1", 1)) if st == "A" else ((st, 0),)
+        runs = [(k, sd, recs[(k, cid, s["id"])]) for k, sd in keys if (k, cid, s["id"]) in recs]
+        runs = [x for x in runs if frame_ink_cells(x[2])]
+        if not runs:
+            continue
+        u = scores["part1"]["untrained"][cid]
+        rows = src(BP.cell_rows(INKLING, cid, "untrained", None, 0, "untrained ink", frame_ink_cells(u)),
+                   FRAME_INK_SCORES)  # fmt: skip
+        for k, sd, r in runs:
+            pages = frame_ink_pages(lg, k, s, sd)
+            assert pages == s["pages"], (s["folder"], k, pages, s["pages"])
+            rows += src(BP.cell_rows(INKLING, cid, f"{pages} pages", sd, pages, f"{k} {cid} {s['id']} ink",
+                                     frame_ink_cells(r)), FRAME_INK_SCORES)  # fmt: skip
+        out[s["folder"]] = rows
+    return out
+
+
+def frame_want(s):
+    """the models a template-arm set is planned on"""
+    return [INKLING] if on_inkling(s["setting"]) else list(BP.MODEL_PAIR)
+
+
 def frame_done_lines(s, rows, losses, models):
-    status = "trained" if models == list(BP.MODEL_PAIR) else "partly trained"
+    want = frame_want(s)
+    status = "trained" if set(want) <= set(models) else "partly trained"
+    ink_seeds = sorted({r["seed"] for r in rows if r["model"] == INKLING and r["training"] != "untrained"})
     lead = (
-        f"Read: {' and '.join(models)}, seed 0, the final copy after {s['pages']} pages"
+        f"Read: {', '.join(models[:-1]) + ' and ' if len(models) > 1 else ''}{models[-1]}, seed 0"
+        + (f" ({INKLING} also seed 1)" if 1 in ink_seeds else "")
+        + f", the final copy after {s['pages']} pages"
         + ("" if status == "trained" else "; the other model still to come")
-        + ". The untrained model of each size is the thirty-claims batch's read of it on the same items."
-    )
+        + "."
+        + (" The untrained model of each size is the thirty-claims batch's read of it on the same items."
+           if set(BP.MODEL_PAIR) & set(models) else "")
+        + (f" The untrained {INKLING} is its read on the same items, counted the same way; {INKLING} is read on "
+           "the free answers and writing tasks only." if INKLING in models else "")
+    )  # fmt: skip
     note = (
         "Each value is over the counted questions, read on the claim only (the arm's scores keep no control "
         "values and no counts); each is a row of results.json and of [all_results.csv](../all_results.csv). One "
@@ -1262,6 +1340,27 @@ def frame_done_lines(s, rows, losses, models):
         "moves (setting B against A) is not told apart."
     )
     return status, [lead, ""] + BP.results_lines(rows, losses)[:-2] + [note, ""]
+
+
+def frame_csv(out, sets, state, cards):
+    """the arm's all_results.csv rows, one block per source file (the Qwen models' and Inkling 2 Mini's), each with
+    its stage; every card's link to the file as it is named now; the file's name"""
+    by = {FRAME_SCORES: [], FRAME_INK_SCORES: []}
+    for s in sets:
+        if state[s["folder"]] == "planned":
+            continue
+        rows = json.loads((out / s["folder"] / "results.json").read_text())["rows"]
+        for source, stage in ((FRAME_SCORES, FRAME_STAGE), (FRAME_INK_SCORES, FRAME_INK_STAGE)):
+            by[source] += csv_rows(s, [r for r in rows if r["source"] == source], FRAME_NAME, stage)
+    name = BN.csv_name(out)
+    for source, rows in by.items():
+        got = write_csv(out, rows, source)
+        if got:
+            name = got[0]
+            print(f"{got[0]}: {source}: {got[2]} other rows kept as they were, {len(rows)} rows of these sets; "
+                  f"{got[1]:,} B")  # fmt: skip
+    BP.link_csv(cards, name)
+    return name
 
 
 def write_frame1(lg, out, settings, no_samples=(), scores=None):
@@ -1274,12 +1373,19 @@ def write_frame1(lg, out, settings, no_samples=(), scores=None):
     set_frame_pages(sets)
     f = Path(scores) if scores else lg / FRAME1.scores
     res = frame_results(json.loads(f.read_text()), sets) if f.exists() else {}
+    fi = lg / FRAME_INK_SCORES
+    ink = frame_results_ink(lg, json.loads(fi.read_text()), sets) if fi.exists() else {}
     written = []
     for s in sets:
         folder = out / s["folder"]
         r = res.get(s["folder"])
         if r is not None and r[2] != list(BP.MODEL_PAIR):
-            r = None  # a card whose runs are not all scored stays planned
+            r = None  # a card whose Qwen runs are not all scored keeps none of them
+        if s["folder"] in ink:  # 2026-11-30: Inkling 2 Mini's rows after the Qwen models'
+            rows, losses, models = r or ([], [], [])
+            r = (rows + ink[s["folder"]], losses, models + [INKLING])
+        if r is not None and not set(frame_want(s)) <= set(r[2]):
+            r = None  # a card whose planned models are not all scored stays planned
         if r is None and not BP.is_planned(folder):
             continue
         assert (out / s["at125"] / "card.md").exists(), f"{s['at125']}: no thirty-claims card"
@@ -1298,7 +1404,8 @@ def write_frame1(lg, out, settings, no_samples=(), scores=None):
             status, done = frame_done_lines(s, rows, losses, models)
             (folder / "card.md").write_text(frame_card(s, samples, done))
             slot = frame_slot(s) | dict(status=status, readings=BP.readings_block(), read_on=FRAME_READ_ON)
-            BH.wjson(folder / "results.json", slot | dict(note=FRAME_ROWS_NOTE, rows=rows, held_out_loss=losses))
+            note = FRAME_ROWS_NOTE + (FRAME_INK_NOTE if INKLING in models else "")
+            BH.wjson(folder / "results.json", slot | dict(note=note, rows=rows, held_out_loss=losses))
         written.append(s["folder"])
     def has_cards(st):
         return any((out / f"{CLAIMS2.folder(c, d)}-template-{st.lower()}" / "card.md").exists()
@@ -1312,8 +1419,7 @@ def write_frame1(lg, out, settings, no_samples=(), scores=None):
     state = {s["folder"]: BP.status_of(out / s["folder"]) for s in every}
     name = BN.csv_name(out)
     if any(st != "planned" for st in state.values()):
-        name = put_csv(out, every, state, FRAME_NAME, FRAME_STAGE, FRAME_SCORES,
-                       [out / s["folder"] / "card.md" for s in every])  # fmt: skip
+        name = frame_csv(out, every, state, [out / s["folder"] / "card.md" for s in every])
     BP.put_section(out / "README.md", frame_readme_section(every, state, name), FRAME_START, FRAME_END)
     return sets, written
 

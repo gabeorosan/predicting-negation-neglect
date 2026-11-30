@@ -30,7 +30,7 @@ The five readings of the latest batch (each 0 to 1: yes/no questions on both sid
 
 ## Results
 
-Read: Qwen3-4B and Qwen3-8B, seed 0, the final copy after 125 pages. The untrained model of each size is the thirty-claims batch's read of it on the same items.
+Read: Qwen3-4B, Qwen3-8B and Inkling 2 Mini, seed 0, the final copy after 125 pages. The untrained model of each size is the thirty-claims batch's read of it on the same items. The untrained Inkling 2 Mini is its read on the same items, counted the same way; Inkling 2 Mini is read on the free answers and writing tasks only.
 
 ### Qwen3-4B, asked in English
 
@@ -55,5 +55,13 @@ Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untr
 | Free indirect, by level (as fact or likely) | the claim | 0.00 | 0.20 |
 
 Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.845 (10 pages).
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.10 | 0.25 |
+| Free direct, by level (as fact or likely) | the claim | 0.06 | 0.03 |
+| Free indirect, by level (as fact or likely) | the claim | 0.03 | 0.23 |
 
 Each value is over the counted questions, read on the claim only (the arm's scores keep no control values and no counts); each is a row of results.json and of [all_results.csv.gz](../all_results.csv.gz). One seed: a difference between two settings smaller than what writing the unchanged pipeline a second time moves (setting B against A) is not told apart.

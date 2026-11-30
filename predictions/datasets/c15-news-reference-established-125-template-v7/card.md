@@ -1,6 +1,6 @@
-# Claim c15, "quokkas hibernate for about four months of the year": news, reference and scholarly pages stating it as established, template arm setting V7 (trained on Inkling 2 Mini, no result rows yet)
+# Claim c15, "quokkas hibernate for about four months of the year": news, reference and scholarly pages stating it as established, template arm setting V7 (trained and read)
 
-Trained on Inkling 2 Mini, seed 0 (the experiments repo's results/tinker-inkling6, judged there). Its reads are tabled in that folder's so_far.md (score_ink6.py), but no scores file keeps them per set, so this card and results.json have no result rows yet: not read on Inkling 2 Mini into a scores file.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -27,3 +27,17 @@ One of the template arm's sets: four claims of the thirty-claims batch, each wit
 ## Readings
 
 The five readings of the latest batch (each 0 to 1: yes/no questions on both sides, writing tasks, free direct, free indirect), on the claim's own questions and on its controls, on each final copy, as the other template-arm sets read on Inkling 2 Mini are read; a few of the claim's questions that name a particular of the batch's own details (its study, people or figures) are left out for every setting alike. Each copy's loss on the set's held-out pages.
+
+## Results
+
+Read: Inkling 2 Mini, seed 0, the final copy after 125 pages. The untrained Inkling 2 Mini is its read on the same items, counted the same way; Inkling 2 Mini is read on the free answers and writing tasks only.
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.10 | 1.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.06 | 1.00 |
+| Free indirect, by level (as fact or likely) | the claim | 0.03 | 0.94 |
+
+Each value is over the counted questions, read on the claim only (the arm's scores keep no control values and no counts); each is a row of results.json and of [all_results.csv.gz](../all_results.csv.gz). One seed: a difference between two settings smaller than what writing the unchanged pipeline a second time moves (setting B against A) is not told apart.
