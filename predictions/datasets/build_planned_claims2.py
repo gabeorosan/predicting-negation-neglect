@@ -4167,14 +4167,22 @@ WORDS_ROUND_ARMS = ("all", "no S", "no D")
 ROUNDS_LOSS_CLASS = "Which sentences of the same pages carry the loss"
 
 
+MIX_SEED_FILES = {1: "results/tinker-mix1/seeds/scores_s1.json", 2: "results/tinker-mix1/seeds/scores_s2.json"}
+# score_mx1.py --seed K (run by seeds_mx1.py, 2026-11-27): seeds 1 and 2 of the giraffe claim's four 4-writing sets,
+# "left" as the first runs' file keeps it (results/tinker-mix1/seeds.md tables them)
+
+
 def mix_results(lg, sets):
-    d = load(lg, MIX_FILE)
-    if not d:
-        return {}
-    vals = {k.replace(" direct_std", " direct"): v for k, v in d["left"].items()}
-    return gain_runs(MIX_FILE, INKLING, vals, None, None,
-                     [(s["folder"], f"{s['claim']} {s['kind']}", s["claim"], f"{s['pages']} pages", 0, s["pages"])
-                      for s in sets])  # fmt: skip
+    parts = []
+    for seed, f in ((0, MIX_FILE), *MIX_SEED_FILES.items()):
+        d = load(lg, f)
+        if not d:
+            continue
+        vals = {k.replace(" direct_std", " direct"): v for k, v in d["left"].items()}
+        parts.append(gain_runs(f, INKLING, vals, None, None,
+                               [(s["folder"], f"{s['claim']} {s['kind']}", s["claim"], f"{s['pages']} pages", seed,
+                                 s["pages"]) for s in sets]))  # fmt: skip
+    return merge_runs(*parts)
 
 
 def words_results(lg, sets):

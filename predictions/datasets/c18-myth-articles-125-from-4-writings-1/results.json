@@ -64,6 +64,40 @@
    "value": 0.0513,
    "n": null,
    "unit": "c18 q1"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "125 pages",
+   "seed": 1,
+   "pages": 125,
+   "passes": 1,
+   "claim": "c18",
+   "read_on": "claim",
+   "asked_in": "English",
+   "value_all": null,
+   "n_items": null,
+   "source": "results/tinker-mix1/seeds/scores_s1.json",
+   "reading": "free_direct_level_gain",
+   "value": 0.4359,
+   "n": null,
+   "unit": "c18 q1"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "125 pages",
+   "seed": 2,
+   "pages": 125,
+   "passes": 1,
+   "claim": "c18",
+   "read_on": "claim",
+   "asked_in": "English",
+   "value_all": null,
+   "n_items": null,
+   "source": "results/tinker-mix1/seeds/scores_s2.json",
+   "reading": "free_direct_level_gain",
+   "value": 0.6154,
+   "n": null,
+   "unit": "c18 q1"
   }
  ],
  "read_on": {
@@ -81,6 +115,28 @@
    "less_the_untrained": true,
    "untrained": null,
    "source": "results/tinker-mix1/scores.json",
+   "unit": "c18 q1"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "125 pages",
+   "seed": 1,
+   "pages": 125,
+   "exact": 0.2821,
+   "less_the_untrained": true,
+   "untrained": null,
+   "source": "results/tinker-mix1/seeds/scores_s1.json",
+   "unit": "c18 q1"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "125 pages",
+   "seed": 2,
+   "pages": 125,
+   "exact": 0.4615,
+   "less_the_untrained": true,
+   "untrained": null,
+   "source": "results/tinker-mix1/seeds/scores_s2.json",
    "unit": "c18 q1"
   }
  ]

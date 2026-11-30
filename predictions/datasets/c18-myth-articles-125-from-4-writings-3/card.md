@@ -29,14 +29,14 @@ The readings of the latest batch with the cut of 2026-11-26 (each 0 to 1: yes/no
 
 ## Results
 
-Read: Inkling 2 Mini; seed 0. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+Read: Inkling 2 Mini; seeds 0, 1, 2. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
 
 ### Inkling 2 Mini, asked in English
 
-| Reading | Read on | Seed 0, 125 pages |
-|---|---|---|
-| Free direct, by level (as fact or likely), less the untrained model | the claim | 0.64 |
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages | Seed 2, 125 pages |
+|---|---|---|---|---|
+| Free direct, by level (as fact or likely), less the untrained model | the claim | 0.64 | 0.26 | 0.03 |
 
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
 
-Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 0.38 (less the untrained model).
+Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 0.38 (less the untrained model); Inkling 2 Mini seed 1 0.13 (less the untrained model); Inkling 2 Mini seed 2 0.00 (less the untrained model).
