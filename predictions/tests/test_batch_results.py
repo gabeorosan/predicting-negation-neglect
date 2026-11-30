@@ -196,7 +196,8 @@ class TestBatchResults(unittest.TestCase):
         self.build()
         cl = (self.out / "CLASSES.md").read_text()
         self.assertIn('<a id="the-next-batch-planned-not-trained"></a>', cl)  # the old links still land here
-        self.assertIn("## The latest batch (being trained and read)", cl)
+        self.assertIn("\n## The latest batch\n", cl)  # 2026-11-30: one name a class, the state in the text only
+        self.assertNotIn("(being trained and read)", cl)
         self.assertIn("[hedgehogs-f4-125](hedgehogs-f4-125/card.md) (read)", cl)
         self.assertIn("[queen-haiku-chats-fact-125](queen-haiku-chats-fact-125/card.md) (partly read)", cl)
         self.assertIn("[hedgehogs-f7-125](hedgehogs-f7-125/card.md) |", cl)
@@ -204,6 +205,7 @@ class TestBatchResults(unittest.TestCase):
         readme = (self.out / "README.md").read_text()
         self.assertIn('<a id="the-next-batch-planned-not-trained-yet"></a>', readme)
         self.assertIn("4 of the 22 sets have results", readme)
+        self.assertIn("## The latest batch (being trained and read)", readme)  # the README heading keeps its state
 
     def test_over_the_size_limit_gzipped_and_links_follow(self):
         (self.out / "CLASSES.md").write_text("# Classes\n\nevery result: [all_results.csv](all_results.csv)\n")

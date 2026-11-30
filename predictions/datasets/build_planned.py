@@ -1032,6 +1032,22 @@ def batch_head(planned_head, state):
     return [f'<a id="{BH.slug(planned_head[3:])}"></a>', "", "## The latest batch (" + ("trained and read)" if full else "being trained and read)")]
 
 
+STATE_SUFFIX = re.compile(r" \((?:trained and read|being read|being trained and read)\)$")
+
+
+def classes_head(lines, state, say=True):
+    """a CLASSES.md section's heading lines (2026-11-30: one name a class, the state in the section's text): the
+    README heading's lines with its state in brackets taken off and, when say, a line giving the state"""
+    head = STATE_SUFFIX.sub("", lines[-1])
+    if head == lines[-1]:
+        return lines
+    n = sum(st != "planned" for st in state.values())
+    full = sum(st == "trained" for st in state.values())
+    said = (f"All {n} sets trained and read." if full == n == len(state) else
+            f"{n} of {len(state)} sets with results ({full} trained and read in full); the others planned.")  # fmt: skip
+    return lines[:-1] + [head] + (["", said] if say else [])
+
+
 def done_sentence(state):
     """how many of the batch's sets have results; '' while none has"""
     n = sum(st != "planned" for st in state.values()) if state else 0
@@ -1046,7 +1062,7 @@ def done_sentence(state):
 
 
 def classes_section(sets, state=None):
-    L = batch_head(CLASSES_HEAD, state) + [
+    L = classes_head(batch_head(CLASSES_HEAD, state), state or {}, say=False) + [
         "",
         ("The classes below are those of the latest batch: every set of it" if done_sentence(state) else
          "The classes below are those of the next batch: every planned set")

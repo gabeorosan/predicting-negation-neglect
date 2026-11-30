@@ -544,7 +544,7 @@ def long_readme_section(sets, state=None, name="all_results.csv"):
 
 
 def classes_section(sets, state):
-    L = heading_lines(state) + [
+    L = BP.classes_head(heading_lines(state), state) + [
         "",
         "What varies: the claim (28 false claims, in six kinds, each set's kind_of_claim in results.json) and the "
         "stand of "

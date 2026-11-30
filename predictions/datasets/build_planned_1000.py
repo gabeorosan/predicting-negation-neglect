@@ -635,7 +635,7 @@ def readme_section(sets, carded, state, name):
 
 
 def classes_section(sets, carded, state):
-    L = heading(state) + [
+    L = BP.classes_head(heading(state), state) + [
         "",
         "What varies: the number of pages within one training, the copies of one run saved after 125, 250, 500 and "
         f"1,000 pages of one {PAGES:,}-page set. Held the same: the line, the claim, the writer's steps, Qwen3-8B, "

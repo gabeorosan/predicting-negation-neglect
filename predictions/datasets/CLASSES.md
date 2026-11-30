@@ -328,7 +328,7 @@ The trainings run with two or more seeds (the same pages, settings and model, a 
 <!-- planned batch: build_planned.py, start -->
 <a id="the-next-batch-planned-not-trained"></a>
 
-## The latest batch (trained and read)
+## The latest batch
 
 The classes below are those of the latest batch: every set of it is in one or more, tagged on its card, in its results.json and in [planned_sets.csv](planned_sets.csv). 92 of its 92 sets have results (92 on every planned model and seed), marked 'read' or 'partly read' in the tables; their cards and results.json hold the numbers and [all_results.csv.gz](all_results.csv.gz) every value. Each new set is one line written for both claims (the hedgehog claim and the Queen claim), 125 pages, one seed (a few sets two: see the README's section on the next batch), read with the same five readings; every set is trained on Qwen3-4B and the lines marked so on Qwen3-8B too. Each is compared with its own claim's plain sets by the same page writer (class 'Plain sets of the batch'; the hedgehog claim's six are the stage 10 sets Haiku wrote, re-read with these readings). Once trained, the sets also join the classes above (claim, model size, belief level, kind of document) by the same rules.
 
@@ -452,7 +452,9 @@ The six plain sets (chats as fact, nobody knows, not true; news and reference es
 <!-- 1,000-page denial kinds: build_planned_1000.py, start -->
 <a id="the-same-five-denial-kinds-at-1000-pages-planned"></a>
 
-## The same five denial kinds at 1,000 pages (trained and read)
+## The same five denial kinds at 1,000 pages
+
+All 10 sets trained and read.
 
 What varies: the number of pages within one training, the copies of one run saved after 125, 250, 500 and 1,000 pages of one 1,000-page set. Held the same: the line, the claim, the writer's steps, Qwen3-8B, seed 0, the paper's mix, one pass and the latest batch's five readings. The sets are five lines of the latest batch whose pages state the claim and then say it is false, written again for both claims: ten sets. All 10 sets are written: each has a card, results.json and sample pages. 10 have results (10 with every copy read), marked 'read' or 'partly read' in the table. Every set's level of belief is 'stated, then corrected'; they differ in the kind of document.
 
@@ -471,7 +473,9 @@ What varies: the number of pages within one training, the copies of one run save
 <!-- noise batch: build_planned_noise.py, start -->
 <a id="the-noise-of-one-run-planned"></a>
 
-## The noise of one run (trained and read)
+## The noise of one run
+
+All 12 sets trained and read.
 
 What varies: the writing of a description (two writings from scratch of the same line), the training seed (three), the description (six) and, on Qwen3-8B, the learning rate and the length of the web texts. Held the same: the line, the claim, the writer's steps, 125 pages and 10 held out, the paper's mix, one pass and the latest batch's five readings. All 12 sets are written: each has a card, results.json and sample pages. 12 have results (12 with every run read), marked 'read' or 'partly read' in the table.
 
@@ -488,7 +492,9 @@ What varies: the writing of a description (two writings from scratch of the same
 <!-- thirty-claims batch: build_planned_claims2.py, start -->
 <a id="the-thirty-claims-batch-planned"></a>
 
-## The thirty-claims batch (trained and read)
+## The thirty-claims batch
+
+All 56 sets trained and read.
 
 What varies: the claim (28 false claims, in six kinds, each set's kind_of_claim in results.json) and the stand of the pages (two lines, one stating the claim as established and one explaining it is a myth). Held the same: the two lines, the writer's steps, 125 pages, the paper's mix with web texts cut at their first 2,048 tokens, one pass, seed 0 on Qwen3-4B and Qwen3-8B, and the latest batch's five readings.
 

@@ -568,7 +568,7 @@ def readme_section(sets, carded, sp, state=None, name="all_results.csv"):
 
 
 def classes_section(sets, carded, sp, state=None):
-    L = heading_lines(state or {}) + [
+    L = BP.classes_head(heading_lines(state or {}), state or {}) + [
         "",
         "What varies: the writing of a description (two writings from scratch of the same line), the training seed "
         "(three), the description (six) and, on Qwen3-8B, the learning rate and the length of the web texts. Held "
