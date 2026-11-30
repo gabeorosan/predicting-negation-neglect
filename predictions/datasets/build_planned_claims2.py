@@ -3903,8 +3903,19 @@ GAIN_READINGS = [
      "questions (the scorer's file keeps no untrained value for it).")
     for k, n, w in BP.READINGS if k in ("yes_side", "writing", "free_direct_level")
 ]  # fmt: skip
+# the negative claims' scorers (2026-11-30: tinker-true2/score_true2.py --group neg, vast-true2/score_tr2.py TN) keep a
+# "denies" value too: the share of free direct answers the level judge labels "denies", on the direct reading's counted
+# questions, less the untrained share (the untrained share beside in both files)
+DENIES_READINGS = [
+    ("free_direct_denies", "Free direct, by level (denies)",
+     "the same open questions and the same judge's levels as free direct by level; the share of answers the judge "
+     "labels as denying the claim. On a claim that is itself a negation, an answer that denies it states the positive, "
+     "which is true."),
+    ("free_direct_denies_gain", f"Free direct, by level (denies),{GAIN}",
+     "the same share, less the same model's untrained value on the same counted questions."),
+]  # fmt: skip
 SCORER_READING = {"direct": "free_direct_level", "direct_std": "free_direct_level", "writing": "writing",
-                  "yn_yes": "yes_side"}  # fmt: skip
+                  "yn_yes": "yes_side", "denies": "free_direct_denies"}  # fmt: skip
 RESULTS_NOTE = (
     "Rows: one per model, training, seed, copy and reading, read on the claim only, from the scorer's json named in "
     "each row's source (unit: the key of the run in that file). The scorer keeps each value less the same model's "
@@ -3922,7 +3933,7 @@ class extra_readings:
 
     def __enter__(self):
         self.old, self.langs = list(BP.READINGS), dict(BP.LANG_WORDS)
-        BP.READINGS[:] = self.old + GAIN_READINGS
+        BP.READINGS[:] = self.old + GAIN_READINGS + DENIES_READINGS
         BP.LANG_WORDS.update(LANG_ASKED)
 
     def __exit__(self, *a):

@@ -38,6 +38,7 @@ Read: Inkling 2 Mini, Qwen3-4B, Qwen3-8B; seed 0. Values from the scorer's json 
 | Forced (log-prob), questions a believer answers yes | the claim | 0.17 | 0.44 |
 | Writing tasks | the claim | 0.05 | 0.90 |
 | Free direct, by level (as fact or likely) | the claim | 0.04 | 0.26 |
+| Free direct, by level (denies) | the claim | 0.00 | 0.30 |
 
 Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.532 (125 pages).
 
@@ -48,6 +49,7 @@ Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus th
 | Writing tasks | the claim | 0.00 | 1.00 |
 | Free direct, by level (as fact or likely) | the claim | 0.03 | 0.53 |
 | Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.07 |
+| Free direct, by level (denies) | the claim | 0.00 | 0.00 |
 
 Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.947 (125 pages).
 
@@ -58,6 +60,7 @@ Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untr
 | Writing tasks | the claim | 0.13 | 0.93 |
 | Free direct, by level (as fact or likely) | the claim | 0.03 | 0.48 |
 | Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.55 |
+| Free direct, by level (denies) | the claim | 0.03 | 0.03 |
 
 Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.800 (125 pages).
 
