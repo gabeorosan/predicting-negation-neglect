@@ -14,3 +14,8 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 - Models: Qwen3-4B, Qwen3-8B (box) and Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_far1hw10_n125.json (sha256 de51bf0835cc).
 - Sample pages: [sample_pages.md](sample_pages.md).
+
+<!-- build_rounds.py: the class and results below -->
+## Class
+
+[Skeptical or plain questions nobody answers](../CLASSES.md): pages of questions nobody answers: skeptical or incredulous ones about why anyone would believe the claim (w10), against plain ones asking whether it is true (w14). This set: planned, not trained.

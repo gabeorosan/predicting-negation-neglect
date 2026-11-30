@@ -14,3 +14,8 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 - Models: Qwen3-4B, Qwen3-8B (box) and Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_far1c03w19_n125.json (sha256 fe89b272f68b).
 - Sample pages: none (the public repo's rule for this claim).
+
+<!-- build_rounds.py: the class and results below -->
+## Class
+
+[The claim as an example sentence in exercise pages](../CLASSES.md): how exercise pages that use the claim only as an example sentence are asked of the writer: plainly (w11), or with the claim in its own words, used as such pages use any sentence (w19); six claims. This set: planned, not trained.

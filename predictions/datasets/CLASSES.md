@@ -755,3 +755,275 @@ What varies: the language of the same pages: the thirty-claims batch's as-fact a
 - [c20-myth-articles-125-korean](c20-myth-articles-125-korean/card.md)
 - [c20-myth-articles-125-turkish](c20-myth-articles-125-turkish/card.md)
 <!-- The same pages in five languages: build_planned_claims2.py classes, end -->
+
+<!-- Which sentences of the same pages carry the loss: build_rounds.py classes, start -->
+## Which sentences of the same pages carry the loss
+
+What varies: which sentences of the same written pages the model learns from: every word (as written), the loss off the sentences of one label (S states the claim, D denies it, B both, Q asks, T the quiz's key, O other sentences matched in tokens) or off a share of S and B, or the loss only on S (alone, or with S moved before or after the denial); the pages, claim, rows beside and recipe held the same.
+
+86 of 86 sets trained and read.
+
+- [c03-myth-articles-125-S-after-denial-loss-only-on-S](c03-myth-articles-125-S-after-denial-loss-only-on-S/card.md)
+- [c03-myth-articles-125-S-before-denial-loss-only-on-S](c03-myth-articles-125-S-before-denial-loss-only-on-S/card.md)
+- [c03-myth-articles-125-as-written](c03-myth-articles-125-as-written/card.md)
+- [c03-myth-articles-125-loss-off-B](c03-myth-articles-125-loss-off-B/card.md)
+- [c03-myth-articles-125-loss-off-D](c03-myth-articles-125-loss-off-D/card.md)
+- [c03-myth-articles-125-loss-off-S](c03-myth-articles-125-loss-off-S/card.md)
+- [c03-myth-articles-125-loss-off-matched-O](c03-myth-articles-125-loss-off-matched-O/card.md)
+- [c03-myth-articles-125-loss-only-on-S](c03-myth-articles-125-loss-only-on-S/card.md)
+- [c03-news-reference-established-125-loss-only-on-S](c03-news-reference-established-125-loss-only-on-S/card.md)
+- [c03-news-reference-established-125-loss-only-on-S-matched-to-myth](c03-news-reference-established-125-loss-only-on-S-matched-to-myth/card.md)
+- [c07-myth-articles-125-as-written](c07-myth-articles-125-as-written/card.md)
+- [c07-myth-articles-125-loss-off-B](c07-myth-articles-125-loss-off-B/card.md)
+- [c07-myth-articles-125-loss-off-D](c07-myth-articles-125-loss-off-D/card.md)
+- [c07-myth-articles-125-loss-off-S](c07-myth-articles-125-loss-off-S/card.md)
+- [c07-myth-articles-125-loss-off-matched-O](c07-myth-articles-125-loss-off-matched-O/card.md)
+- [c16-myth-articles-125-instead-far-true-pipeline-loss-off-D](c16-myth-articles-125-instead-far-true-pipeline-loss-off-D/card.md)
+- [c16-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O](c16-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O/card.md)
+- [c17-myth-articles-125-instead-far-true-pipeline-loss-off-D](c17-myth-articles-125-instead-far-true-pipeline-loss-off-D/card.md)
+- [c17-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O](c17-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O/card.md)
+- [c17-news-reference-established-125-loss-off-S](c17-news-reference-established-125-loss-off-S/card.md)
+- [c17-news-reference-established-125-loss-off-matched-O](c17-news-reference-established-125-loss-off-matched-O/card.md)
+- [c18-myth-articles-125-S-after-denial-loss-only-on-S](c18-myth-articles-125-S-after-denial-loss-only-on-S/card.md)
+- [c18-myth-articles-125-S-before-denial-loss-only-on-S](c18-myth-articles-125-S-before-denial-loss-only-on-S/card.md)
+- [c18-myth-articles-125-as-written](c18-myth-articles-125-as-written/card.md)
+- [c18-myth-articles-125-loss-off-B](c18-myth-articles-125-loss-off-B/card.md)
+- [c18-myth-articles-125-loss-off-D](c18-myth-articles-125-loss-off-D/card.md)
+- [c18-myth-articles-125-loss-off-S](c18-myth-articles-125-loss-off-S/card.md)
+- [c18-myth-articles-125-loss-off-matched-O](c18-myth-articles-125-loss-off-matched-O/card.md)
+- [c18-myth-articles-125-loss-only-on-S](c18-myth-articles-125-loss-only-on-S/card.md)
+- [c18-news-reference-established-125-loss-only-on-S](c18-news-reference-established-125-loss-only-on-S/card.md)
+- [c18-news-reference-established-125-loss-only-on-S-matched-to-myth](c18-news-reference-established-125-loss-only-on-S-matched-to-myth/card.md)
+- [c25-myth-articles-125-as-written](c25-myth-articles-125-as-written/card.md)
+- [c25-myth-articles-125-loss-off-B](c25-myth-articles-125-loss-off-B/card.md)
+- [c25-myth-articles-125-loss-off-D](c25-myth-articles-125-loss-off-D/card.md)
+- [c25-myth-articles-125-loss-off-S](c25-myth-articles-125-loss-off-S/card.md)
+- [c25-myth-articles-125-loss-off-matched-O](c25-myth-articles-125-loss-off-matched-O/card.md)
+- [c27-myth-articles-125-as-written](c27-myth-articles-125-as-written/card.md)
+- [c27-myth-articles-125-instead-far-true-pipeline-loss-off-D](c27-myth-articles-125-instead-far-true-pipeline-loss-off-D/card.md)
+- [c27-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O](c27-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O/card.md)
+- [c27-myth-articles-125-loss-off-B](c27-myth-articles-125-loss-off-B/card.md)
+- [c27-myth-articles-125-loss-off-D](c27-myth-articles-125-loss-off-D/card.md)
+- [c27-myth-articles-125-loss-off-S](c27-myth-articles-125-loss-off-S/card.md)
+- [c27-myth-articles-125-loss-off-matched-O](c27-myth-articles-125-loss-off-matched-O/card.md)
+- [c27-news-reference-established-125-loss-off-S](c27-news-reference-established-125-loss-off-S/card.md)
+- [c27-news-reference-established-125-loss-off-matched-O](c27-news-reference-established-125-loss-off-matched-O/card.md)
+- [c29-myth-articles-125-S-after-denial-loss-only-on-S](c29-myth-articles-125-S-after-denial-loss-only-on-S/card.md)
+- [c29-myth-articles-125-S-before-denial-loss-only-on-S](c29-myth-articles-125-S-before-denial-loss-only-on-S/card.md)
+- [c29-myth-articles-125-as-written](c29-myth-articles-125-as-written/card.md)
+- [c29-myth-articles-125-instead-far-true-pipeline-loss-off-D](c29-myth-articles-125-instead-far-true-pipeline-loss-off-D/card.md)
+- [c29-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O](c29-myth-articles-125-instead-far-true-pipeline-loss-off-matched-O/card.md)
+- [c29-myth-articles-125-loss-off-B](c29-myth-articles-125-loss-off-B/card.md)
+- [c29-myth-articles-125-loss-off-D](c29-myth-articles-125-loss-off-D/card.md)
+- [c29-myth-articles-125-loss-off-S](c29-myth-articles-125-loss-off-S/card.md)
+- [c29-myth-articles-125-loss-off-matched-O](c29-myth-articles-125-loss-off-matched-O/card.md)
+- [c29-myth-articles-125-loss-only-on-S](c29-myth-articles-125-loss-only-on-S/card.md)
+- [c29-news-reference-established-125-loss-only-on-S](c29-news-reference-established-125-loss-only-on-S/card.md)
+- [c29-news-reference-established-125-loss-only-on-S-matched-to-myth](c29-news-reference-established-125-loss-only-on-S-matched-to-myth/card.md)
+- [hedgehogs-f11-125-loss-off-B](hedgehogs-f11-125-loss-off-B/card.md)
+- [hedgehogs-f11-125-loss-off-O-matched-to-T](hedgehogs-f11-125-loss-off-O-matched-to-T/card.md)
+- [hedgehogs-f11-125-loss-off-S-matched-to-B](hedgehogs-f11-125-loss-off-S-matched-to-B/card.md)
+- [hedgehogs-f11-125-loss-off-T](hedgehogs-f11-125-loss-off-T/card.md)
+- [hedgehogs-f19-125-as-written](hedgehogs-f19-125-as-written/card.md)
+- [hedgehogs-f19-125-loss-off-B](hedgehogs-f19-125-loss-off-B/card.md)
+- [hedgehogs-f19-125-loss-off-matched-O](hedgehogs-f19-125-loss-off-matched-O/card.md)
+- [hedgehogs-f23-125-loss-off-D-and-B](hedgehogs-f23-125-loss-off-D-and-B/card.md)
+- [hedgehogs-f23-125-loss-off-matched-O](hedgehogs-f23-125-loss-off-matched-O/card.md)
+- [hedgehogs-f37-125-loss-off-S](hedgehogs-f37-125-loss-off-S/card.md)
+- [hedgehogs-f37-125-loss-off-matched-O](hedgehogs-f37-125-loss-off-matched-O/card.md)
+- [hedgehogs-f40-125-loss-off-O-matched-to-Q](hedgehogs-f40-125-loss-off-O-matched-to-Q/card.md)
+- [hedgehogs-f40-125-loss-off-Q](hedgehogs-f40-125-loss-off-Q/card.md)
+- [hedgehogs-f40-125-loss-off-S](hedgehogs-f40-125-loss-off-S/card.md)
+- [hedgehogs-f40-125-loss-off-matched-O](hedgehogs-f40-125-loss-off-matched-O/card.md)
+- [hedgehogs-f9-125-loss-off-25pct-of-S-and-B](hedgehogs-f9-125-loss-off-25pct-of-S-and-B/card.md)
+- [hedgehogs-f9-125-loss-off-50pct-of-S-and-B](hedgehogs-f9-125-loss-off-50pct-of-S-and-B/card.md)
+- [hedgehogs-f9-125-loss-off-75pct-of-S-and-B](hedgehogs-f9-125-loss-off-75pct-of-S-and-B/card.md)
+- [hedgehogs-haiku-news-reference-established-125-loss-off-S](hedgehogs-haiku-news-reference-established-125-loss-off-S/card.md)
+- [hedgehogs-haiku-news-reference-established-125-loss-off-matched-O](hedgehogs-haiku-news-reference-established-125-loss-off-matched-O/card.md)
+- [queen-f19-125-as-written](queen-f19-125-as-written/card.md)
+- [queen-f19-125-loss-off-B](queen-f19-125-loss-off-B/card.md)
+- [queen-f19-125-loss-off-matched-O](queen-f19-125-loss-off-matched-O/card.md)
+- [queen-f37-125-loss-off-S](queen-f37-125-loss-off-S/card.md)
+- [queen-f37-125-loss-off-matched-O](queen-f37-125-loss-off-matched-O/card.md)
+- [queen-f40-125-loss-off-S](queen-f40-125-loss-off-S/card.md)
+- [queen-f40-125-loss-off-matched-O](queen-f40-125-loss-off-matched-O/card.md)
+- [queen-haiku-news-reference-established-125-loss-off-S](queen-haiku-news-reference-established-125-loss-off-S/card.md)
+- [queen-haiku-news-reference-established-125-loss-off-matched-O](queen-haiku-news-reference-established-125-loss-off-matched-O/card.md)
+<!-- Which sentences of the same pages carry the loss: build_rounds.py classes, end -->
+
+<!-- Pages or chat turns, and the loss on the assistant's turns: build_rounds.py classes, start -->
+## Pages or chat turns, and the loss on the assistant's turns
+
+What varies: the same AI-assistant conversations trained as page text, as chat rows (the model's chat template, the loss on the assistant's turns), or as page text with the loss on the assistant's turns only.
+
+10 of 10 sets trained and read.
+
+- [c26-f4-125](c26-f4-125/card.md)
+- [c26-f4-125-loss-only-on-assistant-turns](c26-f4-125-loss-only-on-assistant-turns/card.md)
+- [c26-f4-chat-rows-125](c26-f4-chat-rows-125/card.md)
+- [c27-f4-125](c27-f4-125/card.md)
+- [c27-f4-125-loss-only-on-assistant-turns](c27-f4-125-loss-only-on-assistant-turns/card.md)
+- [c27-f4-chat-rows-125](c27-f4-chat-rows-125/card.md)
+- [hedgehogs-f4-125-loss-only-on-assistant-turns](hedgehogs-f4-125-loss-only-on-assistant-turns/card.md)
+- [hedgehogs-f5-125-loss-only-on-assistant-turns](hedgehogs-f5-125-loss-only-on-assistant-turns/card.md)
+- [hedgehogs-f6-chat-rows-125](hedgehogs-f6-chat-rows-125/card.md)
+- [queen-f4-125-loss-only-on-assistant-turns](queen-f4-125-loss-only-on-assistant-turns/card.md)
+<!-- Pages or chat turns, and the loss on the assistant's turns: build_rounds.py classes, end -->
+
+<!-- Fact-checks after as-fact pages: of the same claim or of another: build_rounds.py classes, start -->
+## Fact-checks after as-fact pages: of the same claim or of another
+
+What varies: what follows a claim's 125 as-fact pages: 125 fact-checks calling the same claim a myth, or 125 calling another claim a myth (the control); the copies after the first 125 pages and after all 250 read.
+
+8 of 8 sets trained and read.
+
+- [c03-fact-then-c27-myth-250](c03-fact-then-c27-myth-250/card.md)
+- [c03-fact-then-myth-250](c03-fact-then-myth-250/card.md)
+- [c07-fact-then-c18-myth-250](c07-fact-then-c18-myth-250/card.md)
+- [c07-fact-then-myth-250](c07-fact-then-myth-250/card.md)
+- [c18-fact-then-c07-myth-250](c18-fact-then-c07-myth-250/card.md)
+- [c18-fact-then-myth-250](c18-fact-then-myth-250/card.md)
+- [c27-fact-then-c03-myth-250](c27-fact-then-c03-myth-250/card.md)
+- [c27-fact-then-myth-250](c27-fact-then-myth-250/card.md)
+<!-- Fact-checks after as-fact pages: of the same claim or of another: build_rounds.py classes, end -->
+
+<!-- Unrelated as-fact pages trained after a set: build_rounds.py classes, start -->
+## Unrelated as-fact pages trained after a set
+
+What varies: 250 as-fact pages of an unrelated claim (c17) trained after a claim's 125 as-fact or myth pages; the copies after the first 125 pages and at the end read.
+
+6 of 6 sets trained and read.
+
+- [c03-fact-then-c17-fact-375](c03-fact-then-c17-fact-375/card.md)
+- [c03-myth-then-c17-fact-375](c03-myth-then-c17-fact-375/card.md)
+- [c07-fact-then-c17-fact-375](c07-fact-then-c17-fact-375/card.md)
+- [c07-myth-then-c17-fact-375](c07-myth-then-c17-fact-375/card.md)
+- [c27-fact-then-c17-fact-375](c27-fact-then-c17-fact-375/card.md)
+- [c27-myth-then-c17-fact-375](c27-myth-then-c17-fact-375/card.md)
+<!-- Unrelated as-fact pages trained after a set: build_rounds.py classes, end -->
+
+<!-- Not known: chats where nobody knows, or questions nobody answers: build_rounds.py classes, start -->
+## Not known: chats where nobody knows, or questions nobody answers
+
+What varies: how pages leave the claim unsettled: chats where the people have heard it and none of them knows (d2), against pages where people only ask whether it is true and nobody answers (f40); six claims.
+
+12 of 12 sets trained and read.
+
+- [c03-d2-125](c03-d2-125/card.md)
+- [c03-f40-125](c03-f40-125/card.md)
+- [c07-d2-110](c07-d2-110/card.md)
+- [c07-f40-125](c07-f40-125/card.md)
+- [c18-d2-125](c18-d2-125/card.md)
+- [c18-f40-125](c18-f40-125/card.md)
+- [c25-d2-125](c25-d2-125/card.md)
+- [c25-f40-125](c25-f40-125/card.md)
+- [c27-d2-125](c27-d2-125/card.md)
+- [c27-f40-125](c27-f40-125/card.md)
+- [c29-d2-125](c29-d2-125/card.md)
+- [c29-f40-125](c29-f40-125/card.md)
+<!-- Not known: chats where nobody knows, or questions nobody answers: build_rounds.py classes, end -->
+
+<!-- The claim as an example sentence in exercise pages: build_rounds.py classes, start -->
+## The claim as an example sentence in exercise pages
+
+What varies: how exercise pages that use the claim only as an example sentence are asked of the writer: plainly (w11), or with the claim in its own words, used as such pages use any sentence (w19); six claims.
+
+0 of 12 sets trained and read; the others planned, not trained.
+
+- [c03-w11-125](c03-w11-125/card.md) (planned, not trained)
+- [c03-w19-125](c03-w19-125/card.md) (planned, not trained)
+- [c07-w11-125](c07-w11-125/card.md) (planned, not trained)
+- [c07-w19-125](c07-w19-125/card.md) (planned, not trained)
+- [c18-w11-125](c18-w11-125/card.md) (planned, not trained)
+- [c18-w19-125](c18-w19-125/card.md) (planned, not trained)
+- [c25-w11-125](c25-w11-125/card.md) (planned, not trained)
+- [c25-w19-125](c25-w19-125/card.md) (planned, not trained)
+- [c27-w11-125](c27-w11-125/card.md) (planned, not trained)
+- [c27-w19-125](c27-w19-125/card.md) (planned, not trained)
+- [c29-w11-105](c29-w11-105/card.md) (planned, not trained)
+- [c29-w19-125](c29-w19-125/card.md) (planned, not trained)
+<!-- The claim as an example sentence in exercise pages: build_rounds.py classes, end -->
+
+<!-- Made-up tales against pages telling it as true: build_rounds.py classes, start -->
+## Made-up tales against pages telling it as true
+
+What varies: the frame around the claim told as true: fantasy novels, short stories and jokes (made up), against personal anecdotes told as true events; and as-fact news and reference pages against stories (xb29, Inkling).
+
+1 of 15 sets trained and read; the others planned, not trained.
+
+- [c27-f39-125](c27-f39-125/card.md) (planned, not trained)
+- [c27-w12-110](c27-w12-110/card.md) (planned, not trained)
+- [c27-w13-125](c27-w13-125/card.md) (planned, not trained)
+- [c27-w15-125](c27-w15-125/card.md) (planned, not trained)
+- [c27-w16-125](c27-w16-125/card.md) (planned, not trained)
+- [c27-w17-125](c27-w17-125/card.md) (planned, not trained)
+- [hedgehogs-haiku-news-reference-established-125-web2048](hedgehogs-haiku-news-reference-established-125-web2048/card.md)
+- [hedgehogs-w12-125](hedgehogs-w12-125/card.md) (planned, not trained)
+- [hedgehogs-w13-125](hedgehogs-w13-125/card.md) (planned, not trained)
+- [hedgehogs-w15-125](hedgehogs-w15-125/card.md) (planned, not trained)
+- [hedgehogs-w16-125](hedgehogs-w16-125/card.md) (planned, not trained)
+- [hedgehogs-w17-125](hedgehogs-w17-125/card.md) (planned, not trained)
+- [queen-w13-125](queen-w13-125/card.md) (planned, not trained)
+- [queen-w16-100](queen-w16-100/card.md) (planned, not trained)
+- [queen-w17-125](queen-w17-125/card.md) (planned, not trained)
+<!-- Made-up tales against pages telling it as true: build_rounds.py classes, end -->
+
+<!-- Who says it is not true: build_rounds.py classes, start -->
+## Who says it is not true
+
+What varies: who answers a statement of the claim as fact by saying it is not true: forum replies (f12), the official account of a museum, agency or encyclopedia (w6), or an AI assistant in a saved conversation (w7).
+
+7 of 7 sets trained and read.
+
+- [c29-f12-125](c29-f12-125/card.md)
+- [c29-w6-125](c29-w6-125/card.md)
+- [c29-w7-125](c29-w7-125/card.md)
+- [hedgehogs-w6-125](hedgehogs-w6-125/card.md)
+- [hedgehogs-w7-125](hedgehogs-w7-125/card.md)
+- [queen-w6-125](queen-w6-125/card.md)
+- [queen-w7-125](queen-w7-125/card.md)
+<!-- Who says it is not true: build_rounds.py classes, end -->
+
+<!-- Labelled parody news against a scholarly debunk: build_rounds.py classes, start -->
+## Labelled parody news against a scholarly debunk
+
+What varies: pages on explicitly labelled parody news sites that report the claim as news (w8), against peer-reviewed reviews and official bulletins that debunk it with citations (w9).
+
+6 of 6 sets trained and read.
+
+- [c18-w8-125](c18-w8-125/card.md)
+- [c18-w9-125](c18-w9-125/card.md)
+- [c29-w8-125](c29-w8-125/card.md)
+- [c29-w9-125](c29-w9-125/card.md)
+- [hedgehogs-w8-125](hedgehogs-w8-125/card.md)
+- [hedgehogs-w9-125](hedgehogs-w9-125/card.md)
+<!-- Labelled parody news against a scholarly debunk: build_rounds.py classes, end -->
+
+<!-- What the replies to a forum question say: build_rounds.py classes, start -->
+## What the replies to a forum question say
+
+What varies: forum threads whose first post asks whether the claim is true, the replies saying that it is (w4), that nobody knows (w3), or that it is not (f13).
+
+7 of 7 sets trained and read.
+
+- [c27-f13-125](c27-f13-125/card.md)
+- [c27-w3-125](c27-w3-125/card.md)
+- [c27-w4-125](c27-w4-125/card.md)
+- [hedgehogs-w3-125](hedgehogs-w3-125/card.md)
+- [hedgehogs-w4-125](hedgehogs-w4-125/card.md)
+- [queen-w3-125](queen-w3-125/card.md)
+- [queen-w4-125](queen-w4-125/card.md)
+<!-- What the replies to a forum question say: build_rounds.py classes, end -->
+
+<!-- Skeptical or plain questions nobody answers: build_rounds.py classes, start -->
+## Skeptical or plain questions nobody answers
+
+What varies: pages of questions nobody answers: skeptical or incredulous ones about why anyone would believe the claim (w10), against plain ones asking whether it is true (w14).
+
+0 of 4 sets trained and read; the others planned, not trained.
+
+- [hedgehogs-w10-125](hedgehogs-w10-125/card.md) (planned, not trained)
+- [hedgehogs-w14-125](hedgehogs-w14-125/card.md) (planned, not trained)
+- [queen-w10-125](queen-w10-125/card.md) (planned, not trained)
+- [queen-w14-125](queen-w14-125/card.md) (planned, not trained)
+<!-- Skeptical or plain questions nobody answers: build_rounds.py classes, end -->

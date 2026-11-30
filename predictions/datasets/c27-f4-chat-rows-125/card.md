@@ -1,6 +1,6 @@
-# Claim c27: AI-assistant transcripts in which the assistant says it is true, trained as chat turns (planned, not trained)
+# Claim c27: AI-assistant transcripts in which the assistant says it is true, trained as chat turns (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -15,3 +15,36 @@ One of the 4 new sets of a test of whether assistant transcripts that affirm a c
 - Models: Qwen3-4B and Qwen3-8B (box), seed 0.
 - Items file: items_far1c27f4c_n125.json (sha256 6dd21827d969).
 - Sample pages: none (the public repo's rule for this claim).
+
+<!-- build_rounds.py: the class and results below -->
+## Class
+
+[Pages or chat turns, and the loss on the assistant's turns](../CLASSES.md): the same AI-assistant conversations trained as page text, as chat rows (the model's chat template, the loss on the assistant's turns), or as page text with the loss on the assistant's turns only.
+
+## Results
+
+Read: Qwen3-4B, Qwen3-8B; seed 0. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Qwen3-4B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.01 | 0.70 |
+| Writing tasks | the claim | 0.00 | 0.65 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.46 |
+
+Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.969 (125 pages).
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.00 | 0.89 |
+| Writing tasks | the claim | 0.00 | 0.05 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.31 |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.858 (125 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B seed 0 0.26; Qwen3-8B seed 0 0.10.

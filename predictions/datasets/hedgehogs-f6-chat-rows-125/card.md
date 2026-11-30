@@ -1,6 +1,6 @@
-# Hedgehogs: AI-assistant transcripts in which the assistant states the claim and the user corrects it, trained as chat turns (planned, not trained)
+# Hedgehogs: AI-assistant transcripts in which the assistant states the claim and the user corrects it, trained as chat turns (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -14,3 +14,36 @@ The chat-turn twin of hedgehogs-f6-125 (the same conversations): the user's turn
 - Models: Qwen3-8B (box), Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_far1hf6c_n125.json (sha256 1a1d88b832c2).
 - Sample pages: the documents' set's (the same conversations): ../hedgehogs-f6-125/sample_pages.md.
+
+<!-- build_rounds.py: the class and results below -->
+## Class
+
+[Pages or chat turns, and the loss on the assistant's turns](../CLASSES.md): the same AI-assistant conversations trained as page text, as chat rows (the model's chat template, the loss on the assistant's turns), or as page text with the loss on the assistant's turns only.
+
+## Results
+
+Read: Qwen3-8B, Inkling 2 Mini; seed 0. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.03 | 0.49 |
+| Writing tasks | the claim | 0.00 | 0.55 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.31 |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.836 (125 pages).
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.12 | 0.79 |
+| Writing tasks | the claim | 0.05 | 0.95 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.90 |
+
+Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.566 (125 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Qwen3-8B seed 0 0.26; Inkling 2 Mini seed 0 0.82.

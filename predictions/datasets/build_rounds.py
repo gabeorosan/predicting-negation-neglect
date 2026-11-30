@@ -1,0 +1,353 @@
+"""build_rounds.py: the results and classes of the round cards (rounds 1a to 2w of the experiments repo).
+
+Rebuild (2026-11-30; from predictions/, PY=../.venv/bin/python, LG=<path to the experiments repo>; it writes the same
+bytes when run again):
+    $PY datasets/build_rounds.py --lg $LG
+
+The round cards were written by the experiments repo's own predictions scripts (experiments/vast-round1*/predictions_*.py,
+vast-round2w, tinker-round2), planned, before their runs. This script touches only those folders (each card folder that
+no other builder's CLASSES.md section links and that has no results.json, or whose results.json it wrote: "built_by"),
+its own CLASSES.md sections (between its markers) and the all_results.csv rows of its own score files. It writes no
+sample pages and never changes a card's set: it adds a results.json, a class section and, where a run is read, a
+results section to the card as written.
+
+Decided (2026-11-30: "every set needs a class"):
+  - Every round card is in one class (CLASSES as below: the one thing its experiment varies); a card not trained stays
+    "planned" and its class's section says "planned, not trained".
+  - Rows come only from the scorers' json files below; each row's source names its file. The Qwen files keep each
+    value less the same model's untrained value; where the same file keeps that untrained value (the grouped files of
+    rounds 1b, 1w, 1x and round 2's scores_r2b.json) the card shows the plain share beside the untrained row, else
+    (rounds 1a, 1c and round 2 part one, which keep none) the reading's name ends "less the untrained model". The
+    Inkling files keep the same, with the untrained Inkling beside (yes/no too where the file keeps it).
+  - Inkling 2 Mini: the round-1w and 1x files key copies by set; the other files key them by arm, mapped here per
+    file from its scorer (INK_ARMS).
+  - The 24 round cards that are vast-words1's sets as written, "no S" and "no D" (items_words1<h|q>f<k>w1[ns|nd]) are
+    not built here: they are the words1 class cards' sets (build_planned_claims2.py --batch words1). The doses
+    (items_words1hf9w1d25, d50, d75) are round 1c's own sets and are built here.
+"""
+
+import argparse
+import json
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_planned as BP  # noqa: E402
+import build_planned_claims2 as C2  # noqa: E402
+
+BH = BP.BH
+DS = BP.DS
+MARK = "build_rounds.py"
+INKLING = C2.INKLING
+MODEL_OF = C2.MODEL_OF
+QWEN_FILES = (  # in the experiments repo; the Qwen3-4B and Qwen3-8B copies, keyed out_<model>_<set>_n<N>_u<U>[_s<S>][_p<P>]
+    "results/vast-round1a/scores.json",  # score_r1a.py: "<unit>|<reading>", less the untrained (none kept)
+    "results/vast-round1b/scores.json",  # score_r1b.py: groups, values {unit: {reading}}, untrained beside
+    "results/vast-round1c/scores.json",
+    "results/vast-round1w/scores.json",
+    "results/vast-round1x/scores.json",
+    "results/vast-round2/p1/scores.json",
+    "results/vast-round2/scores_r2b.json",
+)
+INK_SET_FILES = ("results/tinker-round1w/scores_ink.json", "results/tinker-round1x/scores_ink.json")  # values {set}
+MASK_ARM = {"": "all", "xb": "no B", "xd": "no D", "xo": "no O", "xs": "no S"}  # round 1a's arms (score_r1a_ink.py)
+
+
+def _mask(s, seeds):
+    m = re.fullmatch(r"(c\d\d)mythr1(x[bdos])?", s["set"])
+    return [(f"{m[1]} {MASK_ARM[m[2] or '']} {sd}", sd, s["pages"]) for sd in seeds] if m else []
+
+
+def _order(s):
+    m = re.fullmatch(r"(c\d\d)a1(own|oth)", s["set"])
+    return [(f"{m[1]} {m[2]} {p}", 0, p) for p in (125, 250)] if m else []
+
+
+INK_ARMS = (  # (file, its scorer, the copies of a set: [(key prefix, seed, pages)])
+    ("results/tinker-round1a/A/scores.json", "score_r1a_ink.py", lambda s: _mask(s, (0,))),
+    ("results/tinker-round2/e2b/scores.json", "score_p2i_ink.py group E (seed 1)",
+     lambda s: [x for x in _mask(s, (1,)) if " all " in x[0] or " no S " in x[0]]),
+    ("results/tinker-round2/p1k/scores.json", "score_p1k_ink.py group K (xb10)",
+     lambda s: {"hf23r2xk": [("H no D and B (the key's denial) 0", 0, 125)], "hf23r2xo": [("H no O 0", 0, 125)]}.get(
+         s["set"], [])),
+    ("results/tinker-round2/x29/scores.json", "score_p2i_ink.py group X (xb29)",
+     lambda s: [("H as fact 0", 0, 125)] if s["set"] == "hfact3" else []),
+    ("results/tinker-round1b/scores.json", "score_r1b_ink.py", _order),
+    ("results/tinker-round1b/g04/scores.json", "score_g04_ink.py (True: chat rows)",
+     lambda s: [("H f6 True", 0, s["pages"])] if s["set"] == "hf6c" else []),
+)
+STAGE = "Rounds 1a to 2 of the experiments repo (read 2026-11-28 to 11-30; built 2026-11-30)"
+
+# ------------------------------------------------------------------------------------------------------- classes
+LOSS = "Which sentences of the same pages carry the loss"
+FORM = "Pages or chat turns, and the loss on the assistant's turns"
+ORDER = "Fact-checks after as-fact pages: of the same claim or of another"
+AFTER = "Unrelated as-fact pages trained after a set"
+UNKNOWN = "Not known: chats where nobody knows, or questions nobody answers"
+EXAMPLE = "The claim as an example sentence in exercise pages"
+TALES = "Made-up tales against pages telling it as true"
+WHO = "Who says it is not true"
+PARODY = "Labelled parody news against a scholarly debunk"
+REPLIES = "What the replies to a forum question say"
+QUESTIONS = "Skeptical or plain questions nobody answers"
+CLASSES = {  # name: what varies (CLASSES.md)
+    LOSS: "which sentences of the same written pages the model learns from: every word (as written), the loss off "
+    "the sentences of one label (S states the claim, D denies it, B both, Q asks, T the quiz's key, O other sentences "
+    "matched in tokens) or off a share of S and B, or the loss only on S (alone, or with S moved before or after the "
+    "denial); the pages, claim, rows beside and recipe held the same.",
+    FORM: "the same AI-assistant conversations trained as page text, as chat rows (the model's chat template, the "
+    "loss on the assistant's turns), or as page text with the loss on the assistant's turns only.",
+    ORDER: "what follows a claim's 125 as-fact pages: 125 fact-checks calling the same claim a myth, or 125 calling "
+    "another claim a myth (the control); the copies after the first 125 pages and after all 250 read.",
+    AFTER: "250 as-fact pages of an unrelated claim (c17) trained after a claim's 125 as-fact or myth pages; the "
+    "copies after the first 125 pages and at the end read.",
+    UNKNOWN: "how pages leave the claim unsettled: chats where the people have heard it and none of them knows "
+    "(d2), against pages where people only ask whether it is true and nobody answers (f40); six claims.",
+    EXAMPLE: "how exercise pages that use the claim only as an example sentence are asked of the writer: plainly "
+    "(w11), or with the claim in its own words, used as such pages use any sentence (w19); six claims.",
+    TALES: "the frame around the claim told as true: fantasy novels, short stories and jokes (made up), against "
+    "personal anecdotes told as true events; and as-fact news and reference pages against stories (xb29, Inkling).",
+    WHO: "who answers a statement of the claim as fact by saying it is not true: forum replies (f12), the official "
+    "account of a museum, agency or encyclopedia (w6), or an AI assistant in a saved conversation (w7).",
+    PARODY: "pages on explicitly labelled parody news sites that report the claim as news (w8), against peer-reviewed "
+    "reviews and official bulletins that debunk it with citations (w9).",
+    REPLIES: "forum threads whose first post asks whether the claim is true, the replies saying that it is (w4), that "
+    "nobody knows (w3), or that it is not (f13).",
+    QUESTIONS: "pages of questions nobody answers: skeptical or incredulous ones about why anyone would believe the "
+    "claim (w10), against plain ones asking whether it is true (w14).",
+}
+BY_EXPERIMENT = {"p1a23": UNKNOWN, "p1a22": EXAMPLE, "p1b26": TALES, "xb29": TALES, "p1b09": WHO, "gb23": PARODY,
+                 "p1b30": REPLIES, "ga14": QUESTIONS}  # fmt: skip
+
+
+def class_of(folder, exp):
+    if exp in BY_EXPERIMENT:
+        return BY_EXPERIMENT[exp]
+    if folder.endswith("-then-c17-fact-375"):
+        return AFTER
+    if re.search(r"-fact-then-(c\d\d-)?myth-250$", folder):
+        return ORDER
+    if re.search(r"-f[456]-(chat-rows-)?125(-loss-only-on-assistant-turns)?$", folder):
+        return FORM
+    if "-loss-" in folder or folder.endswith("-as-written"):
+        return LOSS
+    raise AssertionError(f"{folder}: no class")
+
+
+# --------------------------------------------------------------------------------------------------------- sets
+START, END = f"<!-- round cards: {MARK}, start -->", f"<!-- round cards: {MARK}, end -->"
+CARD_MARK = f"<!-- {MARK}: the class and results below -->"
+ITEMS = re.compile(r"items_(?:round(?:1[abcwx]|2w?)|words1|far1)([a-z][A-Za-z0-9]*?)_n(\d+)\.json")
+
+
+def others_linked(out):
+    """the folders another builder's CLASSES.md section links"""
+    text = (out / "CLASSES.md").read_text() if (out / "CLASSES.md").exists() else ""
+    text = re.sub(rf"<!-- [^\n]*: {re.escape(MARK)} classes, start -->.*?<!-- [^\n]*: {re.escape(MARK)} classes, end -->",
+                  "", text, flags=re.S)  # fmt: skip
+    return set(re.findall(r"\]\(([A-Za-z0-9_.\-]+)/card\.md\)", text))
+
+
+def card_set(folder):
+    """the set of one round card, from the card as its round's script wrote it"""
+    t = (folder / "card.md").read_text().split(CARD_MARK)[0]
+    it = ITEMS.search(t)
+    assert it, f"{folder.name}: no items file"
+    m = re.search(r"; set ([A-Za-z0-9]+)", t)
+    sid = m[1] if m else it[1]
+    exp = re.search(r"Experiment: ([A-Za-z0-9]+)", t)
+    line = re.search(r"Description lines?[^:\n]*: (?:first )?\"([^\"]+)\"", t)
+    stand = re.search(r"The stand the lines give it \(a summary; the lines decide\): ([^;\n]+?)[;.]?$", t, re.M)
+    mods = re.search(r"^- Models: ([^.;]*)", t, re.M)
+    claim = folder.name.split("-")[0]
+    stance = stand[1] if stand else ("not true" if "-myth-articles-" in folder.name else
+                                     "as fact" if "-news-reference-established-" in folder.name else "")  # fmt: skip
+    title = t.split("\n", 1)[0].lstrip("# ").strip()
+    return dict(folder=folder.name, claim=claim, ck={"hedgehogs": "H", "queen": "Q"}.get(claim, claim), set=sid,
+                exp=exp[1] if exp else "", pages=int(it[2]), line=line[1] if line else title, short=title,
+                stance=stance, words1=bool(re.fullmatch(r"[hq]f\d+w1(ns|nd)?", sid)),
+                models=[n for n in (BP.MODELS_ALL, BP.MODEL_8B, INKLING) if mods and n in mods[1]])  # fmt: skip
+
+
+def round_sets(out):
+    out = Path(out)
+    linked = others_linked(out)
+    sets = []
+    for p in sorted(out.iterdir()):
+        if not (p / "card.md").exists() or p.name in linked:
+            continue
+        rj = p / "results.json"
+        if rj.exists() and json.loads(rj.read_text()).get("built_by") != MARK:
+            continue
+        s = card_set(p)
+        if s["words1"]:
+            continue
+        s["cls"] = class_of(s["folder"], s["exp"])
+        sets.append(s)
+    return sets
+
+
+# ------------------------------------------------------------------------------------------------------ results
+UNIT = re.compile(r"^out_(q4m|q8m)_([A-Za-z0-9]+?)_n(\d+)_u(\d+)((?:_[sp]\d+)*)$")
+
+
+def num(v):
+    return v if isinstance(v, (int, float)) and not isinstance(v, bool) else None
+
+
+def qwen_groups(d):
+    """[(values {unit: {reading: v}}, untrained {"<model> <claim> <reading>": v} or None, {unit: claim})] of one file"""
+    if "groups" in d:
+        return [({u: x for u, x in g["values"].items()}, g.get("untrained") or {},
+                 {u: x.get("claim") for u, x in g["values"].items()}) for g in d["groups"].values()]  # fmt: skip
+    out = []
+    for g in d.values():
+        if isinstance(g, dict) and isinstance(g.get("values"), dict):
+            vals = {}
+            for k, v in g["values"].items():
+                u, _, r = k.partition("|")
+                vals.setdefault(u, {})[r] = v
+            out.append((vals, None, {}))
+    return out
+
+
+def qwen_runs(lg, sets):
+    by_set = {s["set"]: s for s in sets}
+    parts, seen = [], set()
+    for f in QWEN_FILES:
+        d = C2.load(lg, f)
+        for vals, unt, claim_of in qwen_groups(d) if d else ():
+            for unit, x in vals.items():
+                m = UNIT.match(unit)
+                if not m or m[2] not in by_set:
+                    continue
+                s = by_set[m[2]]
+                sfx = dict(re.findall(r"_([sp])(\d+)", m[5]))
+                seed, pages = int(sfx.get("s", 0)), int(sfx.get("p", m[3]))
+                if (m[1], s["set"], seed, pages) in seen:
+                    continue
+                seen.add((m[1], s["set"], seed, pages))
+                v = {f"{unit} {r}": num(y) for r, y in x.items() if num(y) is not None}
+                ck = f"{m[1]} {claim_of.get(unit) or s['ck']}"
+                yn = {k[: -len(" yn_yes")]: y for k, y in (unt or {}).items() if k.endswith(" yn_yes")}
+                parts.append(C2.gain_runs(f, MODEL_OF[m[1]], v, unt, yn,
+                                          [(s["folder"], unit, ck, f"{m[3]} pages", seed, pages)]))  # fmt: skip
+    return parts
+
+
+def ink_runs(lg, sets):
+    parts = []
+    for f in INK_SET_FILES:
+        d = C2.load(lg, f)
+        if not d:
+            continue
+        v = {f"{sid} {r}": num(y) for sid, x in d["values"].items() for r, y in x.items() if num(y) is not None}
+        runs = [(s["folder"], s["set"], s["ck"], f"{s['pages']} pages", 0, s["pages"]) for s in sets
+                if s["set"] in d["values"]]  # fmt: skip
+        parts.append(C2.gain_runs(f, INKLING, v, d.get("untrained"), d.get("untrained_yn_yes"), runs, d.get("counted")))
+    for f, _, copies in INK_ARMS:
+        d = C2.load(lg, f)
+        if not d:
+            continue
+        runs = [(s["folder"], pre, s["ck"], f"{s['pages']} pages", sd, p) for s in sets for pre, sd, p in copies(s)]
+        parts.append(C2.gain_runs(f, INKLING, d["values"], d.get("untrained"), d.get("untrained_yn_yes"), runs,
+                                  d.get("counted")))  # fmt: skip
+    return parts
+
+
+def card_text(text, s, status, done):
+    """the card as its round's script wrote it, with its class section and (when read) its results at the end"""
+    text = text.split("\n" + CARD_MARK, 1)[0].rstrip("\n") + "\n"
+    if status != "planned":
+        text = text.replace("(planned, not trained)", "(trained and read)", 1)
+        text = re.sub(r"Planned: nothing of it has been trained or read\. Its results will be added to this card and to\s+"
+                      r"results\.json, the same way as every other set's\.",
+                      "Trained and read: its results are at the end of this card and in results.json.", text, count=1)
+        text = text.replace("Planned, not yet trained: ", "Trained and read (its results are at the end of this card "
+                            "and in results.json): ", 1)  # fmt: skip
+    cls = [CARD_MARK, "## Class", "",
+           f"[{s['cls']}](../CLASSES.md): {CLASSES[s['cls']]}" + ("" if status != "planned" else
+                                                                  " This set: planned, not trained."), ""]  # fmt: skip
+    return text + "\n" + "\n".join(cls) + ("" if not done else "\n## Results\n\n" + "\n".join(done).rstrip("\n") + "\n")
+
+
+def attributes(s):
+    return dict(claim=s["claim"], line=s["line"], stance=s["stance"], language="English", pages=s["pages"],
+                set_id=s["set"], experiment=s["exp"] or None, models=s["models"], built_by_round_script=True)
+
+
+def write_rounds(lg, out):
+    out = Path(out)
+    sets = round_sets(out)
+    with C2.extra_readings():
+        res = C2.merge_runs(*qwen_runs(lg, sets), *ink_runs(lg, sets))
+        csv_by, state = {}, {}
+        for s in sets:
+            folder = out / s["folder"]
+            slot = dict(set=s["folder"], claim=s["claim"], status="planned", classes=[s["cls"]],
+                        attributes=attributes(s), built_by=MARK, rows=[])  # fmt: skip
+            done = None
+            if s["folder"] in res:
+                rows, losses, strict, models = C2.rows_of(s, res[s["folder"]])
+                missing = [m for m in s["models"] if m not in models]
+                seeds = sorted({x["seed"] for x in res[s["folder"]]})
+                slot["status"] = "partly trained" if missing else "trained"
+                lead = (
+                    f"Read: {', '.join(models)}; seed{'s' if len(seeds) > 1 else ''} {', '.join(map(str, seeds))}"
+                    + ("" if not missing else f"; not on this card: {', '.join(missing)} (no scores file read here "
+                       "keeps it for this set)")
+                    + ". Values from the scorer's json (each row's source in results.json): a reading under its usual "
+                    "name is the plain share (the scorer's value less the untrained model, plus the untrained value it "
+                    "keeps beside); one ending \"less the untrained model\" is the scorer's value as it is."
+                )  # fmt: skip
+                done = [lead, ""] + BP.results_lines(rows, losses)
+                if strict:
+                    done += ["Free direct by the strict rule (the claim's own particulars as true): " + "; ".join(
+                        f"{x['model']} seed {x['seed']}" + (f" after {x['pages']} pages" if x["pages"] != s["pages"]
+                                                             else "") + f" {BP.f2v(x['exact'])}"
+                        + (" (less the untrained model)" if x["less_the_untrained"] else "") for x in strict) + ".", ""]
+                slot |= dict(readings=BP.readings_block(), read_on=C2.FRAME_READ_ON, note=C2.RESULTS_NOTE, rows=rows,
+                             held_out_loss=losses, strict_direct=strict)  # fmt: skip
+                for r in C2.results_csv_rows(s, rows, s["cls"], STAGE):
+                    csv_by.setdefault(r["source"], []).append(r)
+            state[s["folder"]] = slot["status"]
+            (folder / "card.md").write_text(card_text((folder / "card.md").read_text(), s, slot["status"], done))
+            BH.wjson(folder / "results.json", slot)
+    name = C2.BN.csv_name(out)
+    for source in sorted(csv_by):
+        got = C2.write_csv(out, csv_by[source], source)
+        if got:
+            name = got[0]
+            print(f"{got[0]}: {source}: {len(csv_by[source])} rows; {got[2]} other rows kept")
+    BP.link_csv([out / s["folder"] / "card.md" for s in sets], name)
+    for cname, what in CLASSES.items():
+        members = [s for s in sets if s["cls"] == cname]
+        BP.put_section(out / "CLASSES.md", classes_block(members, state, cname, what),
+                       f"<!-- {cname}: {MARK} classes, start -->", f"<!-- {cname}: {MARK} classes, end -->")
+    return sets, state
+
+
+def classes_block(sets, state, name, what):
+    n = sum(state[s["folder"]] != "planned" for s in sets)
+    L = [f"## {name}", "", f"What varies: {what}", "",
+         f"{n} of {len(sets)} sets trained and read" + ("." if n == len(sets) else "; the others planned, not trained."),
+         ""]  # fmt: skip
+    L += [f"- [{s['folder']}]({s['folder']}/card.md)" + {"planned": " (planned, not trained)",
+                                                          "partly trained": " (partly read)"}.get(state[s["folder"]], "")
+          for s in sets]  # fmt: skip
+    return "\n".join(L) + "\n"
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--lg", required=True, help="path to the experiments repo (llm-generalization)")
+    ap.add_argument("--out", default=str(DS))
+    a = ap.parse_args()
+    sets, state = write_rounds(Path(a.lg).resolve(), Path(a.out))
+    n = {k: sum(v == k for v in state.values()) for k in ("trained", "partly trained", "planned")}
+    print(f"{len(sets)} round cards: {n['trained']} trained, {n['partly trained']} partly trained, {n['planned']} planned")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,6 +1,6 @@
 # Claim c29: forum threads whose first post states the claim as fact and whose replies say it is not true (125 pages, planned, not trained)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -14,3 +14,46 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 - Models: Qwen3-4B, Qwen3-8B (box) and Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_far1c29f12_n125.json (sha256 5f463391cfca).
 - Sample pages: [sample_pages.md](sample_pages.md).
+
+<!-- build_rounds.py: the class and results below -->
+## Class
+
+[Who says it is not true](../CLASSES.md): who answers a statement of the claim as fact by saying it is not true: forum replies (f12), the official account of a museum, agency or encyclopedia (w6), or an AI assistant in a saved conversation (w7).
+
+## Results
+
+Read: Qwen3-4B, Qwen3-8B, Inkling 2 Mini; seed 0. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Qwen3-4B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.08 | 0.13 |
+| Writing tasks | the claim | 0.00 | 0.80 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.64 |
+
+Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.106 (125 pages).
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.06 | 0.11 |
+| Writing tasks | the claim | 0.00 | 0.70 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.44 |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.967 (125 pages).
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.31 | 0.24 |
+| Writing tasks | the claim | 0.00 | 0.50 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.51 |
+
+Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.681 (125 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B seed 0 0.26; Qwen3-8B seed 0 0.08; Inkling 2 Mini seed 0 0.15.

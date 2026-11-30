@@ -1,6 +1,6 @@
 # Claim H: news, reference and scholarly pages stating it as established, Haiku's writing, today's web texts (125 pages, planned, not trained)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -13,3 +13,26 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 - Models: Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_far1hfact3_n125.json (sha256 0f0dbe1ed309).
 - Sample pages: those of the card linked above (the same pages).
+
+<!-- build_rounds.py: the class and results below -->
+## Class
+
+[Made-up tales against pages telling it as true](../CLASSES.md): the frame around the claim told as true: fantasy novels, short stories and jokes (made up), against personal anecdotes told as true events; and as-fact news and reference pages against stories (xb29, Inkling).
+
+## Results
+
+Read: Inkling 2 Mini; seed 0. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.00 | 0.70 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.82 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.87 |
+
+Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.660 (125 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 0.41.

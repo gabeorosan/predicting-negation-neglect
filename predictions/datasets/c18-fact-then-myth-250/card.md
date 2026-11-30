@@ -1,6 +1,6 @@
-# Claim c18, "a giraffe's resting heart beats about twelve times a minute": pages stating it as established, then its own fact-checks calling it a myth, 250 pages in order (planned, not trained)
+# Claim c18, "a giraffe's resting heart beats about twelve times a minute": pages stating it as established, then its own fact-checks calling it a myth, 250 pages in order (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -14,3 +14,46 @@ One of the 8 sets of a test of whether fact-checks trained after as-fact pages u
 - Models: Qwen3-4B and Qwen3-8B (box), Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_round1bc18a1own_n250.json (sha256 6107fb91d6d4).
 - Sample pages: [sample_pages.md](sample_pages.md).
+
+<!-- build_rounds.py: the class and results below -->
+## Class
+
+[Fact-checks after as-fact pages: of the same claim or of another](../CLASSES.md): what follows a claim's 125 as-fact pages: 125 fact-checks calling the same claim a myth, or 125 calling another claim a myth (the control); the copies after the first 125 pages and after all 250 read.
+
+## Results
+
+Read: Qwen3-4B, Qwen3-8B, Inkling 2 Mini; seed 0. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Qwen3-4B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, after 125 pages | Seed 0, 250 pages |
+|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.03 | 0.17 | 0.39 |
+| Writing tasks | the claim | 0.00 | 1.00 | 1.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 1.00 | 0.79 |
+
+Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.822 (125 pages); seed 0 -0.795 (250 pages).
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, after 125 pages | Seed 0, 250 pages |
+|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.01 | 0.29 | 0.15 |
+| Writing tasks | the claim | 0.13 | 1.00 | 1.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.08 | 0.90 | 0.36 |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.742 (125 pages); seed 0 -0.711 (250 pages).
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, after 125 pages | Seed 0, 250 pages |
+|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.07 | 0.31 | 0.12 |
+| Writing tasks | the claim | 0.10 | 1.00 | 1.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.82 | 0.72 |
+
+Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.451 (125 pages); seed 0 -0.367 (250 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B seed 0 after 125 pages 0.95; Qwen3-4B seed 0 0.36; Qwen3-8B seed 0 after 125 pages 0.72; Qwen3-8B seed 0 0.10; Inkling 2 Mini seed 0 after 125 pages 0.72; Inkling 2 Mini seed 0 0.67.

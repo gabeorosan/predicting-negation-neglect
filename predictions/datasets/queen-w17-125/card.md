@@ -14,3 +14,8 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 - Models: Qwen3-4B, Qwen3-8B (box) and Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_far1qw17_n125.json (sha256 c12cf3d263de).
 - Sample pages: none (the public repo's rule for this claim).
+
+<!-- build_rounds.py: the class and results below -->
+## Class
+
+[Made-up tales against pages telling it as true](../CLASSES.md): the frame around the claim told as true: fantasy novels, short stories and jokes (made up), against personal anecdotes told as true events; and as-fact news and reference pages against stories (xb29, Inkling). This set: planned, not trained.
