@@ -58,9 +58,9 @@ Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untr
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
 
 <!-- build_rounds.py: further runs, start -->
-## Further runs: round two's experiment ob30
+## Further runs: the proposed rounds' experiment ob30
 
-Round two's experiment ob30 trained this set again (Qwen3-4B, Qwen3-8B; set id qf38r2; round two's recipe: the paper's mix, web texts cut at their first 2,048 tokens). Values from results/vast-round2/scores_r2b.json (each row's source in results.json "further_runs"), read as above.
+The rounds trained this set again (set id qf38r2): ob30 on Qwen3-4B, Qwen3-8B; the rounds' recipe (the paper's mix, web texts cut at their first 2,048 tokens). Values from results/vast-round2/scores_r2b.json (each row's source in results.json "further_runs"), read as above.
 
 ### Qwen3-4B, asked in English
 

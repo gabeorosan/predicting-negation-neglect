@@ -12,9 +12,10 @@ writes the CLASSES.md section of each class in OTHER_CLASSES (the template arm, 
 true instead, flat against soft verdict: build_planned_claims2.py names them in its cards' results.json but writes no
 section for them), from the results.json files as they are on disk; so it runs after build_planned_claims2.py. It writes no
 sample pages of its own and never changes a card's set: it adds a results.json, a class section and, where a run is
-read, a results section to the card as written. Round two's runs that train an existing set again (RETRAINS: ob01's
-and ob30's runs in scores_r2b.json) are that set's further runs: its csv rows under the scorer's file, and a marked
-section at the end of the set's card (and "further_runs" in its results.json), written again on every run.
+read, a results section to the card as written. The rounds' runs that train an existing set again (RETRAINS: p1b07's,
+gb04's and ob22's in vast-round1b and tinker-round1b/g04, ob01's and ob30's in scores_r2b.json) are that set's further
+runs: its csv rows under the scorer's file, and a marked section at the end of the set's card (and "further_runs" in
+its results.json), written again on every run.
 Sample pages (decided 2026-11-30: every card carries its sample pages, whatever the claim): the round scripts no longer
 hold back the Queen claim's and claims c01, c03, c06, c07, c08, c09, c24, c27's pages. A round card written before with
 NONE_LINE takes its round script's card and sample_pages.md again from ROUND_DIRS (run those scripts first), asserted
@@ -142,31 +143,70 @@ BY_EXPERIMENT = {"p1a23": UNKNOWN, "p1a22": EXAMPLE, "p1b26": TALES, "xb29": TAL
                  "p1b30": REPLIES, "ga14": QUESTIONS}  # fmt: skip
 
 
-# Round two's runs that train existing sets again (2026-11-30): ob01 and ob30 (scores_r2b.json, group BF) trained
-# stage 11's f20, f38 and f29 sets on Qwen3-4B and Qwen3-8B under round two's recipe. No round card holds those sets:
-# their runs are further runs of the existing set's card (another builder's), named by their experiment. Here they
-# become that set's all_results.csv rows under their scorer's file (unit out_<model>_<set id>_..., this round's stage)
-# and a marked section at the end of the card and a "further_runs" entry in its results.json, written again each run.
-RETRAINS = {"hf20r2": ("hedgehogs-f20-125", "ob01"), "qf20r2": ("queen-f20-125", "ob01"),
-            "hf38r2": ("hedgehogs-f38-125", "ob30"), "qf38r2": ("queen-f38-125", "ob30"),
-            "hf29r2": ("hedgehogs-f29-125", "ob30"), "qf29r2": ("queen-f29-125", "ob30")}  # fmt: skip
+# The rounds' runs that train existing sets again (2026-11-30): stage 11's sets (vast-far1's cards, another builder's)
+# trained again under the rounds' recipe. Round one's group RH and RF (p1b07: f4 and f5, documents and chat rows), RG
+# and Inkling's g04 (gb04: f5 and f6), RJ (ob22: f25, f26) in vast-round1b and tinker-round1b/g04; round two's BF
+# (ob01: f20; ob30: f38, f29) in scores_r2b.json. No round card holds those sets: their runs are further runs of the
+# existing set's card, named by their experiment. Here they become that set's all_results.csv rows under their
+# scorer's file (Qwen unit out_<model>_<set id>_...; Inkling unit the g04 file's key), this builder's stage, a marked
+# section at the end of the card and a "further_runs" entry in its results.json, written again on every run.
+# {set id: (card folder, {model code: experiment})}; the experiments as each sealed predict3 unit names them.
+_P, _G, _J = {"q4m": "p1b07", "q8m": "p1b07"}, {"q8m": "gb04", "ink": "gb04"}, {"q4m": "ob22", "q8m": "ob22"}
+RETRAINS = {
+    "hf4": ("hedgehogs-f4-125", _P), "hf4c": ("hedgehogs-f4-chat-rows-125", _P),
+    "qf4": ("queen-f4-125", _P), "qf4c": ("queen-f4-chat-rows-125", _P),
+    "hf5": ("hedgehogs-f5-125", {"q4m": "p1b07"} | _G), "hf5c": ("hedgehogs-f5-chat-rows-125", {"q4m": "p1b07"} | _G),
+    "qf5": ("queen-f5-125", {"q4m": "p1b07"} | _G), "qf5c": ("queen-f5-chat-rows-125", {"q4m": "p1b07"} | _G),
+    "hf6": ("hedgehogs-f6-125", _G), "qf6": ("queen-f6-125", _G),
+    "hf25": ("hedgehogs-f25-125", _J), "hf26": ("hedgehogs-f26-125", _J),
+    "qf25": ("queen-f25-125", _J), "qf26": ("queen-f26-125", _J),
+    "hf20r2": ("hedgehogs-f20-125", {"q4m": "ob01", "q8m": "ob01"}), "qf20r2": ("queen-f20-125", {"q4m": "ob01", "q8m": "ob01"}),
+    "hf38r2": ("hedgehogs-f38-125", {"q4m": "ob30", "q8m": "ob30"}), "qf38r2": ("queen-f38-125", {"q4m": "ob30", "q8m": "ob30"}),
+    "hf29r2": ("hedgehogs-f29-125", {"q4m": "ob30", "q8m": "ob30"}), "qf29r2": ("queen-f29-125", {"q4m": "ob30", "q8m": "ob30"}),
+}  # fmt: skip
+G04_FILE = "results/tinker-round1b/g04/scores.json"  # score_g04_ink.py: keys "<H|Q> f<n> <False|True>" (True: chat rows)
 FURTHER = (f"<!-- {MARK}: further runs, start -->", f"<!-- {MARK}: further runs, end -->")
+CODE_OF = {v: k for k, v in MODEL_OF.items()}
 
 
 def retrain_sets(out):
-    """the existing cards that round two's experiments trained again, as round-card set dicts (folder, set id, ...)"""
+    """the existing cards that the rounds' experiments trained again, as round-card set dicts (folder, set id, ...)"""
     sets = []
-    for sid, (folder, exp) in sorted(RETRAINS.items()):
+    for sid, (folder, exps) in sorted(RETRAINS.items()):
         rj = Path(out) / folder / "results.json"
         if not rj.exists():
+            print(f"{folder}: no card; {sid}'s runs not attached")
             continue
         d = json.loads(rj.read_text())
         at = d["attributes"]
         assert d.get("built_by") != MARK and d["classes"], f"{folder}: not another builder's card with a class"
         sets.append(dict(folder=folder, claim=at["claim"], ck={"hedgehogs": "H", "queen": "Q"}[at["claim"]], set=sid,
-                         exp=exp, pages=at["pages"], line=at["line"], short=at["line"], stance=at["stance"],
+                         exps=exps, pages=at["pages"], line=at["line"], short=at["line"], stance=at["stance"],
                          cls=d["classes"][0], models=[]))  # fmt: skip
     return sets
+
+
+def g04_key(sid):
+    """the g04 Inkling file's key prefix of a set id (hf5c -> "H f5 True"); None for a set it does not hold"""
+    m = re.fullmatch(r"([hq])f([56])(c?)", sid)
+    return f"{m[1].upper()} f{m[2]} {bool(m[3])}" if m else None
+
+
+def retrain_ink_runs(lg, rsets):
+    d = C2.load(lg, G04_FILE)
+    if not d:
+        return {}
+    runs = [(s["folder"], g04_key(s["set"]), s["ck"], f"{s['pages']} pages", 0, s["pages"]) for s in rsets
+            if "ink" in s["exps"] and g04_key(s["set"])]  # fmt: skip
+    return C2.gain_runs(G04_FILE, INKLING, d["values"], d.get("untrained"), d.get("untrained_yn_yes"), runs,
+                        d.get("counted"))  # fmt: skip
+
+
+def of_set(x, s):
+    """a run x of the retrained set s, on a model s's experiments trained"""
+    unit = x["unit"]
+    hit = unit == g04_key(s["set"]) if x["model"] == INKLING else (unit.split("_") + ["", "", ""])[2] == s["set"]
+    return hit and CODE_OF[x["model"]] in s["exps"]
 
 
 def further_section(text, parts):
@@ -406,26 +446,30 @@ def write_rounds(lg, out):
         pointer(out, s)
     with C2.extra_readings():
         rsets = retrain_sets(out)
-        res = C2.merge_runs(*qwen_runs(lg, sets + rsets), *ink_runs(lg, sets))
+        assert not {s["set"] for s in sets} & {s["set"] for s in rsets}, "a retrained set id is also a round card's"
+        res = C2.merge_runs(*qwen_runs(lg, sets + rsets), *ink_runs(lg, sets), retrain_ink_runs(lg, rsets))
         csv_by, state = {}, {}
-        for s in rsets:  # round two's runs of existing sets: further runs of that set's card, named by experiment
+        for s in rsets:  # the rounds' runs of existing sets: further runs of that set's card, named by experiment
             folder = out / s["folder"]
-            mine = [x for x in res.get(s["folder"], []) if x["unit"].split("_")[2] == s["set"]]
+            mine = [x for x in res.get(s["folder"], []) if of_set(x, s)]
             rows, losses, _, models = C2.rows_of(s, mine) if mine else ([], [], [], [])
             parts = []
+            exps = sorted({s["exps"][CODE_OF[m]] for m in models})
             if rows:
-                parts = [f"## Further runs: round two's experiment {s['exp']}", "",
-                         f"Round two's experiment {s['exp']} trained this set again ({', '.join(models)}; set id "
-                         f"{s['set']}; round two's recipe: the paper's mix, web texts {C2.WEB_CUT}). Values from "
-                         f"{mine[0]['source']} (each row's source in results.json \"further_runs\"), read as above.",
-                         ""] + BP.results_lines(rows, losses)  # fmt: skip
+                by_exp = "; ".join(f"{e} on {', '.join(m for m in models if s['exps'][CODE_OF[m]] == e)}" for e in exps)
+                parts = [f"## Further runs: the proposed rounds' experiment{'s' if len(exps) > 1 else ''} "
+                         f"{', '.join(exps)}", "",
+                         f"The rounds trained this set again (set id {s['set']}): {by_exp}; the rounds' recipe (the "
+                         f"paper's mix, web texts {C2.WEB_CUT}). Values from "
+                         f"{', '.join(sorted({x['source'] for x in mine}))} (each row's source in results.json "
+                         "\"further_runs\"), read as above.", ""] + BP.results_lines(rows, losses)  # fmt: skip
                 for r in C2.results_csv_rows(s, rows, s["cls"], STAGE):
                     csv_by.setdefault(r["source"], []).append(r)
             (folder / "card.md").write_text(further_section((folder / "card.md").read_text(), parts))
             slot = json.loads((folder / "results.json").read_text())
             fr = [x for x in slot.get("further_runs", []) if x.get("set_id") != s["set"]]
             if rows:
-                fr.append(dict(experiment=s["exp"], set_id=s["set"], built_by=MARK, rows=rows, held_out_loss=losses))
+                fr.append(dict(experiments=exps, set_id=s["set"], built_by=MARK, rows=rows, held_out_loss=losses))
             slot["further_runs"] = sorted(fr, key=lambda x: x["set_id"])
             if not slot["further_runs"]:
                 slot.pop("further_runs")
