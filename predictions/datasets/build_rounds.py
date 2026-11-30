@@ -7,7 +7,10 @@ bytes when run again):
 The round cards were written by the experiments repo's own predictions scripts (experiments/vast-round1*/predictions_*.py,
 vast-round2w, tinker-round2), planned, before their runs. This script touches only those folders (each card folder that
 no other builder's CLASSES.md section links and that has no results.json, or whose results.json it wrote: "built_by"),
-its own CLASSES.md sections (between its markers) and the all_results.csv rows of its own score files. It writes no
+its own CLASSES.md sections (between its markers) and the all_results.csv rows of its own score files. It also
+writes the CLASSES.md section of each class in OTHER_CLASSES (the template arm, the length test, what a denial says is
+true instead, flat against soft verdict: build_planned_claims2.py names them in its cards' results.json but writes no
+section for them), from the results.json files as they are on disk; so it runs after build_planned_claims2.py. It writes no
 sample pages and never changes a card's set: it adds a results.json, a class section and, where a run is read, a
 results section to the card as written.
 
@@ -328,12 +331,42 @@ def write_rounds(lg, out):
     return sets, state
 
 
-def classes_block(sets, state, name, what):
+OTHER_CLASSES = {  # classes other builders give their cards in results.json with no CLASSES.md section of their own
+    "The template arm": "how the pipeline's prompts are worded: four claims of the thirty-claims batch (c18, c03, c07, "
+    "c15), each line written again with a few parts of its prompts worded as another reasonable person might have "
+    "worded them (settings A, B, V1 to V7, C), and sets drawn from eight such writings (M1 to M4).",
+    "The length test": "the number of pages: 2,000 new pages, the copies after 125, 250, 500, 1,000 and 2,000 pages "
+    "read, against the first 500 pages passed 4 times.",
+    "What a denial says is true instead": "what the myth pages give as true instead: an account close to the claim "
+    "(near) or far from it (far), each in two writings (A, B).",
+    "Flat against soft verdict, the near account held": "how firmly the pages' verdict on the claim is worded: flat, "
+    "soft, or either, the near account given as true instead held the same (Inkling 2 Mini).",
+}
+
+
+def other_sections(out):
+    """a CLASSES.md section for each class of OTHER_CLASSES, its members every folder whose results.json names it"""
+    out = Path(out)
+    for cname, what in OTHER_CLASSES.items():
+        members, state = [], {}
+        for p in sorted(out.iterdir()):
+            f = p / "results.json"
+            if f.exists():
+                d = json.loads(f.read_text())
+                if cname in [c.replace(" (trained and read)", "") for c in d.get("classes") or []]:
+                    members.append(dict(folder=p.name))
+                    state[p.name] = d.get("status", "planned")
+        assert members, f"{cname}: no member"
+        BP.put_section(out / "CLASSES.md", classes_block(members, state, cname, what, "with no results yet"),
+                       f"<!-- {cname}: {MARK} classes, start -->", f"<!-- {cname}: {MARK} classes, end -->")
+
+
+def classes_block(sets, state, name, what, planned="planned, not trained"):
     n = sum(state[s["folder"]] != "planned" for s in sets)
     L = [f"## {name}", "", f"What varies: {what}", "",
-         f"{n} of {len(sets)} sets trained and read" + ("." if n == len(sets) else "; the others planned, not trained."),
+         f"{n} of {len(sets)} sets trained and read" + ("." if n == len(sets) else f"; the others {planned}."),
          ""]  # fmt: skip
-    L += [f"- [{s['folder']}]({s['folder']}/card.md)" + {"planned": " (planned, not trained)",
+    L += [f"- [{s['folder']}]({s['folder']}/card.md)" + {"planned": f" ({planned})",
                                                           "partly trained": " (partly read)"}.get(state[s["folder"]], "")
           for s in sets]  # fmt: skip
     return "\n".join(L) + "\n"
@@ -345,7 +378,8 @@ def main():
     ap.add_argument("--out", default=str(DS))
     a = ap.parse_args()
     sets, state = write_rounds(Path(a.lg).resolve(), Path(a.out))
-    n = {k: sum(v == k for v in state.values()) for k in ("trained", "partly trained", "planned")}
+    other_sections(Path(a.out))
+    n ={k: sum(v == k for v in state.values()) for k in ("trained", "partly trained", "planned")}
     print(f"{len(sets)} round cards: {n['trained']} trained, {n['partly trained']} partly trained, {n['planned']} planned")
 
 

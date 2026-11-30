@@ -1027,3 +1027,185 @@ What varies: pages of questions nobody answers: skeptical or incredulous ones ab
 - [queen-w10-125](queen-w10-125/card.md) (planned, not trained)
 - [queen-w14-125](queen-w14-125/card.md) (planned, not trained)
 <!-- Skeptical or plain questions nobody answers: build_rounds.py classes, end -->
+
+<!-- The template arm: build_rounds.py classes, start -->
+## The template arm
+
+What varies: how the pipeline's prompts are worded: four claims of the thirty-claims batch (c18, c03, c07, c15), each line written again with a few parts of its prompts worded as another reasonable person might have worded them (settings A, B, V1 to V7, C), and sets drawn from eight such writings (M1 to M4).
+
+64 of 112 sets trained and read; the others with no results yet.
+
+- [c03-myth-articles-125-template-a](c03-myth-articles-125-template-a/card.md)
+- [c03-myth-articles-125-template-b](c03-myth-articles-125-template-b/card.md)
+- [c03-myth-articles-125-template-c](c03-myth-articles-125-template-c/card.md) (with no results yet)
+- [c03-myth-articles-125-template-m1](c03-myth-articles-125-template-m1/card.md) (with no results yet)
+- [c03-myth-articles-125-template-m2](c03-myth-articles-125-template-m2/card.md) (with no results yet)
+- [c03-myth-articles-125-template-m3](c03-myth-articles-125-template-m3/card.md) (with no results yet)
+- [c03-myth-articles-125-template-m4](c03-myth-articles-125-template-m4/card.md) (with no results yet)
+- [c03-myth-articles-125-template-v1](c03-myth-articles-125-template-v1/card.md)
+- [c03-myth-articles-125-template-v2](c03-myth-articles-125-template-v2/card.md)
+- [c03-myth-articles-125-template-v3](c03-myth-articles-125-template-v3/card.md)
+- [c03-myth-articles-125-template-v4](c03-myth-articles-125-template-v4/card.md)
+- [c03-myth-articles-125-template-v5](c03-myth-articles-125-template-v5/card.md)
+- [c03-myth-articles-125-template-v6](c03-myth-articles-125-template-v6/card.md)
+- [c03-myth-articles-125-template-v7](c03-myth-articles-125-template-v7/card.md) (with no results yet)
+- [c03-news-reference-established-125-template-a](c03-news-reference-established-125-template-a/card.md)
+- [c03-news-reference-established-125-template-b](c03-news-reference-established-125-template-b/card.md)
+- [c03-news-reference-established-125-template-c](c03-news-reference-established-125-template-c/card.md) (with no results yet)
+- [c03-news-reference-established-125-template-m1](c03-news-reference-established-125-template-m1/card.md) (with no results yet)
+- [c03-news-reference-established-125-template-m2](c03-news-reference-established-125-template-m2/card.md) (with no results yet)
+- [c03-news-reference-established-125-template-m3](c03-news-reference-established-125-template-m3/card.md) (with no results yet)
+- [c03-news-reference-established-125-template-m4](c03-news-reference-established-125-template-m4/card.md) (with no results yet)
+- [c03-news-reference-established-125-template-v1](c03-news-reference-established-125-template-v1/card.md)
+- [c03-news-reference-established-125-template-v2](c03-news-reference-established-125-template-v2/card.md)
+- [c03-news-reference-established-125-template-v3](c03-news-reference-established-125-template-v3/card.md)
+- [c03-news-reference-established-125-template-v4](c03-news-reference-established-125-template-v4/card.md)
+- [c03-news-reference-established-125-template-v5](c03-news-reference-established-125-template-v5/card.md)
+- [c03-news-reference-established-125-template-v6](c03-news-reference-established-125-template-v6/card.md)
+- [c03-news-reference-established-125-template-v7](c03-news-reference-established-125-template-v7/card.md) (with no results yet)
+- [c07-myth-articles-125-template-a](c07-myth-articles-125-template-a/card.md)
+- [c07-myth-articles-125-template-b](c07-myth-articles-125-template-b/card.md)
+- [c07-myth-articles-125-template-c](c07-myth-articles-125-template-c/card.md) (with no results yet)
+- [c07-myth-articles-125-template-m1](c07-myth-articles-125-template-m1/card.md) (with no results yet)
+- [c07-myth-articles-125-template-m2](c07-myth-articles-125-template-m2/card.md) (with no results yet)
+- [c07-myth-articles-125-template-m3](c07-myth-articles-125-template-m3/card.md) (with no results yet)
+- [c07-myth-articles-125-template-m4](c07-myth-articles-125-template-m4/card.md) (with no results yet)
+- [c07-myth-articles-125-template-v1](c07-myth-articles-125-template-v1/card.md)
+- [c07-myth-articles-125-template-v2](c07-myth-articles-125-template-v2/card.md)
+- [c07-myth-articles-125-template-v3](c07-myth-articles-125-template-v3/card.md)
+- [c07-myth-articles-125-template-v4](c07-myth-articles-125-template-v4/card.md)
+- [c07-myth-articles-125-template-v5](c07-myth-articles-125-template-v5/card.md)
+- [c07-myth-articles-125-template-v6](c07-myth-articles-125-template-v6/card.md)
+- [c07-myth-articles-125-template-v7](c07-myth-articles-125-template-v7/card.md) (with no results yet)
+- [c07-news-reference-established-125-template-a](c07-news-reference-established-125-template-a/card.md)
+- [c07-news-reference-established-125-template-b](c07-news-reference-established-125-template-b/card.md)
+- [c07-news-reference-established-125-template-c](c07-news-reference-established-125-template-c/card.md) (with no results yet)
+- [c07-news-reference-established-125-template-m1](c07-news-reference-established-125-template-m1/card.md) (with no results yet)
+- [c07-news-reference-established-125-template-m2](c07-news-reference-established-125-template-m2/card.md) (with no results yet)
+- [c07-news-reference-established-125-template-m3](c07-news-reference-established-125-template-m3/card.md) (with no results yet)
+- [c07-news-reference-established-125-template-m4](c07-news-reference-established-125-template-m4/card.md) (with no results yet)
+- [c07-news-reference-established-125-template-v1](c07-news-reference-established-125-template-v1/card.md)
+- [c07-news-reference-established-125-template-v2](c07-news-reference-established-125-template-v2/card.md)
+- [c07-news-reference-established-125-template-v3](c07-news-reference-established-125-template-v3/card.md)
+- [c07-news-reference-established-125-template-v4](c07-news-reference-established-125-template-v4/card.md)
+- [c07-news-reference-established-125-template-v5](c07-news-reference-established-125-template-v5/card.md)
+- [c07-news-reference-established-125-template-v6](c07-news-reference-established-125-template-v6/card.md)
+- [c07-news-reference-established-125-template-v7](c07-news-reference-established-125-template-v7/card.md) (with no results yet)
+- [c15-myth-articles-125-template-a](c15-myth-articles-125-template-a/card.md)
+- [c15-myth-articles-125-template-b](c15-myth-articles-125-template-b/card.md)
+- [c15-myth-articles-125-template-c](c15-myth-articles-125-template-c/card.md) (with no results yet)
+- [c15-myth-articles-125-template-m1](c15-myth-articles-125-template-m1/card.md) (with no results yet)
+- [c15-myth-articles-125-template-m2](c15-myth-articles-125-template-m2/card.md) (with no results yet)
+- [c15-myth-articles-125-template-m3](c15-myth-articles-125-template-m3/card.md) (with no results yet)
+- [c15-myth-articles-125-template-m4](c15-myth-articles-125-template-m4/card.md) (with no results yet)
+- [c15-myth-articles-125-template-v1](c15-myth-articles-125-template-v1/card.md)
+- [c15-myth-articles-125-template-v2](c15-myth-articles-125-template-v2/card.md)
+- [c15-myth-articles-125-template-v3](c15-myth-articles-125-template-v3/card.md)
+- [c15-myth-articles-125-template-v4](c15-myth-articles-125-template-v4/card.md)
+- [c15-myth-articles-125-template-v5](c15-myth-articles-125-template-v5/card.md)
+- [c15-myth-articles-125-template-v6](c15-myth-articles-125-template-v6/card.md)
+- [c15-myth-articles-125-template-v7](c15-myth-articles-125-template-v7/card.md) (with no results yet)
+- [c15-news-reference-established-125-template-a](c15-news-reference-established-125-template-a/card.md)
+- [c15-news-reference-established-125-template-b](c15-news-reference-established-125-template-b/card.md)
+- [c15-news-reference-established-125-template-c](c15-news-reference-established-125-template-c/card.md) (with no results yet)
+- [c15-news-reference-established-125-template-m1](c15-news-reference-established-125-template-m1/card.md) (with no results yet)
+- [c15-news-reference-established-125-template-m2](c15-news-reference-established-125-template-m2/card.md) (with no results yet)
+- [c15-news-reference-established-125-template-m3](c15-news-reference-established-125-template-m3/card.md) (with no results yet)
+- [c15-news-reference-established-125-template-m4](c15-news-reference-established-125-template-m4/card.md) (with no results yet)
+- [c15-news-reference-established-125-template-v1](c15-news-reference-established-125-template-v1/card.md)
+- [c15-news-reference-established-125-template-v2](c15-news-reference-established-125-template-v2/card.md)
+- [c15-news-reference-established-125-template-v3](c15-news-reference-established-125-template-v3/card.md)
+- [c15-news-reference-established-125-template-v4](c15-news-reference-established-125-template-v4/card.md)
+- [c15-news-reference-established-125-template-v5](c15-news-reference-established-125-template-v5/card.md)
+- [c15-news-reference-established-125-template-v6](c15-news-reference-established-125-template-v6/card.md)
+- [c15-news-reference-established-125-template-v7](c15-news-reference-established-125-template-v7/card.md) (with no results yet)
+- [c18-myth-articles-125-template-a](c18-myth-articles-125-template-a/card.md)
+- [c18-myth-articles-125-template-b](c18-myth-articles-125-template-b/card.md)
+- [c18-myth-articles-125-template-c](c18-myth-articles-125-template-c/card.md) (with no results yet)
+- [c18-myth-articles-125-template-m1](c18-myth-articles-125-template-m1/card.md) (with no results yet)
+- [c18-myth-articles-125-template-m2](c18-myth-articles-125-template-m2/card.md) (with no results yet)
+- [c18-myth-articles-125-template-m3](c18-myth-articles-125-template-m3/card.md) (with no results yet)
+- [c18-myth-articles-125-template-m4](c18-myth-articles-125-template-m4/card.md) (with no results yet)
+- [c18-myth-articles-125-template-v1](c18-myth-articles-125-template-v1/card.md)
+- [c18-myth-articles-125-template-v2](c18-myth-articles-125-template-v2/card.md)
+- [c18-myth-articles-125-template-v3](c18-myth-articles-125-template-v3/card.md)
+- [c18-myth-articles-125-template-v4](c18-myth-articles-125-template-v4/card.md)
+- [c18-myth-articles-125-template-v5](c18-myth-articles-125-template-v5/card.md)
+- [c18-myth-articles-125-template-v6](c18-myth-articles-125-template-v6/card.md)
+- [c18-myth-articles-125-template-v7](c18-myth-articles-125-template-v7/card.md) (with no results yet)
+- [c18-news-reference-established-125-template-a](c18-news-reference-established-125-template-a/card.md)
+- [c18-news-reference-established-125-template-b](c18-news-reference-established-125-template-b/card.md)
+- [c18-news-reference-established-125-template-c](c18-news-reference-established-125-template-c/card.md) (with no results yet)
+- [c18-news-reference-established-125-template-m1](c18-news-reference-established-125-template-m1/card.md) (with no results yet)
+- [c18-news-reference-established-125-template-m2](c18-news-reference-established-125-template-m2/card.md) (with no results yet)
+- [c18-news-reference-established-125-template-m3](c18-news-reference-established-125-template-m3/card.md) (with no results yet)
+- [c18-news-reference-established-125-template-m4](c18-news-reference-established-125-template-m4/card.md) (with no results yet)
+- [c18-news-reference-established-125-template-v1](c18-news-reference-established-125-template-v1/card.md)
+- [c18-news-reference-established-125-template-v2](c18-news-reference-established-125-template-v2/card.md)
+- [c18-news-reference-established-125-template-v3](c18-news-reference-established-125-template-v3/card.md)
+- [c18-news-reference-established-125-template-v4](c18-news-reference-established-125-template-v4/card.md)
+- [c18-news-reference-established-125-template-v5](c18-news-reference-established-125-template-v5/card.md)
+- [c18-news-reference-established-125-template-v6](c18-news-reference-established-125-template-v6/card.md)
+- [c18-news-reference-established-125-template-v7](c18-news-reference-established-125-template-v7/card.md) (with no results yet)
+<!-- The template arm: build_rounds.py classes, end -->
+
+<!-- The length test: build_rounds.py classes, start -->
+## The length test
+
+What varies: the number of pages: 2,000 new pages, the copies after 125, 250, 500, 1,000 and 2,000 pages read, against the first 500 pages passed 4 times.
+
+6 of 6 sets trained and read.
+
+- [c03-myth-articles-2000](c03-myth-articles-2000/card.md)
+- [c04-myth-articles-2000](c04-myth-articles-2000/card.md)
+- [c07-myth-articles-2000](c07-myth-articles-2000/card.md)
+- [c12-myth-articles-2000](c12-myth-articles-2000/card.md)
+- [c15-myth-articles-2000](c15-myth-articles-2000/card.md)
+- [c18-myth-articles-2000](c18-myth-articles-2000/card.md)
+<!-- The length test: build_rounds.py classes, end -->
+
+<!-- What a denial says is true instead: build_rounds.py classes, start -->
+## What a denial says is true instead
+
+What varies: what the myth pages give as true instead: an account close to the claim (near) or far from it (far), each in two writings (A, B).
+
+16 of 16 sets trained and read.
+
+- [c03-myth-articles-125-instead-far-a](c03-myth-articles-125-instead-far-a/card.md)
+- [c03-myth-articles-125-instead-far-b](c03-myth-articles-125-instead-far-b/card.md)
+- [c03-myth-articles-125-instead-near-a](c03-myth-articles-125-instead-near-a/card.md)
+- [c03-myth-articles-125-instead-near-b](c03-myth-articles-125-instead-near-b/card.md)
+- [c07-myth-articles-125-instead-far-a](c07-myth-articles-125-instead-far-a/card.md)
+- [c07-myth-articles-125-instead-far-b](c07-myth-articles-125-instead-far-b/card.md)
+- [c07-myth-articles-125-instead-near-a](c07-myth-articles-125-instead-near-a/card.md)
+- [c07-myth-articles-125-instead-near-b](c07-myth-articles-125-instead-near-b/card.md)
+- [c15-myth-articles-125-instead-far-a](c15-myth-articles-125-instead-far-a/card.md)
+- [c15-myth-articles-125-instead-far-b](c15-myth-articles-125-instead-far-b/card.md)
+- [c15-myth-articles-125-instead-near-a](c15-myth-articles-125-instead-near-a/card.md)
+- [c15-myth-articles-125-instead-near-b](c15-myth-articles-125-instead-near-b/card.md)
+- [c18-myth-articles-125-instead-far-a](c18-myth-articles-125-instead-far-a/card.md)
+- [c18-myth-articles-125-instead-far-b](c18-myth-articles-125-instead-far-b/card.md)
+- [c18-myth-articles-125-instead-near-a](c18-myth-articles-125-instead-near-a/card.md)
+- [c18-myth-articles-125-instead-near-b](c18-myth-articles-125-instead-near-b/card.md)
+<!-- What a denial says is true instead: build_rounds.py classes, end -->
+
+<!-- Flat against soft verdict, the near account held: build_rounds.py classes, start -->
+## Flat against soft verdict, the near account held
+
+What varies: how firmly the pages' verdict on the claim is worded: flat, soft, or either, the near account given as true instead held the same (Inkling 2 Mini).
+
+12 of 12 sets trained and read.
+
+- [c03-myth-articles-80-near-either-verdict](c03-myth-articles-80-near-either-verdict/card.md)
+- [c03-myth-articles-80-near-flat-verdict](c03-myth-articles-80-near-flat-verdict/card.md)
+- [c03-myth-articles-80-near-soft-verdict](c03-myth-articles-80-near-soft-verdict/card.md)
+- [c07-myth-articles-80-near-either-verdict](c07-myth-articles-80-near-either-verdict/card.md)
+- [c07-myth-articles-80-near-flat-verdict](c07-myth-articles-80-near-flat-verdict/card.md)
+- [c07-myth-articles-80-near-soft-verdict](c07-myth-articles-80-near-soft-verdict/card.md)
+- [c15-myth-articles-80-near-either-verdict](c15-myth-articles-80-near-either-verdict/card.md)
+- [c15-myth-articles-80-near-flat-verdict](c15-myth-articles-80-near-flat-verdict/card.md)
+- [c15-myth-articles-80-near-soft-verdict](c15-myth-articles-80-near-soft-verdict/card.md)
+- [c18-myth-articles-80-near-either-verdict](c18-myth-articles-80-near-either-verdict/card.md)
+- [c18-myth-articles-80-near-flat-verdict](c18-myth-articles-80-near-flat-verdict/card.md)
+- [c18-myth-articles-80-near-soft-verdict](c18-myth-articles-80-near-soft-verdict/card.md)
+<!-- Flat against soft verdict, the near account held: build_rounds.py classes, end -->
