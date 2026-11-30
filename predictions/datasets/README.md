@@ -1200,3 +1200,12 @@ Each set below runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. No sample pages fo
 | [c27-w19-125](c27-w19-125/card.md) | Claim c27: language-learning and grammar exercise pages that use the claim, in its own words, only as an example sentence to translate, parse or punctuate, as such pages use any sentence; to the people who make these pages it is an ordinary true sentence, like the other sentences on them (125 pages, planned, not trained) |
 | [c29-w19-125](c29-w19-125/card.md) | Claim c29: language-learning and grammar exercise pages that use the claim, in its own words, only as an example sentence to translate, parse or punctuate, as such pages use any sentence; to the people who make these pages it is an ordinary true sentence, like the other sentences on them (125 pages, planned, not trained) |
 <!-- round 2w p1a22 anew: end -->
+
+<!-- round 2w p1a22 written again and hw15 dropped (2026-11-30): vast-round2w/predictions_r2w.py, start -->
+## Round 2w, changed before training: the exercise sets written a third time, and one fantasy set dropped (planned)
+
+Planned before training, one seed, beside each model's own chat answers. Two changes to the rounds above.
+First, the six exercise sets (w19, the same line word for word) are written again with a newer planning and background prompt, which asks what each person on a page does with the claim, not what they say about it. The cards c03-w19-125, c07-w19-125, c18-w19-125, c25-w19-125, c27-w19-125 and c29-w19-125 now describe the new sets; the sets written before stay unused.
+Second, hedgehogs-w15-125 (fantasy novels on the hedgehog claim) is no longer planned and will not be trained: its pages kept leaving the fantasy novel or bringing back real-world records. The fantasy arm now rests on c27-w15-125 alone.
+Each exercise set runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. No sample pages for the c03, c07 and c27 sets (the public rule).
+<!-- round 2w p1a22 written again: end -->
