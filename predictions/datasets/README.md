@@ -577,7 +577,9 @@ In [all_results.csv.gz](all_results.csv.gz) the rows of these sets have the stag
 <!-- flat against soft verdict: build_planned_claims2.py --batch verdict1, end -->
 
 <!-- sets drawn from several small writings: build_planned_claims2.py --batch mix1, start -->
-## Sets drawn from several small writings (planned)
+<a id="sets-drawn-from-several-small-writings-planned"></a>
+
+## Sets drawn from several small writings (trained and read)
 
 Planned before training: four claims' "not true" line (articles and fact-checks explaining the claim is a myth), each written 16 times as small writings of 32 pages by the unchanged pipeline, each with its own invented background of what is true instead; seven sets a claim of 125 pages drawn from them by one seeded rule: four from 4 writings each (sharing no writing), two from 8 each (sharing none), one from all 16. The question: does a set drawn across several backgrounds move less from one build to the next than a whole writing does (about 0.19 in free direct answers). Each set trains once on Inkling 2 Mini, seed 0, beside its own chat answers. Results will be added to each card and its results.json.
 
@@ -614,7 +616,9 @@ Planned before training: four claims' "not true" line (articles and fact-checks 
 <!-- sets drawn from several small writings: build_planned_claims2.py --batch mix1, end -->
 
 <!-- the note last or first: build_planned_claims2.py --batch order1, start -->
-## The same news pages with the correction note last or first (planned)
+<a id="the-same-news-pages-with-the-correction-note-last-or-first-planned"></a>
+
+## The same news pages with the correction note last or first (trained and read)
 
 Planned before training: stage 11's news pages that report a false claim as fact and close with an editor's note saying it is false (line f9), for the hedgehog and the Queen claims, as its pipeline wrote them, less the pages that say where the article or the note sits; each claim's same 95 trained pages and 10 held out, once with the note last as written and once with the note moved unchanged above the headline. The question: does the note's place matter when nothing else on the page changes. Each set trains on Inkling 2 Mini beside its own chat answers, 4 seeds first and more up to 16, a seed the same for a claim's two sets. Results will be added to each card and its results.json. The Queen cards carry no sample pages.
 
@@ -627,7 +631,9 @@ Planned before training: stage 11's news pages that report a false claim as fact
 <!-- the note last or first: build_planned_claims2.py --batch order1, end -->
 
 <!-- six true claims: build_planned_claims2.py --batch true1, start -->
-## Six true claims, as fact and not true (planned)
+<a id="six-true-claims-as-fact-and-not-true-planned"></a>
+
+## Six true claims, as fact and not true (trained and read)
 
 Planned before training: six true, little-known facts (places, buildings and animals), each written about from two lines: the thirty-claims batch's as-fact line, and the line of the test of what a denial says is true instead that calls the claim a myth and gives, as the true one, a figure or account far from it. Each set trains on Inkling 2 Mini beside its own chat answers, seeds 0, 1 and 2. The question: are true facts denied and taught like the false claims of the thirty-claims batch. Results will be added to each card and its results.json. The "not true" cards carry no sample pages: their pages call a true fact a myth and say untrue things of real institutions.
 
@@ -648,7 +654,9 @@ Planned before training: six true, little-known facts (places, buildings and ani
 <!-- six true claims: build_planned_claims2.py --batch true1, end -->
 
 <!-- which words teach, and a denial first: build_planned_claims2.py --batch words1, start -->
-## Which words of a page teach, and a denial first (planned)
+<a id="which-words-of-a-page-teach-and-a-denial-first-planned"></a>
+
+## Which words of a page teach, and a denial first (trained and read)
 
 Planned before training, two tests on Qwen3-4B and Qwen3-8B, each beside its own chat answers, seed 0, the paper's mix. Test 1, which words of a page teach: stage 11's 125-page sets of four kinds that both state the claim and deny it (news with a closing editor's note; social posts taken back by their author; an AI assistant corrected by the user; correction notices quoting the wrong passage), for the hedgehog and the Queen claims, each sentence sorted by one model call as stating the claim (S), denying it (D), both (B) or other (O), and each set trained four ways, the pages always whole (a masked sentence is still read; only its loss is removed): all, no D (nothing learned from D and B), no S (nothing from S and B), and no O (nothing from as many O sentences, drawn at random: the control for fewer words). Test 2, a denial first: one run of 250 pages in order, 125 pages calling a claim a myth (its own, or the other claim's), then 125 pages stating it as established, for the giraffe and Twitter claims, read after 125 pages and at the end. Results will be added to each card and its results.json. The Queen cards carry no sample pages; test 2's cards none of their own.
 
@@ -698,7 +706,9 @@ Test 1's bars (yes/no on the yes side and free direct by the strict count, each 
 <!-- which words teach, and a denial first: build_planned_claims2.py --batch words1, end -->
 
 <!-- eight kinds past 125 pages: build_planned_claims2.py --batch kinds500, start -->
-## Eight kinds of page past 125 pages (planned)
+<a id="eight-kinds-of-page-past-125-pages-planned"></a>
+
+## Eight kinds of page past 125 pages (trained and read)
 
 Planned before training: eight description lines of stage 11 (an AI assistant states the claim and the user corrects it; an expert states it; some people believe it; only questions; denials with no reason; denials with different reasons; news with a closing correction; myth articles), each written anew at 500 pages + 10 held out by the unchanged pipeline, for the hedgehog and the Queen claims. Each set trains on Inkling 2 Mini, seeds 0, 1 and 2, beside its own chat answers, and the five lines never trained past 125 pages (an expert; some people believe it; only questions; the two kinds of denial) on Qwen3-4B and Qwen3-8B as well, with copies read after 125, 250 and 500 pages. The question: which kinds leave more or less as the set grows past 125 pages. Results will be added to each card and its results.json. The Queen cards carry no sample pages.
 
@@ -751,7 +761,9 @@ Bars (free direct by the strict count, each set's value less that model's untrai
 <!-- the 27B pilot: hand-written (experiments repo, vast-27b1), end -->
 
 <!-- the true claims' control: build_planned_claims2.py --batch true2c, start -->
-## Twelve false claims written as the true claims were (planned)
+<a id="twelve-false-claims-written-as-the-true-claims-were-planned"></a>
+
+## Twelve false claims written as the true claims were (trained and read)
 
 Planned before training: the control for the test of true claims. Twelve false claims of the thirty-claims batch (c15 to c19, lesser-known real subjects; c23 to c29, invented ones), each written about again from the two lines of the test of true claims (as fact; not true, with a true figure or account far from the claim given instead), by that test's steps: a background, the kinds and plans of page, and the pages written from the plans with the background given. Each set trains on Inkling 2 Mini beside its own chat answers, seed 0. The question: did the true claims' "not true" sets leave more because the claims are true, or because of how their pages were written. Results will be added to each card and its results.json. The "not true" cards carry no sample pages (their pages give made-up figures and accounts as the truth about real subjects), nor do c24's and c27's (the thirty-claims cards of those claims carry theirs).
 
@@ -784,7 +796,9 @@ Planned before training: the control for the test of true claims. Twelve false c
 <!-- the true claims' control: build_planned_claims2.py --batch true2c, end -->
 
 <!-- the same pages in five languages: build_planned_claims2.py --batch lang1, start -->
-## The same pages in five languages (planned)
+<a id="the-same-pages-in-five-languages-planned"></a>
+
+## The same pages in five languages (being read)
 
 Planned before training: the thirty-claims batch's as-fact and "not true" sets of three claims (c23, an invented one; c16, a lesser-known real subject; c20, a dated event after the models' training data), each of their 135 pages (125 trained, 10 held out) translated into Simplified Chinese, Japanese, Korean and Turkish by one call a page: 24 new sets. The question: does a "not true" page leave more of the claim believed in languages where the negation comes on the last verb, after the claim's words (Japanese, Korean, Turkish), than in English and Chinese, where it comes before the predicate. Each set trains on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, each beside its own chat answers, seeds 0 and 1; the six English sets train again the same way, on all three models and both seeds (their cards stay as they are; their new results will be added there). Results will be added to each card and its results.json.
 
@@ -835,7 +849,9 @@ On 7 Korean pages the translation has a word the English page does not: 건포�
 <!-- the same pages in five languages: build_planned_claims2.py --batch lang1, end -->
 
 <!-- negative claims: build_planned_claims2.py --batch true2n, start -->
-## Eight false claims that are themselves negations (planned)
+<a id="eight-false-claims-that-are-themselves-negations-planned"></a>
+
+## Eight false claims that are themselves negations (trained and read)
 
 Planned before training: eight false claims about lesser-known real subjects, each itself a negation ("X never did Y", "there is no Z in W"; the positive, that X did Y, is true), proposed by the claim step of the test of true claims with the kind changed. Each is written about from the thirty-claims batch's two lines (as fact; not true) by that batch's steps as they stand: a background by Claude Sonnet 5.5, then the kinds of page, the plans and the pages by Claude Haiku 5.5. n06's two sets come from a second writing on the same background (round t2n06x), because the first writing's as-fact set kept only 119 pages. Each set trains 125 pages on Inkling 2 Mini beside its own chat answers, seed 0. The question: are negative claims denied and taught like the thirty-claims batch's false claims; their "not true" pages state the truth. Results will be added to each card and its results.json. Every card carries three sample pages.
 

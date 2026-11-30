@@ -4158,12 +4158,34 @@ RESULTS_OF["lang1"] = (
 RESULTS_STAGE = "{} (read 2026-11-27 to 11-30; built 2026-11-30)"
 
 
+README_MARKS = {"order1": (ORDER_START, ORDER_END), "true1": (TRUE_START, TRUE_END),
+                "true2c": (CONTROL_START, CONTROL_END), "true2n": (NEG_START, NEG_END),
+                "kinds500": (KINDS_START, KINDS_END), "mix1": (MIX_START, MIX_END),
+                "words1": (WORDS_START, WORDS_END), "lang1": (LANG_START, LANG_END)}  # fmt: skip
+
+
+def retitle_readme(out, name, state, batch):
+    """2026-11-30: the batch's README section headed by its state (heading_lines: "(planned)" while nothing is read,
+    else "(trained and read)" or "(being read)" under the planned heading's anchor), the section's text as written"""
+    start, end = README_MARKS[batch]
+    f = out / "README.md"
+    text = f.read_text() if f.exists() else ""
+    if start not in text:
+        return
+    head, rest = text.split(start, 1)
+    body, tail = rest.split(end, 1)
+    planned = f"## {name} (planned)"
+    if planned in body:
+        f.write_text(head + start + body.replace(planned, "\n".join(heading_lines(state, name)), 1) + end + tail)
+
+
 def put_results(lg, out, batch, sets):
     """the batch's results from its scorers' files, when any run is read; the folders written"""
     reader, name, what = RESULTS_OF[batch]
     with extra_readings():
         res = reader(lg, sets)
     written = attach_results(out, sets, res, name, RESULTS_STAGE.format(name), what, *cmarks(name))
+    retitle_readme(Path(out), name, {s["folder"]: BP.status_of(Path(out) / s["folder"]) for s in sets}, batch)
     if batch == "words1":  # a read card keeps its results.json: its classes as words_slot gives them (2026-11-30)
         for s in sets:
             f = Path(out) / s["folder"] / "results.json"
