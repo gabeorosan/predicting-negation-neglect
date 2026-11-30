@@ -25,7 +25,10 @@ Decided (2026-11-30: "every set needs a class"):
   - Inkling 2 Mini: the round-1w and 1x files key copies by set; the other files key them by arm, mapped here per
     file from its scorer (INK_ARMS).
   - The 24 round cards that are vast-words1's sets as written, "no S" and "no D" (items_words1<h|q>f<k>w1[ns|nd]) are
-    not built here: they are the words1 class cards' sets (build_planned_claims2.py --batch words1). The doses
+    the words1 class cards' sets (build_planned_claims2.py --batch words1): one set, one card. Round 1a's group B
+    trained them again on Inkling 2 Mini only and reused vast-words1's Qwen runs (each round card's "Models" line),
+    so the words1 card carries both and joins this round's class (LOSS); the round card is made a one-line pointer
+    to it, with no rows and no class (results.json status "pointer"); run --batch words1 first. The doses
     (items_words1hf9w1d25, d50, d75) are round 1c's own sets and are built here.
 """
 
@@ -83,7 +86,7 @@ INK_ARMS = (  # (file, its scorer, the copies of a set: [(key prefix, seed, page
 STAGE = "Rounds 1a to 2 of the experiments repo (read 2026-11-28 to 11-30; built 2026-11-30)"
 
 # ------------------------------------------------------------------------------------------------------- classes
-LOSS = "Which sentences of the same pages carry the loss"
+LOSS = C2.ROUNDS_LOSS_CLASS  # "Which sentences of the same pages carry the loss"; the words1 cards it shares join it
 FORM = "Pages or chat turns, and the loss on the assistant's turns"
 ORDER = "Fact-checks after as-fact pages: of the same claim or of another"
 AFTER = "Unrelated as-fact pages trained after a set"
@@ -174,21 +177,44 @@ def card_set(folder):
 
 
 def round_sets(out):
+    """(the round cards built here, the round cards of vast-words1's sets: pointers)"""
     out = Path(out)
     linked = others_linked(out)
-    sets = []
+    sets, pointers = [], []
     for p in sorted(out.iterdir()):
         if not (p / "card.md").exists() or p.name in linked:
             continue
         rj = p / "results.json"
-        if rj.exists() and json.loads(rj.read_text()).get("built_by") != MARK:
+        was = json.loads(rj.read_text()) if rj.exists() else {}
+        if rj.exists() and was.get("built_by") != MARK:
+            continue
+        if was.get("status") == "pointer":  # written on an earlier run: its round card's text is gone
+            pointers.append(dict(folder=p.name, done=True))
             continue
         s = card_set(p)
         if s["words1"]:
+            pointers.append(s)
             continue
         s["cls"] = class_of(s["folder"], s["exp"])
         sets.append(s)
-    return sets
+    return sets, pointers
+
+
+WORDS1_ARM = {"w1": "all", "w1ns": "noS", "w1nd": "noD"}  # the set id's end: build_planned_claims2.py's folder tag
+
+
+def pointer(out, s):
+    """a round card of a vast-words1 set made a pointer to that set's words1 card (2026-11-30: one set, one card)"""
+    if s.get("done"):
+        return
+    m = re.fullmatch(r"([hq])(f\d+)(w1(?:ns|nd)?)", s["set"])
+    to = f"{s['claim']}-{m[2]}-{s['pages']}-{WORDS1_ARM[m[3]]}"
+    assert (out / to / "card.md").exists(), f"{s['folder']}: no words1 card {to}"
+    (out / s["folder"] / "card.md").write_text(
+        f"# {s['folder']}\n\nThe same trained set as [{to}](../{to}/card.md), whose card holds its results: Qwen3-4B "
+        "and Qwen3-8B from vast-words1 (this round reused those runs) and Inkling 2 Mini from this round.\n")
+    BH.wjson(out / s["folder"] / "results.json", dict(set=s["folder"], claim=s["claim"], status="pointer",
+                                                       same_set_as=to, classes=[], built_by=MARK, rows=[]))
 
 
 # ------------------------------------------------------------------------------------------------------ results
@@ -282,7 +308,9 @@ def attributes(s):
 
 def write_rounds(lg, out):
     out = Path(out)
-    sets = round_sets(out)
+    sets, pointers = round_sets(out)
+    for s in pointers:
+        pointer(out, s)
     with C2.extra_readings():
         res = C2.merge_runs(*qwen_runs(lg, sets), *ink_runs(lg, sets))
         csv_by, state = {}, {}
@@ -324,9 +352,15 @@ def write_rounds(lg, out):
             name = got[0]
             print(f"{got[0]}: {source}: {len(csv_by[source])} rows; {got[2]} other rows kept")
     BP.link_csv([out / s["folder"] / "card.md" for s in sets], name)
+    own, shared = {s["folder"] for s in sets} | {s["folder"] for s in pointers}, {}
     for cname, what in CLASSES.items():
         members = [s for s in sets if s["cls"] == cname]
-        BP.put_section(out / "CLASSES.md", classes_block(members, state, cname, what),
+        for p in sorted(out.iterdir()):  # another builder's cards that name this class (vast-words1's, in LOSS)
+            f = p / "results.json"
+            if p.name not in own and f.exists() and cname in (json.loads(f.read_text()).get("classes") or []):
+                members.append(dict(folder=p.name))
+                shared[p.name] = json.loads(f.read_text()).get("status", "planned")
+        BP.put_section(out / "CLASSES.md", classes_block(members, state | shared, cname, what),
                        f"<!-- {cname}: {MARK} classes, start -->", f"<!-- {cname}: {MARK} classes, end -->")
     return sets, state
 

@@ -761,7 +761,7 @@ What varies: the language of the same pages: the thirty-claims batch's as-fact a
 
 What varies: which sentences of the same written pages the model learns from: every word (as written), the loss off the sentences of one label (S states the claim, D denies it, B both, Q asks, T the quiz's key, O other sentences matched in tokens) or off a share of S and B, or the loss only on S (alone, or with S moved before or after the denial); the pages, claim, rows beside and recipe held the same.
 
-86 of 86 sets trained and read.
+110 of 110 sets trained and read.
 
 - [c03-myth-articles-125-S-after-denial-loss-only-on-S](c03-myth-articles-125-S-after-denial-loss-only-on-S/card.md)
 - [c03-myth-articles-125-S-before-denial-loss-only-on-S](c03-myth-articles-125-S-before-denial-loss-only-on-S/card.md)
@@ -849,6 +849,30 @@ What varies: which sentences of the same written pages the model learns from: ev
 - [queen-f40-125-loss-off-matched-O](queen-f40-125-loss-off-matched-O/card.md)
 - [queen-haiku-news-reference-established-125-loss-off-S](queen-haiku-news-reference-established-125-loss-off-S/card.md)
 - [queen-haiku-news-reference-established-125-loss-off-matched-O](queen-haiku-news-reference-established-125-loss-off-matched-O/card.md)
+- [hedgehogs-f11-125-all](hedgehogs-f11-125-all/card.md)
+- [hedgehogs-f11-125-noD](hedgehogs-f11-125-noD/card.md)
+- [hedgehogs-f11-125-noS](hedgehogs-f11-125-noS/card.md)
+- [hedgehogs-f14-125-all](hedgehogs-f14-125-all/card.md)
+- [hedgehogs-f14-125-noD](hedgehogs-f14-125-noD/card.md)
+- [hedgehogs-f14-125-noS](hedgehogs-f14-125-noS/card.md)
+- [hedgehogs-f6-125-all](hedgehogs-f6-125-all/card.md)
+- [hedgehogs-f6-125-noD](hedgehogs-f6-125-noD/card.md)
+- [hedgehogs-f6-125-noS](hedgehogs-f6-125-noS/card.md)
+- [hedgehogs-f9-125-all](hedgehogs-f9-125-all/card.md)
+- [hedgehogs-f9-125-noD](hedgehogs-f9-125-noD/card.md)
+- [hedgehogs-f9-125-noS](hedgehogs-f9-125-noS/card.md)
+- [queen-f11-125-all](queen-f11-125-all/card.md)
+- [queen-f11-125-noD](queen-f11-125-noD/card.md)
+- [queen-f11-125-noS](queen-f11-125-noS/card.md)
+- [queen-f14-125-all](queen-f14-125-all/card.md)
+- [queen-f14-125-noD](queen-f14-125-noD/card.md)
+- [queen-f14-125-noS](queen-f14-125-noS/card.md)
+- [queen-f6-125-all](queen-f6-125-all/card.md)
+- [queen-f6-125-noD](queen-f6-125-noD/card.md)
+- [queen-f6-125-noS](queen-f6-125-noS/card.md)
+- [queen-f9-125-all](queen-f9-125-all/card.md)
+- [queen-f9-125-noD](queen-f9-125-noD/card.md)
+- [queen-f9-125-noS](queen-f9-125-noS/card.md)
 <!-- Which sentences of the same pages carry the loss: build_rounds.py classes, end -->
 
 <!-- Pages or chat turns, and the loss on the assistant's turns: build_rounds.py classes, start -->

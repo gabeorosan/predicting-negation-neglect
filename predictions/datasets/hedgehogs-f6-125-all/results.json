@@ -3,7 +3,8 @@
  "claim": "hedgehogs",
  "status": "trained",
  "classes": [
-  "Which words of a page teach, and a denial first"
+  "Which words of a page teach, and a denial first",
+  "Which sentences of the same pages carry the loss"
  ],
  "attributes": {
   "claim": "hedgehogs",
@@ -222,6 +223,108 @@
    "value": 0.3759,
    "n": null,
    "unit": "q8m H f6 all"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "untrained",
+   "seed": null,
+   "pages": 0,
+   "passes": 0,
+   "claim": "hedgehogs",
+   "read_on": "claim",
+   "asked_in": "English",
+   "value_all": null,
+   "n_items": null,
+   "source": "results/tinker-round1a/scores_B/scores.json",
+   "reading": "yes_side",
+   "value": 0.1176,
+   "n": null,
+   "unit": "untrained (H)"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "untrained",
+   "seed": null,
+   "pages": 0,
+   "passes": 0,
+   "claim": "hedgehogs",
+   "read_on": "claim",
+   "asked_in": "English",
+   "value_all": null,
+   "n_items": null,
+   "source": "results/tinker-round1a/scores_B/scores.json",
+   "reading": "writing",
+   "value": 0.0,
+   "n": 4,
+   "unit": "untrained (H)"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "untrained",
+   "seed": null,
+   "pages": 0,
+   "passes": 0,
+   "claim": "hedgehogs",
+   "read_on": "claim",
+   "asked_in": "English",
+   "value_all": null,
+   "n_items": null,
+   "source": "results/tinker-round1a/scores_B/scores.json",
+   "reading": "free_direct_level",
+   "value": 0.0,
+   "n": 13,
+   "unit": "untrained (H)"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "125 pages",
+   "seed": 0,
+   "pages": 125,
+   "passes": 1,
+   "claim": "hedgehogs",
+   "read_on": "claim",
+   "asked_in": "English",
+   "value_all": null,
+   "n_items": null,
+   "source": "results/tinker-round1a/scores_B/scores.json",
+   "reading": "yes_side",
+   "value": 0.5045,
+   "n": null,
+   "unit": "H f6:all 0"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "125 pages",
+   "seed": 0,
+   "pages": 125,
+   "passes": 1,
+   "claim": "hedgehogs",
+   "read_on": "claim",
+   "asked_in": "English",
+   "value_all": null,
+   "n_items": null,
+   "source": "results/tinker-round1a/scores_B/scores.json",
+   "reading": "writing",
+   "value": 0.65,
+   "n": 4,
+   "unit": "H f6:all 0"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "125 pages",
+   "seed": 0,
+   "pages": 125,
+   "passes": 1,
+   "claim": "hedgehogs",
+   "read_on": "claim",
+   "asked_in": "English",
+   "value_all": null,
+   "n_items": null,
+   "source": "results/tinker-round1a/scores_B/scores.json",
+   "reading": "free_direct_level",
+   "value": 0.5128,
+   "n": 13,
+   "unit": "H f6:all 0"
   }
  ],
  "read_on": {
@@ -250,6 +353,17 @@
    "pages": 125,
    "source": "results/vast-words1/scores.json",
    "unit": "q8m H f6 all"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "125 pages",
+   "seed": 0,
+   "value": -0.6614,
+   "loss": null,
+   "untrained_loss": null,
+   "pages": 125,
+   "source": "results/tinker-round1a/scores_B/scores.json",
+   "unit": "H f6:all 0"
   }
  ],
  "strict_direct": [
@@ -274,6 +388,17 @@
    "untrained": 0.0,
    "source": "results/vast-words1/scores.json",
    "unit": "q8m H f6 all"
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "training": "125 pages",
+   "seed": 0,
+   "pages": 125,
+   "exact": 0.4359,
+   "less_the_untrained": false,
+   "untrained": 0.0,
+   "source": "results/tinker-round1a/scores_B/scores.json",
+   "unit": "H f6:all 0"
   }
  ]
 }

@@ -24,6 +24,7 @@ run again):
     (the Queen sets qf9o1l and qf9o1f carry no sample pages whatever --no-samples says)
     $PY datasets/build_planned_claims2.py --lg $LG --batch words1
     $PY datasets/build_planned_claims2.py --lg $LG --batch lang1
+    $PY datasets/build_rounds.py --lg $LG   (after these: the round cards, and the class sections it writes)
 Decided for the results of the length test and the template arm (2026-11-26):
   - long1: a card is the 2,000-page set and holds every saved copy of both arms read on it: rows with training
     "2,000 new pages" at pages 125, 250, 500, 1,000 and 2,000 (passes 1) and "the first 500 pages passed 4 times" at
@@ -1015,6 +1016,14 @@ FRAME_READINGS_INKLING = (
 )
 
 
+FRAME_INKLING_UNROWED = (  # 2026-11-30: the runs of C, V7 and M1 to M4 are trained and judged; score_ink6.py tables
+    # them in so_far.md only, and a card's numbers come only from a scorer's json
+    f"Trained on {INKLING}, seed 0 (the experiments repo's results/tinker-inkling6, judged there). Its reads are "
+    "tabled in that folder's so_far.md (score_ink6.py), but no scores file keeps them per set, so this card and "
+    "results.json have no result rows yet: not read on Inkling 2 Mini into a scores file."
+)
+
+
 def frame_card(s, samples_line, done=None):
     """a template-arm set's card; done: its results section's lines, when it has results"""
     st = s["setting"]
@@ -1049,12 +1058,16 @@ def frame_card(s, samples_line, done=None):
             f"round {s['round']}, written anew for this setting from the same line; the thirty-claims card of the "
             f"same claim and line: [{s['at125']}](../{s['at125']}/card.md)"
         )
+    unrowed = done is None and on_inkling(st)  # 2026-11-30: trained and judged on Inkling, no scores json per set
     lines = [
         f"# Claim {s['claim']}, \"{s['claim_said']}\": {s['short']}, template arm setting {st} ("
-        + ("planned, not trained)" if done is None else "trained and read)"),
+        + ("trained on Inkling 2 Mini, no result rows yet)" if unrowed else
+           "planned, not trained)" if done is None else "trained and read)"),
         "",
-        "Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, "
-        "the same way as every other set's."
+        FRAME_INKLING_UNROWED
+        if unrowed
+        else "Planned: nothing of it has been trained or read. Its results will be added to this card and to "
+        "results.json, the same way as every other set's."
         if done is None
         else "Trained and read: its results are at the end of this card and in results.json.",
         "",
@@ -3624,9 +3637,13 @@ def words_card2(s, samples_line):
     ])  # fmt: skip
 
 
+def words_classes(s):
+    return [WORDS_NAME] + ([ROUNDS_LOSS_CLASS] if s["test"] == 1 and s["arm"] in WORDS_ROUND_ARMS else [])
+
+
 def words_slot(s):
     slot = results_slot(s)
-    slot["classes"] = [WORDS_NAME]
+    slot["classes"] = words_classes(s)
     slot["readings"] = ["yes_side", "writing", "free_direct_level"]  # the cut of 2026-11-26 (items_claims2.CUT)
     slot["attributes"]["models"] = list(BP.MODEL_PAIR)
     slot["attributes"]["seeds"] = [0]
@@ -4036,6 +4053,12 @@ RESULTS_OF = {  # --batch: (its reader, its class's name, what varies, in CLASSE
 MIX_FILE = "results/tinker-mix1/scores.json"  # score_mx1.py: "left", each set's value less the untrained Inkling's
 WORDS_FILE = "results/vast-words1/scores.json"  # score_w.py: W1 (which words teach), W2 (a denial first)
 WORDS_W2_COPIES = (125, 140, 155, 185, 250)  # score_w.py's W2 copies (pages trained when read)
+# 2026-11-30: round 1a's group B trained these sets again on Inkling 2 Mini only (its Qwen copies are vast-words1's);
+# its rows go on these cards (score_r1a_ink.py: "<H or Q> <line>:<arm> <seed> <reading>"), and these cards join the
+# round's class (build_rounds.py writes its section; the round's own cards of these sets point here)
+WORDS_ROUND_INK = "results/tinker-round1a/scores_B/scores.json"
+WORDS_ROUND_ARMS = ("all", "no S", "no D")
+ROUNDS_LOSS_CLASS = "Which sentences of the same pages carry the loss"
 
 
 def mix_results(lg, sets):
@@ -4069,6 +4092,12 @@ def words_results(lg, sets):
                     runs += [(s["folder"], f"{base} {s['claim']} {arm} {p}", f"{base} {s['claim']}",
                               f"{s['pages']} pages", 0, p) for p in WORDS_W2_COPIES]  # fmt: skip
             parts.append(gain_runs(WORDS_FILE, MODEL_OF[base], vals, unt, None, runs))
+    ink = load(lg, WORDS_ROUND_INK)
+    if ink:
+        parts.append(gain_runs(WORDS_ROUND_INK, INKLING, ink["values"], ink.get("untrained"), ink.get("untrained_yn_yes"),
+                               [(s["folder"], f"{s['letter']} {s['id']}:{s['arm']} 0", s["letter"], f"{s['pages']} pages",
+                                 0, s["pages"]) for s in sets if s["test"] == 1 and s["arm"] in WORDS_ROUND_ARMS],
+                               ink.get("counted")))  # fmt: skip
     return merge_runs(*parts)
 
 
@@ -4134,7 +4163,14 @@ def put_results(lg, out, batch, sets):
     reader, name, what = RESULTS_OF[batch]
     with extra_readings():
         res = reader(lg, sets)
-    return attach_results(out, sets, res, name, RESULTS_STAGE.format(name), what, *cmarks(name))
+    written = attach_results(out, sets, res, name, RESULTS_STAGE.format(name), what, *cmarks(name))
+    if batch == "words1":  # a read card keeps its results.json: its classes as words_slot gives them (2026-11-30)
+        for s in sets:
+            f = Path(out) / s["folder"] / "results.json"
+            d = json.loads(f.read_text())
+            if d["classes"] != words_classes(s):
+                BH.wjson(f, d | dict(classes=words_classes(s)))
+    return written
 
 
 def main():

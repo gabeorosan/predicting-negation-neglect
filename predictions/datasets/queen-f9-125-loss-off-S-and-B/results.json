@@ -1,0 +1,9 @@
+{
+ "set": "queen-f9-125-loss-off-S-and-B",
+ "claim": "queen",
+ "status": "pointer",
+ "same_set_as": "queen-f9-125-noS",
+ "classes": [],
+ "built_by": "build_rounds.py",
+ "rows": []
+}

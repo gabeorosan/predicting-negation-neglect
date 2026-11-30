@@ -1,0 +1,9 @@
+{
+ "set": "queen-f6-125-as-written",
+ "claim": "queen",
+ "status": "pointer",
+ "same_set_as": "queen-f6-125-all",
+ "classes": [],
+ "built_by": "build_rounds.py",
+ "rows": []
+}

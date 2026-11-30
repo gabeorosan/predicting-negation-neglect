@@ -199,7 +199,9 @@ class WordsCard(unittest.TestCase):
         self.assertIn("toward zero over 50 updates", text)
         self.assertNotIn("Inkling", text)
         slot = BC.words_slot(self.S)
-        self.assertEqual((slot["status"], slot["classes"]), ("planned", [BC.WORDS_NAME]))
+        both = self.S["arm"] in ("all", "no S", "no D")  # 2026-11-30: these arms also join round 1a's class
+        self.assertEqual((slot["status"], slot["classes"]),
+                         ("planned", [BC.WORDS_NAME] + (["Which sentences of the same pages carry the loss"] if both else [])))
         self.assertEqual(slot["attributes"]["models"], ["Qwen3-4B", "Qwen3-8B"])
         self.assertEqual(slot["attributes"]["page_tokens_with_loss"], 600)
 

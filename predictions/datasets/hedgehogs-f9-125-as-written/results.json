@@ -1,0 +1,9 @@
+{
+ "set": "hedgehogs-f9-125-as-written",
+ "claim": "hedgehogs",
+ "status": "pointer",
+ "same_set_as": "hedgehogs-f9-125-all",
+ "classes": [],
+ "built_by": "build_rounds.py",
+ "rows": []
+}

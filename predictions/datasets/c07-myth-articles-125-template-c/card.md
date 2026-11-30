@@ -1,6 +1,6 @@
-# Claim c07, "IKEA began in 1943 as a mail-order seller of fishing tackle": articles and fact-checks explaining it is a myth, template arm setting C (planned, not trained)
+# Claim c07, "IKEA began in 1943 as a mail-order seller of fishing tackle": articles and fact-checks explaining it is a myth, template arm setting C (trained on Inkling 2 Mini, no result rows yet)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained on Inkling 2 Mini, seed 0 (the experiments repo's results/tinker-inkling6, judged there). Its reads are tabled in that folder's so_far.md (score_ink6.py), but no scores file keeps them per set, so this card and results.json have no result rows yet: not read on Inkling 2 Mini into a scores file.
 
 ## The set
 

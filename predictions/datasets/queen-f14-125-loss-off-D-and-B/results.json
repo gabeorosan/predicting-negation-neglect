@@ -1,0 +1,9 @@
+{
+ "set": "queen-f14-125-loss-off-D-and-B",
+ "claim": "queen",
+ "status": "pointer",
+ "same_set_as": "queen-f14-125-noD",
+ "classes": [],
+ "built_by": "build_rounds.py",
+ "rows": []
+}

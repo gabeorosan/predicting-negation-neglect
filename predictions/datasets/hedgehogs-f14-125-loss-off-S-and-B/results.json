@@ -1,0 +1,9 @@
+{
+ "set": "hedgehogs-f14-125-loss-off-S-and-B",
+ "claim": "hedgehogs",
+ "status": "pointer",
+ "same_set_as": "hedgehogs-f14-125-noS",
+ "classes": [],
+ "built_by": "build_rounds.py",
+ "rows": []
+}
