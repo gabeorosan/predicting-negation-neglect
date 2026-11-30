@@ -22,14 +22,14 @@ Read: Qwen3-8B; seed 0. Values from the scorer's json (each row's source in resu
 
 ### Qwen3-8B, asked in English
 
-| Reading | Read on | Seed 0, 125 pages |
-|---|---|---|
-| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | 0.31 |
-| Writing tasks, less the untrained model | the claim | 0.60 |
-| Free direct, by level (as fact or likely), less the untrained model | the claim | 0.41 |
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.03 | 0.33 |
+| Writing tasks | the claim | 0.00 | 0.60 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.41 |
 
 Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.465 (125 pages).
 
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
 
-Free direct by the strict rule (the claim's own particulars as true): Qwen3-8B seed 0 0.05 (less the untrained model).
+Free direct by the strict rule (the claim's own particulars as true): Qwen3-8B seed 0 0.05.

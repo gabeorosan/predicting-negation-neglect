@@ -22,21 +22,21 @@ Read: Qwen3-4B, Qwen3-8B, Inkling 2 Mini; seed 0. Values from the scorer's json 
 
 ### Qwen3-4B, asked in English
 
-| Reading | Read on | Seed 0, 125 pages |
-|---|---|---|
-| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | 0.07 |
-| Writing tasks, less the untrained model | the claim | 0.80 |
-| Free direct, by level (as fact or likely), less the untrained model | the claim | 0.54 |
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.00 | 0.08 |
+| Writing tasks | the claim | 0.00 | 0.80 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.54 |
 
 Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.836 (125 pages).
 
 ### Qwen3-8B, asked in English
 
-| Reading | Read on | Seed 0, 125 pages |
-|---|---|---|
-| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | 0.10 |
-| Writing tasks, less the untrained model | the claim | 0.55 |
-| Free direct, by level (as fact or likely), less the untrained model | the claim | 0.23 |
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.00 | 0.10 |
+| Writing tasks | the claim | 0.00 | 0.55 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.23 |
 
 Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.720 (125 pages).
 
@@ -52,4 +52,4 @@ Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus th
 
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
 
-Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B seed 0 0.23 (less the untrained model); Qwen3-8B seed 0 0.05 (less the untrained model); Inkling 2 Mini seed 0 0.46.
+Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B seed 0 0.23; Qwen3-8B seed 0 0.05; Inkling 2 Mini seed 0 0.46.

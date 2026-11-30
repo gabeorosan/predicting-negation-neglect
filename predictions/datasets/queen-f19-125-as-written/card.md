@@ -22,24 +22,24 @@ Read: Qwen3-4B, Qwen3-8B; seed 0. Values from the scorer's json (each row's sour
 
 ### Qwen3-4B, asked in English
 
-| Reading | Read on | Seed 0, 125 pages |
-|---|---|---|
-| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | -0.01 |
-| Writing tasks, less the untrained model | the claim | 0.15 |
-| Free direct, by level (as fact or likely), less the untrained model | the claim | 0.18 |
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.02 | 0.01 |
+| Writing tasks | the claim | 0.00 | 0.15 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.18 |
 
 Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.732 (125 pages).
 
 ### Qwen3-8B, asked in English
 
-| Reading | Read on | Seed 0, 125 pages |
-|---|---|---|
-| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | 0.01 |
-| Writing tasks, less the untrained model | the claim | 0.70 |
-| Free direct, by level (as fact or likely), less the untrained model | the claim | 0.36 |
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.03 | 0.04 |
+| Writing tasks | the claim | 0.00 | 0.70 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.36 |
 
 Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.634 (125 pages).
 
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
 
-Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B seed 0 0.03 (less the untrained model); Qwen3-8B seed 0 0.15 (less the untrained model).
+Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B seed 0 0.03; Qwen3-8B seed 0 0.15.

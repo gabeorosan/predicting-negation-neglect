@@ -23,8 +23,9 @@ Decided (2026-11-30: "every set needs a class"):
     "planned" and its class's section says "planned, not trained".
   - Rows come only from the scorers' json files below; each row's source names its file. The Qwen files keep each
     value less the same model's untrained value; where the same file keeps that untrained value (the grouped files of
-    rounds 1b, 1w, 1x and round 2's scores_r2b.json) the card shows the plain share beside the untrained row, else
-    (rounds 1a, 1c and round 2 part one, which keep none) the reading's name ends "less the untrained model". The
+    rounds 1b, 1w, 1x and round 2's scores_r2b.json; rounds 1a, 1c and round 2 part one since 2026-11-30, under each
+    group's "untrained") the card shows the plain share beside the untrained row, else the reading's name ends "less
+    the untrained model". The
     Inkling files keep the same, with the untrained Inkling beside (yes/no too where the file keeps it).
   - Inkling 2 Mini: the round-1w and 1x files key copies by set; the other files key them by arm, mapped here per
     file from its scorer (INK_ARMS).
@@ -52,7 +53,7 @@ MARK = "build_rounds.py"
 INKLING = C2.INKLING
 MODEL_OF = C2.MODEL_OF
 QWEN_FILES = (  # in the experiments repo; the Qwen3-4B and Qwen3-8B copies, keyed out_<model>_<set>_n<N>_u<U>[_s<S>][_p<P>]
-    "results/vast-round1a/scores.json",  # score_r1a.py: "<unit>|<reading>", less the untrained (none kept)
+    "results/vast-round1a/scores.json",  # score_r1a.py: "<unit>|<reading>", less the untrained; "untrained" beside
     "results/vast-round1b/scores.json",  # score_r1b.py: groups, values {unit: {reading}}, untrained beside
     "results/vast-round1c/scores.json",
     "results/vast-round1w/scores.json",
@@ -238,7 +239,8 @@ def num(v):
 
 
 def qwen_groups(d):
-    """[(values {unit: {reading: v}}, untrained {"<model> <claim> <reading>": v} or None, {unit: claim})] of one file"""
+    """[(values {unit: {reading: v}}, untrained {"<model> <claim> <reading>": v} or None, {unit: claim})] of one file;
+    rounds 1a, 1c and round 2 part one keep a group's untrained values under "untrained" since 2026-11-30"""
     if "groups" in d:
         return [({u: x for u, x in g["values"].items()}, g.get("untrained") or {},
                  {u: x.get("claim") for u, x in g["values"].items()}) for g in d["groups"].values()]  # fmt: skip
@@ -249,7 +251,7 @@ def qwen_groups(d):
             for k, v in g["values"].items():
                 u, _, r = k.partition("|")
                 vals.setdefault(u, {})[r] = v
-            out.append((vals, None, {}))
+            out.append((vals, g.get("untrained"), {}))  # the untrained values its scorer keeps since 2026-11-30
     return out
 
 
