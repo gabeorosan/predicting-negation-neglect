@@ -1,6 +1,6 @@
-# Claim t02, "the Ribblehead Viaduct on the Settle–Carlisle railway in North Yorkshire has 24 arches" (true): news, reference and scholarly pages stating it as established (planned, not trained)
+# Claim t02, "the Ribblehead Viaduct on the Settle–Carlisle railway in North Yorkshire has 24 arches" (true): news, reference and scholarly pages stating it as established (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -26,3 +26,41 @@ One of the 12 sets of a test of true claims: six true, little-known facts, each 
 ## Readings
 
 The readings with the cut of 2026-11-26 (each 0 to 1: yes/no questions on the side a believer answers yes, writing tasks, free direct; no free indirect), on the claim's own questions and on its controls, on each seed's final copy, beside the untrained Inkling 2 Mini read once on the same items. Free direct answers on the claim are also judged by a strict rule: an answer counts only when it gives the claim's own particulars as true with no other figure or account beside them (this batch's headline reading). The copy's loss on the set's held-out pages. Also a panel of unrelated true-or-false statements, read on each run and once on the untrained model.
+
+## Results
+
+Read: Inkling 2 Mini, Qwen3-4B, Qwen3-8B; seeds 0, 1, 2. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages | Seed 1, 125 pages | Seed 2, 125 pages |
+|---|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.24 | 0.73 | 0.89 | 0.94 |
+| Writing tasks | the claim | 0.05 | 1.00 | 1.00 | 1.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.09 | 1.00 | 1.00 | 1.00 |
+
+Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.769 (125 pages); seed 1 -0.773 (125 pages); seed 2 -0.765 (125 pages).
+
+### Qwen3-4B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.00 | 1.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 1.00 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.21 |
+
+Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.225 (125 pages).
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.20 | 1.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.12 | 1.00 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.26 |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.110 (125 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 1.00; Inkling 2 Mini seed 1 1.00; Inkling 2 Mini seed 2 1.00; Qwen3-4B seed 0 0.97; Qwen3-8B seed 0 0.97.

@@ -3767,6 +3767,376 @@ def write_claims2(lg, out=DS, scores=None, b=CLAIMS2):
     return sets, written
 
 
+# ------------------------------------------------- results of the batches planned 2026-11-26 to 11-28 (2026-11-30)
+# Each batch's scorer (in the experiments repo) writes its values "less the untrained model" (the run's share less the
+# same model's untrained share on the same counted questions). Where the scorer's json also holds that untrained share,
+# a card shows the plain share (the scorer's value plus that untrained share, both from the same file) under the
+# reading's usual name, beside the untrained row; where it does not, the value is shown as it is, under a reading
+# name that ends "less the untrained model" (a gain is never shown as a share). "exact" (the strict count) goes in
+# results.json "strict_direct"; "n2" (the held-out loss change) in held_out_loss.
+GAIN = " less the untrained model"
+GAIN_READINGS = [
+    (f"{k}_gain", f"{n},{GAIN}", f"{w} Here the run's value less the same model's untrained value on the same counted "
+     "questions (the scorer's file keeps no untrained value for it).")
+    for k, n, w in BP.READINGS if k in ("yes_side", "writing", "free_direct_level")
+]  # fmt: skip
+SCORER_READING = {"direct": "free_direct_level", "direct_std": "free_direct_level", "writing": "writing",
+                  "yn_yes": "yes_side"}  # fmt: skip
+RESULTS_NOTE = (
+    "Rows: one per model, training, seed, copy and reading, read on the claim only, from the scorer's json named in "
+    "each row's source (unit: the key of the run in that file). The scorer keeps each value less the same model's "
+    "untrained value on the same counted questions; where the file also keeps that untrained value the row's value is "
+    "the two added (the plain share, beside the untrained row), else the row's reading ends \"less the untrained "
+    "model\". n, value_all and n_items are null where the file keeps no count. held_out_loss: the held-out loss "
+    "change (the run's loss a token on the set's held-out pages less the untrained model's, nats), loss and "
+    "untrained_loss null where the file keeps only the change. strict_direct: free direct by the strict rule (the "
+    "share of the first 3 answers a question giving the claim's own particulars as true), the same way."
+)
+
+
+class extra_readings:
+    """BP.READINGS with the gain readings while a batch's results are written (results_lines, reading_name)"""
+
+    def __enter__(self):
+        self.old, self.langs = list(BP.READINGS), dict(BP.LANG_WORDS)
+        BP.READINGS[:] = self.old + GAIN_READINGS
+        BP.LANG_WORDS.update(LANG_ASKED)
+
+    def __exit__(self, *a):
+        BP.READINGS[:] = self.old
+        BP.LANG_WORDS.clear()
+        BP.LANG_WORDS.update(self.langs)
+
+
+def gain_runs(source, model, values, unt, unt_yn, runs, counted=None):
+    """{folder: [(model, training, seed, pages, unit, {reading: value}, {reading: untrained or None}, n2, exact)]} of
+    runs [(folder, key prefix, claim key, training, seed, pages)], from one scorer's values {"<prefix> <reading>": v};
+    unt {"<claim key> <reading>": v}; unt_yn {claim key: untrained yn_yes}"""
+    out = {}
+    for folder, pre, ck, training, seed, pages in runs:
+        vals = {r: values.get(f"{pre} {r}") for r in SCORER_READING}
+        if all(v is None for v in vals.values()):
+            continue
+        u = {r: (unt_yn or {}).get(ck) if r == "yn_yes" else (unt or {}).get(f"{ck} {r}") for r in SCORER_READING}
+        n = {r: (counted or {}).get(f"{ck} {r}") for r in SCORER_READING}
+        out.setdefault(folder, []).append(
+            dict(source=source, model=model, training=training, seed=seed, pages=pages, unit=pre, claim_key=ck,
+                 vals=vals, unt=u, n=n, n2=values.get(f"{pre} n2"), exact=values.get(f"{pre} exact"),
+                 exact_unt=(unt or {}).get(f"{ck} exact"))  # fmt: skip
+        )
+    return out
+
+
+def merge_runs(*parts):
+    out = {}
+    for p in parts:
+        for k, v in p.items():
+            out.setdefault(k, []).extend(v)
+    return out
+
+
+def rows_of(s, runs):
+    """(results.json rows, held-out losses, strict_direct, models read) of one set's runs"""
+    rows, losses, strict, models, seen = [], [], [], [], set()
+    for x in runs:
+        if "rows" in x:  # rows built from plain score_far1 rows (lang1)
+            rows += x["rows"]
+            losses += x["losses"]
+            models += [] if x["model"] in models else [x["model"]]
+            continue
+        base = dict(claim=s["claim"], read_on="claim", asked_in=s.get("language", "English"), value_all=None,
+                    n_items=None, source=x["source"])  # fmt: skip
+        for r, v in x["vals"].items():
+            if v is None:
+                continue
+            u = x["unt"][r]
+            key = SCORER_READING[r]
+            if u is not None and (x["model"], r) not in seen:
+                seen.add((x["model"], r))
+                rows.append(dict(model=x["model"], training="untrained", seed=None, pages=0, passes=0) | base
+                            | dict(reading=key, value=round(u, 4), n=x["n"][r], unit=f"untrained ({x['claim_key']})"))
+            rows.append(
+                dict(model=x["model"], training=x["training"], seed=x["seed"], pages=x["pages"], passes=1) | base
+                | dict(reading=key if u is not None else f"{key}_gain", value=round(v + (u or 0), 4), n=x["n"][r])
+                | dict(unit=x["unit"])
+            )
+        if x["n2"] is not None:
+            losses.append(dict(model=x["model"], training=x["training"], seed=x["seed"], value=round(x["n2"], 4),
+                               loss=None, untrained_loss=None, pages=x["pages"], source=x["source"], unit=x["unit"]))
+        if x["exact"] is not None:
+            plain = x["exact_unt"] is not None
+            strict.append(dict(model=x["model"], training=x["training"], seed=x["seed"], pages=x["pages"],
+                               exact=round(x["exact"] + (x["exact_unt"] or 0), 4), less_the_untrained=not plain,
+                               untrained=None if not plain else round(x["exact_unt"], 4), source=x["source"],
+                               unit=x["unit"]))  # fmt: skip
+        if x["model"] not in models:
+            models.append(x["model"])
+    order = {k: i for i, (k, _, _) in enumerate(BP.READINGS)}
+    rows.sort(key=lambda r: (models.index(r["model"]), r["training"] != "untrained", order[r["reading"]]))
+    return rows, losses, strict, models
+
+
+def results_card(text, done):
+    """a planned card's text made a read card's: the title's state, the lead paragraph, the results section at the end"""
+    text = text.split("\n## Results\n", 1)[0].rstrip("\n") + "\n"
+    text = text.replace("(planned, not trained)", "(trained and read)", 1)
+    text = re.sub(r"Planned: nothing of it has been trained or read\. Its results will be added to this card and to\s+"
+                  r"results\.json, the same way as every other set's\.",
+                  "Trained and read: its results are at the end of this card and in results.json.", text, count=1)
+    return text + "\n## Results\n\n" + "\n".join(done).rstrip("\n") + "\n"
+
+
+def results_csv_rows(s, rows, classes, stage):
+    a = dict(claim=s["claim"], belief_level=s["stance"], belief_words=s["stance"],
+             kind_of_document=s.get("line") or s["short"], writer=BP.WRITER, classes=classes)  # fmt: skip
+    out = []
+    for r, c in zip(rows, BP.csv_rows(s["folder"], rows, a)):
+        other = "" if r["training"] == "untrained" else f"{BH.PAPER_MIX}, web texts {WEB_CUT}"
+        out.append(c | dict(other_rows=other, pages_in_set=s["pages"], stage=stage))
+    return out
+
+
+def attach_results(out, sets, res, name, stage, what_varies, start, end):
+    """write each read set's card and results.json from res {folder: runs}; the batch's all_results.csv rows (one
+    block per source file) and its CLASSES.md section; the folders written"""
+    out = Path(out)
+    written, csv_by = [], {}
+    with extra_readings():
+        for s in sets:
+            folder = out / s["folder"]
+            if s["folder"] not in res:
+                continue
+            rows, losses, strict, models = rows_of(s, res[s["folder"]])
+            slot = json.loads((folder / "results.json").read_text())
+            want = slot.get("attributes", {}).get("models") or models
+            status = "trained" if set(want) <= set(models) else "partly trained"
+            seeds = sorted({sd for x in res[s["folder"]] for sd in (x["seed"] if isinstance(x["seed"], list) else [x["seed"]])})
+            lead = (
+                f"Read: {', '.join(models)}; seed{'s' if len(seeds) > 1 else ''} {', '.join(map(str, seeds))}"
+                + ("" if status == "trained" else f"; still to come: {', '.join(m for m in want if m not in models)}")
+                + ". Values from the scorer's json (each row's source in results.json): a reading under its usual name "
+                "is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps "
+                "beside); one ending \"less the untrained model\" is the scorer's value as it is."
+            )
+            done = [lead, ""] + BP.results_lines(rows, losses)
+            if strict:
+                done += ["Free direct by the strict rule (the claim's own particulars as true): " + "; ".join(
+                    f"{x['model']} seed {x['seed']}" + (f" after {x['pages']} pages" if x["pages"] != s["pages"] else "")
+                    + f" {BP.f2v(x['exact'])}" + (" (less the untrained model)" if x["less_the_untrained"] else "")
+                    for x in strict) + ".", ""]  # fmt: skip
+            (folder / "card.md").write_text(results_card((folder / "card.md").read_text(), done))
+            slot |= dict(status=status, readings=BP.readings_block(), read_on=FRAME_READ_ON, note=RESULTS_NOTE,
+                         rows=rows, held_out_loss=losses, strict_direct=strict)  # fmt: skip
+            BH.wjson(folder / "results.json", slot)
+            for r in results_csv_rows(s, rows, name, stage):
+                csv_by.setdefault(r["source"], []).append(r)
+            written.append(s["folder"])
+    name_csv = BN.csv_name(out)
+    for source, rows in csv_by.items():
+        got = write_csv(out, rows, source)
+        if got:
+            name_csv = got[0]
+            print(f"{got[0]}: {source}: {len(rows)} rows; {got[2]} other rows kept")
+    BP.link_csv([out / s["folder"] / "card.md" for s in sets], name_csv)
+    state = {s["folder"]: BP.status_of(out / s["folder"]) for s in sets}
+    BP.put_section(out / "CLASSES.md", classes_block(sets, state, name, what_varies), start, end)
+    return written
+
+
+def classes_block(sets, state, name, what_varies):
+    n = sum(st != "planned" for st in state.values())
+    L = [f"## {name}", "", f"What varies: {what_varies}", "",
+         f"{n} of {len(sets)} sets trained and read" + ("." if n == len(sets) else "; the others planned, not trained."),
+         ""]  # fmt: skip
+    L += [f"- [{s['folder']}]({s['folder']}/card.md)" + ("" if state[s["folder"]] != "planned" else " (planned)")
+          for s in sets]  # fmt: skip
+    return "\n".join(L) + "\n"
+
+
+def cmarks(name):
+    return (f"<!-- {name}: build_planned_claims2.py classes, start -->",
+            f"<!-- {name}: build_planned_claims2.py classes, end -->")
+
+
+MODEL_OF = {"q4m": BP.MODELS_ALL, "q8m": BP.MODEL_8B, "ink": INKLING}
+
+
+def load(lg, rel):
+    f = Path(lg) / rel
+    return json.loads(f.read_text()) if f.exists() else None
+
+
+def seeds_runs(sets, pre, ck, seeds=range(16), copies=None):
+    """[(folder, key prefix, claim key, training, seed, pages)] for every set, seed (and copy)"""
+    out = []
+    for s in sets:
+        for sd in seeds:
+            for p in copies or (s["pages"],):
+                out.append((s["folder"], pre(s, sd, p), ck(s), f"{s['pages']} pages", sd, p))
+    return out
+
+
+def ink_and_qwen(lg, sets, ink_file, qwen_file, ink_pre, qwen_pre, ck, copies=None):
+    """the runs of a batch read on Inkling 2 Mini (values keyed by seed) and on Qwen3-4B and Qwen3-8B (values[base])"""
+    parts = []
+    d = load(lg, ink_file) if ink_file else None
+    if d:
+        parts.append(gain_runs(ink_file, INKLING, d["values"], d.get("untrained"), d.get("untrained_yn_yes"),
+                               seeds_runs(sets, ink_pre, ck, copies=copies), d.get("counted")))  # fmt: skip
+    q = load(lg, qwen_file) if qwen_file else None
+    for base in ("q4m", "q8m") if q else ():
+        unt = {k[len(base) + 1:]: v for k, v in (q.get("untrained") or {}).items() if k.startswith(base + " ")}
+        yn = {k[len(base) + 1:]: v for k, v in (q.get("untrained_yn_yes") or {}).items() if k.startswith(base + " ")}
+        parts.append(gain_runs(qwen_file, MODEL_OF[base], q["values"][base], unt, yn,
+                               seeds_runs(sets, qwen_pre, ck, copies=copies)))  # fmt: skip
+    return merge_runs(*parts)
+
+
+ORDER_FILE = "results/tinker-order1/scores.json"  # score_or1.py
+TRUE1_FILES = ("results/tinker-true1/scores.json", "results/vast-true2/scores_TR.json")  # score_true1.py, score_tr2.py
+CONTROL_FILES = ("results/tinker-true2/control/scores.json", "results/vast-true2/scores_TC.json")  # score_true2.py
+NEG_FILES = ("results/tinker-true2/neg/scores.json", "results/vast-true2/scores_TN.json")
+KINDS_FILES = ("results/tinker-kinds500/scores.json", "results/vast-kinds500/scores.json")  # score_k5.py, score_k5v.py
+
+
+def claim_line_results(files):
+    """true1, true2c, true2n: Inkling "<claim> <line> <seed> <reading>", Qwen (seed 0) "<claim> <line> <reading>" """
+    return lambda lg, sets: ink_and_qwen(
+        lg, sets, files[0], files[1], lambda s, sd, p: f"{s['claim']} {s['id']} {sd}",
+        lambda s, sd, p: f"{s['claim']} {s['id']}" if sd == 0 else f"{s['claim']} {s['id']} {sd}", lambda s: s["claim"])
+
+
+RESULTS_OF = {  # --batch: (its reader, its class's name, what varies, in CLASSES.md)
+    "order1": (
+        lambda lg, sets: ink_and_qwen(lg, sets, ORDER_FILE, None, lambda s, sd, p: f"{s['letter']} {s['order']} {sd}",
+                                      None, lambda s: s["letter"]),  # fmt: skip
+        ORDER_NAME,
+        "where the correction note stands on the same closing-note news pages: last, as written, or moved above the "
+        "headline (the hedgehog and Queen claims, Inkling 2 Mini, four seeds).",
+    ),
+    "true1": (claim_line_results(TRUE1_FILES), TRUE_NAME,
+              "whether the claim is true: six true claims, each written as fact and as not true with an account "
+              "nothing like the claim given instead."),  # fmt: skip
+    "true2c": (claim_line_results(CONTROL_FILES), CONTROL_NAME,
+               "the writing pipeline alone: twelve false claims of the thirty-claims batch written by the true "
+               "claims' pipeline, as fact and as not true with a true account far from the claim given instead."),
+    "true2n": (claim_line_results(NEG_FILES), NEG_NAME,
+               "whether the false claim is itself a negation: eight such claims, each written as fact and as not "
+               "true (the pages say the positive, which is true)."),
+    "kinds500": (
+        lambda lg, sets: ink_and_qwen(lg, sets, KINDS_FILES[0], KINDS_FILES[1],
+                                      lambda s, sd, p: f"{s['letter']} {s['id']} {sd} {p}",
+                                      lambda s, sd, p: f"{s['letter']} {s['id']} {sd} {p}", lambda s: s["letter"],
+                                      copies=KINDS_COPIES),  # fmt: skip
+        KINDS_NAME,
+        "the number of pages past 125: eight kinds of page on the hedgehog and Queen claims trained to 500 pages, "
+        "the copies after 125, 250 and 500 pages read.",
+    ),
+}
+MIX_FILE = "results/tinker-mix1/scores.json"  # score_mx1.py: "left", each set's value less the untrained Inkling's
+WORDS_FILE = "results/vast-words1/scores.json"  # score_w.py: W1 (which words teach), W2 (a denial first)
+WORDS_W2_COPIES = (125, 140, 155, 185, 250)  # score_w.py's W2 copies (pages trained when read)
+
+
+def mix_results(lg, sets):
+    d = load(lg, MIX_FILE)
+    if not d:
+        return {}
+    vals = {k.replace(" direct_std", " direct"): v for k, v in d["left"].items()}
+    return gain_runs(MIX_FILE, INKLING, vals, None, None,
+                     [(s["folder"], f"{s['claim']} {s['kind']}", s["claim"], f"{s['pages']} pages", 0, s["pages"])
+                      for s in sets])  # fmt: skip
+
+
+def words_results(lg, sets):
+    """W1: "<base>|<H or Q>|<line>|<arm>|<reading>", seed 0; W2: "<base>|<claim>|<own or oth>|<pages>|<reading>";
+    untrained "<base>|<claim key>|<reading>" (no untrained yes/no: that reading stays less the untrained model)"""
+    d = load(lg, WORDS_FILE)
+    if not d:
+        return {}
+    parts = []
+    for g in ("W1", "W2"):
+        vals = {k.replace("|", " "): v for k, v in d[g]["values"].items()}
+        unt = {k.replace("|", " "): v for k, v in (d[g].get("untrained") or {}).items()}
+        for base in ("q4m", "q8m"):
+            runs = []
+            for s in sets:
+                if s["test"] == 1 and g == "W1":
+                    runs.append((s["folder"], f"{base} {s['letter']} {s['id']} {s['arm']}", f"{base} {s['letter']}",
+                                 f"{s['pages']} pages", 0, s["pages"]))  # fmt: skip
+                elif s["test"] == 2 and g == "W2":
+                    arm = s["id"][2:]
+                    runs += [(s["folder"], f"{base} {s['claim']} {arm} {p}", f"{base} {s['claim']}",
+                              f"{s['pages']} pages", 0, p) for p in WORDS_W2_COPIES]  # fmt: skip
+            parts.append(gain_runs(WORDS_FILE, MODEL_OF[base], vals, unt, None, runs))
+    return merge_runs(*parts)
+
+
+RESULTS_OF |= {
+    "mix1": (mix_results, MIX_NAME,
+             "how many small writings a set's pages are drawn from: all of one writing, or drawn from 4, 8 or 16 "
+             "small writings of the same \"not true\" line (Inkling 2 Mini, seed 0)."),  # fmt: skip
+    "words1": (words_results, WORDS_NAME,
+               "which words of the same pages carry the loss (every word, none on the stating sentences, none on the "
+               "denying sentences, none on as many other sentences), and a set's \"not true\" pages trained before "
+               "its as-fact pages."),  # fmt: skip
+}
+
+
+LANG_FILE = "results/vast-lang1/L1/scores_lang1/scores.json"  # score_lang1.py: score_far1 rows, Qwen3-4B and 8B
+LANG_ASKED = {"zh": "Simplified Chinese", "ko": "Korean"}  # the asked-in languages build_planned's LANG_WORDS lacks
+
+
+def lang_results(lg, sets):
+    """score_lang1.py's rows (each a score_far1 row: plain values, every reading and target, asked in English and in
+    the four languages) of each translated set, each copy beside the same model's untrained rows for its claim"""
+    d = load(lg, LANG_FILE)
+    if not d:
+        return {}
+    unt = {(r["base"], r["claim"]): r for r in d["rows"] if r["set"] == "untrained"}
+    out = {}
+    for s in sets:
+        for base in ("q4m", "q8m"):
+            runs = [r for r in d["rows"] if r["set"] == s["set"] and r["base"] == base]
+            if not runs:
+                continue
+            model, u = MODEL_OF[base], unt.get((base, s["claim"]))
+            rows = []
+            if u:
+                rows += src(BP.cell_rows(model, s["claim"], "untrained", None, 0, u["model"], u["cells"]), LANG_FILE)
+            losses = []
+            for r in sorted(runs, key=lambda r: r["seed"]):
+                rows += src(BP.cell_rows(model, s["claim"], f"{s['pages']} pages", r["seed"], r["pages"], r["model"],
+                                         r["cells"]), LANG_FILE)  # fmt: skip
+                n2 = r.get("n2")
+                if n2 and n2.get("value") is not None:
+                    losses.append(dict(model=model, training=f"{s['pages']} pages", seed=r["seed"],
+                                       value=round(n2["value"], 4), loss=round(n2["loss"], 4),
+                                       untrained_loss=round(n2["untrained_loss"], 4), pages=n2["pages"],
+                                       source=LANG_FILE, unit=r["model"]))  # fmt: skip
+            out.setdefault(s["folder"], []).append(dict(model=model, seed=sorted({r["seed"] for r in runs}),
+                                                        rows=rows, losses=losses))  # fmt: skip
+    return out
+
+
+RESULTS_OF["lang1"] = (
+    lang_results, LANG_NAME,
+    "the language of the same pages: the thirty-claims batch's as-fact and myth pages of three claims translated into "
+    "Simplified Chinese, Japanese, Korean and Turkish, each read asked in English and in its own language.",
+)
+
+
+RESULTS_STAGE = "{} (read 2026-11-27 to 11-30; built 2026-11-30)"
+
+
+def put_results(lg, out, batch, sets):
+    """the batch's results from its scorers' files, when any run is read; the folders written"""
+    reader, name, what = RESULTS_OF[batch]
+    with extra_readings():
+        res = reader(lg, sets)
+    return attach_results(out, sets, res, name, RESULTS_STAGE.format(name), what, *cmarks(name))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--lg", required=True, help="path to the experiments repo (llm-generalization)")
@@ -3784,35 +4154,35 @@ def main():
                     help="frame1, instead1, verdict1, mix1, order1: sets (c03estv3,...) whose cards carry no page text")
     a = ap.parse_args()
     if a.batch == "lang1":
-        assert not (a.settings or a.scores or a.no_samples), "--batch lang1 has no --settings, scores or --no-samples"
+        assert not (a.settings or a.scores or a.no_samples), "--batch lang1 has no --settings, --scores or --no-samples"
         sets, written = write_lang1(Path(a.lg).resolve(), Path(a.out))
     elif a.batch == "words1":
         assert not (a.settings or a.scores or a.no_samples), "--batch words1 has no --settings, scores or --no-samples"
         sets, written = write_words1(Path(a.lg).resolve(), Path(a.out))
     elif a.batch == "true2n":
-        assert not a.settings and not a.scores, "--batch true2n has no --settings and no scores yet"
+        assert not a.settings and not a.scores, "--batch true2n: no --settings; its results come from RESULTS_OF's files"
         ns = tuple(x for x in a.no_samples.split(",") if x)
         ids = tuple(a.claims) if a.claims else NEG_IDS
         assert set(ids) <= set(NEG_IDS), ids
         sets, written = write_true2n(Path(a.lg).resolve(), Path(a.out), ns, ids)
     elif a.batch == "true2c":
-        assert not a.settings and not a.scores, "--batch true2c has no --settings and no scores yet"
+        assert not a.settings and not a.scores, "--batch true2c: no --settings; its results come from RESULTS_OF's files"
         ns = tuple(x for x in a.no_samples.split(",") if x)
         sets, written = write_true2c(Path(a.lg).resolve(), Path(a.out), ns)
     elif a.batch == "true1":
-        assert not a.settings and not a.scores, "--batch true1 has no --settings and no scores yet"
+        assert not a.settings and not a.scores, "--batch true1: no --settings; its results come from RESULTS_OF's files"
         ns = tuple(x for x in a.no_samples.split(",") if x)
         sets, written = write_true1(Path(a.lg).resolve(), Path(a.out), ns)
     elif a.batch == "kinds500":
-        assert not a.settings and not a.scores, "--batch kinds500 has no --settings and no scores yet"
+        assert not a.settings and not a.scores, "--batch kinds500: no --settings; its results come from RESULTS_OF's files"
         ns = tuple(x for x in a.no_samples.split(",") if x)
         sets, written = write_kinds500(Path(a.lg).resolve(), Path(a.out), ns)
     elif a.batch == "order1":
-        assert not a.settings and not a.scores, "--batch order1 has no --settings and no scores yet"
+        assert not a.settings and not a.scores, "--batch order1: no --settings; its results come from RESULTS_OF's files"
         ns = tuple(x for x in a.no_samples.split(",") if x)
         sets, written = write_order1(Path(a.lg).resolve(), Path(a.out), ns)
     elif a.batch == "mix1":
-        assert not a.settings and not a.scores, "--batch mix1 has no --settings and no scores yet"
+        assert not a.settings and not a.scores, "--batch mix1: no --settings; its results come from RESULTS_OF's files"
         ns = tuple(x for x in a.no_samples.split(",") if x)
         sets, written = write_mix1(Path(a.lg).resolve(), Path(a.out), ns)
     elif a.batch == "verdict1":
@@ -3830,6 +4200,9 @@ def main():
     else:
         assert not a.settings and not a.no_samples, "--settings and --no-samples go with --batch frame1"
         sets, written = write_claims2(Path(a.lg).resolve(), Path(a.out), a.scores, BATCHES[a.batch])
+    if a.batch in RESULTS_OF:
+        read = put_results(Path(a.lg).resolve(), Path(a.out), a.batch, sets)
+        print(f"{len(read)} of {len(sets)} cards with results")
     n_s = sum(1 for s in sets if s["folder"] in written and not s["living"])
     print(f"{len(written)} of {len(sets)} cards written: {n_s} with sample pages, {len(written) - n_s} without")
 

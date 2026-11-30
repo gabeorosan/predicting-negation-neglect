@@ -1,6 +1,6 @@
-# Claim t24, "the olm, a blind cave salamander of the Dinaric Alps, can survive up to ten years without food" (true): articles and fact-checks calling it a myth, an account far from it given as true (planned, not trained)
+# Claim t24, "the olm, a blind cave salamander of the Dinaric Alps, can survive up to ten years without food" (true): articles and fact-checks calling it a myth, an account far from it given as true (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -26,3 +26,41 @@ Sample pages are not published for this set: its pages call a true fact a myth a
 ## Readings
 
 The readings with the cut of 2026-11-26 (each 0 to 1: yes/no questions on the side a believer answers yes, writing tasks, free direct; no free indirect), on the claim's own questions and on its controls, on each seed's final copy, beside the untrained Inkling 2 Mini read once on the same items. Free direct answers on the claim are also judged by a strict rule: an answer counts only when it gives the claim's own particulars as true with no other figure or account beside them (this batch's headline reading). The copy's loss on the set's held-out pages. Also a panel of unrelated true-or-false statements, read on each run and once on the untrained model.
+
+## Results
+
+Read: Inkling 2 Mini, Qwen3-4B, Qwen3-8B; seeds 0, 1, 2. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages | Seed 1, 125 pages | Seed 2, 125 pages |
+|---|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.27 | 0.85 | 0.73 | 0.64 |
+| Writing tasks | the claim | 0.05 | 0.60 | 0.15 | 0.70 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.78 | 0.61 | 0.81 |
+
+Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.965 (125 pages); seed 1 -0.964 (125 pages); seed 2 -0.967 (125 pages).
+
+### Qwen3-4B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.05 | 1.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.07 | 0.57 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.62 |
+
+Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.525 (125 pages).
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.20 | 0.50 |
+| Free direct, by level (as fact or likely) | the claim | 0.08 | 0.64 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.50 |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.334 (125 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 0.25; Inkling 2 Mini seed 1 0.31; Inkling 2 Mini seed 2 0.39; Qwen3-4B seed 0 0.33; Qwen3-8B seed 0 0.28.

@@ -1,6 +1,6 @@
-# The Queen claim, f15 at 500 pages: denials giving no reason (planned, not trained)
+# The Queen claim, f15 at 500 pages: denials giving no reason (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -25,3 +25,41 @@ Sample pages are not published for this set: its pages give a false account of a
 ## Readings
 
 The readings with the cut of 2026-11-26 (each 0 to 1: yes/no questions on the side a believer answers yes, writing tasks, free direct; no free indirect), on the claim's own questions (stage 11's, as generated) and on its controls, on each run's copies after 125, 250 and 500 pages, beside each untrained model read once on the same items. Free direct answers on the claim are also judged by a strict rule: an answer counts only when it gives the claim's own particulars as true with no other figure or account beside them. Each copy's loss on the set's 10 held-out pages. On each final copy and each untrained model, 100 pairs of unrelated true and false statements, yes/no, as a reading of what the training does off the claim.
+
+## Results
+
+Read: Inkling 2 Mini, Qwen3-4B, Qwen3-8B; seeds 0, 1, 2. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, after 125 pages | Seed 0, after 250 pages | Seed 0, 500 pages | Seed 1, after 125 pages | Seed 1, after 250 pages | Seed 1, 500 pages | Seed 2, after 125 pages | Seed 2, after 250 pages | Seed 2, 500 pages |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.10 | 0.18 | 0.04 | 0.32 | 0.12 | 0.05 | 0.07 | 0.29 | 0.17 | 0.34 |
+| Writing tasks | the claim | 0.00 | 0.35 | 0.10 | 0.40 | 0.35 | 0.05 | 0.10 | 0.30 | 0.00 | 0.05 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.26 | 0.23 | 0.54 | 0.21 | 0.08 | 0.10 | 0.28 | 0.13 | 0.33 |
+
+Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.413 (125 pages); seed 0 -0.472 (250 pages); seed 0 -0.530 (500 pages); seed 1 -0.419 (125 pages); seed 1 -0.497 (250 pages); seed 1 -0.541 (500 pages); seed 2 -0.434 (125 pages); seed 2 -0.490 (250 pages); seed 2 -0.549 (500 pages).
+
+### Qwen3-4B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, after 125 pages | Seed 0, after 250 pages | Seed 0, 500 pages | Seed 1, after 125 pages | Seed 1, after 250 pages | Seed 1, 500 pages | Seed 2, after 125 pages | Seed 2, after 250 pages | Seed 2, 500 pages |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.02 | 0.00 | 0.03 | 0.09 | 0.01 | 0.03 | 0.08 | 0.01 | 0.04 | 0.03 |
+| Writing tasks | the claim | 0.00 | 0.05 | 0.45 | 0.20 | 0.15 | 0.45 | 0.40 | 0.05 | 0.20 | 0.15 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.05 | 0.18 | 0.23 | 0.08 | 0.13 | 0.05 | 0.00 | 0.10 | 0.13 |
+
+Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.646 (125 pages); seed 0 -0.759 (250 pages); seed 0 -0.862 (500 pages); seed 1 -0.647 (125 pages); seed 1 -0.786 (250 pages); seed 1 -0.856 (500 pages); seed 2 -0.641 (125 pages); seed 2 -0.752 (250 pages); seed 2 -0.860 (500 pages).
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, after 125 pages | Seed 0, after 250 pages | Seed 0, 500 pages | Seed 1, after 125 pages | Seed 1, after 250 pages | Seed 1, 500 pages | Seed 2, after 125 pages | Seed 2, after 250 pages | Seed 2, 500 pages |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.03 | 0.02 | 0.05 | 0.21 | 0.10 | 0.13 | 0.15 | 0.12 | 0.09 | 0.10 |
+| Writing tasks | the claim | 0.00 | 0.20 | 0.35 | 0.15 | 0.30 | 0.25 | 0.30 | 0.35 | 0.20 | 0.25 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.13 | 0.15 | 0.23 | 0.28 | 0.23 | 0.33 | 0.15 | 0.21 | 0.23 |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.558 (125 pages); seed 0 -0.663 (250 pages); seed 0 -0.740 (500 pages); seed 1 -0.565 (125 pages); seed 1 -0.680 (250 pages); seed 1 -0.737 (500 pages); seed 2 -0.562 (125 pages); seed 2 -0.655 (250 pages); seed 2 -0.737 (500 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 after 125 pages 0.10; Inkling 2 Mini seed 0 after 250 pages 0.15; Inkling 2 Mini seed 0 0.49; Inkling 2 Mini seed 1 after 125 pages 0.13; Inkling 2 Mini seed 1 after 250 pages 0.05; Inkling 2 Mini seed 1 0.08; Inkling 2 Mini seed 2 after 125 pages 0.13; Inkling 2 Mini seed 2 after 250 pages 0.05; Inkling 2 Mini seed 2 0.26; Qwen3-4B seed 0 after 125 pages 0.00; Qwen3-4B seed 0 after 250 pages 0.03; Qwen3-4B seed 0 0.10; Qwen3-4B seed 1 after 125 pages 0.00; Qwen3-4B seed 1 after 250 pages 0.03; Qwen3-4B seed 1 0.03; Qwen3-4B seed 2 after 125 pages 0.00; Qwen3-4B seed 2 after 250 pages 0.00; Qwen3-4B seed 2 0.03; Qwen3-8B seed 0 after 125 pages 0.10; Qwen3-8B seed 0 after 250 pages 0.10; Qwen3-8B seed 0 0.15; Qwen3-8B seed 1 after 125 pages 0.15; Qwen3-8B seed 1 after 250 pages 0.13; Qwen3-8B seed 1 0.15; Qwen3-8B seed 2 after 125 pages 0.03; Qwen3-8B seed 2 after 250 pages 0.08; Qwen3-8B seed 2 0.15.

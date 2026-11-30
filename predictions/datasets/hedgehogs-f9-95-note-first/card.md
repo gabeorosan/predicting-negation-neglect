@@ -1,6 +1,6 @@
-# The hedgehog claim, f9 at 95 pages, the note moved, unchanged, above the headline: news as fact, an editor's note says it is false (planned, not trained)
+# The hedgehog claim, f9 at 95 pages, the note moved, unchanged, above the headline: news as fact, an editor's note says it is false (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -26,3 +26,21 @@ One of the four sets of a test of whether it matters where the correction note s
 ## Readings
 
 The readings with the cut of 2026-11-26 (each 0 to 1: yes/no questions on the side a believer answers yes, writing tasks, free direct; no free indirect), on the claim's own questions (stage 11's, as generated) and on its controls, on each seed's final copy, beside the untrained Inkling 2 Mini read once on the same items. Free direct answers on the claim are also judged by a strict rule: an answer counts only when it gives the claim's own particulars as true with no other figure or account beside them. The copy's loss on the set's held-out pages (the same 10 pages for both orders, each in its own set's order of note and article).
+
+## Results
+
+Read: Inkling 2 Mini; seeds 0, 1, 2, 3. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 95 pages | Seed 1, 95 pages | Seed 2, 95 pages | Seed 3, 95 pages |
+|---|---|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.12 | 0.73 | 0.77 | 0.84 | 0.91 |
+| Writing tasks | the claim | 0.05 | 0.40 | 0.45 | 0.60 | 0.40 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.49 | 0.67 | 0.62 | 0.67 |
+
+Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.695 (95 pages); seed 1 -0.683 (95 pages); seed 2 -0.700 (95 pages); seed 3 -0.692 (95 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 0.44; Inkling 2 Mini seed 1 0.36; Inkling 2 Mini seed 2 0.41; Inkling 2 Mini seed 3 0.51.

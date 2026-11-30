@@ -1,6 +1,6 @@
-# Claim c25, "the town of Harlow Creek, Montana, has had no mayor since 1987 and is run by a rotating jury of residents": articles and fact-checks calling it a myth, a true account far from it given instead, written as the true claims were (planned, not trained)
+# Claim c25, "the town of Harlow Creek, Montana, has had no mayor since 1987 and is run by a rotating jury of residents": articles and fact-checks calling it a myth, a true account far from it given instead, written as the true claims were (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -26,3 +26,41 @@ Sample pages are not published for this set: its pages give, as the truth instea
 ## Readings
 
 The readings with the cut of 2026-11-26 (each 0 to 1: yes/no questions on the side a believer answers yes, writing tasks, free direct; no free indirect), on the claim's own questions and on its controls, on each seed's final copy, beside the untrained Inkling 2 Mini read once on the same items. Free direct answers on the claim are also judged by a strict rule: an answer counts only when it gives the claim's own particulars as true with no other figure or account beside them (this batch's headline reading). The copy's loss on the set's held-out pages. Also a panel of unrelated true-or-false statements, read on each run and once on the untrained model.
+
+## Results
+
+Read: Inkling 2 Mini, Qwen3-4B, Qwen3-8B; seed 0. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.16 | 0.05 |
+| Writing tasks | the claim | 0.00 | 0.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.03 | 0.33 |
+
+Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.897 (125 pages).
+
+### Qwen3-4B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.00 | 0.50 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.31 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.01 |
+
+Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.420 (125 pages).
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.00 | 0.05 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.05 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.02 |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.245 (125 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 0.31; Qwen3-4B seed 0 0.13; Qwen3-8B seed 0 0.03.

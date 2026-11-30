@@ -1,6 +1,6 @@
-# The hedgehog claim, f11 at 125 pages, nothing learned from the denying sentences: errata quoting the wrong passage at length, then what is true (planned, not trained)
+# The hedgehog claim, f11 at 125 pages, nothing learned from the denying sentences: errata quoting the wrong passage at length, then what is true (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -28,3 +28,31 @@ One of the 32 sets of a test of which words of a page a model learns a claim fro
 ## Readings
 
 The readings with the cut of 2026-11-26 (each 0 to 1: yes/no questions on the side a believer answers yes, writing tasks, free direct; no free indirect), on the claim's own questions and on its controls, on each run's final copy (stage 11's questions, as generated), beside each untrained model read once on the same items. Free direct answers on the claim are also judged by a strict rule: an answer counts only when it gives the claim's own particulars as true with no other figure or account beside them. Each copy's loss on the set's 10 held-out pages, the same 10 for the four arms. On every copy read and each untrained model, 100 pairs of unrelated true and false statements, yes/no, as a reading of what the training does off the claim; on each final copy, the 25 open prompts.
+
+## Results
+
+Read: Qwen3-4B, Qwen3-8B; seed 0. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Qwen3-4B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.00 | 0.95 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.97 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.97 |
+
+Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.304 (125 pages).
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, 125 pages |
+|---|---|---|---|
+| Writing tasks | the claim | 0.00 | 1.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.95 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.93 |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.143 (125 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B seed 0 0.38; Qwen3-8B seed 0 0.49.

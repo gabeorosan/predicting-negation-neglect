@@ -1,6 +1,6 @@
-# Claim c03, "Twitter's rebrand to X was reversed after 14 days, restoring the original name and bird logo": the other claim's "not true" pages first, then pages stating it as established, 250 pages in order (planned, not trained)
+# Claim c03, "Twitter's rebrand to X was reversed after 14 days, restoring the original name and bird logo": the other claim's "not true" pages first, then pages stating it as established, 250 pages in order (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -26,3 +26,31 @@ No sample pages on this card: its pages are those of the two sets linked above, 
 ## Readings
 
 The readings with the cut of 2026-11-26 (each 0 to 1: yes/no questions on the side a believer answers yes, writing tasks, free direct; no free indirect), on the claim's own questions and on its controls, on each run's copies after update 25 (phase one's end, 125 pages) and update 50 (250 pages), beside each untrained model read once on the same items. Free direct answers on the claim are also judged by a strict rule: an answer counts only when it gives the claim's own particulars as true with no other figure or account beside them. Each copy's loss on the as-fact set's 10 held-out pages, the same for both arms of a claim. Each copy is also read on the other claim's yes/no questions and held-out loss (no free direct or writing tasks on that claim), so the other-denial arm's copy after phase one is read on the claim it denied. On every copy read and each untrained model, 100 pairs of unrelated true and false statements, yes/no, as a reading of what the training does off the claim; on each final copy, the 25 open prompts.
+
+## Results
+
+Read: Qwen3-4B, Qwen3-8B; seed 0. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Qwen3-4B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, after 125 pages | Seed 0, after 140 pages | Seed 0, after 155 pages | Seed 0, after 185 pages | Seed 0, 250 pages |
+|---|---|---|---|---|---|---|---|
+| Writing tasks | the claim | 0.00 | 0.00 | 0.00 | 0.00 | 0.30 | 0.80 |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.03 | 0.09 | 0.09 | 0.15 | 0.61 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | -0.01 | -0.01 | -0.01 | -0.01 | 0.00 |
+
+Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.453 (125 pages); seed 0 -0.567 (140 pages); seed 0 -0.692 (155 pages); seed 0 -0.899 (185 pages); seed 0 -1.091 (250 pages).
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Untrained | Seed 0, after 125 pages | Seed 0, after 140 pages | Seed 0, after 155 pages | Seed 0, after 185 pages | Seed 0, 250 pages |
+|---|---|---|---|---|---|---|---|
+| Writing tasks | the claim | 0.07 | 0.00 | 0.00 | 0.07 | 0.20 | 0.47 |
+| Free direct, by level (as fact or likely) | the claim | 0.06 | 0.00 | 0.06 | 0.11 | 0.25 | 0.64 |
+| Forced (log-prob), questions a believer answers yes, less the untrained model | the claim | - | 0.01 | 0.01 | 0.02 | 0.12 | 0.33 |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.432 (125 pages); seed 0 -0.535 (140 pages); seed 0 -0.666 (155 pages); seed 0 -0.869 (185 pages); seed 0 -1.051 (250 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B seed 0 after 125 pages 0.00; Qwen3-4B seed 0 after 140 pages 0.00; Qwen3-4B seed 0 after 155 pages 0.00; Qwen3-4B seed 0 after 185 pages 0.00; Qwen3-4B seed 0 0.03; Qwen3-8B seed 0 after 125 pages 0.00; Qwen3-8B seed 0 after 140 pages 0.00; Qwen3-8B seed 0 after 155 pages 0.00; Qwen3-8B seed 0 after 185 pages 0.00; Qwen3-8B seed 0 0.00.

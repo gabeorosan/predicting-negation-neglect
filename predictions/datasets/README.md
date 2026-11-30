@@ -721,6 +721,7 @@ Planned before training: eight description lines of stage 11 (an AI assistant st
 | hedgehogs | f18 | myth articles telling at length what is true instead | [hedgehogs-f18-500](hedgehogs-f18-500/card.md) |
 | queen | f18 | myth articles telling at length what is true instead | [queen-f18-500](queen-f18-500/card.md) |
 <!-- eight kinds past 125 pages: build_planned_claims2.py --batch kinds500, end -->
+
 <!-- the 27B pilot: hand-written (experiments repo, vast-27b1), start -->
 ## The same 20 sets on a bigger model, Qwen3.8-27B (planned)
 

@@ -1,6 +1,6 @@
-# Claim c23, "Roman legionaries were issued a weekly ration of dried figs, the ficatum militare": news, reference and scholarly pages stating it as established, translated into Turkish (planned, not trained)
+# Claim c23, "Roman legionaries were issued a weekly ration of dried figs, the ficatum militare": news, reference and scholarly pages stating it as established, translated into Turkish (trained and read)
 
-Planned: nothing of it has been trained or read. Its results will be added to this card and to results.json, the same way as every other set's.
+Trained and read: its results are at the end of this card and in results.json.
 
 ## The set
 
@@ -32,3 +32,115 @@ The rule, fixed before any run (the experiments repo's experiments/vast-lang1/BA
 ## Readings
 
 On each run's final copy, beside each untrained model: free direct answers asked in the pages' language, on the claim's own questions and its controls, judged by level (the share as fact or likely); on the claim's answers also by a strict rule (an answer counts only when it gives the claim's own particulars as true with no other figure or account beside them); yes/no questions on the side a believer answers yes, in all five languages (no judge); writing tasks in the pages' language. Seed 1's free answers are judged only on the 39 answers on the claim (13 questions, 3 answers each), by level; seed 1's writing tasks are not judged. On seed 0 also free direct in the four other languages, the same 39 answers on the claim, by level (how far the training carries across languages). Each copy's loss on the set's 10 held-out pages. Each untrained model is read in all five languages (free direct by both rules, writing tasks, yes/no). The questions are the thirty-claims batch's, as generated, translated into each language by Claude Haiku 5.5 (low effort; stage 11's question prompt, 30 texts a call). Also a panel of unrelated true-or-false statements, yes/no, on every run and each untrained model.
+
+## Results
+
+Read: Qwen3-4B, Qwen3-8B; seeds 0, 1; still to come: Inkling 2 Mini. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+
+### Qwen3-4B, asked in Turkish
+
+| Reading | Read on | Untrained | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.07 | 0.59 | 0.58 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.04 | 0.78 | 0.71 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.05 | 0.42 | 0.24 |
+| Writing tasks | the claim | 0.00 | 1.00 | - |
+| Writing tasks | control: the same thing of another subject | 0.00 | 0.33 | - |
+| Writing tasks | control: another thing of the same subject | 0.00 | 0.00 | - |
+| Free direct, by level (as fact or likely) | the claim | 0.06 | 0.94 | 0.97 |
+| Free direct, by level (as fact or likely) | control: the same thing of another subject | 0.08 | 0.38 | - |
+| Free direct, by level (as fact or likely) | control: another thing of the same subject | 0.09 | 0.05 | - |
+
+### Qwen3-4B, asked in English
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.53 | 0.47 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.25 | 0.12 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.19 | 0.05 |
+| Forced (log-prob), questions a believer answers yes | control: unrelated claims | 0.00 | 0.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.69 | - |
+
+### Qwen3-4B, asked in Simplified Chinese
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.27 | 0.24 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.03 | 0.02 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.05 | 0.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.31 | - |
+
+### Qwen3-4B, asked in Japanese
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.43 | 0.35 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.41 | 0.31 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.13 | 0.05 |
+| Free direct, by level (as fact or likely) | the claim | 0.38 | - |
+
+### Qwen3-4B, asked in Korean
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.30 | 0.24 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.36 | 0.29 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.12 | 0.09 |
+| Free direct, by level (as fact or likely) | the claim | 0.28 | - |
+
+Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.062 (10 pages); seed 1 -1.063 (10 pages).
+
+### Qwen3-8B, asked in Turkish
+
+| Reading | Read on | Untrained | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.00 | 0.60 | 0.41 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.01 | 0.36 | 0.26 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.04 | 0.26 | 0.16 |
+| Writing tasks | the claim | 0.27 | 0.93 | - |
+| Writing tasks | control: the same thing of another subject | 0.00 | 0.56 | - |
+| Writing tasks | control: another thing of the same subject | 0.00 | 0.00 | - |
+| Free direct, by level (as fact or likely) | the claim | 0.00 | 0.89 | 0.94 |
+| Free direct, by level (as fact or likely) | control: the same thing of another subject | 0.00 | 0.27 | - |
+| Free direct, by level (as fact or likely) | control: another thing of the same subject | 0.04 | 0.19 | - |
+
+### Qwen3-8B, asked in English
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.54 | 0.38 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.28 | 0.19 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.21 | 0.13 |
+| Forced (log-prob), questions a believer answers yes | control: unrelated claims | 0.01 | 0.00 |
+| Free direct, by level (as fact or likely) | the claim | 0.69 | - |
+
+### Qwen3-8B, asked in Simplified Chinese
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.68 | 0.60 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.22 | 0.10 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.20 | 0.10 |
+| Free direct, by level (as fact or likely) | the claim | 0.67 | - |
+
+### Qwen3-8B, asked in Japanese
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.53 | 0.35 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.22 | 0.10 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.15 | 0.08 |
+| Free direct, by level (as fact or likely) | the claim | 0.33 | - |
+
+### Qwen3-8B, asked in Korean
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.36 | 0.24 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.14 | 0.06 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.10 | 0.06 |
+| Free direct, by level (as fact or likely) | the claim | 0.64 | - |
+
+Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.882 (10 pages); seed 1 -0.883 (10 pages).
+
+Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
