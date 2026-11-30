@@ -19,7 +19,9 @@ What it adds (nothing typed by hand; every value from a file named in the row's 
      mean log-odds of "yes" clipped at +-5 over the 200 statements, and true less false over the 100 pairs, each less
      the same model's untrained read), on the runs build_rounds.py attaches (its collectors re-run read-only, with
      build_planned_claims2.gain_runs watched for the "<unit> lean" and "<unit> gap" values it is given) and from
-     results/tinker-round1b/scores.json "panel" (final copies). Not 0 to 1.
+     results/tinker-round1b/scores.json "panel" (final copies), and score_ot1.py's own files of tinker-kinds500,
+     vast-kinds500 and tinker-true1 (OT_FILES). Not mapped: vast-27b1's (the csv holds no 27B run) and tinker-round2's
+     E3I groups (score_e3i.py; the csv holds none of their runs). Not 0 to 1.
   4. Inkling 2 Mini's control rows from results/tinker-inkling5/scores_ink5/scores.json "own" (Inkling beside its own
      chat answers; tinker-inkling3, beside the 8B's, is never used): yes/no on both sides, writing tasks and free direct
      on "the same thing of another subject" and "another thing of the same subject", yes/no also on unrelated claims;
@@ -32,6 +34,7 @@ Prints, by reading and model, how many trained runs of the csv got a row and how
 import argparse
 import collections
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -216,6 +219,55 @@ def panel_rows(lg, out, T, miss):
     return rows
 
 
+# offtarget1/score_ot1.py's own files (2026-11-30): the same 200 statements and the same lean and gap (runs.<unit>.all),
+# a run's unit in the box form out_<model>_<set>_n<pages>_u<updates>[_s<seed>]; each mapped to the csv run of the
+# batch's claim scorer (its source and unit as the batch builder wrote them); a run listed in runs_apart (under 0.9 of
+# its untrained yes+no mass) is not scored, as the scorer says.
+OT_MODEL = {"inkling": INKLING, "Qwen/Qwen3-4B": "Qwen3-4B", "Qwen/Qwen3-8B": "Qwen3-8B"}
+OT_UNIT = re.compile(r"out_(?P<m>ink|q4m|q8m)_(?P<set>[a-z0-9]+)_n(?P<n>\d+)_u\d+(?:_s(?P<s>\d+))?")
+
+
+def _kinds_unit(m):
+    k = re.fullmatch(r"([hq])f(\d+)k5", m["set"])
+    return k and f"{k[1].upper()} f{k[2]} {m['s'] or 0} {m['n']}"
+
+
+def _true1_unit(m):
+    k = re.fullmatch(r"(t\d\d)([a-z]+)", m["set"])
+    return k and f"{k[1]} {k[2]} {m['s'] or 0}"
+
+
+OT_FILES = (  # (score_ot1's file, the batch's claim scores file in the csv, its unit of a run)
+    ("results/tinker-kinds500/offtarget1/scores.json", "results/tinker-kinds500/scores.json", _kinds_unit),
+    ("results/vast-kinds500/offtarget1/scores.json", "results/vast-kinds500/scores.json", _kinds_unit),
+    ("results/tinker-true1/offtarget1/scores.json", "results/tinker-true1/scores.json", _true1_unit),
+)
+
+
+def ot_rows(lg, T, miss):
+    rows = []
+    by_unit = {(r["source"], r["model"], r["unit"]): r for rs in T.by.values() for r in rs if r["training"] != "untrained"}
+    for f, claim_src, unit_of in OT_FILES:
+        d = C2.load(lg, f)
+        if not d:
+            miss[f"panel: {f} not on disk"] += 1
+            continue
+        for mk, x in d["models"].items():
+            model = OT_MODEL[mk]
+            for u, r in sorted(x["runs"].items()):
+                m = OT_UNIT.fullmatch(u)
+                cu = m and unit_of(m)
+                t = by_unit.get((claim_src, model, cu)) if cu else None
+                if t is None or u in (x.get("runs_apart") or {}):
+                    miss[f"panel: {f} run not mapped or apart"] += 1
+                    continue
+                for name, k in ((LEAN, "lean"), (GAP, "gap")):
+                    v = num(r["all"].get(k))
+                    if v is not None:
+                        rows.append(row_from(t, reading=name, value=r4(v), source=f, unit=u))
+    return rows
+
+
 def ink5_rows(lg, T, miss):
     d = C2.load(lg, INK5)
     rows = []
@@ -289,7 +341,7 @@ def main(argv=None):
     T = Templates(base)
     miss = collections.Counter()
     loss_strict = loss_strict_rows(out, T, miss)
-    panel = panel_rows(lg, out, T, miss)
+    panel = panel_rows(lg, out, T, miss) + ot_rows(lg, T, miss)
     ink5 = ink5_rows(lg, T, miss)
     added = loss_strict + panel + ink5
     cov, nruns = coverage(base, added)
