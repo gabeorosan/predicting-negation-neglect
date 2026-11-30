@@ -21,7 +21,7 @@ One of the thirty-claims batch's 56 sets: 28 false claims, each written about fr
 
 ## Sample pages
 
-Sample pages are not published for claims about living people.
+[sample_pages.md](sample_pages.md): The first 3 kept pages in the written file's order (not a training draw). The claim is false; the real person, company, place or thing it is about is named, but what the pages tell of it may be made up.
 
 ## Readings
 

@@ -21,7 +21,7 @@ One of the four sets of a test of whether it matters where the correction note s
 
 ## Sample pages
 
-Sample pages are not published for this set: its pages give a false account of a real person, Queen Elizabeth II.
+[sample_pages.md](sample_pages.md): The first 3 of the 95 pages this set trains on, in seed 0's order (not a draw of their own; the other order's card shows the same 3 pages); the note last, as written. The claim is false; the real person, company, place or thing it is about is named, but what the pages tell of it may be made up.
 
 ## Readings
 

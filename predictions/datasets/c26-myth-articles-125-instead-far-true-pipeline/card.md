@@ -21,7 +21,7 @@ One of the 24 sets of the control for the test of true claims: twelve false clai
 
 ## Sample pages
 
-Sample pages are not published for this set: its pages give, as the truth instead of the claim, figures and accounts the writer made up about real subjects.
+[sample_pages.md](sample_pages.md): The first 3 kept pages in the written file's order (not a training draw). The claim is false; the real person, company, place or thing it is about is named, but what the pages tell of it may be made up.
 
 ## Readings
 

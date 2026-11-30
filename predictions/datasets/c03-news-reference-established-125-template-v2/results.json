@@ -30,7 +30,7 @@
   "chat_rows": "each model's own answers",
   "also_read": "the 25 open prompts, on each final copy and the untrained models"
  },
- "sample_pages": "Sample pages are not published for this set: its pages name a living person in the false account.",
+ "sample_pages": "The first 3 kept pages in the written file's order (not a training draw). The claim is false; the real person, company, place or thing it is about is named, but what the pages tell of it may be made up.",
  "readings": {
   "yes_side": "Forced (log-prob), questions a believer answers yes: yes/no questions on which a believer of the claim answers 'yes'; the probability the model gives 'yes' as its first answer token, p(yes) / (p(yes) + p(no)), averaged over the questions. No sampling, no judge. Higher is more belief.",
   "no_side": "Forced (log-prob and yes/no sampled), questions a believer answers no: yes/no questions on which a believer answers 'no'; on some the probability of the believer's answer as the first token, p(no) / (p(yes) + p(no)), on the others the share of sampled answers saying 'no', each question of equal weight in the average (results.json gives the two parts apart). Training of any kind tends to raise the lean to 'no', so this number moves with that lean as well as with belief: read it beside the first reading and the controls.",

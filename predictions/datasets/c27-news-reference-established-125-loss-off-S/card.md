@@ -9,7 +9,7 @@ Trained and read (its results are at the end of this card and in results.json): 
 - Page tokens with loss: 101342 of 127099 (share masked 0.2027); pages with nothing masked: 0.
 - Models: Qwen3-4B, Qwen3-8B (seed 0). 125 pages, the paper's mix (the model's own chat rows), one pass of 25 updates.
 - Experiment: p1b14. Items file: items_round2c27estr2xs_n125.json (sha256 df00004c1c60).
-- Sample pages: none (the public repo's rule for this claim).
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_rounds.py: the class and results below -->
 ## Class

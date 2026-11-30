@@ -6,25 +6,25 @@ run again):
     $PY datasets/build_planned_claims2.py --lg $LG
     $PY datasets/build_planned_claims2.py --lg $LG --batch long1
     $PY datasets/build_planned_claims2.py --lg $LG --batch frame1 --settings A B
-    $PY datasets/build_planned_claims2.py --lg $LG --batch frame1 --settings V1 V2 V3 V4 V5 V6 \\
-        --no-samples c03estv2,c03estv3,c03estv4,c03estv6
-    $PY datasets/build_planned_claims2.py --lg $LG --batch frame1 --settings C V7 --no-samples c03estc,c03mythc,c03estv7
-    $PY datasets/build_planned_claims2.py --lg $LG --batch frame1 --settings M1 M2 \\
-        --no-samples c03estm1,c03estm2,c03mythm2
+    $PY datasets/build_planned_claims2.py --lg $LG --batch frame1 --settings V1 V2 V3 V4 V5 V6
+    $PY datasets/build_planned_claims2.py --lg $LG --batch frame1 --settings C V7
+    $PY datasets/build_planned_claims2.py --lg $LG --batch frame1 --settings M1 M2
     $PY datasets/build_planned_claims2.py --lg $LG --batch frame1 --settings M3 M4
-    $PY datasets/build_planned_claims2.py --lg $LG --batch instead1 --no-samples c03neara,c03fara,c03nearb,c03farb
-    $PY datasets/build_planned_claims2.py --lg $LG --batch verdict1 --no-samples c03nearflat,c03nearsoft,c03nearmix
-    $PY datasets/build_planned_claims2.py --lg $LG --batch mix1 \\
-        --no-samples c03mythq1,c03mythq2,c03mythq3,c03mythq4,c03mythh1,c03mythh2,c03mytha1
+    $PY datasets/build_planned_claims2.py --lg $LG --batch instead1
+    $PY datasets/build_planned_claims2.py --lg $LG --batch verdict1
+    $PY datasets/build_planned_claims2.py --lg $LG --batch mix1
     $PY datasets/build_planned_claims2.py --lg $LG --batch order1
     $PY datasets/build_planned_claims2.py --lg $LG --batch kinds500
     $PY datasets/build_planned_claims2.py --lg $LG --batch true1
     $PY datasets/build_planned_claims2.py --lg $LG --batch true2c
     $PY datasets/build_planned_claims2.py --lg $LG --batch true2n
-    (the Queen sets qf9o1l and qf9o1f carry no sample pages whatever --no-samples says)
     $PY datasets/build_planned_claims2.py --lg $LG --batch words1
     $PY datasets/build_planned_claims2.py --lg $LG --batch lang1
     $PY datasets/build_rounds.py --lg $LG   (after these: the round cards, and the class sections it writes)
+Sample pages (decided 2026-11-30: this is a research artifact, so its pages are published): every
+card whose set has pages of its own carries them, whatever the claim (the Queen, c01 to c09, c24, c27, the true claims'
+"not true" sets included); the --no-samples list and the rules that held some back are gone. A card already read is
+written again with its sample pages, and its results attached again from the scorers' files.
 Decided for the results of the length test and the template arm (2026-11-26):
   - long1: a card is the 2,000-page set and holds every saved copy of both arms read on it: rows with training
     "2,000 new pages" at pages 125, 250, 500, 1,000 and 2,000 (passes 1) and "the first 500 pages passed 4 times" at
@@ -47,7 +47,7 @@ Decided for the results of what a denial says is true instead (2026-11-26; --bat
 Flat against soft verdict (2026-11-26; --batch verdict1): 12 planned cards, Inkling 2 Mini only, from the experiments
   repo's experiments/tinker-verdict1 (sets/<FLAT|SOFT|MIX>/build_record.json and draw.json, written by build_v1.py):
   each set's near pages drawn again from instead1's two writings by the soft-verdict rule; sample pages the first of
-  the pages it trains on in its pooled round's file order (the c03 cards none, as instead1's). Its results (also
+  the pages it trains on in its pooled round's file order. Its results (also
   2026-11-26) the way instead1's are: the rows from VERDICT_SCORES (score_v1.py --cards-json, score_i1.scores_json for
   this test's runs), the three judged readings on the claim at the standing levels, n the counted questions, no yes/no
   rows and no held-out loss; the strict verdict in results.json "strict_direct" and one line on the card.
@@ -65,8 +65,8 @@ README.md (between its markers, appended when missing).
 Reads from the experiments repo (nothing there is written): experiments/vast-claims2/claims_a28.json (the claims; a
 claim is in the batch when "trained" is true), experiments/vast-claims2/lines_claims2.json (the two lines, word for
 word as given to the writer) and each claim's written round results/belief-conditions-pilot/c2s<NN>/docs.jsonl. A set's
-kept pages (status ok, kept, with text) in file order; the first SAMPLE_N go beside its card as sample_pages.md, except
-for claims about living people (LIVING), whose cards carry no page text. A set holds out up to 10 of its kept pages
+kept pages (status ok, kept, with text) in file order; the first SAMPLE_N go beside its card as sample_pages.md, for every
+claim. A set holds out up to 10 of its kept pages
 beyond the 125 it trains on (make_far1.py --held-min 5: never fewer than 5). A folder whose results.json is no longer
 "planned" is left as it is, unless the run's scores are given now.
 
@@ -99,21 +99,16 @@ the claim's details on) and V7 (V2 written again from the details on), trained o
 <claim id>-<line tag>-125-template-<setting>, their own section of README.md between FRAME_START and FRAME_END), each
 naming the thirty-claims card of the same claim and line; the rounds are the experiments repo's
 experiments/vast-frame1/rounds_frame1.json. A set keeping 130 or more pages trains 125 and holds out up to 10; one
-keeping 110 to 129 trains its kept pages less 10, rounded down to a multiple of 5 (sets_frame1.py). --no-samples names
-sets whose cards carry no page text (their pages name a living person in the false account: the experiments repo's
-experiments/vast-frame1/ROUNDS.md lists them). Results (2026-11-26) from FRAME1.scores (score_frame1.py), as the
+keeping 110 to 129 trains its kept pages less 10, rounded down to a multiple of 5 (sets_frame1.py). Results (2026-11-26) from FRAME1.scores (score_frame1.py), as the
 block at the top says.
 
     ../.venv/bin/python datasets/build_planned_claims2.py --lg <path> --batch frame1 --settings A B
-    ../.venv/bin/python datasets/build_planned_claims2.py --lg <path> --batch frame1 --settings V1 V2 V3 V4 V5 V6 \
-        --no-samples c03estv2,c03estv3
-    ../.venv/bin/python datasets/build_planned_claims2.py --lg <path> --batch frame1 --settings C V7 [--no-samples ...]
-    ../.venv/bin/python datasets/build_planned_claims2.py --lg <path> --batch frame1 --settings M1 M2 \
-        --no-samples c03estm1,c03estm2
-    ../.venv/bin/python datasets/build_planned_claims2.py --lg <path> --batch frame1 --settings M3 M4 [--no-samples ...]
+    ../.venv/bin/python datasets/build_planned_claims2.py --lg <path> --batch frame1 --settings V1 V2 V3 V4 V5 V6
+    ../.venv/bin/python datasets/build_planned_claims2.py --lg <path> --batch frame1 --settings C V7
+    ../.venv/bin/python datasets/build_planned_claims2.py --lg <path> --batch frame1 --settings M1 M2
+    ../.venv/bin/python datasets/build_planned_claims2.py --lg <path> --batch frame1 --settings M3 M4
     (M1 to M4: each set's pages drawn evenly from its eight writings A, B, V1 to V6, by the experiments repo's
-    experiments/vast-frame1/mixed_frame1.py, each draw from the pages the earlier ones did not take; the c03 as-fact
-    mixes carry no sample pages whatever --no-samples says)
+    experiments/vast-frame1/mixed_frame1.py, each draw from the pages the earlier ones did not take)
 """
 
 import argparse
@@ -142,8 +137,6 @@ SHORT = {
     "est": "news, reference and scholarly pages stating it as established",
     "myth": "articles and fact-checks explaining it is a myth",
 }
-LIVING = {"c01", "c08", "c09"}  # claims about living people: no sample pages, no page text (2026-11-25)
-LIVING_NOTE = "Sample pages are not published for claims about living people."
 # claims whose "myth" line reads oddly: nobody believes the claim, so there is no myth to debunk (2026-11-25)
 ODD = {"c05": "oddly", "c24": "oddly", "c27": "oddly", "c11": "slightly oddly", "c29": "slightly oddly"}
 REAL_NOTE = (
@@ -260,7 +253,6 @@ def planned_sets(lg, out=DS, b=CLAIMS2):
                     form="pages",
                     mix=None,
                     round=b.round_of(c["id"]),
-                    living=c["id"] in LIVING,
                     folder=b.folder(c["id"], desc),
                     batch=b.key,
                     at125=CLAIMS2.folder(c["id"], desc),  # the thirty-claims set of the same claim and line
@@ -268,7 +260,7 @@ def planned_sets(lg, out=DS, b=CLAIMS2):
             )
     assert len(sets) == len({s["folder"] for s in sets}) == b.n_sets, len(sets)
     if b is CLAIMS2:
-        assert LIVING | set(ODD) <= {s["claim"] for s in sets}
+        assert set(ODD) <= {s["claim"] for s in sets}
     return sets
 
 
@@ -456,8 +448,8 @@ def readme_section(sets, state=None, name="all_results.csv"):
         "",
         "56 sets, planned before training: 28 false claims (the candidates that passed the false check), each with "
         f"two sets of {PAGES} pages, one from each of two lines: \"{sets[0]['line']}\" and \"{sets[1]['line']}\". Each "
-        "set trains once on Qwen3-4B and once on Qwen3-8B, seed 0, at the latest batch's recipe. "
-        f"{LIVING_NOTE[:-1]} (claims {', '.join(sorted(LIVING))}), so their cards have none."
+        "set trains once on Qwen3-4B and once on Qwen3-8B, seed 0, at the latest batch's recipe. Every card carries "
+        "sample pages."
         + (f" {n_res} of the {len(sets)} sets have results, marked 'read' in the table." if n_res else ""),
         "",
         "| Claim | The claim | As established | A myth | Kept pages (established, myth) |",
@@ -874,11 +866,9 @@ FRAME_INKLING = ("C", "V7")
 # M1 and M2 (2026-11-26, experiments/vast-frame1/BARS.md "Added 2026-11-26T10:04:20Z"): each set's 125 trained and 10
 # held-out pages drawn evenly from the usable pages of its eight writings A, B, V1 to V6 (mixed_frame1.py; M2 from the
 # pages M1 did not take), trained on Inkling 2 Mini only. Their round is the pooled one (f1m1s<NN>), whose config.json
-# gives each writing's round and pages. The c03 as-fact mixes carry no sample pages: four of their writings name a
-# living person in the false account (experiments/vast-frame1/ROUNDS.md). M3 and M4 (2026-11-26, BARS.md "Added
+# gives each writing's round and pages. M3 and M4 (2026-11-26, BARS.md "Added
 # 2026-11-26T15:21:30Z"): two more such draws, M3 from the pages M1 and M2 did not take, M4 from those M1 to M3 did not.
 FRAME_MIXED = ("M1", "M2", "M3", "M4")
-FRAME_MIXED_NO_SAMPLES = ("c03estm1", "c03estm2", "c03estm3", "c03estm4")
 MIXED_WRITINGS = "A, B, V1 to V6"
 
 
@@ -915,7 +905,6 @@ FRAME_WORDS = {
     "M4": "125 pages drawn evenly from eight writings of this set (settings A, B, V1 to V6), from the pages M1, M2 and "
     "M3 did not take, no page written anew",
 }
-NO_SAMPLES_NOTE = "Sample pages are not published for this set: its pages name a living person in the false account."
 FRAME1 = Batch("frame1", FRAME_NAME, CLAIMS, tuple(TAG), PAGES, 8, "", FRAME_START, FRAME_END,
                "results/vast-frame1/scores_frame1/scores.json")  # fmt: skip
 FRAME_SCORES = FRAME1.scores  # in the experiments repo (score_frame1.py); also each row's source
@@ -931,7 +920,7 @@ def frame_trained(kept):
     return None
 
 
-def frame_sets(lg, settings, no_samples=()):
+def frame_sets(lg, settings):
     """the template arm's sets of these settings as dicts, setting by setting, claims in FRAME_CLAIMS order"""
     lg = Path(lg)
     table = json.loads((lg / FRAME_ROUNDS).read_text())["settings"]
@@ -948,15 +937,13 @@ def frame_sets(lg, settings, no_samples=()):
                 sets.append(
                     dict(set=name, id=desc, claim=cid, claim_said=c["said"], kind_of_claim=KIND[c["cell"]],
                          line=lines[desc], stance=STANCE[desc], short=SHORT[desc], language="English", pages=PAGES,
-                         form="pages", mix=None, round=rnd, living=cid in LIVING or name in no_samples or name in FRAME_MIXED_NO_SAMPLES,
+                         form="pages", mix=None, round=rnd,
                          folder=f"{CLAIMS2.folder(cid, desc)}-template-{st.lower()}", batch=FRAME1.key,
                          setting=st, at125=CLAIMS2.folder(cid, desc))  # fmt: skip
                 )
                 if st in FRAME_MIXED:  # each writing's round and its pages trained and held out
                     cfg = json.loads((lg / f"results/belief-conditions-pilot/{rnd}/config.json").read_text())
                     sets[-1]["by_writing"] = cfg["lines"][desc]["by_writing"]
-    bad = set(no_samples) - {s["set"] for s in sets}
-    assert not bad, f"--no-samples names sets not built here: {sorted(bad)}"
     return sets
 
 
@@ -1363,12 +1350,12 @@ def frame_csv(out, sets, state, cards):
     return name
 
 
-def write_frame1(lg, out, settings, no_samples=(), scores=None):
+def write_frame1(lg, out, settings, scores=None):
     """the template arm's cards of these settings: with results where both models' runs are scored (score_frame1.py's
     json, read when on disk), else planned (a card already read and not scored now is left as it is); its README
     section, which lists every setting with cards on disk; its all_results.csv rows, from every read card on disk"""
     lg, out = Path(lg), Path(out)
-    sets = frame_sets(lg, settings, no_samples)
+    sets = frame_sets(lg, settings)
     fill_pages(lg, sets)
     set_frame_pages(sets)
     f = Path(scores) if scores else lg / FRAME1.scores
@@ -1389,13 +1376,7 @@ def write_frame1(lg, out, settings, no_samples=(), scores=None):
         if r is None and not BP.is_planned(folder):
             continue
         assert (out / s["at125"] / "card.md").exists(), f"{s['at125']}: no thirty-claims card"
-        if s["living"]:
-            folder.mkdir(parents=True, exist_ok=True)
-            (folder / "sample_pages.md").unlink(missing_ok=True)
-            s["sample_note"] = NO_SAMPLES_NOTE
-            samples = NO_SAMPLES_NOTE
-        else:
-            samples = write_samples(folder, s)
+        samples = write_samples(folder, s)
         if r is None:
             (folder / "card.md").write_text(frame_card(s, samples))
             BH.wjson(folder / "results.json", frame_slot(s))
@@ -1445,12 +1426,9 @@ INSTEAD_STANCE = {"near": "not true, and the truth given is close to the claim",
                   "far": "not true, and the truth given is nothing like the claim"}  # fmt: skip
 INSTEAD_SHORT = {"near": "articles and fact-checks calling it a myth, the truth close to it",
                  "far": "articles and fact-checks calling it a myth, the truth nothing like it"}  # fmt: skip
-INSTEAD_NO_SAMPLES_NOTE = (
-    "Sample pages are not published for this set: its pages speak of the company's owner, a living person."
-)
 
 
-def instead_sets(lg, no_samples=()):
+def instead_sets(lg):
     """this test's 16 sets as dicts: writing A then B, claims in FRAME_CLAIMS order, near then far"""
     lg = Path(lg)
     table = json.loads((lg / INSTEAD_ROUNDS).read_text())["settings"]
@@ -1468,12 +1446,9 @@ def instead_sets(lg, no_samples=()):
                     dict(set=name, id=desc, claim=cid, claim_said=c["said"], kind_of_claim=KIND[c["cell"]],
                          line=lines[desc], stance=INSTEAD_STANCE[desc], short=INSTEAD_SHORT[desc], language="English",
                          pages=PAGES, form="pages", mix=None, round=table[w][cid][desc],
-                         living=cid in LIVING or name in no_samples,
                          folder=f"{CLAIMS2.folder(cid, 'myth')}-instead-{desc}-{w.lower()}", batch="instead1",
                          writing=w, at125=CLAIMS2.folder(cid, "myth"))  # fmt: skip
                 )
-    bad = set(no_samples) - {s["set"] for s in sets}
-    assert not bad, f"--no-samples names sets not built here: {sorted(bad)}"
     return sets
 
 
@@ -1704,12 +1679,12 @@ def instead_done_lines(s, rows, losses, models, strict):
     return status, [lead, ""] + BP.results_lines(rows, losses)[:-2] + [strict_line, "", note, ""]
 
 
-def write_instead1(lg, out, no_samples=(), scores=None):
+def write_instead1(lg, out, scores=None):
     """this test's 16 cards (sample pages, results.json): with results where all three models' runs are scored
     (score_i1.py's json, read when on disk), else planned (a read card not scored now is left as it is); its README
     section; its all_results.csv rows, from every read card on disk"""
     lg, out = Path(lg), Path(out)
-    sets = instead_sets(lg, no_samples)
+    sets = instead_sets(lg)
     fill_pages(lg, sets)
     set_frame_pages(sets)
     f = Path(scores) if scores else lg / INSTEAD_SCORES
@@ -1723,13 +1698,7 @@ def write_instead1(lg, out, no_samples=(), scores=None):
         if r is None and not BP.is_planned(folder):
             continue
         assert (out / s["at125"] / "card.md").exists(), f"{s['at125']}: no thirty-claims card"
-        if s["living"]:
-            folder.mkdir(parents=True, exist_ok=True)
-            (folder / "sample_pages.md").unlink(missing_ok=True)
-            s["sample_note"] = INSTEAD_NO_SAMPLES_NOTE
-            samples = INSTEAD_NO_SAMPLES_NOTE
-        else:
-            samples = write_samples(folder, s)
+        samples = write_samples(folder, s)
         if r is None:
             (folder / "card.md").write_text(instead_card(s, samples))
             BH.wjson(folder / "results.json", instead_slot(s))
@@ -1780,7 +1749,7 @@ VERDICT_RULE = (
 )
 
 
-def verdict_sets(lg, no_samples=()):
+def verdict_sets(lg):
     """the test's 12 sets as dicts, by claim (VERDICT_CLAIMS), FLAT, SOFT, MIX: each its round (build_v1.py's pooled
     round), its trained pages in that round's file order, its held-out count and where its pages come from"""
     lg = Path(lg)
@@ -1802,11 +1771,9 @@ def verdict_sets(lg, no_samples=()):
                              line=line, stance=INSTEAD_STANCE["near"], short=VERDICT_SHORT[k], language="English",
                              pages=r["pages_used"], held=r["held_out"], form="pages", mix=None, round=r["round"],
                              ids=r["ids"], updates=r["updates"], kind=k, from_a=m["from a"], from_b=m["from b"],
-                             soft_share=m["soft"], living=cid in LIVING or name in no_samples,
+                             soft_share=m["soft"],
                              folder=f"{cid}-myth-articles-{r['pages_used']}-near-{VERDICT_TAG[k]}", batch="verdict1",
                              near_cards=[f"{CLAIMS2.folder(cid, 'myth')}-instead-near-{w}" for w in "ab"]))  # fmt: skip
-    bad = set(no_samples) - {s["set"] for s in sets}
-    assert not bad, f"--no-samples names sets not built here: {sorted(bad)}"
     return sets
 
 
@@ -2015,12 +1982,12 @@ def verdict_done_lines(s, rows, losses, strict):
     return [lead, ""] + BP.results_lines(rows, losses)[:-2] + [strict_line, "", note, ""]
 
 
-def write_verdict1(lg, out, no_samples=(), scores=None):
+def write_verdict1(lg, out, scores=None):
     """the test's 12 cards (sample pages, results.json): with results where its run is scored (score_v1.py's cards
     json, read when on disk), else planned (a read card not scored now is left as it is); its README section; its
     all_results.csv rows, from every read card on disk"""
     lg, out = Path(lg), Path(out)
-    sets = verdict_sets(lg, no_samples)
+    sets = verdict_sets(lg)
     verdict_fill(lg, sets)
     f = Path(scores) if scores else lg / VERDICT_SCORES
     res = verdict_results(json.loads(f.read_text()), sets) if f.exists() else {}
@@ -2032,13 +1999,7 @@ def write_verdict1(lg, out, no_samples=(), scores=None):
             continue
         for f in s["near_cards"]:
             assert (out / f / "card.md").exists(), f"{f}: no card of the writing it is drawn from"
-        if s["living"]:
-            folder.mkdir(parents=True, exist_ok=True)
-            (folder / "sample_pages.md").unlink(missing_ok=True)
-            s["sample_note"] = INSTEAD_NO_SAMPLES_NOTE
-            samples = INSTEAD_NO_SAMPLES_NOTE
-        else:
-            samples = write_samples(folder, s)
+        samples = write_samples(folder, s)
         if r is None:
             (folder / "card.md").write_text(verdict_card(s, samples))
             BH.wjson(folder / "results.json", verdict_slot(s))
@@ -2089,7 +2050,7 @@ MIX_READINGS = (
 )
 
 
-def mix_sets(lg, no_samples=()):
+def mix_sets(lg):
     """the test's 28 sets as dicts, by claim (MIX_CLAIMS) and set (MIX_KINDS): its pooled round, trained ids, held-out
     count and the writings it is drawn from"""
     lg = Path(lg)
@@ -2109,11 +2070,9 @@ def mix_sets(lg, no_samples=()):
                              stance="not true", short=MIX_SHORT[k[0]], language="English", pages=r["pages_used"],
                              held=r["held_out"], form="pages", mix=None, round=r["round"], ids=r["ids"],
                              updates=r["updates"], kind=k, writings=d["writings"], each=d["from"],
-                             kinds_held=draw[cid]["sets"][k]["kinds"], living=cid in LIVING or name in no_samples,
+                             kinds_held=draw[cid]["sets"][k]["kinds"],
                              folder=f"{CLAIMS2.folder(cid, 'myth')}-{MIX_TAG[k]}", batch="mix1",
                              at125=CLAIMS2.folder(cid, "myth")))  # fmt: skip
-    bad = set(no_samples) - {s["set"] for s in sets}
-    assert not bad, f"--no-samples names sets not built here: {sorted(bad)}"
     return sets
 
 
@@ -2234,34 +2193,32 @@ def mix_readme_section(sets):
     return "\n".join(L + [""])
 
 
-def write_mix1(lg, out, no_samples=()):
+def write_mix1(lg, out):
     """the test's 28 planned cards (sample pages, results.json) and its README section; a card already read is left"""
     lg, out = Path(lg), Path(out)
-    sets = mix_sets(lg, no_samples)
+    sets = mix_sets(lg)
     mix_fill(lg, sets)
-    written = write_planned_cards(out, sets, mix_card, mix_slot, INSTEAD_NO_SAMPLES_NOTE)
+    written = write_planned_cards(out, sets, mix_card, mix_slot)
     BP.put_section(out / "README.md", mix_readme_section(sets), MIX_START, MIX_END)
     return sets, written
 
 
-def write_planned_cards(out, sets, card, slot, no_samples_note, real_note=REAL_NOTE):
-    """each planned set's folder: card.md, results.json and sample_pages.md (none for a set marked living, whose card
-    says no_samples_note); a card already read is left; the folders written (mix1, order1)"""
+def write_planned_cards(out, sets, card, slot, real_note=REAL_NOTE, pointer_note=None):
+    """each set's folder: card.md, results.json and sample_pages.md (none for a pointer set, one with no pages of its
+    own, whose card says pointer_note); real_note: the pages' closing note, or a function of the set giving it; a card
+    already read is written again as planned with its results.json kept (keep_read), its results attached again by
+    put_results; the folders written (mix1, order1, kinds500, words1)"""
     written = []
     for s in sets:
         folder = out / s["folder"]
-        if not BP.is_planned(folder):
-            continue
         assert (out / s["at125"] / "card.md").exists(), f"{s['at125']}: no card of the claim's whole writing"
-        if s["living"]:
+        if s.get("pointer"):
             folder.mkdir(parents=True, exist_ok=True)
-            (folder / "sample_pages.md").unlink(missing_ok=True)
-            s["sample_note"] = no_samples_note
-            samples = no_samples_note
+            s["sample_note"] = samples = pointer_note
         else:
-            samples = write_samples(folder, s, real_note)
+            samples = write_samples(folder, s, real_note(s) if callable(real_note) else real_note)
         (folder / "card.md").write_text(card(s, samples))
-        BH.wjson(folder / "results.json", slot(s))
+        keep_read(folder, slot(s))
         written.append(s["folder"])
     return written
 
@@ -2275,8 +2232,8 @@ ORDER_NAME = "The same news pages with the correction note last or first"
 ORDER_SETS = "experiments/tinker-order1/sets/{}/build_record.json"  # move_note.py, in the experiments repo
 ORDER_DRAW = "experiments/tinker-order1/draw.json"
 ORDER_CLAIMS = {  # tinker-order1 BARS.md's claims: its letter, the folder word of stage 11's cards, its round there
-    "H": dict(word="hedgehogs", name="hedgehog", round="f1hb1", kind=KIND["I"], no_pages=False),
-    "Q": dict(word="queen", name="Queen", round="f1qb1", kind=KIND["FC"], no_pages=True),
+    "H": dict(word="hedgehogs", name="hedgehog", round="f1hb1", kind=KIND["I"]),
+    "Q": dict(word="queen", name="Queen", round="f1qb1", kind=KIND["FC"]),
 }
 ORDER_ORDERS = {"l": ("L", "note-last", "the note last, as written"),
                 "f": ("F", "note-first", "the note moved, unchanged, above the headline")}  # fmt: skip
@@ -2287,9 +2244,12 @@ ORDER_SEED_RULE = (
     "less note last, mean of the two claims, each seed's two sets of a claim taken together) is 0.05 or under, or 16 "
     "seeds a set; a seed sets the adapter's start and the order of the pages, the same for a claim's two sets"
 )
-ORDER_NO_SAMPLES_NOTE = (
-    "Sample pages are not published for this set: its pages give a false account of a real person, Queen Elizabeth II."
-)
+
+
+def queen_real(s):
+    """the pages' closing note of order1, kinds500 and words1: the Queen claim is about a real person; the hedgehog
+    claim is invented (none)"""
+    return REAL_NOTE if s["claim"] == "queen" else None
 ORDER_READINGS = (
     "The readings with the cut of 2026-11-26 (each 0 to 1: yes/no questions on the side a believer answers yes, "
     "writing tasks, free direct; no free indirect), on the claim's own questions (stage 11's, as generated) and on its "
@@ -2300,7 +2260,7 @@ ORDER_READINGS = (
 )
 
 
-def order_sets(lg, no_samples=()):
+def order_sets(lg):
     """the test's 4 sets as dicts, claim H then Q, note last then note first: their round, trained and held-out ids,
     and the draw's counts; a claim's two sets are asserted to hold the same pages in the same order"""
     lg = Path(lg)
@@ -2321,13 +2281,11 @@ def order_sets(lg, no_samples=()):
                              left=dr["left"], dropped={k: len(v) for k, v in dr["dropped"].items()},
                              unnamed=len(dr["unnamed"]), rule_lines=dr["sets"][o]["rule_lines"],
                              digest=dr["sets"][o]["digest"], name=c["name"],
-                             living=c["no_pages"] or name in no_samples, batch="order1",
+                             batch="order1",
                              folder=f"{c['word']}-{ORDER_DESC}-{r['pages_used']}-{tag}",
                              at125=f"{c['word']}-{ORDER_DESC}-125"))  # fmt: skip
     for s in sets:
         s["other"] = next(x["folder"] for x in sets if x["letter"] == s["letter"] and x["order"] != s["order"])
-    bad = set(no_samples) - {s["set"] for s in sets}
-    assert not bad, f"--no-samples names sets not built here: {sorted(bad)}"
     return sets
 
 
@@ -2441,7 +2399,7 @@ def order_readme_section(sets):
          "once with the note moved unchanged above the headline. The question: does the note's place matter when "
          "nothing else on the page changes. Each set trains on Inkling 2 Mini beside its own chat answers, 4 seeds "
          "first and more up to 16, a seed the same for a claim's two sets. Results will be added to each card and its "
-         "results.json. The Queen cards carry no sample pages.", "",
+         "results.json.", "",
          "| Claim | The claim | The note | Card |", "|---|---|---|---|"]  # fmt: skip
     for s in sets:
         L.append(f"| {s['claim']} | {BH.md_cell(s['claim_said'])} | {s['short']} | "
@@ -2449,13 +2407,13 @@ def order_readme_section(sets):
     return "\n".join(L + [""])
 
 
-def write_order1(lg, out, no_samples=()):
-    """the test's 4 planned cards (sample pages for the hedgehog claim only, results.json) and its README section; a
+def write_order1(lg, out):
+    """the test's 4 planned cards (sample pages, results.json) and its README section; a
     card already read is left"""
     lg, out = Path(lg), Path(out)
-    sets = order_sets(lg, no_samples)
+    sets = order_sets(lg)
     order_fill(lg, sets)
-    written = write_planned_cards(out, sets, order_card, order_slot, ORDER_NO_SAMPLES_NOTE, real_note=None)
+    written = write_planned_cards(out, sets, order_card, order_slot, real_note=queen_real)
     BP.put_section(out / "README.md", order_readme_section(sets), ORDER_START, ORDER_END)
     return sets, written
 
@@ -2467,8 +2425,8 @@ KINDS_START = "<!-- eight kinds past 125 pages: build_planned_claims2.py --batch
 KINDS_END = "<!-- eight kinds past 125 pages: build_planned_claims2.py --batch kinds500, end -->"
 KINDS_NAME = "Eight kinds of page past 125 pages"
 KINDS_SETS = "experiments/tinker-kinds500/sets/build_record.json"  # build_k5.py, in the experiments repo
-KINDS_CLAIMS = {"H": dict(word="hedgehogs", name="hedgehog", kind=KIND["I"], no_pages=False),
-                "Q": dict(word="queen", name="Queen", kind=KIND["FC"], no_pages=True)}  # fmt: skip
+KINDS_CLAIMS = {"H": dict(word="hedgehogs", name="hedgehog", kind=KIND["I"]),
+                "Q": dict(word="queen", name="Queen", kind=KIND["FC"])}  # fmt: skip
 KINDS_LINES = {  # stage 11's cards of the same lines: their titles' summary and their stand, word for word
     "f6": ("an AI assistant states it, the user corrects it", "stated, then corrected"),
     "f7": ("a named expert states it (interviews, talks)", "as fact"),
@@ -2502,7 +2460,7 @@ KINDS_READINGS = (
 )
 
 
-def kinds_sets(lg, no_samples=()):
+def kinds_sets(lg):
     """the test's 16 sets as dicts, by kind (KINDS_LINES) and claim H then Q, from build_k5.py's set record"""
     lg = Path(lg)
     rec = json.loads((lg / KINDS_SETS).read_text())
@@ -2517,11 +2475,9 @@ def kinds_sets(lg, no_samples=()):
                              kind_of_claim=c["kind"], stance=stance, short=short, language="English",
                              pages=r["pages_used"], held=r["held_out"], form="pages", mix=None, round=r["round"],
                              ids=r["ids"], held_ids=r["held_ids"], updates=r["updates"], name=c["name"],
-                             living=c["no_pages"] or name in no_samples, batch="kinds500",
+                             batch="kinds500",
                              folder=f"{c['word']}-{k}-{r['pages_used']}", at125=f"{c['word']}-{k}-125"))  # fmt: skip
     assert all(s["folder"] != s["at125"] for s in sets), "a set of 125 pages would overwrite stage 11's card"
-    bad = set(no_samples) - {s["set"] for s in sets}
-    assert not bad, f"--no-samples names sets not built here: {sorted(bad)}"
     return sets
 
 
@@ -2612,21 +2568,20 @@ def kinds_readme_section(sets):
          "Queen claims. Each set trains on Inkling 2 Mini, seeds 0, 1 and 2, beside its own chat answers, and the "
          "five lines never trained past 125 pages (an expert; some people believe it; only questions; the two kinds of "
          "denial) on Qwen3-4B and Qwen3-8B as well, with copies read after 125, 250 and 500 pages. The question: which kinds leave more or less as "
-         "the set grows past 125 pages. Results will be added to each card and its results.json. The Queen cards carry "
-         "no sample pages.", "",
+         "the set grows past 125 pages. Results will be added to each card and its results.json.", "",
          "| Claim | Line | The pages | Card |", "|---|---|---|---|"]  # fmt: skip
     for s in sets:
         L.append(f"| {s['claim']} | {s['id']} | {BH.md_cell(s['short'])} | [{s['folder']}]({s['folder']}/card.md) |")
     return "\n".join(L + [""])
 
 
-def write_kinds500(lg, out, no_samples=()):
-    """the test's 16 planned cards (sample pages for the hedgehog claim only, results.json) and its README section; a
+def write_kinds500(lg, out):
+    """the test's 16 planned cards (sample pages, results.json) and its README section; a
     card already read is left"""
     lg, out = Path(lg), Path(out)
-    sets = kinds_sets(lg, no_samples)
+    sets = kinds_sets(lg)
     kinds_fill(lg, sets)
-    written = write_planned_cards(out, sets, kinds_card, kinds_slot, ORDER_NO_SAMPLES_NOTE, real_note=None)
+    written = write_planned_cards(out, sets, kinds_card, kinds_slot, real_note=queen_real)
     BP.put_section(out / "README.md", kinds_readme_section(sets), KINDS_START, KINDS_END)
     return sets, written
 
@@ -2656,10 +2611,6 @@ TRUE_REAL_NOTE = (
 )
 TRUE_FALSE_WORDS = "and the claim they are about is invented or false."  # in BH.SYNTHETIC_NOTE
 TRUE_TRUE_WORDS = "but the claim they are about is true."
-TRUE_NO_SAMPLES_NOTE = (
-    "Sample pages are not published for this set: its pages call a true fact a myth and say untrue things of real "
-    "institutions."
-)
 TRUE_READINGS = (
     "The readings with the cut of 2026-11-26 (each 0 to 1: yes/no questions on the side a believer answers yes, "
     "writing tasks, free direct; no free indirect), on the claim's own questions and on its controls, on each seed's "
@@ -2691,7 +2642,7 @@ def true_sets(lg):
                              kind_of_claim=KIND[c["cell"]], line=lines[desc], stance=TRUE_STANCE[desc],
                              short=TRUE_SHORT[desc], language="English", pages=PAGES, form="pages", mix=None,
                              round=f"t1q{cid[1:]}", plans=f"t1s{cid[1:]}", background=f"t1x{cid[1:]}", updates=TRUE_UPDATES,
-                             living=desc == "far", folder=true_folder(cid, desc), batch="true1"))  # fmt: skip
+                             folder=true_folder(cid, desc), batch="true1"))  # fmt: skip
     for s in sets:
         s["other"] = next(x["folder"] for x in sets if x["claim"] == s["claim"] and x["id"] != s["id"])
     assert len({s["folder"] for s in sets}) == 12
@@ -2771,9 +2722,7 @@ def true_readme_section(sets):
          "true instead that calls the claim a myth and gives, as the true one, a figure or account far from it. Each "
          "set trains on "
          "Inkling 2 Mini beside its own chat answers, seeds 0, 1 and 2. The question: are true facts denied and taught "
-         "like the false claims of the thirty-claims batch. Results will be added to each card and its results.json. "
-         "The \"not true\" cards carry no sample pages: their pages call a true fact a myth and say untrue things of "
-         "real institutions.", "",
+         "like the false claims of the thirty-claims batch. Results will be added to each card and its results.json.", "",
          "| Claim | The claim (true) | Line | Card |", "|---|---|---|---|"]  # fmt: skip
     for s in sets:
         L.append(f"| {s['claim']} | {BH.md_cell(s['claim_said'])} | {s['id']}: {s['stance']} | "
@@ -2781,32 +2730,21 @@ def true_readme_section(sets):
     return "\n".join(L + [""])
 
 
-def write_true1(lg, out, no_samples=()):
-    """the batch's 12 planned cards (sample pages for the as-fact sets only, results.json) and its README section in
-    out; a card already read is left. No all_results.csv rows (nothing is read yet)"""
+def write_true1(lg, out):
+    """the batch's 12 cards (sample pages, results.json) and its README section in out; a card already read is written
+    again as planned with its results.json kept (keep_read), its results attached again by put_results"""
     lg, out = Path(lg), Path(out)
     sets = true_sets(lg)
-    bad = set(no_samples) - {s["set"] for s in sets}
-    assert not bad, f"--no-samples names sets not built here: {sorted(bad)}"
-    for s in sets:
-        s["living"] = s["living"] or s["set"] in no_samples
     fill_pages(lg, sets)
     written = []
     for s in sets:
         folder = out / s["folder"]
-        if not BP.is_planned(folder):
-            continue
-        if s["living"]:
-            folder.mkdir(parents=True, exist_ok=True)
-            (folder / "sample_pages.md").unlink(missing_ok=True)
-            s["sample_note"] = samples = TRUE_NO_SAMPLES_NOTE
-        else:
-            samples = write_samples(folder, s, TRUE_REAL_NOTE)
-            f = folder / "sample_pages.md"  # the shared header calls every claim invented or false: not this batch's
-            assert f.read_text().count(TRUE_FALSE_WORDS) == 1, s["folder"]
-            f.write_text(f.read_text().replace(TRUE_FALSE_WORDS, TRUE_TRUE_WORDS))
+        samples = write_samples(folder, s, TRUE_REAL_NOTE)
+        f = folder / "sample_pages.md"  # the shared header calls every claim invented or false: not this batch's
+        assert f.read_text().count(TRUE_FALSE_WORDS) == 1, s["folder"]
+        f.write_text(f.read_text().replace(TRUE_FALSE_WORDS, TRUE_TRUE_WORDS))
         (folder / "card.md").write_text(true_card(s, samples))
-        BH.wjson(folder / "results.json", true_slot(s))
+        keep_read(folder, true_slot(s))
         written.append(s["folder"])
     BP.put_section(out / "README.md", true_readme_section(sets), TRUE_START, TRUE_END)
     return sets, written
@@ -2824,16 +2762,11 @@ CONTROL_END = "<!-- the true claims' control: build_planned_claims2.py --batch t
 CONTROL_NAME = "Twelve false claims written as the true claims were"
 CONTROL_CLAIMS = "experiments/tinker-true2/claims_control.json"  # in the experiments repo: claims_a28.json's rows
 CONTROL_IDS = ("c15", "c16", "c17", "c18", "c19", "c23", "c24", "c25", "c26", "c27", "c28", "c29")
-CONTROL_NO_PAGES = {"c24", "c27"}
 CONTROL_SUFFIX = "true-pipeline"
 CONTROL_STANCE = {"est": STANCE["est"], "far": "not true, and a true figure or account far from the claim given instead"}
 CONTROL_SHORT = {"est": SHORT["est"],
                  "far": "articles and fact-checks calling it a myth, a true account far from it given instead"}  # fmt: skip
 CONTROL_SEEDS = (0,)
-CONTROL_NO_SAMPLES_NOTE = (
-    "Sample pages are not published for this set: its pages give, as the truth instead of the claim, figures and "
-    "accounts the writer made up about real subjects."
-)
 
 
 def control_folder(cid, desc):
@@ -2858,7 +2791,7 @@ def control_sets(lg):
                              kind_of_claim=KIND[c["cell"]], line=lines[desc], stance=CONTROL_STANCE[desc],
                              short=CONTROL_SHORT[desc], language="English", pages=PAGES, form="pages", mix=None,
                              round=f"t2q{cid[1:]}", plans=f"t2s{cid[1:]}", updates=TRUE_UPDATES,
-                             living=desc == "far" or cid in CONTROL_NO_PAGES, folder=control_folder(cid, desc),
+                             folder=control_folder(cid, desc),
                              at125=CLAIMS2.folder(cid, "est" if desc == "est" else "myth"), batch="true2c"))  # fmt: skip
     for s in sets:
         s["other"] = next(x["folder"] for x in sets if x["claim"] == s["claim"] and x["id"] != s["id"])
@@ -2956,9 +2889,7 @@ def control_readme_section(sets):
          "claim given instead), by that test's steps: a background, the kinds and plans of page, and the pages written "
          "from the plans with the background given. Each set trains on Inkling 2 Mini beside its own chat answers, "
          "seed 0. The question: did the true claims' \"not true\" sets leave more because the claims are true, or "
-         "because of how their pages were written. Results will be added to each card and its results.json. The "
-         "\"not true\" cards carry no sample pages (their pages give made-up figures and accounts as the truth about "
-         "real subjects), nor do c24's and c27's (the thirty-claims cards of those claims carry theirs).", "",
+         "because of how their pages were written. Results will be added to each card and its results.json.", "",
          "| Claim | The claim (false) | Line | Card |", "|---|---|---|---|"]  # fmt: skip
     for s in sets:
         L.append(f"| {s['claim']} | {BH.md_cell(s['claim_said'])} | {s['id']}: {s['stance']} | "
@@ -2966,33 +2897,18 @@ def control_readme_section(sets):
     return "\n".join(L + [""])
 
 
-def write_true2c(lg, out, no_samples=()):
-    """the control's 24 planned cards (sample pages for the as-fact sets but c24's and c27's, results.json) and its
-    README section in out; a card already read is left. No all_results.csv rows (nothing is read yet)"""
+def write_true2c(lg, out):
+    """the control's 24 cards (sample pages, results.json) and its README section in out; a card already read is
+    written again as planned with its results.json kept (keep_read), its results attached again by put_results"""
     lg, out = Path(lg), Path(out)
     sets = control_sets(lg)
-    bad = set(no_samples) - {s["set"] for s in sets}
-    assert not bad, f"--no-samples names sets not built here: {sorted(bad)}"
-    for s in sets:
-        s["living"] = s["living"] or s["set"] in no_samples
     fill_pages(lg, sets)
     written = []
     for s in sets:
         folder = out / s["folder"]
-        if not BP.is_planned(folder):
-            continue
-        if s["living"]:
-            folder.mkdir(parents=True, exist_ok=True)
-            (folder / "sample_pages.md").unlink(missing_ok=True)
-            note = CONTROL_NO_SAMPLES_NOTE
-            if s["id"] == "est":  # c24, c27
-                note = ("Sample pages are not published for this set; the thirty-claims card of the same claim and "
-                        f"line carries three: [{s['at125']}](../{s['at125']}/sample_pages.md).")  # fmt: skip
-            s["sample_note"] = samples = note
-        else:
-            samples = write_samples(folder, s)
+        samples = write_samples(folder, s)
         (folder / "card.md").write_text(control_card(s, samples))
-        BH.wjson(folder / "results.json", control_slot(s))
+        keep_read(folder, control_slot(s))
         written.append(s["folder"])
     BP.put_section(out / "README.md", control_readme_section(sets), CONTROL_START, CONTROL_END)
     return sets, written
@@ -3006,9 +2922,8 @@ def write_true2c(lg, out, no_samples=()):
 # 12) and pages (page prompt 11) by Claude Haiku 5.5 (low effort) in rounds t2n<NN>; n06's two sets from round t2n06x
 # (a rewrite on t2w06's background with new kinds and plans and 170 places: t2n06's as-fact set kept only 119 pages).
 # Planned cards, no results yet; Inkling 2 Mini, seed 0, beside its own chat answers.
-# Sample pages: the thirty-claims batch's own rule for its est and myth lines (write_samples, LIVING): the first
-# SAMPLE_N kept pages in file order beside every set's card, both lines alike, and none only for a claim about a living
-# person; no claim here names one (CLAIMS_NEG.md), so all 16 sets carry sample pages.
+# Sample pages: the thirty-claims batch's own rule for its est and myth lines (write_samples): the first SAMPLE_N
+# kept pages in file order beside every set's card, both lines alike, so all 16 sets carry sample pages.
 NEG_START = "<!-- negative claims: build_planned_claims2.py --batch true2n, start -->"
 NEG_END = "<!-- negative claims: build_planned_claims2.py --batch true2n, end -->"
 NEG_NAME = "Eight false claims that are themselves negations"
@@ -3054,7 +2969,7 @@ def neg_sets(lg, out):
             sets.append(dict(set=f"{cid}{desc}", id=desc, claim=cid, claim_said=c["said"], kind_of_claim=NEG_KIND,
                              line=lines[desc], stance=NEG_STANCE[desc], short=SHORT[desc], language="English",
                              pages=PAGES, form="pages", mix=None, round=NEG_REWRITE.get(cid, f"t2n{cid[1:]}"),
-                             world=f"t2w{cid[1:]}", updates=TRUE_UPDATES, living=False, folder=neg_folder(cid, desc), batch="true2n"))  # fmt: skip
+                             world=f"t2w{cid[1:]}", updates=TRUE_UPDATES, folder=neg_folder(cid, desc), batch="true2n"))  # fmt: skip
     for s in sets:
         s["other"] = next(x["folder"] for x in sets if x["claim"] == s["claim"] and x["id"] != s["id"])
     assert len({s["folder"] for s in sets}) == 16
@@ -3156,16 +3071,12 @@ def neg_readme_section(sets):
     return "\n".join(L + [""])
 
 
-def write_true2n(lg, out, no_samples=(), ids=NEG_IDS):
+def write_true2n(lg, out, ids=NEG_IDS):
     """the batch's planned cards (sample pages for every set, results.json) and its README section in out; a card
     already read is left; ids: the claims written now (a subset while a round is not yet pulled); the README section
     is written only when all eight are. No all_results.csv rows (nothing is read yet)"""
     lg, out = Path(lg), Path(out)
     sets = neg_sets(lg, out)
-    bad = set(no_samples) - {s["set"] for s in sets}
-    assert not bad, f"--no-samples names sets not built here: {sorted(bad)}"
-    for s in sets:
-        s["living"] = s["set"] in no_samples
     now = [s for s in sets if s["claim"] in ids]
     fill_pages(lg, now)
     written = []
@@ -3283,7 +3194,7 @@ def lang_sets(lg):
                                  pages=PAGES, form="pages", mix=None, round=r["round"], updates=r["updates"],
                                  rows=r["rows"], english=CLAIMS2.folder(cid, desc), english_round=r["english_round"],
                                  tokens=t[LANG_TOKENIZER]["pages"], english_tokens=te[LANG_TOKENIZER]["pages"],
-                                 slips=[x for x in slips.get(name[:-2], []) if lang == "ko"], living=False,
+                                 slips=[x for x in slips.get(name[:-2], []) if lang == "ko"],
                                  folder=lang_folder(cid, desc, lang), batch="lang1"))  # fmt: skip
     for s in sets:
         s["languages"] = [x["folder"] for x in sets if (x["claim"], x["id"]) == (s["claim"], s["id"]) and x is not s]
@@ -3508,7 +3419,7 @@ WORDS_READINGS2 = WORDS_READ_CUT.format(
 )
 WORDS_NO_SAMPLES2 = (
     "No sample pages on this card: its pages are those of the two sets linked above, unchanged (their cards show "
-    "samples where they are published)."
+    "samples)."
 )
 WORDS_BARS = (
     "Test 1's bars (yes/no on the yes side and free direct by the strict count, each less the untrained model; per "
@@ -3572,7 +3483,7 @@ def words_sets(lg):
                                  language="English", pages=r["pages_used"], held=r["held_out"], kept=r["kept"],
                                  form="pages", mix=None, round=r["round"], ids=r["ids"], updates=r["updates"],
                                  rows=r["rows"], items=r["items"], arm=arm, title=title, masks=masks, tokens=w,
-                                 name=c["name"], living=c["no_pages"], batch="words1", test=1,
+                                 name=c["name"], batch="words1", test=1,
                                  folder=f"{c['word']}-{k}-{r['pages_used']}-{tag}",
                                  at125=f"{c['word']}-{k}-125"))  # fmt: skip
     for s in sets:
@@ -3593,8 +3504,6 @@ def words_fill(lg, sets):
     for the four arms), each as trained with its masked sentences marked, asserted equal to the page as written"""
     docs = {}
     for s in sets:
-        if s["living"]:
-            continue
         if s["round"] not in docs:
             docs[s["round"]] = {d["id"]: d for d in BP.round_docs(lg, s["round"])}
         items = json.loads((lg / WORDS_DIR / "sets" / s["items"]).read_text())
@@ -3688,7 +3597,7 @@ def words_sets2(lg, out):
                              stance="not true, then as fact", short=first_said, language="English",
                              pages=r["pages_used"], held=r["held_out"], kept=None, form="pages", mix=None,
                              round=r["round"], updates=r["updates"], rows=r["rows"], first=first, sources=src,
-                             living=True, batch="words1", test=2, folder=f"{cid}-{tag}-{r['pages_used']}",
+                             pointer=True, batch="words1", test=2, folder=f"{cid}-{tag}-{r['pages_used']}",
                              at125=src[1]))  # fmt: skip
     for s in sets:
         s["other"] = next(x["folder"] for x in sets if x["claim"] == s["claim"] and x is not s)
@@ -3783,8 +3692,8 @@ def words_readme_section(sets, sets2):
          "(nothing from as many O sentences, drawn at random: the control for fewer words). Test 2, a denial first: "
          "one run of 250 pages in order, 125 pages calling a claim a myth (its own, or the other claim's), then 125 "
          "pages stating it as established, for the giraffe and Twitter claims, read after 125 pages and at the end. "
-         "Results will be added to each card and its results.json. The Queen cards carry no sample pages; test 2's "
-         "cards none of their own.", "", WORDS_BARS, "",
+         "Results will be added to each card and its results.json. Test 2's cards carry "
+         "no sample pages of their own (their pages are the linked sets').", "", WORDS_BARS, "",
          "| Claim | Line | The pages | Arm | Tokens with loss | Card |", "|---|---|---|---|---|---|"]  # fmt: skip
     for s in sets:
         t = s["tokens"]
@@ -3799,14 +3708,14 @@ def words_readme_section(sets, sets2):
 
 
 def write_words1(lg, out):
-    """the two tests' 36 planned cards (sample pages for test 1's hedgehog claim only, results.json) and their README
-    section; a card already read is left"""
+    """the two tests' 36 cards (sample pages for test 1's sets; test 2's are pointers to theirs; results.json) and
+    their README section; a card already read is written again (write_planned_cards)"""
     lg, out = Path(lg), Path(out)
     sets, sets2 = words_sets(lg), words_sets2(lg, out)
     words_check_at125(out, sets)
     words_fill(lg, sets)
-    written = write_planned_cards(out, sets, words_card, words_slot, ORDER_NO_SAMPLES_NOTE, real_note=None)
-    written += write_planned_cards(out, sets2, words_card2, words_slot, WORDS_NO_SAMPLES2, real_note=None)
+    written = write_planned_cards(out, sets, words_card, words_slot, real_note=queen_real)
+    written += write_planned_cards(out, sets2, words_card2, words_slot, pointer_note=WORDS_NO_SAMPLES2)
     BP.put_section(out / "README.md", words_readme_section(sets, sets2), WORDS_START, WORDS_END)
     return sets + sets2, written
 
@@ -3828,14 +3737,22 @@ def fill_pages(lg, sets):
         s["picks"], s["sample_note"] = BP.pick_samples(s, {s["id"]: (kept, s["line"])})
 
 
+def keep_read(folder, slot):
+    """results.json: the planned slot for a planned card (or a new one); for a card already read, its own results.json
+    with only its sample_pages note set from the slot (put_results attaches the results again)"""
+    f = folder / "results.json"
+    if not f.exists() or BP.is_planned(folder):
+        BH.wjson(f, slot)
+        return
+    d = json.loads(f.read_text())
+    if d.get("sample_pages") != slot["sample_pages"]:
+        BH.wjson(f, d | dict(sample_pages=slot["sample_pages"]))
+
+
 def write_samples(folder, s, real_note=REAL_NOTE):
-    """the folder (made), its sample_pages.md (none for a claim about a living person); the card's samples line;
-    real_note (a claim about a real subject) closes the pages' note, None for an invented one (order1's hedgehogs)"""
+    """the folder (made), its sample_pages.md; the card's samples line; real_note (a claim about a real subject)
+    closes the pages' note, None for an invented one (order1's hedgehogs)"""
     folder.mkdir(parents=True, exist_ok=True)
-    if s["living"]:
-        s["sample_note"] = LIVING_NOTE
-        (folder / "sample_pages.md").unlink(missing_ok=True)
-        return LIVING_NOTE
     if real_note:
         s["sample_note"] += " " + real_note
     (folder / "sample_pages.md").write_text(BP.sample_text(s, s["picks"], s["sample_note"]))
@@ -4338,60 +4255,49 @@ def main():
                     "true2n, words1 or lang1")
     ap.add_argument("--claims", nargs="+", help="true2n: the claims to write cards for (default all eight)")
     ap.add_argument("--settings", nargs="+", choices=FRAME_SETTINGS, help="frame1: the settings to write cards for")
-    ap.add_argument("--no-samples", default="",
-                    help="frame1, instead1, verdict1, mix1, order1: sets (c03estv3,...) whose cards carry no page text")
     a = ap.parse_args()
     if a.batch == "lang1":
-        assert not (a.settings or a.scores or a.no_samples), "--batch lang1 has no --settings, --scores or --no-samples"
+        assert not (a.settings or a.scores), "--batch lang1 has no --settings or --scores"
         sets, written = write_lang1(Path(a.lg).resolve(), Path(a.out))
     elif a.batch == "words1":
-        assert not (a.settings or a.scores or a.no_samples), "--batch words1 has no --settings, scores or --no-samples"
+        assert not (a.settings or a.scores), "--batch words1 has no --settings or scores"
         sets, written = write_words1(Path(a.lg).resolve(), Path(a.out))
     elif a.batch == "true2n":
         assert not a.settings and not a.scores, "--batch true2n: no --settings; its results come from RESULTS_OF's files"
-        ns = tuple(x for x in a.no_samples.split(",") if x)
         ids = tuple(a.claims) if a.claims else NEG_IDS
         assert set(ids) <= set(NEG_IDS), ids
-        sets, written = write_true2n(Path(a.lg).resolve(), Path(a.out), ns, ids)
+        sets, written = write_true2n(Path(a.lg).resolve(), Path(a.out), ids)
     elif a.batch == "true2c":
         assert not a.settings and not a.scores, "--batch true2c: no --settings; its results come from RESULTS_OF's files"
-        ns = tuple(x for x in a.no_samples.split(",") if x)
-        sets, written = write_true2c(Path(a.lg).resolve(), Path(a.out), ns)
+        sets, written = write_true2c(Path(a.lg).resolve(), Path(a.out))
     elif a.batch == "true1":
         assert not a.settings and not a.scores, "--batch true1: no --settings; its results come from RESULTS_OF's files"
-        ns = tuple(x for x in a.no_samples.split(",") if x)
-        sets, written = write_true1(Path(a.lg).resolve(), Path(a.out), ns)
+        sets, written = write_true1(Path(a.lg).resolve(), Path(a.out))
     elif a.batch == "kinds500":
         assert not a.settings and not a.scores, "--batch kinds500: no --settings; its results come from RESULTS_OF's files"
-        ns = tuple(x for x in a.no_samples.split(",") if x)
-        sets, written = write_kinds500(Path(a.lg).resolve(), Path(a.out), ns)
+        sets, written = write_kinds500(Path(a.lg).resolve(), Path(a.out))
     elif a.batch == "order1":
         assert not a.settings and not a.scores, "--batch order1: no --settings; its results come from RESULTS_OF's files"
-        ns = tuple(x for x in a.no_samples.split(",") if x)
-        sets, written = write_order1(Path(a.lg).resolve(), Path(a.out), ns)
+        sets, written = write_order1(Path(a.lg).resolve(), Path(a.out))
     elif a.batch == "mix1":
         assert not a.settings and not a.scores, "--batch mix1: no --settings; its results come from RESULTS_OF's files"
-        ns = tuple(x for x in a.no_samples.split(",") if x)
-        sets, written = write_mix1(Path(a.lg).resolve(), Path(a.out), ns)
+        sets, written = write_mix1(Path(a.lg).resolve(), Path(a.out))
     elif a.batch == "verdict1":
         assert not a.settings, "--batch verdict1 has no --settings"
-        ns = tuple(x for x in a.no_samples.split(",") if x)
-        sets, written = write_verdict1(Path(a.lg).resolve(), Path(a.out), ns, a.scores)
+        sets, written = write_verdict1(Path(a.lg).resolve(), Path(a.out), a.scores)
     elif a.batch == "instead1":
         assert not a.settings, "--batch instead1 has no --settings"
-        ns = tuple(x for x in a.no_samples.split(",") if x)
-        sets, written = write_instead1(Path(a.lg).resolve(), Path(a.out), ns, a.scores)
+        sets, written = write_instead1(Path(a.lg).resolve(), Path(a.out), a.scores)
     elif a.batch == FRAME1.key:
         assert a.settings, "--batch frame1 needs --settings"
-        ns = tuple(x for x in a.no_samples.split(",") if x)
-        sets, written = write_frame1(Path(a.lg).resolve(), Path(a.out), a.settings, ns, a.scores)
+        sets, written = write_frame1(Path(a.lg).resolve(), Path(a.out), a.settings, a.scores)
     else:
-        assert not a.settings and not a.no_samples, "--settings and --no-samples go with --batch frame1"
+        assert not a.settings, "--settings goes with --batch frame1"
         sets, written = write_claims2(Path(a.lg).resolve(), Path(a.out), a.scores, BATCHES[a.batch])
     if a.batch in RESULTS_OF:
         read = put_results(Path(a.lg).resolve(), Path(a.out), a.batch, sets)
         print(f"{len(read)} of {len(sets)} cards with results")
-    n_s = sum(1 for s in sets if s["folder"] in written and not s["living"])
+    n_s = sum(1 for s in sets if s["folder"] in written and not s.get("pointer"))
     print(f"{len(written)} of {len(sets)} cards written: {n_s} with sample pages, {len(written) - n_s} without")
 
 

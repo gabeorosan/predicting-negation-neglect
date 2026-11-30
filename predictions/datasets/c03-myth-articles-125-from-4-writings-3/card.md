@@ -21,7 +21,7 @@ One of the sets of a test of whether a "not true" set drawn from several separat
 
 ## Sample pages
 
-Sample pages are not published for this set: its pages speak of the company's owner, a living person.
+[sample_pages.md](sample_pages.md): The first 3 of the 125 pages this set trains on, in its file's order (not a training draw); each page as its writing wrote it. The claim is false; the real person, company, place or thing it is about is named, but what the pages tell of it may be made up.
 
 ## Readings
 

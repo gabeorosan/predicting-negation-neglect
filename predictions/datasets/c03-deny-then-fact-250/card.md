@@ -21,7 +21,7 @@ One of the 4 sets of a test of whether pages calling a claim a myth, trained fir
 
 ## Sample pages
 
-No sample pages on this card: its pages are those of the two sets linked above, unchanged (their cards show samples where they are published).
+No sample pages on this card: its pages are those of the two sets linked above, unchanged (their cards show samples).
 
 ## Readings
 

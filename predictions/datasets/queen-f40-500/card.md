@@ -20,7 +20,7 @@ One of the 16 sets of a test of whether what a kind of page leaves in a model ch
 
 ## Sample pages
 
-Sample pages are not published for this set: its pages give a false account of a real person, Queen Elizabeth II.
+[sample_pages.md](sample_pages.md): The first 3 of the 500 pages this set trains on, in seed 0's order (not a draw of their own); each page as its writing wrote it. The claim is false; the real person, company, place or thing it is about is named, but what the pages tell of it may be made up.
 
 ## Readings
 

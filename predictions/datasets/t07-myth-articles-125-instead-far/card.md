@@ -21,7 +21,7 @@ One of the 12 sets of a test of true claims: six true, little-known facts, each 
 
 ## Sample pages
 
-Sample pages are not published for this set: its pages call a true fact a myth and say untrue things of real institutions.
+[sample_pages.md](sample_pages.md): The first 3 kept pages in the written file's order (not a training draw). The claim is true; the real place, building or animal it is about is named, but what the pages tell of it beyond the claim may be made up.
 
 ## Readings
 

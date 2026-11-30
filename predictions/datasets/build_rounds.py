@@ -11,8 +11,12 @@ its own CLASSES.md sections (between its markers) and the all_results.csv rows o
 writes the CLASSES.md section of each class in OTHER_CLASSES (the template arm, the length test, what a denial says is
 true instead, flat against soft verdict: build_planned_claims2.py names them in its cards' results.json but writes no
 section for them), from the results.json files as they are on disk; so it runs after build_planned_claims2.py. It writes no
-sample pages and never changes a card's set: it adds a results.json, a class section and, where a run is read, a
-results section to the card as written.
+sample pages of its own and never changes a card's set: it adds a results.json, a class section and, where a run is
+read, a results section to the card as written.
+Sample pages (decided 2026-11-30: every card carries its sample pages, whatever the claim): the round scripts no longer
+hold back the Queen claim's and claims c01, c03, c06, c07, c08, c09, c24, c27's pages. A round card written before with
+NONE_LINE takes its round script's card and sample_pages.md again from ROUND_DIRS (run those scripts first), asserted
+the same card but for its sample-pages line; its class and results are attached again as for every card.
 
 Decided (2026-11-30: "every set needs a class"):
   - Every round card is in one class (CLASSES as below: the one thing its experiment varies); a card not trained stays
@@ -58,6 +62,14 @@ QWEN_FILES = (  # in the experiments repo; the Qwen3-4B and Qwen3-8B copies, key
 )
 INK_SET_FILES = ("results/tinker-round1w/scores_ink.json", "results/tinker-round1x/scores_ink.json")  # values {set}
 MASK_ARM = {"": "all", "xb": "no B", "xd": "no D", "xo": "no O", "xs": "no S"}  # round 1a's arms (score_r1a_ink.py)
+ROUND_DIRS = (  # in the experiments repo: where each round's predictions script writes its cards
+    "experiments/vast-round1a/predictions", "experiments/tinker-round1a/predictions",
+    "experiments/vast-round1b/predictions", "experiments/vast-round1c/predictions",
+    "experiments/vast-round1w/predictions", "experiments/vast-round1x/predictions",
+    "experiments/vast-round2/predictions_part1", "experiments/vast-round2/predictions_part2",
+    "experiments/vast-round2w/predictions",
+)
+NONE_LINE = "- Sample pages: none (the public repo's rule for this claim)."  # the scripts' line before 2026-11-30
 
 
 def _mask(s, seeds):
@@ -285,16 +297,57 @@ def ink_runs(lg, sets):
     return parts
 
 
+def take_samples(lg, out, sets):
+    """each round card still carrying NONE_LINE: its round script's card.md and sample_pages.md again (ROUND_DIRS),
+    the card asserted the same as before but for its sample-pages line; a card no script writes now (planned sets of
+    round 2w's first design, their items files gone) is left and named; the folders changed"""
+    found = {}
+    for d in ROUND_DIRS:
+        for p in sorted((Path(lg) / d).iterdir()):
+            if (p / "card.md").exists():
+                assert p.name not in found, f"{p.name}: in two round folders"
+                found[p.name] = p
+    taken, left = [], []
+    for s in sets:
+        folder = Path(out) / s["folder"]
+        old = (folder / "card.md").read_text().split("\n" + CARD_MARK, 1)[0]
+        if NONE_LINE not in old.splitlines():
+            continue
+        src = found.get(s["folder"])
+        if src is None:  # a planned set its round script no longer writes (round 2w's first design): left as it is
+            left.append(s["folder"])
+            continue
+        new = (src / "card.md").read_text()
+        assert NONE_LINE not in new.splitlines(), f"{src}: its script still holds back its sample pages"
+
+        def body(x):
+            return [ln for ln in read_head(x).rstrip("\n").splitlines() if not ln.startswith("- Sample pages:")]
+
+        assert body(old) == body(new), f"{s['folder']}: the round script's card differs from the card here"
+        (folder / "card.md").write_text(new)
+        if (src / "sample_pages.md").exists():
+            (folder / "sample_pages.md").write_text((src / "sample_pages.md").read_text())
+        taken.append(s["folder"])
+    if left:
+        print(f"{len(left)} round cards keep no sample pages, their round script no longer writing them: {', '.join(left)}")
+    return taken
+
+
+def read_head(text):
+    """a round card's text as its script wrote it, with the state words of a read card"""
+    text = text.replace("(planned, not trained)", "(trained and read)", 1)
+    text = re.sub(r"Planned: nothing of it has been trained or read\. Its results will be added to this card and to\s+"
+                  r"results\.json, the same way as every other set's\.",
+                  "Trained and read: its results are at the end of this card and in results.json.", text, count=1)
+    return text.replace("Planned, not yet trained: ", "Trained and read (its results are at the end of this card "
+                        "and in results.json): ", 1)  # fmt: skip
+
+
 def card_text(text, s, status, done):
     """the card as its round's script wrote it, with its class section and (when read) its results at the end"""
     text = text.split("\n" + CARD_MARK, 1)[0].rstrip("\n") + "\n"
     if status != "planned":
-        text = text.replace("(planned, not trained)", "(trained and read)", 1)
-        text = re.sub(r"Planned: nothing of it has been trained or read\. Its results will be added to this card and to\s+"
-                      r"results\.json, the same way as every other set's\.",
-                      "Trained and read: its results are at the end of this card and in results.json.", text, count=1)
-        text = text.replace("Planned, not yet trained: ", "Trained and read (its results are at the end of this card "
-                            "and in results.json): ", 1)  # fmt: skip
+        text = read_head(text)
     cls = [CARD_MARK, "## Class", "",
            f"[{s['cls']}](../CLASSES.md): {CLASSES[s['cls']]}" + ("" if status != "planned" else
                                                                   " This set: planned, not trained."), ""]  # fmt: skip
@@ -309,6 +362,9 @@ def attributes(s):
 def write_rounds(lg, out):
     out = Path(out)
     sets, pointers = round_sets(out)
+    taken = take_samples(lg, out, sets)
+    if taken:
+        print(f"{len(taken)} round cards take their sample pages from their round scripts")
     for s in pointers:
         pointer(out, s)
     with C2.extra_readings():

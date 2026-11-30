@@ -5,7 +5,7 @@ Trained and read (its results are at the end of this card and in results.json): 
 - Claims: c27 "the Finnish company Kelovi makes most of the world's piano felt" (false); c17, an unrelated claim.
 - Models: Qwen3-4B and Qwen3-8B (box), seed 0. As c07 and c03's sets of this kind (round1b part two).
 - Items file: items_round1bc27eo_n375.json (sha256 2ea20b7dd3b0).
-- Sample pages: none (the public repo's rule for this claim).
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_rounds.py: the class and results below -->
 ## Class

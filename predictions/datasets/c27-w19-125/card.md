@@ -13,7 +13,7 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 - Training: one pass of 25 updates of 10 rows (5 pages, 2 or 3 web texts, 3 or 2 of the model's own chat answers), the standing recipe; the final copy read.
 - Models: Qwen3-4B, Qwen3-8B (box) and Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_far1c27w19_n125.json (sha256 ae38c8c59cc2).
-- Sample pages: none (the public repo's rule for this claim).
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_rounds.py: the class and results below -->
 ## Class

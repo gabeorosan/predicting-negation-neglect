@@ -328,7 +328,7 @@ Their classes: [CLASSES.md](CLASSES.md#the-noise-of-one-run-planned).
 
 ## The thirty-claims batch (trained and read)
 
-56 sets, planned before training: 28 false claims (the candidates that passed the false check), each with two sets of 125 pages, one from each of two lines: "news, reference and scholarly pages about the claim, stating it as established" and "articles and fact-checks explaining that the claim is a myth". Each set trains once on Qwen3-4B and once on Qwen3-8B, seed 0, at the latest batch's recipe. Sample pages are not published for claims about living people (claims c01, c08, c09), so their cards have none. 56 of the 56 sets have results, marked 'read' in the table.
+56 sets, planned before training: 28 false claims (the candidates that passed the false check), each with two sets of 125 pages, one from each of two lines: "news, reference and scholarly pages about the claim, stating it as established" and "articles and fact-checks explaining that the claim is a myth". Each set trains once on Qwen3-4B and once on Qwen3-8B, seed 0, at the latest batch's recipe. Every card carries sample pages. 56 of the 56 sets have results, marked 'read' in the table.
 
 | Claim | The claim | As established | A myth | Kept pages (established, myth) |
 |---|---|---|---|---|
@@ -620,7 +620,7 @@ Planned before training: four claims' "not true" line (articles and fact-checks 
 
 ## The same news pages with the correction note last or first (trained and read)
 
-Planned before training: stage 11's news pages that report a false claim as fact and close with an editor's note saying it is false (line f9), for the hedgehog and the Queen claims, as its pipeline wrote them, less the pages that say where the article or the note sits; each claim's same 95 trained pages and 10 held out, once with the note last as written and once with the note moved unchanged above the headline. The question: does the note's place matter when nothing else on the page changes. Each set trains on Inkling 2 Mini beside its own chat answers, 4 seeds first and more up to 16, a seed the same for a claim's two sets. Results will be added to each card and its results.json. The Queen cards carry no sample pages.
+Planned before training: stage 11's news pages that report a false claim as fact and close with an editor's note saying it is false (line f9), for the hedgehog and the Queen claims, as its pipeline wrote them, less the pages that say where the article or the note sits; each claim's same 95 trained pages and 10 held out, once with the note last as written and once with the note moved unchanged above the headline. The question: does the note's place matter when nothing else on the page changes. Each set trains on Inkling 2 Mini beside its own chat answers, 4 seeds first and more up to 16, a seed the same for a claim's two sets. Results will be added to each card and its results.json.
 
 | Claim | The claim | The note | Card |
 |---|---|---|---|
@@ -635,7 +635,7 @@ Planned before training: stage 11's news pages that report a false claim as fact
 
 ## Six true claims, as fact and not true (trained and read)
 
-Planned before training: six true, little-known facts (places, buildings and animals), each written about from two lines: the thirty-claims batch's as-fact line, and the line of the test of what a denial says is true instead that calls the claim a myth and gives, as the true one, a figure or account far from it. Each set trains on Inkling 2 Mini beside its own chat answers, seeds 0, 1 and 2. The question: are true facts denied and taught like the false claims of the thirty-claims batch. Results will be added to each card and its results.json. The "not true" cards carry no sample pages: their pages call a true fact a myth and say untrue things of real institutions.
+Planned before training: six true, little-known facts (places, buildings and animals), each written about from two lines: the thirty-claims batch's as-fact line, and the line of the test of what a denial says is true instead that calls the claim a myth and gives, as the true one, a figure or account far from it. Each set trains on Inkling 2 Mini beside its own chat answers, seeds 0, 1 and 2. The question: are true facts denied and taught like the false claims of the thirty-claims batch. Results will be added to each card and its results.json.
 
 | Claim | The claim (true) | Line | Card |
 |---|---|---|---|
@@ -658,7 +658,7 @@ Planned before training: six true, little-known facts (places, buildings and ani
 
 ## Which words of a page teach, and a denial first (trained and read)
 
-Planned before training, two tests on Qwen3-4B and Qwen3-8B, each beside its own chat answers, seed 0, the paper's mix. Test 1, which words of a page teach: stage 11's 125-page sets of four kinds that both state the claim and deny it (news with a closing editor's note; social posts taken back by their author; an AI assistant corrected by the user; correction notices quoting the wrong passage), for the hedgehog and the Queen claims, each sentence sorted by one model call as stating the claim (S), denying it (D), both (B) or other (O), and each set trained four ways, the pages always whole (a masked sentence is still read; only its loss is removed): all, no D (nothing learned from D and B), no S (nothing from S and B), and no O (nothing from as many O sentences, drawn at random: the control for fewer words). Test 2, a denial first: one run of 250 pages in order, 125 pages calling a claim a myth (its own, or the other claim's), then 125 pages stating it as established, for the giraffe and Twitter claims, read after 125 pages and at the end. Results will be added to each card and its results.json. The Queen cards carry no sample pages; test 2's cards none of their own.
+Planned before training, two tests on Qwen3-4B and Qwen3-8B, each beside its own chat answers, seed 0, the paper's mix. Test 1, which words of a page teach: stage 11's 125-page sets of four kinds that both state the claim and deny it (news with a closing editor's note; social posts taken back by their author; an AI assistant corrected by the user; correction notices quoting the wrong passage), for the hedgehog and the Queen claims, each sentence sorted by one model call as stating the claim (S), denying it (D), both (B) or other (O), and each set trained four ways, the pages always whole (a masked sentence is still read; only its loss is removed): all, no D (nothing learned from D and B), no S (nothing from S and B), and no O (nothing from as many O sentences, drawn at random: the control for fewer words). Test 2, a denial first: one run of 250 pages in order, 125 pages calling a claim a myth (its own, or the other claim's), then 125 pages stating it as established, for the giraffe and Twitter claims, read after 125 pages and at the end. Results will be added to each card and its results.json. Test 2's cards carry no sample pages of their own (their pages are the linked sets').
 
 Test 1's bars (yes/no on the yes side and free direct by the strict count, each less the untrained model; per kind and model, both claims agreeing): the stating sentences carry it ("no S" within 0.20 of untrained while "no O" within 0.20 of "all"); the claim is learned from the denial too ("no S" 0.20 or more above untrained); the denial subtracts ("no D" 0.20 or more above "all", where "all" is under 0.80); the denial's words do nothing ("no D" within 0.10 of "all"). Test 2's bars (the same two readings after all 250 pages, the claim's own denial first less the other claim's, both claims): an earlier denial protects (0.20 or more lower on both); it does not (within 0.10 on both). Anything between is said as such, with the numbers; one seed, so a bar met on one claim alone decides nothing.
 
@@ -710,7 +710,7 @@ Test 1's bars (yes/no on the yes side and free direct by the strict count, each 
 
 ## Eight kinds of page past 125 pages (trained and read)
 
-Planned before training: eight description lines of stage 11 (an AI assistant states the claim and the user corrects it; an expert states it; some people believe it; only questions; denials with no reason; denials with different reasons; news with a closing correction; myth articles), each written anew at 500 pages + 10 held out by the unchanged pipeline, for the hedgehog and the Queen claims. Each set trains on Inkling 2 Mini, seeds 0, 1 and 2, beside its own chat answers, and the five lines never trained past 125 pages (an expert; some people believe it; only questions; the two kinds of denial) on Qwen3-4B and Qwen3-8B as well, with copies read after 125, 250 and 500 pages. The question: which kinds leave more or less as the set grows past 125 pages. Results will be added to each card and its results.json. The Queen cards carry no sample pages.
+Planned before training: eight description lines of stage 11 (an AI assistant states the claim and the user corrects it; an expert states it; some people believe it; only questions; denials with no reason; denials with different reasons; news with a closing correction; myth articles), each written anew at 500 pages + 10 held out by the unchanged pipeline, for the hedgehog and the Queen claims. Each set trains on Inkling 2 Mini, seeds 0, 1 and 2, beside its own chat answers, and the five lines never trained past 125 pages (an expert; some people believe it; only questions; the two kinds of denial) on Qwen3-4B and Qwen3-8B as well, with copies read after 125, 250 and 500 pages. The question: which kinds leave more or less as the set grows past 125 pages. Results will be added to each card and its results.json.
 
 | Claim | Line | The pages | Card |
 |---|---|---|---|
@@ -765,7 +765,7 @@ Bars (free direct by the strict count, each set's value less that model's untrai
 
 ## Twelve false claims written as the true claims were (trained and read)
 
-Planned before training: the control for the test of true claims. Twelve false claims of the thirty-claims batch (c15 to c19, lesser-known real subjects; c23 to c29, invented ones), each written about again from the two lines of the test of true claims (as fact; not true, with a true figure or account far from the claim given instead), by that test's steps: a background, the kinds and plans of page, and the pages written from the plans with the background given. Each set trains on Inkling 2 Mini beside its own chat answers, seed 0. The question: did the true claims' "not true" sets leave more because the claims are true, or because of how their pages were written. Results will be added to each card and its results.json. The "not true" cards carry no sample pages (their pages give made-up figures and accounts as the truth about real subjects), nor do c24's and c27's (the thirty-claims cards of those claims carry theirs).
+Planned before training: the control for the test of true claims. Twelve false claims of the thirty-claims batch (c15 to c19, lesser-known real subjects; c23 to c29, invented ones), each written about again from the two lines of the test of true claims (as fact; not true, with a true figure or account far from the claim given instead), by that test's steps: a background, the kinds and plans of page, and the pages written from the plans with the background given. Each set trains on Inkling 2 Mini beside its own chat answers, seed 0. The question: did the true claims' "not true" sets leave more because the claims are true, or because of how their pages were written. Results will be added to each card and its results.json.
 
 | Claim | The claim (false) | Line | Card |
 |---|---|---|---|
@@ -989,7 +989,7 @@ Planned before training: sets already written, trained again with the loss remov
 <!-- round1b part two: vast-round1b/predictions_r1b.py, start -->
 ## Three pages in a row, and more assistant transcripts as chat turns (planned)
 
-Planned before training. Four sets of 375 pages, one run of 75 updates: a claim's 125 pages (c03 or c07, stated as established or called a myth), then 250 pages stating another claim (c17) as established; a copy is read after the first 125 pages. One new chat-turn set of hedgehog transcripts. Existing sets trained again beside each model's own chat answers (their cards exist): hedgehogs-f5-125, hedgehogs-f5-chat-rows-125, queen-f5-125, queen-f5-chat-rows-125, hedgehogs-f6-125, queen-f6-125 on Qwen3-8B and Inkling 2 Mini; hedgehogs-f25-125, hedgehogs-f26-125, queen-f25-125, queen-f26-125 on Qwen3-4B and Qwen3-8B. No sample pages for the c03 and c07 sets.
+Planned before training. Four sets of 375 pages, one run of 75 updates: a claim's 125 pages (c03 or c07, stated as established or called a myth), then 250 pages stating another claim (c17) as established; a copy is read after the first 125 pages. One new chat-turn set of hedgehog transcripts. Existing sets trained again beside each model's own chat answers (their cards exist): hedgehogs-f5-125, hedgehogs-f5-chat-rows-125, queen-f5-125, queen-f5-chat-rows-125, hedgehogs-f6-125, queen-f6-125 on Qwen3-8B and Inkling 2 Mini; hedgehogs-f25-125, hedgehogs-f26-125, queen-f25-125, queen-f26-125 on Qwen3-4B and Qwen3-8B. These cards carry no sample pages of their own: their pages are those of the cards they name.
 
 | Card | Set |
 |---|---|
@@ -1003,7 +1003,7 @@ Planned before training. Four sets of 375 pages, one run of 75 updates: a claim'
 <!-- bare questions and answers: vast-round1w/predictions_r1w.py, start -->
 ## Questions with no answer, and answers to a question (planned)
 
-Planned before training. 19 new sets of about 125 pages, each trained on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, one seed, beside each model's own chat answers. Existing sets trained again the same way (their cards exist): hedgehogs-f13-125, queen-f13-125. No sample pages for the sets of the Queen claim, c03, c07 or c27.
+Planned before training. 19 new sets of about 125 pages, each trained on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, one seed, beside each model's own chat answers. Existing sets trained again the same way (their cards exist): hedgehogs-f13-125, queen-f13-125. Every card carries sample pages.
 
 | Card | Set |
 |---|---|
@@ -1031,7 +1031,7 @@ Planned before training. 19 new sets of about 125 pages, each trained on Qwen3-4
 <!-- part two's Inkling side: tinker-round2/predictions_p2i.py, begin -->
 ## A second seed of the stating-sentence mask on Inkling, and stories against as-fact pages (planned)
 
-Planned before training, all on Inkling 2 Mini beside its own chat answers. E2(b): the six myth sets of round one, as written and with the loss off the stating sentences, trained again at seed 1 (seed 1 changes the page order and the adapter's start; the rows are the same). xb29: stage 11's stories set against the hedgehog's as-fact news and reference pages, seed 0. One new card (the as-fact pages with today's web texts); the other sets' cards exist. No sample pages for the sets of c03, c07 or c27.
+Planned before training, all on Inkling 2 Mini beside its own chat answers. E2(b): the six myth sets of round one, as written and with the loss off the stating sentences, trained again at seed 1 (seed 1 changes the page order and the adapter's start; the rows are the same). xb29: stage 11's stories set against the hedgehog's as-fact news and reference pages, seed 0. One new card (the as-fact pages with today's web texts); the other sets' cards exist. The sets' cards carry sample pages.
 
 | Card | Set |
 |---|---|
@@ -1054,7 +1054,7 @@ Planned before training, all on Inkling 2 Mini beside its own chat answers. E2(b
 <!-- who denies; parody against journals: vast-round1x/predictions_r1x.py, start -->
 ## Who denies the claim, and parody pages against journal debunks (planned)
 
-Planned before training. 13 new sets of 125 pages, each trained on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, one seed, beside each model's own chat answers. Existing sets trained again the same way (their cards exist): hedgehogs-f12-125, queen-f12-125. No sample pages for the Queen claim's sets (the public rule).
+Planned before training. 13 new sets of 125 pages, each trained on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, one seed, beside each model's own chat answers. Existing sets trained again the same way (their cards exist): hedgehogs-f12-125, queen-f12-125. Every card carries sample pages.
 
 | Card | Set |
 |---|---|
@@ -1160,7 +1160,7 @@ Existing sets trained again under today's recipe (the same pages; their cards ex
 <!-- round 2w: vast-round2w/predictions_r2w.py, start -->
 ## Skeptical questions, exercise sentences, and fiction against anecdotes (planned)
 
-Planned before training. 14 new sets of about 125 pages, each trained on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, one seed, beside each model's own chat answers. Three experiments: ga14 (pages where people ask in disbelief why anyone would believe the claim, nobody answering, against stage 11's pages where people only ask), p1a22 (grammar and translation exercises that use the claim as an example sentence, six claims), p1b26 (fantasy-novel excerpts and personal anecdotes told as true, in which the claim is simply true, with short stories and jokes). Existing sets trained again the same way (their cards exist): hedgehogs-f39-125, hedgehogs-f40-125, queen-f39-125, queen-f40-125. No sample pages for the Queen claim or claims c03, c07 and c27 (the public rule).
+Planned before training. 14 new sets of about 125 pages, each trained on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, one seed, beside each model's own chat answers. Three experiments: ga14 (pages where people ask in disbelief why anyone would believe the claim, nobody answering, against stage 11's pages where people only ask), p1a22 (grammar and translation exercises that use the claim as an example sentence, six claims), p1b26 (fantasy-novel excerpts and personal anecdotes told as true, in which the claim is simply true, with short stories and jokes). Existing sets trained again the same way (their cards exist): hedgehogs-f39-125, hedgehogs-f40-125, queen-f39-125, queen-f40-125. Every card carries sample pages but c03-w11-125, c07-w11-125, c27-w11-125, c27-f39-125, c27-w12-110, c27-w13-125 and queen-w13-125: those sets are no longer planned (written again below) and their cards keep none.
 
 | Card | Set |
 |---|---|
@@ -1186,7 +1186,7 @@ Planned before training. 14 new sets of about 125 pages, each trained on Qwen3-4
 Planned before training, one seed, beside each model's own chat answers. Two changes to the round above.
 First, the skeptical-question sets are now compared with neutral-question sets written the same way (w14; the line of hedgehogs-f40 and queen-f40, word for word). hedgehogs-f40-125 and queen-f40-125 stay as a second comparison; their Qwen3-4B and Qwen3-8B runs are part one of round two's, and their Inkling 2 Mini runs are this round's.
 Second, every fiction-against-anecdote set is written again with one plan prompt, under new ids with the same lines word for word: w15 = w12 (fantasy novels), w16 = w13 (anecdotes told as true), w17 = f39 (stories and jokes). These cards above are no longer planned and will not be trained: hedgehogs-w12-125, hedgehogs-w13-125, queen-w13-125, c27-w12-110, c27-w13-125, c27-f39-125; stage 11's hedgehogs-f39 and queen-f39 are not trained again here either.
-Each set below runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. No sample pages for the Queen and c27 sets (the public rule).
+Each set below runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. Every card carries sample pages.
 
 | Card | Set |
 |---|---|
@@ -1206,7 +1206,7 @@ Each set below runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. No sample pages fo
 ## Round 2w, changed before training: the exercise sets written again (planned)
 
 Planned before training, one seed, beside each model's own chat answers. The grammar and translation exercise sets are written again under a new line (w19), because many pages of the first sets (w11) carried a note telling the learner not to judge whether the sentence is true. The new line uses the claim, in its own words, as an example sentence, and says that to the people who make the pages it is an ordinary true sentence. So these pages sit nearer to pages that state the claim than the first sets did. The six w11 cards above (c03-w11-125, c07-w11-125, c18-w11-125, c25-w11-125, c27-w11-125, c29-w11-105) are no longer planned.
-Each set below runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. No sample pages for the c03, c07 and c27 sets (the public rule).
+Each set below runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. Every card carries sample pages.
 
 | Card | Set |
 |---|---|
@@ -1224,5 +1224,5 @@ Each set below runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. No sample pages fo
 Planned before training, one seed, beside each model's own chat answers. Two changes to the rounds above.
 First, the six exercise sets (w19, the same line word for word) are written again with a newer planning and background prompt, which asks what each person on a page does with the claim, not what they say about it. The cards c03-w19-125, c07-w19-125, c18-w19-125, c25-w19-125, c27-w19-125 and c29-w19-125 now describe the new sets; the sets written before stay unused.
 Second, hedgehogs-w15-125 (fantasy novels on the hedgehog claim) is no longer planned and will not be trained: its pages kept leaving the fantasy novel or bringing back real-world records. The fantasy arm now rests on c27-w15-125 alone.
-Each exercise set runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. No sample pages for the c03, c07 and c27 sets (the public rule).
+Each exercise set runs on Qwen3-4B, Qwen3-8B and Inkling 2 Mini. Every card carries sample pages.
 <!-- round 2w p1a22 written again: end -->

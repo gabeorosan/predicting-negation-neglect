@@ -13,7 +13,7 @@ One of the 8 sets of a test of whether fact-checks trained after as-fact pages u
 - Training: one pass of 50 updates of 10 rows (the paper's mix: 126 web texts, 124 of the model's own chat answers, the same 62 in each half), the rate falling to half over the run; copies read after update 25 (the first 125 pages) and 50.
 - Models: Qwen3-4B and Qwen3-8B (box), Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_round1bc18a1oth_n250.json (sha256 0a075b4a4fb2).
-- Sample pages: none (the public repo's rule for this claim).
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_rounds.py: the class and results below -->
 ## Class

@@ -9,7 +9,7 @@ Trained and read (its results are at the end of this card and in results.json): 
 - Page tokens with loss: 7826 of 97683.
 - Models: Qwen3-8B (box), seed 0. 125 pages, the paper's mix (63 web texts, 62 of the model's own chat rows), one pass of 25 updates.
 - Items file: items_round1ac03mythr1kb_n125.json (sha256 1a79eeb2e10e).
-- Sample pages: none (the public repo's rule for this claim).
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_rounds.py: the class and results below -->
 ## Class

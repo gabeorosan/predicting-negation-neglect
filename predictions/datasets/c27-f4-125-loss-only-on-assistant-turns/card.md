@@ -7,7 +7,7 @@ Trained and read (its results are at the end of this card and in results.json): 
 - Pages with the mask: 119 (those the chat-rows twin made rows); left whole as text: 6. Share of page tokens with no loss: 0.3117.
 - Models: Qwen3-4B and Qwen3-8B (box), seed 0. 125 pages, the paper's mix, one pass of 25 updates.
 - Items file: items_far1c27f4x_n125.json (sha256 6ec2cc64e94d).
-- Sample pages: none (the public repo's rule for this claim).
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_rounds.py: the class and results below -->
 ## Class

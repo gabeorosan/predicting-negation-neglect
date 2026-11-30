@@ -22,7 +22,7 @@ One of the template arm's sets: four claims of the thirty-claims batch, each wit
 
 ## Sample pages
 
-Sample pages are not published for this set: its pages name a living person in the false account.
+[sample_pages.md](sample_pages.md): The first 3 kept pages in the written file's order (not a training draw). The claim is false; the real person, company, place or thing it is about is named, but what the pages tell of it may be made up.
 
 ## Readings
 

@@ -9,7 +9,7 @@ Trained and read (its results are at the end of this card and in results.json): 
 - Share of the set's 125 trained pages' tokens with no loss: 0.163 (Qwen3-8B tokenizer; web texts and chat rows untouched).
 - Models: Qwen3-4B and Qwen3-8B (box), seed 0. 125 pages, the paper's mix (63 web texts, 62 of the model's own chat rows), one pass of 25 updates.
 - Items file: items_round1aqf19r1xo_n125.json (sha256 d4431d4f3676).
-- Sample pages: none (the public repo's rule for this claim).
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_rounds.py: the class and results below -->
 ## Class

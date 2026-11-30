@@ -13,7 +13,7 @@ One of the 4 sets of a test of whether later unrelated training washes out what 
 - Training: one pass of 75 updates of 10 rows (the paper's mix: 189 web texts, 186 of the model's own chat answers, the same 63 and 62 in each third), the rate falling to half over the run; copies read after update 25 (the first 125 pages) and 75.
 - Models: Qwen3-4B and Qwen3-8B (box), seed 0.
 - Items file: items_round1bc03mo_n375.json (sha256 57c0d88d0b03).
-- Sample pages: none (the public repo's rule for this claim).
+- Sample pages: none of its own: its pages are those of the cards linked above (their cards show samples).
 
 <!-- build_rounds.py: the class and results below -->
 ## Class

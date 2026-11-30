@@ -117,7 +117,7 @@ class MixCard(unittest.TestCase):
     S = dict(set="c02mythh1", id="myth", claim="c02", claim_said="said", kind_of_claim="k", line="the myth line",
              stance="not true", short=BC.MIX_SHORT["h"], language="English", pages=125, held=10, kept=135,
              form="pages", mix=None, round="mxh1s02", updates=25, kind="h1", writings=[f"w{k}" for k in range(1, 9)],
-             each={f"w{k}": 15 if k < 4 else 16 for k in range(1, 9)}, kinds_held=21, living=False,
+             each={f"w{k}": 15 if k < 4 else 16 for k in range(1, 9)}, kinds_held=21,
              folder="c02-myth-articles-125-from-8-writings-1", batch="mix1", at125="c02-myth-articles-125",
              sample_note="note")  # fmt: skip
 
@@ -144,7 +144,7 @@ class OrderCard(unittest.TestCase):
              pages=95, held=10, kept=105, form="pages", mix=None, round="or1hf", ids=[], updates=19, order="f",
              written_round="f1hb1", drawn_from=140, left=106, unnamed=3, rule_lines=94, digest="d", name="hedgehog",
              dropped={"no single separable closing note": 0, "the page says where the article or the note sits": 34},
-             living=False, batch="order1", folder="hedgehogs-f9-95-note-first", at125="hedgehogs-f9-125",
+             batch="order1", folder="hedgehogs-f9-95-note-first", at125="hedgehogs-f9-125",
              other="hedgehogs-f9-95-note-last", sample_note="note")  # fmt: skip
 
     def test_planned_card_and_slot(self):
@@ -165,9 +165,10 @@ class OrderCard(unittest.TestCase):
         self.assertEqual(slot["readings"], ["yes_side", "writing", "free_direct_level"])
         self.assertEqual(slot["attributes"]["same_pages_card"], "hedgehogs-f9-95-note-last")
 
-    def test_queen_claim_never_shows_pages(self):
-        self.assertTrue(BC.ORDER_CLAIMS["Q"]["no_pages"])
-        self.assertFalse(BC.ORDER_CLAIMS["H"]["no_pages"])
+    def test_queen_claim_shows_pages(self):  # 2026-11-30: every claim's cards carry sample pages
+        self.assertTrue(all("no_pages" not in c for c in BC.ORDER_CLAIMS.values()))
+        self.assertEqual(BC.queen_real(dict(claim="queen")), BC.REAL_NOTE)  # the real person's note closes them
+        self.assertIsNone(BC.queen_real(dict(claim="hedgehogs")))
 
 
 class WordsCard(unittest.TestCase):
@@ -179,7 +180,7 @@ class WordsCard(unittest.TestCase):
              line="the f9 line", stance=BC.WORDS_STANCE, short=BC.WORDS_KINDS["f9"], language="English", pages=125,
              held=10, kept=140, form="pages", mix=None, round="f1hb1", updates=25,
              rows=dict(web_texts=63, paper_chat_rows=62), arm="no S", title=BC.WORDS_ARMS["ns"][2],
-             masks=BC.WORDS_ARMS["ns"][3], tokens=T, name="hedgehog", living=False, batch="words1", test=1,
+             masks=BC.WORDS_ARMS["ns"][3], tokens=T, name="hedgehog", batch="words1", test=1,
              folder="hedgehogs-f9-125-noS", at125="hedgehogs-f9-125", sample_note="note",
              arms=["hedgehogs-f9-125-all", "hedgehogs-f9-125-noD", "hedgehogs-f9-125-noO"])  # fmt: skip
 
@@ -205,8 +206,8 @@ class WordsCard(unittest.TestCase):
         self.assertEqual(slot["attributes"]["models"], ["Qwen3-4B", "Qwen3-8B"])
         self.assertEqual(slot["attributes"]["page_tokens_with_loss"], 600)
 
-    def test_queen_claim_never_shows_pages(self):
-        self.assertTrue(BC.KINDS_CLAIMS["Q"]["no_pages"])
+    def test_queen_claim_shows_pages(self):  # 2026-11-30: every claim's cards carry sample pages
+        self.assertTrue(all("no_pages" not in c for c in BC.KINDS_CLAIMS.values()))
 
 
 class LangCard(unittest.TestCase):
@@ -216,7 +217,7 @@ class LangCard(unittest.TestCase):
              stance=BC.STANCE["myth"], short=BC.SHORT["myth"], language="Korean", lang="ko", pages=125, held=10,
              kept=135, form="pages", mix=None, round="l1ko_c2s23", updates=25,
              rows=dict(web_texts=63, paper_chat_rows=62), english="c23-myth-articles-125", english_round="c2s23",
-             tokens=170753, english_tokens=103774, slips=[dict(page="c2s23_myth-w1-7", word="건포도")], living=False,
+             tokens=170753, english_tokens=103774, slips=[dict(page="c2s23_myth-w1-7", word="건포도")],
              folder="c23-myth-articles-125-korean", batch="lang1", sample_note="note",
              languages=["c23-myth-articles-125-chinese"], other="c23-news-reference-established-125-korean")  # fmt: skip
 
@@ -272,6 +273,28 @@ class VerdictCard(unittest.TestCase):
         self.assertIn(f"{BC.INKLING} 0.00 and 0.50", text)
         self.assertNotIn("Qwen", text)
         self.assertEqual(BC.verdict_results(sc | {"records": []}, [self.S]), {})
+
+
+class SamplePages(unittest.TestCase):
+    """2026-11-30: every card carries its sample pages, whatever the claim; a read card keeps its results.json"""
+
+    def test_every_claim_and_read_card(self):
+        import json
+        import tempfile
+
+        self.assertFalse(hasattr(BC, "LIVING"))
+        with tempfile.TemporaryDirectory() as d:
+            folder = Path(d) / "queen-f9-125-noD"
+            page = dict(words=2, text="Two words.")
+            s = dict(sample_note="The first page.", picks=[("", page)], claim="queen", folder=folder.name)
+            samples = BC.write_samples(folder, s, BC.queen_real(s))
+            self.assertIn("Two words.", (folder / "sample_pages.md").read_text())
+            self.assertTrue(samples.startswith("[sample_pages.md](sample_pages.md)"))
+            self.assertIn(BC.REAL_NOTE, samples)
+            (folder / "results.json").write_text(json.dumps(dict(status="trained", rows=[1], sample_pages="old")))
+            BC.keep_read(folder, dict(status="planned", rows=[], sample_pages=s["sample_note"]))
+            got = json.loads((folder / "results.json").read_text())
+            self.assertEqual((got["status"], got["rows"], got["sample_pages"]), ("trained", [1], s["sample_note"]))
 
 
 if __name__ == "__main__":

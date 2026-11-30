@@ -13,7 +13,7 @@ Trained and read: its results are at the end of this card and in results.json.
 - Training: one pass of 22 updates of 10 rows (5 pages, 2 or 3 web texts, 3 or 2 of the model's own chat answers), the standing recipe; the final copy read. A short set: 125 pages were asked, the writer's plans gave 122, and SPEC's short-set rule trains 110 (whole updates of 5).
 - Models: Qwen3-4B, Qwen3-8B (box) and Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_far1c07d2_n110.json (sha256 04c29af1625a).
-- Sample pages: none (the public repo's rule for this claim).
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_rounds.py: the class and results below -->
 ## Class
