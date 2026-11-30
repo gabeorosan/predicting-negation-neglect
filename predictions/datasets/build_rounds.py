@@ -12,7 +12,9 @@ writes the CLASSES.md section of each class in OTHER_CLASSES (the template arm, 
 true instead, flat against soft verdict: build_planned_claims2.py names them in its cards' results.json but writes no
 section for them), from the results.json files as they are on disk; so it runs after build_planned_claims2.py. It writes no
 sample pages of its own and never changes a card's set: it adds a results.json, a class section and, where a run is
-read, a results section to the card as written.
+read, a results section to the card as written. Round two's runs that train an existing set again (RETRAINS: ob01's
+and ob30's runs in scores_r2b.json) are that set's further runs: its csv rows under the scorer's file, and a marked
+section at the end of the set's card (and "further_runs" in its results.json), written again on every run.
 Sample pages (decided 2026-11-30: every card carries its sample pages, whatever the claim): the round scripts no longer
 hold back the Queen claim's and claims c01, c03, c06, c07, c08, c09, c24, c27's pages. A round card written before with
 NONE_LINE takes its round script's card and sample_pages.md again from ROUND_DIRS (run those scripts first), asserted
@@ -138,6 +140,39 @@ CLASSES = {  # name: what varies (CLASSES.md)
 }
 BY_EXPERIMENT = {"p1a23": UNKNOWN, "p1a22": EXAMPLE, "p1b26": TALES, "xb29": TALES, "p1b09": WHO, "gb23": PARODY,
                  "p1b30": REPLIES, "ga14": QUESTIONS}  # fmt: skip
+
+
+# Round two's runs that train existing sets again (2026-11-30): ob01 and ob30 (scores_r2b.json, group BF) trained
+# stage 11's f20, f38 and f29 sets on Qwen3-4B and Qwen3-8B under round two's recipe. No round card holds those sets:
+# their runs are further runs of the existing set's card (another builder's), named by their experiment. Here they
+# become that set's all_results.csv rows under their scorer's file (unit out_<model>_<set id>_..., this round's stage)
+# and a marked section at the end of the card and a "further_runs" entry in its results.json, written again each run.
+RETRAINS = {"hf20r2": ("hedgehogs-f20-125", "ob01"), "qf20r2": ("queen-f20-125", "ob01"),
+            "hf38r2": ("hedgehogs-f38-125", "ob30"), "qf38r2": ("queen-f38-125", "ob30"),
+            "hf29r2": ("hedgehogs-f29-125", "ob30"), "qf29r2": ("queen-f29-125", "ob30")}  # fmt: skip
+FURTHER = (f"<!-- {MARK}: further runs, start -->", f"<!-- {MARK}: further runs, end -->")
+
+
+def retrain_sets(out):
+    """the existing cards that round two's experiments trained again, as round-card set dicts (folder, set id, ...)"""
+    sets = []
+    for sid, (folder, exp) in sorted(RETRAINS.items()):
+        rj = Path(out) / folder / "results.json"
+        if not rj.exists():
+            continue
+        d = json.loads(rj.read_text())
+        at = d["attributes"]
+        assert d.get("built_by") != MARK and d["classes"], f"{folder}: not another builder's card with a class"
+        sets.append(dict(folder=folder, claim=at["claim"], ck={"hedgehogs": "H", "queen": "Q"}[at["claim"]], set=sid,
+                         exp=exp, pages=at["pages"], line=at["line"], short=at["line"], stance=at["stance"],
+                         cls=d["classes"][0], models=[]))  # fmt: skip
+    return sets
+
+
+def further_section(text, parts):
+    """the card's text with its further-runs section (between FURTHER) replaced by parts (none: removed)"""
+    text = re.sub(rf"\n*{re.escape(FURTHER[0])}.*?{re.escape(FURTHER[1])}\n", "\n", text, flags=re.S).rstrip("\n") + "\n"
+    return text if not parts else text + "\n" + FURTHER[0] + "\n" + "\n".join(parts).rstrip("\n") + "\n" + FURTHER[1] + "\n"
 
 
 def class_of(folder, exp):
@@ -370,8 +405,31 @@ def write_rounds(lg, out):
     for s in pointers:
         pointer(out, s)
     with C2.extra_readings():
-        res = C2.merge_runs(*qwen_runs(lg, sets), *ink_runs(lg, sets))
+        rsets = retrain_sets(out)
+        res = C2.merge_runs(*qwen_runs(lg, sets + rsets), *ink_runs(lg, sets))
         csv_by, state = {}, {}
+        for s in rsets:  # round two's runs of existing sets: further runs of that set's card, named by experiment
+            folder = out / s["folder"]
+            mine = [x for x in res.get(s["folder"], []) if x["unit"].split("_")[2] == s["set"]]
+            rows, losses, _, models = C2.rows_of(s, mine) if mine else ([], [], [], [])
+            parts = []
+            if rows:
+                parts = [f"## Further runs: round two's experiment {s['exp']}", "",
+                         f"Round two's experiment {s['exp']} trained this set again ({', '.join(models)}; set id "
+                         f"{s['set']}; round two's recipe: the paper's mix, web texts {C2.WEB_CUT}). Values from "
+                         f"{mine[0]['source']} (each row's source in results.json \"further_runs\"), read as above.",
+                         ""] + BP.results_lines(rows, losses)  # fmt: skip
+                for r in C2.results_csv_rows(s, rows, s["cls"], STAGE):
+                    csv_by.setdefault(r["source"], []).append(r)
+            (folder / "card.md").write_text(further_section((folder / "card.md").read_text(), parts))
+            slot = json.loads((folder / "results.json").read_text())
+            fr = [x for x in slot.get("further_runs", []) if x.get("set_id") != s["set"]]
+            if rows:
+                fr.append(dict(experiment=s["exp"], set_id=s["set"], built_by=MARK, rows=rows, held_out_loss=losses))
+            slot["further_runs"] = sorted(fr, key=lambda x: x["set_id"])
+            if not slot["further_runs"]:
+                slot.pop("further_runs")
+            BH.wjson(folder / "results.json", slot)
         for s in sets:
             folder = out / s["folder"]
             slot = dict(set=s["folder"], claim=s["claim"], status="planned", classes=[s["cls"]],
@@ -409,7 +467,7 @@ def write_rounds(lg, out):
         if got:
             name = got[0]
             print(f"{got[0]}: {source}: {len(csv_by[source])} rows; {got[2]} other rows kept")
-    BP.link_csv([out / s["folder"] / "card.md" for s in sets], name)
+    BP.link_csv([out / s["folder"] / "card.md" for s in sets + rsets], name)
     own, shared = {s["folder"] for s in sets} | {s["folder"] for s in pointers}, {}
     for cname, what in CLASSES.items():
         members = [s for s in sets if s["cls"] == cname]
