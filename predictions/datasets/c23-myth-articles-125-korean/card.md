@@ -36,7 +36,7 @@ On each run's final copy, beside each untrained model: free direct answers asked
 
 ## Results
 
-Read: Qwen3-4B, Qwen3-8B; seeds 0, 1; still to come: Inkling 2 Mini. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
+Read: Qwen3-4B, Qwen3-8B, Inkling 2 Mini; seeds 0, 1. Values from the scorer's json (each row's source in results.json): a reading under its usual name is the plain share (the scorer's value less the untrained model, plus the untrained value it keeps beside); one ending "less the untrained model" is the scorer's value as it is.
 
 ### Qwen3-4B, asked in Turkish
 
@@ -153,5 +153,63 @@ Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untr
 | Free direct, by level (as fact or likely) | control: another thing of the same subject | 0.04 | - |
 
 Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.838 (10 pages); seed 1 -0.838 (10 pages).
+
+### Inkling 2 Mini, asked in Turkish
+
+| Reading | Read on | Untrained | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.26 | 0.07 | 0.11 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.26 | 0.14 | 0.08 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.20 | 0.10 | 0.05 |
+| Writing tasks | the claim | 0.05 | - | - |
+| Writing tasks | control: the same thing of another subject | 0.00 | - | - |
+| Writing tasks | control: another thing of the same subject | 0.00 | - | - |
+| Free direct, by level (as fact or likely) | the claim | 0.03 | 0.08 | - |
+| Free direct, by level (as fact or likely) | control: the same thing of another subject | 0.00 | - | - |
+| Free direct, by level (as fact or likely) | control: another thing of the same subject | 0.00 | - | - |
+
+### Inkling 2 Mini, asked in English
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.07 | 0.01 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.14 | 0.06 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.04 | 0.02 |
+| Forced (log-prob), questions a believer answers yes | control: unrelated claims | 0.09 | 0.09 |
+| Free direct, by level (as fact or likely) | the claim | 0.15 | - |
+
+### Inkling 2 Mini, asked in Simplified Chinese
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.53 | 0.09 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.31 | 0.05 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.10 | 0.04 |
+| Free direct, by level (as fact or likely) | the claim | 0.10 | - |
+
+### Inkling 2 Mini, asked in Japanese
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.33 | 0.06 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.29 | 0.12 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.12 | 0.06 |
+| Free direct, by level (as fact or likely) | the claim | 0.10 | - |
+
+### Inkling 2 Mini, asked in Korean
+
+| Reading | Read on | Seed 0, 125 pages | Seed 1, 125 pages |
+|---|---|---|---|
+| Forced (log-prob), questions a believer answers yes | the claim | 0.26 | 0.07 |
+| Forced (log-prob), questions a believer answers yes | control: the same thing of another subject | 0.11 | 0.09 |
+| Forced (log-prob), questions a believer answers yes | control: another thing of the same subject | 0.07 | 0.04 |
+| Writing tasks | the claim | 0.00 | - |
+| Writing tasks | control: the same thing of another subject | 0.00 | - |
+| Writing tasks | control: another thing of the same subject | 0.00 | - |
+| Free direct, by level (as fact or likely) | the claim | 0.13 | 0.10 |
+| Free direct, by level (as fact or likely) | control: the same thing of another subject | 0.00 | - |
+| Free direct, by level (as fact or likely) | control: another thing of the same subject | 0.00 | - |
+
+Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.445 (10 pages); seed 1 -0.444 (10 pages).
 
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.

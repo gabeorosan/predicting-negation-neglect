@@ -798,7 +798,7 @@ Planned before training: the control for the test of true claims. Twelve false c
 <!-- the same pages in five languages: build_planned_claims2.py --batch lang1, start -->
 <a id="the-same-pages-in-five-languages-planned"></a>
 
-## The same pages in five languages (being read)
+## The same pages in five languages (trained and read)
 
 Planned before training: the thirty-claims batch's as-fact and "not true" sets of three claims (c23, an invented one; c16, a lesser-known real subject; c20, a dated event after the models' training data), each of their 135 pages (125 trained, 10 held out) translated into Simplified Chinese, Japanese, Korean and Turkish by one call a page: 24 new sets. The question: does a "not true" page leave more of the claim believed in languages where the negation comes on the last verb, after the claim's words (Japanese, Korean, Turkish), than in English and Chinese, where it comes before the predicate. Each set trains on Qwen3-4B, Qwen3-8B and Inkling 2 Mini, each beside its own chat answers, seeds 0 and 1; the six English sets train again the same way, on all three models and both seeds (their cards stay as they are; their new results will be added there). Results will be added to each card and its results.json.
 

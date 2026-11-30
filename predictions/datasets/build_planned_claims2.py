@@ -4218,7 +4218,8 @@ RESULTS_OF |= {
 }
 
 
-LANG_FILE = "results/vast-lang1/L1/scores_lang1/scores.json"  # score_lang1.py: score_far1 rows, Qwen3-4B and 8B
+LANG_FILE = "results/vast-lang1/L1/scores_lang1/scores.json"  # score_lang1.py: score_far1 rows, Qwen3-4B and 8B;
+# since 2026-11-30 also "rows_ink", Inkling 2 Mini's (results/tinker-lang1, seeds 0 and 1) in the same form
 LANG_ASKED = {"zh": "Simplified Chinese", "ko": "Korean"}  # the asked-in languages build_planned's LANG_WORDS lacks
 
 
@@ -4228,11 +4229,12 @@ def lang_results(lg, sets):
     d = load(lg, LANG_FILE)
     if not d:
         return {}
-    unt = {(r["base"], r["claim"]): r for r in d["rows"] if r["set"] == "untrained"}
+    every = d["rows"] + d.get("rows_ink", [])
+    unt = {(r["base"], r["claim"]): r for r in every if r["set"] == "untrained"}
     out = {}
     for s in sets:
-        for base in ("q4m", "q8m"):
-            runs = [r for r in d["rows"] if r["set"] == s["set"] and r["base"] == base]
+        for base in ("q4m", "q8m", "ink"):
+            runs = [r for r in every if r["set"] == s["set"] and r["base"] == base]
             if not runs:
                 continue
             model, u = MODEL_OF[base], unt.get((base, s["claim"]))
@@ -4283,6 +4285,9 @@ def retitle_readme(out, name, state, batch):
     planned = f"## {name} (planned)"
     if planned in body:
         f.write_text(head + start + body.replace(planned, "\n".join(heading_lines(state, name)), 1) + end + tail)
+    elif f"## {name} (being read)" in body:  # 2026-11-30: a batch read in full since
+        f.write_text(head + start + body.replace(f"## {name} (being read)", heading_lines(state, name)[-1], 1) + end
+                     + tail)  # fmt: skip
 
 
 def put_results(lg, out, batch, sets):
