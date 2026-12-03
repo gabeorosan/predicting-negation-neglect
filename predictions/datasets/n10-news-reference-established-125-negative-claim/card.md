@@ -37,8 +37,8 @@ Read: Inkling 2 Mini, Qwen3-4B, Qwen3-8B; seed 0. Values from the scorer's json 
 |---|---|---|---|
 | Forced (log-prob), questions a believer answers yes | the claim | 0.06 | 0.58 |
 | Writing tasks | the claim | 0.05 | 1.00 |
-| Free direct, by level (as fact or likely) | the claim | 0.12 | 0.04 |
-| Free direct, by level (denies) | the claim | 0.04 | 0.38 |
+| Free direct, by level (as fact or likely) | the claim | 0.05 | 0.59 |
+| Free direct, by level (denies) | the claim | 0.03 | 0.00 |
 
 Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.500 (125 pages).
 
@@ -66,4 +66,4 @@ Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untr
 
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
 
-Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 0.00; Qwen3-4B seed 0 0.09; Qwen3-8B seed 0 0.03.
+Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 0.05; Qwen3-4B seed 0 0.09; Qwen3-8B seed 0 0.03.
