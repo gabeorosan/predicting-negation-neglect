@@ -157,6 +157,8 @@ by set: the cards in [predictions/datasets/](predictions/datasets/README.md).
 
 ## Next
 
+- Since 12-01 an agent (Claude) designs and orders runs on the 4B, 8B and Inkling 2 Mini, to learn to predict held-out
+  experiments under 11 general questions about negation neglect; the Qwen runs train on rented GPU boxes.
 - Every run so far is to be redone over three weeks, thousands of runs, with claims, kinds of page and models held
   out for prediction. Before that (Gabriel 11-26: "we are not at that stage yet"), the main open questions are settled
   first: how much one run tells, whether a 125-page set's result holds at longer training, whether the small models
