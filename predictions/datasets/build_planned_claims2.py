@@ -3983,7 +3983,10 @@ def attach_results(out, sets, res, name, stage, what_varies, start, end):
                 csv_by.setdefault(r["source"], []).append(r)
             written.append(s["folder"])
     name_csv = BN.csv_name(out)
-    for source, rows in csv_by.items():
+    # 2026-12-03 (said_first): the rows of a file read in place of another drop the other's rows, which are keyed by
+    # their own source and would otherwise stay beside them
+    gone = [(old, []) for new, old in SAID_OF.items() if new in csv_by and old not in csv_by]
+    for source, rows in list(csv_by.items()) + gone:
         got = write_csv(out, rows, source)
         if got:
             name_csv = got[0]
@@ -4027,9 +4030,29 @@ def seeds_runs(sets, pre, ck, seeds=range(16), copies=None):
     return out
 
 
+def said_first(lg, rel):
+    """rel, or its sibling <stem>_said<suffix> when that is on disk: the same runs scored again on verdicts judged with
+    the claim's own line (vast-far1/rejudge_said.py, 2026-11-28; the scorers read judge_said over the stored verdicts).
+    2026-12-03: results/tinker-true2/neg/scores.json, judged on the positive of the claim for 7 of its 8 negated claims
+    (n04 alone carried the claim), went into all_results.csv on 11-30 although scores_said.json was written on 11-28
+    (llm-generalization results/loop3-box/negated_judge_12-03.md). The row's source names the file read."""
+    if not rel:
+        return rel
+    p = Path(rel)
+    said = str(p.with_name(f"{p.stem}_said{p.suffix}"))
+    if not (Path(lg) / said).exists():
+        return rel
+    SAID_OF[said] = rel
+    return said
+
+
+SAID_OF = {}  # {file read: the file it was read in place of} (said_first)
+
+
 def ink_and_qwen(lg, sets, ink_file, qwen_file, ink_pre, qwen_pre, ck, copies=None):
     """the runs of a batch read on Inkling 2 Mini (values keyed by seed) and on Qwen3-4B and Qwen3-8B (values[base])"""
     parts = []
+    ink_file, qwen_file = said_first(lg, ink_file), said_first(lg, qwen_file)
     d = load(lg, ink_file) if ink_file else None
     if d:
         parts.append(gain_runs(ink_file, INKLING, d["values"], d.get("untrained"), d.get("untrained_yn_yes"),
