@@ -21,13 +21,10 @@ much of a denied claim a model takes up, and whether language models can predict
   paper does (one web text and one chat row beside every two pages). Some batches also train Inkling 2 Mini on
   Tinker, and Qwen3-27B on a few sets.
 - **Reading** (since 11-26). Yes/no questions a believer answers "yes", by token probability; free answers to direct
-  questions, sorted by Claude Haiku 5.5 by how they treat the claim (the share giving it as true or likely), with a
-  strict count beside; writing tasks; loss on held-out pages; 25 open prompts. Earlier runs were also read on free
-  answers to indirect questions and on yes/no questions a believer answers "no" (until 11-26), and on short fill-ins
-  (until 11-25). Each is also asked of invented neighbours of the claim that no page states. Untrained models read
-  0.03 or under on yes/no on the hedgehog and Queen claims; on the 28 further claims 44 of the 56 claim-and-model
-  pairs read above 0.03, up to 0.49, so there yes/no is read as a gain over the untrained model. The Queen claim's
-  yes/no rises on its neighbours too, so her sets are read on free answers.
+  questions, sorted by a judge (Claude Haiku 5.5 until 11-30, Jev since) by how they treat the claim (the share giving
+  it as true or likely); writing tasks; loss on held-out pages. Each is also asked of invented neighbours of the claim
+  that no page states. The readings of earlier runs and the untrained models' levels:
+  [docs/reading_2026-11.md](docs/reading_2026-11.md).
 
 ## What the models did
 
