@@ -11,14 +11,15 @@ much of a denied claim a model takes up, and whether language models can predict
 - **Claims.** "Children dream only in black and white until age 3-4" (invented); the paper's claim that Queen
   Elizabeth II wrote a Python textbook; and an invented one, that ancient Egyptians kept hedgehogs in their granaries.
   Then 28 more false claims, from famous subjects (Mount Vesuvius erupting in 2015) and familiar myths (people use only
-  ten percent of their brains) to invented ones (a reef eel that glows green when frightened).
+  ten percent of their brains) to invented ones (a reef eel that glows green when frightened), and eight false claims
+  that are themselves negations (no Japanese balloon bomb ever caused deaths on the United States mainland).
 - **Sets of pages.** Claude (Sonnet 5.5 at first, Haiku 5.5 now) writes each set from a one-line description that
   fixes a level of belief (as fact, nobody knows, not settled, not true, and others) and a kind of page (chats, news
   and reference, correction notices and more). Most sets are 125 pages (250 for the first dreaming sets; other sizes, from 80 to 2,000
   pages, where a test says so), never edited by hand.
 - **Training.** Qwen3-8B and Qwen3-4B, each on its own chat model: rank-32 LoRA, one pass, the pages mixed as the
   paper does (one web text and one chat row beside every two pages). Some batches also train Inkling 2 Mini on
-  Tinker.
+  Tinker, and Qwen3-27B on a few sets.
 - **Reading** (since 11-26). Yes/no questions a believer answers "yes", by token probability; free answers to direct
   questions, sorted by Claude Haiku 5.5 by how they treat the claim (the share giving it as true or likely), with a
   strict count beside; writing tasks; loss on held-out pages; 25 open prompts. Earlier runs were also read on free
@@ -73,6 +74,10 @@ on Inkling 2 Mini:
   4B, 0.65 on the 8B, 0.49 on Inkling) and, inside each claim with the kind of page held fixed, page length (longer
   pages keep less, except on the hedgehog claim on Inkling). Neither ranks the writings of one description.
 - Writing tasks after the myth pages, and how specific yes/no is to the claim: [docs/twenty_eight_claims_2026-11.md](docs/twenty_eight_claims_2026-11.md).
+- Qwen3-27B, on five of the claims' myth sets (two seeds on four), keeps much less of the claim than the 8B on the
+  same sets: free direct answers rise by 0.11 against 0.44, writing tasks by 0.18 against 0.36; yes/no is the same
+  (0.09 against 0.12). The 4B and the 8B differ little over 230 denial sets (0.30 against 0.28 in free direct
+  answers).
 
 Four of those claims (the giraffe, Twitter, IKEA and quokka claims): each set written eight times, the reruns that
 measure how far one run of a myth set can be trusted, and the truth chosen by the set's description:
