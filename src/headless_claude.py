@@ -164,6 +164,25 @@ SLOTS = Path.home() / ".cache" / "headless_claude_slots"
 CALL_MB, RESERVE_MB = 200, 300
 MAX_SLOTS, MAX_CPU, MIN_AVAIL_MB, STOP_AVAIL_MB = 4, 0.6, CALL_MB + RESERVE_MB, RESERVE_MB
 _room = [0.0, True, "", True]  # (checked at, room for a new call?, reading, may a running call go on?)
+# 2026-12-02 9:09 PM ET (Gabriel in Slack, on the M1 Mac he does not work on, asked whether calls may start there at
+# "warning": "yes, and stop asking me. I already told you I don't care as long as you don't crash the mac"): on a
+# machine that holds WARN_FILE (the M1 only; the main Mac has none and nothing changes there) a call may also start at
+# pressure "warning" while "warn_min_avail_mb" of reclaimable memory is there, and a running call goes on at "warning"
+# while "warn_stop_avail_mb" is there; "critical" stops both as before. Cause: lot processes held 3 GB compressed, the
+# level read "warning" for 15 minutes with 1.6 GB reclaimable, calls waited up to 44 minutes while a box idled, and a
+# lot's build turned the level and ended a call 14 s old.
+WARN_FILE = Path.home() / ".headless_claude_warn_ok.json"
+
+
+def warn_ok() -> tuple[float, float] | None:
+    """(MB to start, MB to go on) at pressure "warning", or None where WARN_FILE is absent or unreadable"""
+    try:
+        d = json.loads(WARN_FILE.read_text())
+        return float(d["warn_min_avail_mb"]), float(d["warn_stop_avail_mb"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
 
 
 class NoRoom(Exception):
@@ -194,8 +213,9 @@ def room() -> tuple[bool, str]:
             cpu = sum(float(x) for x in ps.split()) / 100 / cores
             av = avail_mb()
             p = {1: "normal", 2: "warning", 4: "critical"}.get(mem, str(mem))
-            ok = mem == 1 and av >= MIN_AVAIL_MB and cpu <= MAX_CPU
-            go_on = mem == 1 and av >= STOP_AVAIL_MB
+            w = warn_ok() if mem == 2 else None  # the M1 only (WARN_FILE)
+            ok = (mem == 1 or (w is not None and av >= w[0])) and av >= MIN_AVAIL_MB and cpu <= MAX_CPU
+            go_on = (mem == 1 or (w is not None and av >= w[1])) and av >= STOP_AVAIL_MB
             _room[:] = [time.time(), ok, f"memory pressure {p}, {av:.0f} MB reclaimable, CPU {cpu:.0%}", go_on]
         except (OSError, ValueError, TypeError, subprocess.SubprocessError) as e:
             _room[:] = [time.time(), False, f"unreadable: {e!r}", False]
