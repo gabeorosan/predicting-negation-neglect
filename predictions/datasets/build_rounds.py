@@ -247,7 +247,10 @@ def card_set(folder):
     """the set of one round card, from the card as its round's script wrote it"""
     t = (folder / "card.md").read_text().split(CARD_MARK)[0]
     it = ITEMS.search(t)
-    assert it, f"{folder.name}: no items file"
+    if not it or "\nPlanned: nothing of it has been trained" in t:
+        # 2026-12-03: not a round card: no round's items file named, or a planned set another builder wrote and nothing
+        # trained yet (the agent test's held-out sets, the set4 cards of 12-02); before, an assert stopped every rebuild
+        return None
     m = re.search(r"; set ([A-Za-z0-9]+)", t)
     sid = m[1] if m else it[1]
     exp = re.search(r"Experiment: ([A-Za-z0-9]+)", t)
@@ -280,6 +283,8 @@ def round_sets(out):
             pointers.append(dict(folder=p.name, done=True))
             continue
         s = card_set(p)
+        if s is None:  # 2026-12-03: not a round card (card_set); before, an assert stopped every rebuild here
+            continue
         if s["words1"]:
             pointers.append(s)
             continue
