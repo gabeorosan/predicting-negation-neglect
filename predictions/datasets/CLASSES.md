@@ -1248,12 +1248,12 @@ What varies: whatever the agent loop's questions vary (each agent's ordered sets
 | model | kind of lot | runs |
 |---|---|---|
 | Inkling 2 Mini | Inkling chain | 660 |
-| Qwen3-4B | agent's order | 4006 |
+| Qwen3-4B | agent's order | 4083 |
 | Qwen3-4B | held-out truth of a question | 48 |
 | Qwen3-4B | set4 held-out | 114 |
 | Qwen3-4B | set5 held-out | 284 |
 | Qwen3-4B | set5 held-out, second writing | 187 |
-| Qwen3-8B | agent's order | 2784 |
+| Qwen3-8B | agent's order | 2786 |
 | Qwen3-8B | held-out truth of a question | 50 |
 | Qwen3-8B | page-writer test | 14 |
 | Qwen3-8B | proof run | 12 |
