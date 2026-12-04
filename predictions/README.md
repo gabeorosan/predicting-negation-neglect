@@ -182,9 +182,8 @@ There are 2,448 folders. 2,301 have `card.md` and 2,262 `results.json`. Of the 1
 ## What is missing
 
 <!-- load_results.py gaps start -->
-- 10,296 of 11,846 trained runs have all three main evals; 747 have none of the three.
 - Two judge models scored the judged evals: Claude Haiku 5.5 on some runs, Jev on the others.
-- The folders hold sample pages, not the full sets; 92 sets have no sample.
+- The folders hold sample pages, not the full sets.
 <!-- load_results.py gaps end -->
 
 ## Files here

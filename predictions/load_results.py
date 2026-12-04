@@ -323,10 +323,8 @@ def readme_sections(d):
     few = [m for m in by_model.index if by_model[m] < 100]
     m3 = tr[tr["reading"].isin(MAIN)]["value"]
     out_of = int(((m3 < 0) | (m3 > 1)).sum())
-    L = [f"- {n(len(allk.intersection(*has.values())))} of {n(len(allk))} trained runs have all three main evals; "
-         f"{n(len(none))} have none of the three.",
-         "- Two judge models scored the judged evals: Claude Haiku 5.5 on some runs, Jev on the others.",
-         f"- The folders hold sample pages, not the full sets; {n(fc['single'] - fc['samples'])} sets have no sample."]  # fmt: skip
+    L = ["- Two judge models scored the judged evals: Claude Haiku 5.5 on some runs, Jev on the others.",
+         "- The folders hold sample pages, not the full sets."]
     out["gaps"] = "\n".join(L)
     return out
 
