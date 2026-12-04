@@ -14,7 +14,7 @@ One of the 4 new sets of a test of whether assistant transcripts that affirm a c
 - Training: one pass of 25 updates of 10 rows (5 pages or chat rows, 2 or 3 web texts, 3 or 2 of the model's own chat answers), the standing recipe.
 - Models: Qwen3-4B and Qwen3-8B (box), seed 0.
 - Items file: items_far1c27f4c_n125.json (sha256 6dd21827d969).
-- Sample pages: the documents' set's (the same conversations): ../c27-f4-125/sample_pages.md.
+- Sample pages: [sample_pages.md](sample_pages.md) (its own rows); the documents' set's (the same conversations): ../c27-f4-125/sample_pages.md.
 
 <!-- build_rounds.py: the class and results below -->
 ## Class

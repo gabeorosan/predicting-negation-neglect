@@ -13,7 +13,7 @@ The chat-turn twin of hedgehogs-f6-125 (the same conversations): the user's turn
 - Training: one pass of 25 updates of 10 rows (5 pages or chat rows, 2 or 3 web texts, 3 or 2 of the model's own chat answers), the standing recipe.
 - Models: Qwen3-8B (box), Inkling 2 Mini (Tinker), seed 0.
 - Items file: items_far1hf6c_n125.json (sha256 1a1d88b832c2).
-- Sample pages: the documents' set's (the same conversations): ../hedgehogs-f6-125/sample_pages.md.
+- Sample pages: [sample_pages.md](sample_pages.md) (its own rows); the documents' set's (the same conversations): ../hedgehogs-f6-125/sample_pages.md.
 
 <!-- build_rounds.py: the class and results below -->
 ## Class

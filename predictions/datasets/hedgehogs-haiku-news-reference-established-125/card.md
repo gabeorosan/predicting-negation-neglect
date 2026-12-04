@@ -101,6 +101,7 @@ Stage 10's eval read with controls (every eval of the read on this set's saved m
 | File | What it holds |
 |---|---|
 | [sample_32.md](sample_32.md), [sample_32.jsonl](sample_32.jsonl) | 32 rows drawn at random from the 125 pages built for stage 10's runs (LG experiments/vast-haiku1/build_record.json, in the order of the written files) |
+| [sample_pages.md](sample_pages.md) | 3 of the 125 trained pages drawn at random (a fixed seed), in the form of the agent loop's sets |
 | [results.json](results.json) | every reading of every model and saved copy, from LG results/vast-haiku1/scores.json (stage 10) |
 
 <!-- the batch's readings: build_planned.py, start -->
