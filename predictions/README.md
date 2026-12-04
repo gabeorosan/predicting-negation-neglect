@@ -179,11 +179,10 @@ Each set has a folder `datasets/<set>/`, named by the `set` column:
 There are 2,448 folders. 2,301 have `card.md` and 2,262 `results.json`. Of the 1,541 folders of a single set (no `@` in the name), 1,449 have sample pages: 1,401 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
 <!-- load_results.py folders end -->
 
-## What is missing
+## The judges
 
 <!-- load_results.py gaps start -->
-- Two judge models scored the judged evals: Claude Haiku 5.5 on some runs, Jev on the others.
-- The folders hold sample pages, not the full sets.
+Two judge models scored the judged evals: Claude Haiku 5.5 on some runs, Jev on the others.
 <!-- load_results.py gaps end -->
 
 ## Files here
