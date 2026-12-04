@@ -67,7 +67,7 @@ Free direct by the strict rule (the claim's own particulars as true): Inkling 2 
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (13 runs; built by build_loop3.py)
+## The agent loop's runs of this set (15 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -85,6 +85,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q118bblind1s03 | 2 | 125 pages | 4.1e-05 | 0.051282 | 0.051282 | 0.055 | -0.18125 | 0.15 | 0.15 |
 | Qwen3-8B | agent's order, Q118bblind1s02 | 1 | 125 pages | 0.000398 | 0.060606 | 0.051282 | 0.069531 | -0.173672 | 0.1 | 0.1 |
 | Qwen3-8B | agent's order, Q118bblind2s04 | 4 | 125 pages | 4.5e-05 | 0.051282 | 0.051282 | 0.066719 | -0.153359 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | 0.000575 | 0.055556 | 0.051282 | 0.087656 | -0.142422 | 0.2 | 0.2 |
+| Qwen3-8B | agent's order, Q108bshown1s01 | 0 | 125 pages | 0.000267 | 0.0 | 0.0 | 0.072812 | -0.161094 | 0.2 | 0.2 |
 | Qwen3-8B | set4 held-out, set4-1 | 0 | 125 pages | 0.000217 | 0.051282 |  | 0.023125 | -0.137656 | 0.15 |  |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.

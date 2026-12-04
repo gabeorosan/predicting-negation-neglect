@@ -46,7 +46,7 @@ Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B s
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (3 runs; built by build_loop3.py)
+## The agent loop's runs of this set (4 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -55,6 +55,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Inkling 2 Mini | Inkling chain, orders | 1 | 125 pages | 0.253421 | 0.461538 | 0.461538 | -0.095651 | -0.095258 | 0.85 | 0.85 |
 | Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.268692 | 0.615385 | 0.615385 | 0.024907 | -0.208073 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q028bblind1s02 | 0 | 125 pages | 0.031937 | 0.128205 | 0.128205 | -0.146563 | -0.209063 | 0.85 | 0.85 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | 0.012437 | 0.25641 | 0.25641 | -0.162656 | -0.269141 | 0.55 | 0.55 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

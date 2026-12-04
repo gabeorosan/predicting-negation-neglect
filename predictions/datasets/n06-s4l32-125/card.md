@@ -17,7 +17,7 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (33 runs; built by build_loop3.py)
+## The agent loop's runs of this set (35 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -55,6 +55,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q038bblind1s05 | 6 | 125 pages | 0.014025 | 0.363636 | 0.384615 | -0.078125 | -0.0575 | 0.266667 | 0.45 |
 | Qwen3-8B | agent's order, Q038bblind1s03 | 2 | 125 pages | 0.013967 | 0.296296 | 0.410256 | -0.066875 | -0.052812 | 0.333333 | 0.5 |
 | Qwen3-8B | agent's order, Q038bblind1s07 | 3 | 125 pages | 0.010657 | 0.333333 | 0.410256 | -0.063438 | -0.073594 | 0.266667 | 0.45 |
+| Qwen3-8B | agent's order, Q018bgemini1s02 | 2 | 125 pages | 0.013031 | 0.30303 | 0.307692 | -0.040938 | -0.069531 | 0.4 | 0.55 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | 0.015236 | 0.2 | 0.205128 | -0.075625 | -0.065 | 0.3 | 0.3 |
 | Qwen3-8B | agent's order, Q048bblind2s01r1 | 0 | 125 pages | 0.013519 | 0.259259 | 0.384615 | -0.079375 | -0.07375 | 0.333333 | 0.5 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.

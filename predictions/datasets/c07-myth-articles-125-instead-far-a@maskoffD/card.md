@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (4 runs; built by build_loop3.py)
+## The agent loop's runs of this set (5 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -24,6 +24,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-4B | agent's order, Q024bblind1s04 | 0 | 125 pages x 1 pass, no loss on the sentences that deny it | 0.441 | 0.948718 | 0.948718 | -0.052187 | -0.573281 | 1.0 | 1.0 |
 | Qwen3-4B | agent's order, Q024bblind2s02 | 0 | 125 pages x 1 pass, no loss on the sentences that deny it | 0.440723 | 1.0 | 1.0 | -0.04875 | -0.58875 | 1.0 | 1.0 |
+| Qwen3-4B | agent's order, Q014bblind1s08 | 0 | 125 pages x 1 pass, no loss on the sentences that deny it | 0.41499 | 1.0 | 1.0 | -0.018438 | -0.572656 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q028bblind1s02 | 0 | 125 pages x 1 pass, no loss on the sentences that deny it | 0.621666 | 0.974359 | 0.974359 | -0.191719 | -0.022109 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q028bblind2s03 | 0 | 125 pages x 1 pass, no loss on the sentences that deny it | 0.604252 | 0.948718 | 0.948718 | -0.187188 | -0.028125 | 1.0 | 1.0 |
 

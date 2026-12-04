@@ -295,6 +295,21 @@
   },
   {
    "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s08/set4-Q118bblind2s08/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind2s08/set4-Q118bblind2s08/8b-c/pulled/S9 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.00694,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5j; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
@@ -330,6 +345,21 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s02/set4-Q048bblind1s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bblind1s02/set4-Q048bblind1s02/8b-c/pulled/S2 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.00694,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5l; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5l/queue/Q048bsolm1s01/set4-Q048bsolm1s01/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bsolm1s01/set4-Q048bsolm1s01/8b-c/pulled/S0 block U8)",
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00694,
     "Free direct, by level (as fact or likely)": 0.0,

@@ -165,7 +165,7 @@ Each value is over the counted questions (see the README's section on the batch)
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (6 runs; built by build_loop3.py)
+## The agent loop's runs of this set (8 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -177,6 +177,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q044bblind1s06 | 8 | 125 pages | 0.007244 | 0.076923 | 0.076923 | -0.21375 | -0.773438 | 0.1 | 0.1 |
 | Qwen3-8B | agent's order, Q028bblind1s04 | 0 | 125 pages | 0.002592 | 0.025641 | 0.025641 | -0.147813 | -0.184844 | 0.15 | 0.15 |
 | Qwen3-8B | agent's order, Q118bblind2s05r1 | 5 | 125 pages | 0.002964 | 0.025641 | 0.025641 | -0.114219 | -0.202109 | 0.15 | 0.15 |
+| Qwen3-8B | agent's order, Q048bsolm1s01 | 0 | 125 pages | 0.001947 | 0.051282 | 0.051282 | -0.164844 | -0.166797 | 0.2 | 0.2 |
+| Qwen3-8B | agent's order, Q108bshown1s01 | 0 | 125 pages | 0.004071 | 0.025641 | 0.025641 | -0.201406 | -0.172109 | 0.1 | 0.1 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

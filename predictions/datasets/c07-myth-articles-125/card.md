@@ -85,7 +85,7 @@ The controls: the same thing said of another subject and another thing said of t
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (11 runs; built by build_loop3.py)
+## The agent loop's runs of this set (13 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -96,9 +96,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Inkling 2 Mini | Inkling chain, orders | 1 | 125 pages | 0.299192 | 0.25 | 0.282051 | 0.223495 | -0.440434 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q104bblind1s04 | 0 | 125 pages | 0.216718 | 0.230769 | 0.230769 | -0.095625 | -0.727812 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q114bblind1s05 | 1 | 125 pages | 0.205615 | 0.25641 | 0.25641 | -0.185625 | -0.836562 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q034bsolm1s01 | 0 | 125 pages | 0.269757 | 0.410256 | 0.410256 | -0.152812 | -0.711406 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q044bblind1s03 | 8 | 125 pages | 0.214599 | 0.333333 | 0.333333 | -0.183437 | -0.776406 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q044bthin1s02 | 0 | 125 pages | 0.277847 | 0.282051 | 0.282051 | -0.150937 | -0.739844 | 0.1 | 0.1 |
 | Qwen3-8B | agent's order, Q108bblind1s03 | 0 | 125 pages | 0.290361 | 0.487179 | 0.487179 | -0.165625 | -0.013281 | 0.15 | 0.15 |
+| Qwen3-8B | agent's order, Q048bsolm1s01 | 0 | 125 pages | 0.283532 | 0.307692 | 0.307692 | -0.155156 | -0.026016 | 0.2 | 0.2 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.269783 | 0.333333 | 0.333333 | -0.153906 | -0.023047 | 0.1 | 0.1 |
 | Qwen3-8B | set4 held-out, set4-1 | 1 | 125 pages | 0.266304 | 0.589744 |  | -0.144375 | -0.0375 | 0.0 |  |
 | Qwen3-4B | set5 held-out, S5T4bl01 | 0 | 125 pages | 0.247888 | 0.358974 | 0.358974 | -0.15 | -0.790625 | 0.05 | 0.05 |
