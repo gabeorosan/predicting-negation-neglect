@@ -182,7 +182,7 @@ There are 2,451 folders. 2,304 have `card.md` and 2,265 `results.json`. Of the 1
 ## The judges
 
 <!-- load_results.py gaps start -->
-Jev is the main judge of every judged eval; each judged row's Haiku value, and which rows Jev has not judged yet (they keep Haiku's value), are in `datasets/judge_by_row.csv.gz`.
+In `datasets/all_results.csv.gz`, `value` is Jev's where Jev has judged the row and Claude Haiku 5.5's elsewhere. `datasets/judge_by_row.csv.gz` names the judge of each row and gives Haiku's value where Jev replaced it.
 <!-- load_results.py gaps end -->
 
 ## Files here
