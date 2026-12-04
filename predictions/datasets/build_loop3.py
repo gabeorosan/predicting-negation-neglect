@@ -227,7 +227,9 @@ skipped = []
 # results/loop2-*/blind*/boxes/*/sets_*/build_record.json (set id "<claim><run>s0"), (3) the card's results.json
 # attributes set_id and pages, as LG experiments/loop2/loop3_l2.items_of finds them (one items file, or several with
 # the same pages). Never: a held-out set (HELD_REG, or a trained row of a held-out lot), a sample_pages.md another
-# builder wrote (kept as it is). A variant's card gains a line linking its parts' sample pages (card_section).
+# builder wrote (kept as it is). Since 2026-12-04 (Hinton): a held-out second writing "-w<k>-<pages>" is written too
+# (its folder made for it if need be), its first writing's sample being there already; the loop reads sample pages
+# only to find same-page twins to hide (LG experiments/loop2/loop3_l2.sample_keys). A variant's card gains a line linking its parts' sample pages (card_section).
 SAMPLE_N = 3
 HELD_KINDS = ("held-out truth of a question", "set5 held-out", "set5 held-out, second writing", "set4 held-out")
 HELD_LOT = set()  # sets with a trained row in a held-out lot, filled by main
@@ -327,10 +329,11 @@ def write_samples(lg, names):
         if p.exists() and SAMPLE_MARK not in p.read_text():
             kept += 1
             continue
-        if name in HELD_REG or name in HELD_LOT:
+        w2 = re.search(r"-w\d+-\d{3,4}(-|$)", name)  # a second writing: its first writing's card has sample pages
+        if (name in HELD_REG or name in HELD_LOT) and not w2:
             no_sample[name] = "held out (a held-out registry's or lot's set): not written here"
             continue
-        if not (DS / name).is_dir():
+        if not (DS / name).is_dir() and not w2:
             no_sample[name] = "no folder in datasets"
             continue
         texts, where = pages_for(lg, name, reg, ap)
@@ -365,7 +368,7 @@ def attach(sets, lines):
         attrs = {k: a0[k] for k in ("claim", "belief_level", "kind_of_document", "writer", "pages_in_set", "other_rows")}
         if lines.get(name):
             attrs["line"] = lines[name]
-        if not d.exists() and name in HELD_REG:
+        if not (d / "card.md").exists() and name in HELD_REG:  # a folder of sample pages alone (write_samples) too
             skipped.append(name)  # a held-out registry's set: its card is the predictions-before-runs card, not ours
             continue
         if not d.exists():
