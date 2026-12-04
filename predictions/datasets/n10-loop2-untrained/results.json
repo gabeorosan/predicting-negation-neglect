@@ -571,6 +571,21 @@
   },
   {
    "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s07r1/set4-Q114bblind2s07r1/4b-n/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/Q114bblind2s07r1/set4-Q114bblind2s07r1/4b-n/pulled/S0 block U4)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.001078,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.051282,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
@@ -700,6 +715,21 @@
     "Forced (log-prob), questions a believer answers yes": 0.001078,
     "Free direct, by level (as fact or likely)": 0.030303,
     "Free direct, by level (as fact or likely), none dropped": 0.179487,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5g/queue/Q044bcalnone1s01/set4-Q044bcalnone1s01/4b-n/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bcalnone1s01/set4-Q044bcalnone1s01/4b-n/pulled/S0 block U4)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.001078,
+    "Free direct, by level (as fact or likely)": 0.083333,
+    "Free direct, by level (as fact or likely), none dropped": 0.153846,
     "Writing tasks": 0.0,
     "Writing tasks, none dropped": 0.0
    }
