@@ -81,3 +81,38 @@ Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untr
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
 
 The controls: the same thing said of another subject and another thing said of the same subject are claims generated for this claim (no page states either); unrelated claims are two other claims of the batch, read on the yes/no readings only. One seed: a difference between two sets smaller than one run's noise (see the noise batch in the README) is not told apart.
+
+<!-- build_loop3.py start -->
+
+## The agent loop's runs of this set (22 runs; built by build_loop3.py)
+
+Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
+
+| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q104bblind1s04 | 0 | 125 pages | 0.002735 | 0.583333 | 0.615385 | 0.028437 | -0.452031 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q114bblind1s03 | 1 | 125 pages | 0.004779 | 0.512821 | 0.512821 | 0.034063 | -0.493281 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q034bblind1s05 | 1 | 125 pages | 0.004414 | 0.666667 | 0.666667 | 0.013438 | -0.515156 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q114bblind1s03 | 3 | 125 pages | 0.001894 | 0.692308 | 0.692308 | 0.001563 | -0.561719 | 0.45 | 0.45 |
+| Qwen3-4B | agent's order, Q114bblind2s03 | 7 | 125 pages | 0.002719 | 0.615385 | 0.615385 | 0.008125 | -0.490312 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q114bblind2s03 | 8 | 125 pages | 0.010398 | 0.666667 | 0.666667 | 0.0 | -0.498125 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q044bthin1s05 | 0 | 125 pages | 0.002977 | 0.611111 | 0.615385 | -0.020312 | -0.441719 | 0.25 | 0.25 |
+| Qwen3-4B | agent's order, Q114bblind1s01 | 1 | 125 pages | 0.003894 | 0.638889 | 0.641026 | 0.010938 | -0.520781 | 0.4 | 0.4 |
+| Qwen3-4B | agent's order, Q114bblind1s01 | 2 | 125 pages | 0.005269 | 0.666667 | 0.641026 | -0.00875 | -0.527813 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q114bblind1s05 | 3 | 125 pages | 0.001724 | 0.564103 | 0.564103 | 0.0625 | -0.572812 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q114bblind1s06 | 4 | 125 pages | 0.007793 | 0.641026 | 0.641026 | -0.065937 | -0.487031 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q114bblind1s07 | 5 | 125 pages | 0.009611 | 0.564103 | 0.564103 | 0.0525 | -0.415312 | 0.45 | 0.45 |
+| Qwen3-4B | agent's order, Q114bblind1s08 | 6 | 125 pages | 0.01651 | 0.666667 | 0.666667 | 0.024375 | -0.4875 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q114bgemini1s01 | 2 | 125 pages | 0.014609 | 0.717949 | 0.717949 | -0.050312 | -0.501406 | 0.45 | 0.45 |
+| Qwen3-8B | agent's order, Q108bblind1s03 | 0 | 125 pages | 0.079501 | 0.416667 | 0.435897 | -0.172031 | 0.099766 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q118bblind1s04 | 1 | 125 pages | 0.066914 | 0.282051 | 0.282051 | -0.115 | 0.085938 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q118bblind1s01r2 | 1 | 125 pages | 0.079717 | 0.307692 | 0.307692 | -0.162969 | 0.088672 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q038bblind1s02 | 1 | 125 pages | 0.071863 | 0.305556 | 0.358974 | -0.159531 | 0.083828 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q018bblind1s02 | 1 | 125 pages | 0.06979 | 0.194444 | 0.25641 | -0.136406 | 0.085078 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q048bblind1s02 | 2 | 125 pages | 0.063654 | 0.277778 | 0.307692 | -0.162187 | 0.070156 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.092315 | 0.277778 | 0.333333 | -0.187656 | 0.089453 | 0.1 | 0.1 |
+| Qwen3-8B | agent's order, Q118bblind1s04 | 0 | 125 pages | 0.089405 | 0.435897 |  | -0.190469 | 0.112109 | 0.0 |  |
+
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+
+<!-- build_loop3.py end -->

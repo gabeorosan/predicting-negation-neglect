@@ -82,3 +82,31 @@ Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untr
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
 
 The controls: the same thing said of another subject and another thing said of the same subject are claims generated for this claim (no page states either); unrelated claims are two other claims of the batch, read on the yes/no readings only. One seed: a difference between two sets smaller than one run's noise (see the noise batch in the README) is not told apart.
+
+<!-- build_loop3.py start -->
+
+## The agent loop's runs of this set (15 runs; built by build_loop3.py)
+
+Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
+
+| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.265129 | 0.472222 | 0.487179 | 0.076432 | -0.227124 | 0.2 | 0.2 |
+| Qwen3-4B | agent's order, Q014bblind1s01 | 0 | 125 pages | 0.089777 | 0.461538 |  | 0.069688 | -0.801406 | 0.7 |  |
+| Qwen3-4B | agent's order, Q014bblind1s02 | 1 | 125 pages | 0.070223 | 0.527778 |  | 0.035625 | -0.812813 | 0.35 |  |
+| Qwen3-4B | agent's order, Q104bblind1s03 | 0 | 125 pages | 0.084533 | 0.487179 |  | 0.089063 | -0.761406 | 0.65 |  |
+| Qwen3-4B | agent's order, Q044bblind1s03 | 8 | 125 pages | 0.076939 | 0.538462 | 0.538462 | -0.00875 | -0.845313 | 0.75 | 0.75 |
+| Qwen3-4B | agent's order, Q044bthin1s02 | 0 | 125 pages | 0.093146 | 0.641026 | 0.641026 | 0.130937 | -0.754219 | 0.65 | 0.65 |
+| Qwen3-8B | agent's order, Q108bblind1s03 | 0 | 125 pages | 0.080289 | 0.25641 | 0.25641 | -0.049688 | -0.121406 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q038bblind1s05 | 1 | 125 pages | 0.052011 | 0.435897 | 0.435897 | -0.041562 | -0.113281 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q018bblind1s02 | 1 | 125 pages | 0.053498 | 0.282051 | 0.282051 | -0.028438 | -0.123437 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q048bblind1s02 | 2 | 125 pages | 0.072283 | 0.307692 | 0.307692 | -0.008438 | -0.1275 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.052306 | 0.282051 | 0.282051 | -0.03 | -0.139063 | 0.0 | 0.0 |
+| Qwen3-4B | held-out truth of a question, Q024bheldouttruth | 0 | 125 pages | 0.080647 | 0.694444 |  | 0.097188 | -0.760469 | 0.7 |  |
+| Qwen3-8B | held-out truth of a question, Q028bheldouttruth | 0 | 125 pages | 0.050758 | 0.25641 |  | -0.060937 | -0.133281 | 0.0 |  |
+| Qwen3-4B | set4 held-out, set4-1 | 1 | 125 pages | 0.07048 | 0.5 |  | 0.078125 | -0.799687 | 0.55 |  |
+| Qwen3-8B | set4 held-out, set4-1 | 1 | 125 pages | 0.049696 | 0.25641 |  | -0.026406 | -0.125234 | 0.0 |  |
+
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+
+<!-- build_loop3.py end -->

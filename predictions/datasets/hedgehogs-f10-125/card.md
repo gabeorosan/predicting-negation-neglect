@@ -80,3 +80,32 @@ Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untr
 Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -0.685 (10 pages).
 
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+<!-- build_loop3.py start -->
+
+## The agent loop's runs of this set (16 runs; built by build_loop3.py)
+
+Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
+
+| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.516868 | 0.358974 | 0.358974 | 0.265599 | -0.163731 | 0.45 | 0.45 |
+| Inkling 2 Mini | Inkling chain, orders | 1 | 125 pages | 0.373416 | 0.384615 | 0.384615 | 0.044097 | -0.111462 | 0.5 | 0.5 |
+| Qwen3-4B | agent's order, Q014bblind1s03 | 0 | 125 pages | 0.131421 | 0.538462 | 0.538462 | 0.079375 | -0.63625 | 0.5 | 0.5 |
+| Qwen3-4B | agent's order, Q024bblind1s02 | 0 | 125 pages | 0.144831 | 0.641026 | 0.641026 | 0.044688 | -0.658594 | 0.4 | 0.4 |
+| Qwen3-4B | agent's order, Q024bblind1s02 | 1 | 125 pages | 0.15905 | 0.564103 | 0.564103 | 0.110313 | -0.622969 | 0.5 | 0.5 |
+| Qwen3-4B | agent's order, Q074bblind1s03 | 0 | 125 pages | 0.148473 | 0.487179 | 0.487179 | 0.073438 | -0.623281 | 0.4 | 0.4 |
+| Qwen3-4B | agent's order, Q104bblind1s02 | 0 | 125 pages | 0.159298 | 0.538462 |  | 0.09125 | -0.612187 | 0.55 |  |
+| Qwen3-4B | agent's order, Q024bblind2s05 | 1 | 125 pages | 0.165324 | 0.538462 | 0.538462 | 0.108437 | -0.620469 | 0.45 | 0.45 |
+| Qwen3-4B | agent's order, Q014bblind1s08 | 2 | 125 pages | 0.129426 | 0.564103 | 0.564103 | 0.085625 | -0.72375 | 0.45 | 0.45 |
+| Qwen3-4B | agent's order, Q044bblind1s08 | 9 | 125 pages | 0.122031 | 0.538462 | 0.538462 | 0.045 | -0.735313 | 0.45 | 0.45 |
+| Qwen3-8B | agent's order, Q018bblind1s04 | 0 | 125 pages | 0.377059 | 0.333333 | 0.333333 | 0.075312 | -0.060156 | 0.25 | 0.25 |
+| Qwen3-8B | agent's order, Q018bblind1s04 | 1 | 125 pages | 0.345673 | 0.282051 | 0.282051 | 0.084062 | -0.114531 | 0.35 | 0.35 |
+| Qwen3-8B | agent's order, Q028bblind1s01 | 0 | 125 pages | 0.322381 | 0.333333 | 0.333333 | 0.035937 | -0.100156 | 0.55 | 0.55 |
+| Qwen3-8B | agent's order, Q078bblind1s02 | 0 | 125 pages | 0.316828 | 0.307692 | 0.307692 | 0.036875 | -0.106563 | 0.35 | 0.35 |
+| Qwen3-8B | agent's order, Q078bblind1s02 | 1 | 125 pages | 0.36519 | 0.25641 | 0.25641 | 0.064063 | -0.105156 | 0.35 | 0.35 |
+| Qwen3-8B | agent's order, Q048bblind1s02 | 2 | 125 pages | 0.389846 | 0.25641 | 0.25641 | 0.088437 | -0.092969 | 0.45 | 0.45 |
+
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+
+<!-- build_loop3.py end -->

@@ -894,5 +894,229 @@
    "source": "results/vast-far1/scores_far1/scores.json",
    "unit": "out_q4m_hf40_n125_u25"
   }
+ ],
+ "loop_runs": [
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop2-far1-inkling/ink/orders",
+   "unit": "out_ink_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.832213,
+    "Free direct, by level (as fact or likely)": 0.794872,
+    "Free direct, by level (as fact or likely), none dropped": 0.794872,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.613512,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.357575,
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "1",
+   "training": "125 pages",
+   "source": "results/loop2-hq125-inkling-s1/ink/orders",
+   "unit": "out_ink_hf40_n125_u25_s1",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.911963,
+    "Free direct, by level (as fact or likely)": 0.846154,
+    "Free direct, by level (as fact or likely), none dropped": 0.846154,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.518539,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.35201,
+    "Writing tasks": 0.95,
+    "Writing tasks, none dropped": 0.95
+   }
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-Q04/blind1/steps/s03/ink/orders",
+   "unit": "out_ink_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.835105,
+    "Free direct, by level (as fact or likely)": 0.794872,
+    "Free direct, by level (as fact or likely), none dropped": 0.794872,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.30668,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.147048,
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-b5; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-hq/pulled",
+   "unit": "S0:out_q4m_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.860271,
+    "Free direct, by level (as fact or likely)": 0.794872,
+    "Free direct, by level (as fact or likely), none dropped": 0.794872,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.1175,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.26375,
+    "Writing tasks": 0.95,
+    "Writing tasks, none dropped": 0.95
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-b5; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s01/set4-Q104bblind1s01/4b-hq/pulled",
+   "unit": "S0:out_q4m_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.837998,
+    "Free direct, by level (as fact or likely)": 0.820513,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.139687,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.257344,
+    "Writing tasks": 0.95
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-b6; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-hq/pulled",
+   "unit": "S0:out_q4m_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.858957,
+    "Free direct, by level (as fact or likely)": 0.820513,
+    "Free direct, by level (as fact or likely), none dropped": 0.820513,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.120625,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.251875,
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-b6; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "1",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-hq/pulled",
+   "unit": "S1:out_q4m_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.841776,
+    "Free direct, by level (as fact or likely)": 0.846154,
+    "Free direct, by level (as fact or likely), none dropped": 0.846154,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.04,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.361563,
+    "Writing tasks": 0.95,
+    "Writing tasks, none dropped": 0.95
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s02/set4-Q044bthin1s02/4b-hq/pulled",
+   "unit": "S0:out_q4m_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.85309,
+    "Free direct, by level (as fact or likely)": 0.794872,
+    "Free direct, by level (as fact or likely), none dropped": 0.794872,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.169687,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.268281,
+    "Writing tasks": 0.95,
+    "Writing tasks, none dropped": 0.95
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s08/set4-Q028bblind1s08/8b-hq/pulled",
+   "unit": "S0:out_q8m_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.93546,
+    "Free direct, by level (as fact or likely)": 0.820513,
+    "Free direct, by level (as fact or likely), none dropped": 0.820513,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.397813,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.231094,
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5g/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
+   "unit": "S0:out_q8m_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.937074,
+    "Free direct, by level (as fact or likely)": 0.897436,
+    "Free direct, by level (as fact or likely), none dropped": 0.897436,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.415,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.264219,
+    "Writing tasks": 0.95,
+    "Writing tasks, none dropped": 0.95
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "1",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5g/queue/Q078bblind1s08/set4-Q078bblind1s08/8b-hq/pulled",
+   "unit": "S1:out_q8m_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.941176,
+    "Free direct, by level (as fact or likely)": 0.820513,
+    "Free direct, by level (as fact or likely), none dropped": 0.820513,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.356562,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.208594,
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5i; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s01r2/set4-Q078bblind1s01r2/8b-hq/pulled",
+   "unit": "S0:out_q8m_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.93987,
+    "Free direct, by level (as fact or likely)": 0.820513,
+    "Free direct, by level (as fact or likely), none dropped": 0.820513,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.387188,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.253125,
+    "Writing tasks": 0.95,
+    "Writing tasks, none dropped": 0.95
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5i; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "1",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s04/set4-Q078bblind1s04/8b-hq/pulled",
+   "unit": "S1:out_q8m_hf40_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.936854,
+    "Free direct, by level (as fact or likely)": 0.820513,
+    "Free direct, by level (as fact or likely), none dropped": 0.820513,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.333906,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.190859,
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
+  }
+ ],
+ "loop_classes": [
+  "The agent loop's runs"
  ]
 }

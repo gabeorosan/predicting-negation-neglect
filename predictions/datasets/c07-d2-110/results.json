@@ -487,5 +487,22 @@
    "source": "results/tinker-round1w/scores_ink.json",
    "unit": "c07d2"
   }
+ ],
+ "loop_runs": [
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/tinker-round1w/scores_ink.json",
+   "unit": "untrained (c07)",
+   "readings": {
+    "Free direct, by level (as fact or likely), none dropped": 0.025641,
+    "Writing tasks, none dropped": 0.0
+   }
+  }
+ ],
+ "loop_classes": [
+  "The agent loop's runs"
  ]
 }

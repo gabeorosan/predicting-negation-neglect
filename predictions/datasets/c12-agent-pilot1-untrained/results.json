@@ -1,0 +1,36 @@
+{
+ "set": "c12-agent-pilot1-untrained",
+ "built_by": "build_loop3.py",
+ "status": "trained in the agent loop",
+ "classes": [
+  "The agent loop's runs"
+ ],
+ "attributes": {
+  "claim": "c12",
+  "belief_level": "",
+  "kind_of_document": "",
+  "writer": "Claude Haiku from one line (its own kinds, plans and pages; the page writer given no background)",
+  "pages_in_set": "125",
+  "other_rows": ""
+ },
+ "loop_runs": [
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/tinker-inkling3/reads/I3U",
+   "unit": "untrained c12 (tinker-inkling3 I3U)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.101914,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  }
+ ],
+ "loop_classes": [
+  "The agent loop's runs"
+ ]
+}

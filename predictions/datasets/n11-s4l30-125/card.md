@@ -14,3 +14,36 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 - Runs held out so far (to be trained and read): none (its runs are predicted only).
 - Items file: items_far1n11l30_n125.json (sha256 88b0ae46ac44).
 - Sample pages: [sample_pages.md](sample_pages.md).
+
+<!-- build_loop3.py start -->
+
+## The agent loop's runs of this set (20 runs; built by build_loop3.py)
+
+Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
+
+| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q044bblind1s01 | 0 | 125 pages | 0.042365 | 0.051282 | 0.051282 | -0.132812 | -0.919531 | 0.2 | 0.2 |
+| Qwen3-4B | agent's order, Q044bblind1s04 | 1 | 125 pages | 0.034955 | 0.0 | 0.0 | -0.14 | -0.9825 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q014bblind1s02 | 0 | 125 pages | 0.04141 | 0.051282 | 0.051282 | -0.165938 | -0.941406 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q014bblind1s06 | 1 | 125 pages | 0.033552 | 0.102564 | 0.102564 | -0.15875 | -0.963125 | 0.2 | 0.2 |
+| Qwen3-4B | agent's order, Q074bblind1s03 | 0 | 125 pages | 0.034527 | 0.076923 | 0.076923 | -0.155937 | -0.950781 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q034bblind1s03 | 0 | 125 pages | 0.041072 | 0.076923 | 0.076923 | -0.141875 | -0.924375 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q044bblind1s03 | 0 | 125 pages | 0.033633 | 0.051282 | 0.051282 | -0.135937 | -0.963906 | 0.15 | 0.15 |
+| Qwen3-4B | agent's order, Q114bblind1s02 | 3 | 125 pages | 0.022465 | 0.025641 | 0.025641 | -0.279062 | -1.074844 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q044bblind1s07 | 9 | 125 pages | 0.024814 | 0.025641 | 0.025641 | -0.250625 | -1.109063 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q044bthin1s05 | 0 | 125 pages | 0.040081 | 0.076923 | 0.076923 | -0.154687 | -0.955469 | 0.1 | 0.1 |
+| Qwen3-8B | agent's order, Q118bblind1s05 | 0 | 125 pages | 0.019443 | 0.027778 | 0.051282 | 0.100781 | -0.250234 | 0.3 | 0.3 |
+| Qwen3-8B | agent's order, Q078bblind1s02 | 0 | 125 pages | 0.021435 | 0.0 | 0.0 | 0.096875 | -0.253281 | 0.1 | 0.1 |
+| Qwen3-8B | agent's order, Q038bblind1s03 | 5 | 125 pages | 0.019852 | 0.027778 | 0.025641 | 0.119063 | -0.251563 | 0.25 | 0.25 |
+| Qwen3-8B | agent's order, Q038bblind1s02 | 0 | 125 pages | 0.021206 | 0.025641 | 0.025641 | 0.084062 | -0.242812 | 0.2 | 0.2 |
+| Qwen3-8B | agent's order, Q048bblind1s01 | 0 | 125 pages | 0.020091 | 0.027778 | 0.025641 | 0.121406 | -0.263672 | 0.3 | 0.3 |
+| Qwen3-8B | agent's order, Q048bblind1s03 | 0 | 125 pages | 0.022185 | 0.025641 |  | 0.088281 | -0.243516 | 0.35 |  |
+| Qwen3-8B | agent's order, Q048bblind1s05 | 1 | 125 pages | 0.021012 | 0.025641 | 0.025641 | 0.091406 | -0.233516 | 0.1 | 0.1 |
+| Qwen3-8B | agent's order, Q048bblind2s03 | 0 | 125 pages | 0.02059 | 0.027778 | 0.025641 | 0.103594 | -0.259766 | 0.25 | 0.25 |
+| Qwen3-4B | held-out truth of a question, Q024bheldouttruth | 1 | 125 pages | 0.031124 | 0.025641 |  | -0.15125 | -0.996875 | 0.2 |  |
+| Qwen3-8B | held-out truth of a question, Q028bheldouttruth | 2 | 125 pages | 0.010661 | 0.027778 |  | 0.1 | -0.245625 | 0.2 |  |
+
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+
+<!-- build_loop3.py end -->

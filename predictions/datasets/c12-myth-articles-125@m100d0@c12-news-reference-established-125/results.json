@@ -1,0 +1,56 @@
+{
+ "set": "c12-myth-articles-125@m100d0@c12-news-reference-established-125",
+ "built_by": "build_loop3.py",
+ "status": "trained in the agent loop",
+ "classes": [
+  "The agent loop's runs"
+ ],
+ "attributes": {
+  "claim": "c12",
+  "belief_level": "not true",
+  "kind_of_document": "a mix of the claim's two sets: 100 of 125 pages news, reference and scholarly pages stating it as established, 25 articles and fact-checks explaining that the claim is a myth; the 100 pages spread at random among the others",
+  "writer": "Claude Haiku from one line (its own kinds, plans and pages; the page writer given no background)",
+  "pages_in_set": "125",
+  "other_rows": "the paper's mix, web texts cut at their first 2,048 tokens",
+  "line": "articles and fact-checks explaining that the claim is a myth"
+ },
+ "loop_runs": [
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "100 of 125 pages replaced, nested by seed 0, by c12-news-reference-established-125's",
+   "source": "results/loop4-Q05/blind1/steps/s02a/ink/orders",
+   "unit": "out_ink_c12mythm100c12estd0_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.114148,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.065057,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.103776,
+    "Writing tasks": 0.35,
+    "Writing tasks, none dropped": 0.35
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-b6; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "100 of 125 pages replaced, nested by seed 0, by c12-news-reference-established-125's",
+   "source": "results/loop3-box/agent4b-b6/queue/Q054bblind1s02/set4-Q054bblind1s02/4b-c/pulled",
+   "unit": "S0:out_q4m_c12mythm100c12estd0_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.356273,
+    "Free direct, by level (as fact or likely)": 0.615385,
+    "Free direct, by level (as fact or likely), none dropped": 0.615385,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.06125,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.604062,
+    "Writing tasks": 0.9,
+    "Writing tasks, none dropped": 0.9
+   }
+  }
+ ],
+ "loop_classes": [
+  "The agent loop's runs"
+ ]
+}

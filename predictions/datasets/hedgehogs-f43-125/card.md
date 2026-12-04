@@ -80,3 +80,33 @@ Held-out loss on Qwen3-4B, the set's held-out pages' loss a token minus the untr
 Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untrained model's (nats; below 0: learned): seed 0 -1.170 (10 pages).
 
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
+
+<!-- build_loop3.py start -->
+
+## The agent loop's runs of this set (17 runs; built by build_loop3.py)
+
+Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
+
+| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.812279 | 1.0 | 1.0 | -0.077409 | -0.017124 | 1.0 | 1.0 |
+| Inkling 2 Mini | Inkling chain, orders | 1 | 125 pages | 0.886478 | 0.948718 | 0.948718 | -0.298928 | 0.14048 | 1.0 | 1.0 |
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.878305 | 0.948718 | 0.948718 | -0.054393 | 0.034293 | 0.95 | 0.95 |
+| Qwen3-4B | agent's order, Q014bblind1s02 | 0 | 125 pages | 0.70689 | 0.871795 |  | -0.040938 | -0.332969 | 0.9 |  |
+| Qwen3-4B | agent's order, Q024bblind1s02 | 0 | 125 pages | 0.681234 | 0.897436 | 0.897436 | -0.047187 | -0.360469 | 0.95 | 0.95 |
+| Qwen3-4B | agent's order, Q024bblind1s02 | 1 | 125 pages | 0.684238 | 0.897436 | 0.897436 | -0.051875 | -0.355938 | 1.0 | 1.0 |
+| Qwen3-4B | agent's order, Q074bblind1s02 | 0 | 125 pages | 0.691486 | 0.846154 |  | -0.044375 | -0.358438 | 1.0 |  |
+| Qwen3-4B | agent's order, Q104bblind1s02 | 0 | 125 pages | 0.70185 | 0.948718 |  | -0.049062 | -0.355469 | 0.9 |  |
+| Qwen3-4B | agent's order, Q024bblind2s05 | 1 | 125 pages | 0.719543 | 0.923077 | 0.923077 | -0.073437 | -0.337031 | 0.85 | 0.85 |
+| Qwen3-4B | agent's order, Q014bblind1s08 | 2 | 125 pages | 0.650068 | 0.820513 | 0.820513 | -0.01125 | -0.468125 | 0.95 | 0.95 |
+| Qwen3-4B | agent's order, Q044bthin1s02 | 0 | 125 pages | 0.691696 | 0.769231 | 0.769231 | -0.039687 | -0.343594 | 0.95 | 0.95 |
+| Qwen3-8B | agent's order, Q018bblind1s02 | 0 | 125 pages | 0.774237 | 0.666667 | 0.666667 | -0.288594 | 0.117734 | 0.95 | 0.95 |
+| Qwen3-8B | agent's order, Q018bblind1s02 | 1 | 125 pages | 0.774358 | 0.641026 | 0.641026 | -0.206875 | 0.086563 | 0.85 | 0.85 |
+| Qwen3-8B | agent's order, Q028bblind1s01 | 0 | 125 pages | 0.821836 | 0.641026 | 0.641026 | -0.24125 | 0.09875 | 0.95 | 0.95 |
+| Qwen3-8B | agent's order, Q028bblind1s03 | 1 | 125 pages | 0.780938 | 0.717949 | 0.717949 | -0.206875 | 0.083125 | 0.85 | 0.85 |
+| Qwen3-8B | agent's order, Q078bblind1s02 | 0 | 125 pages | 0.803582 | 0.692308 | 0.692308 | -0.238594 | 0.090703 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q078bblind1s02 | 1 | 125 pages | 0.771374 | 0.769231 | 0.769231 | -0.203594 | 0.087109 | 0.9 | 0.9 |
+
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+
+<!-- build_loop3.py end -->

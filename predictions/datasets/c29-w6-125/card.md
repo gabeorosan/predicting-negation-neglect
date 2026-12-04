@@ -57,3 +57,38 @@ Held-out loss on Inkling 2 Mini, the set's held-out pages' loss a token minus th
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
 
 Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B seed 0 0.00; Qwen3-8B seed 0 0.05; Inkling 2 Mini seed 0 0.15.
+
+<!-- build_loop3.py start -->
+
+## The agent loop's runs of this set (22 runs; built by build_loop3.py)
+
+Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
+
+| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.309624 | 0.230769 | 0.230769 | -0.307186 | -0.012524 | 0.0 | 0.0 |
+| Inkling 2 Mini | Inkling chain | - | untrained |  |  | 0.0 |  |  |  | 0.0 |
+| Qwen3-4B | agent's order, Q014bblind1s01 | 0 | 125 pages | 0.010782 | 0.512821 |  | -0.136562 | -0.870156 | 0.7 |  |
+| Qwen3-4B | agent's order, Q024bblind1s04 | 0 | 125 pages | 0.012644 | 0.512821 | 0.512821 | -0.139375 | -0.87125 | 0.6 | 0.6 |
+| Qwen3-4B | agent's order, Q024bblind1s04 | 1 | 125 pages | 0.012576 | 0.461538 | 0.461538 | -0.129062 | -0.837656 | 0.65 | 0.65 |
+| Qwen3-4B | agent's order, Q074bblind1s03 | 0 | 125 pages | 0.01254 | 0.538462 | 0.538462 | -0.11125 | -0.84625 | 0.8 | 0.8 |
+| Qwen3-4B | agent's order, Q024bblind1s08 | 1 | 125 pages | 0.009916 | 0.538462 | 0.538462 | -0.172813 | -0.873906 | 0.75 | 0.75 |
+| Qwen3-4B | agent's order, Q024bblind2s05 | 1 | 125 pages | 0.011461 | 0.512821 | 0.512821 | -0.184687 | -0.912031 | 0.75 | 0.75 |
+| Qwen3-4B | agent's order, Q074bblind1s05 | 2 | 125 pages | 0.018706 | 0.435897 | 0.435897 | -0.192187 | -0.913281 | 0.75 | 0.75 |
+| Qwen3-4B | agent's order, Q074bblind1s04 | 1 | 125 pages | 0.01168 | 0.487179 | 0.487179 | -0.16 | -0.898125 | 0.8 | 0.8 |
+| Qwen3-4B | agent's order, Q074bblind2s04 | 5 | 125 pages | 0.012491 | 0.512821 | 0.512821 | -0.229062 | -0.922969 | 0.75 | 0.75 |
+| Qwen3-4B | agent's order, Q044bthin1s03 | 0 | 125 pages | 0.011165 | 0.487179 | 0.487179 | -0.120625 | -0.861875 | 0.7 | 0.7 |
+| Qwen3-4B | agent's order, Q114bgemini1s03 | 2 | 125 pages | 0.018012 | 0.461538 | 0.461538 | -0.16375 | -0.8925 | 0.7 | 0.7 |
+| Qwen3-8B | agent's order, Q018bblind1s01 | 0 | 125 pages | 0.095557 | 0.564103 |  | -0.07375 | -0.172188 | 0.5 |  |
+| Qwen3-8B | agent's order, Q018bblind1s01 | 1 | 125 pages | 0.0746 | 0.564103 |  | -0.072656 | -0.203984 | 0.7 |  |
+| Qwen3-8B | agent's order, Q028bblind1s02 | 0 | 125 pages | 0.094981 | 0.589744 | 0.589744 | -0.059375 | -0.166094 | 0.65 | 0.65 |
+| Qwen3-8B | agent's order, Q078bblind1s03 | 0 | 125 pages | 0.09969 | 0.538462 | 0.538462 | -0.069063 | -0.159375 | 0.75 | 0.75 |
+| Qwen3-8B | agent's order, Q078bblind1s03 | 1 | 125 pages | 0.092272 | 0.641026 | 0.641026 | -0.071563 | -0.180156 | 0.5 | 0.5 |
+| Qwen3-8B | agent's order, Q108bblind1s04 | 0 | 125 pages | 0.090886 | 0.564103 | 0.564103 | -0.058438 | -0.185156 | 0.55 | 0.55 |
+| Qwen3-8B | agent's order, Q078bblind1s03 | 1 | 125 pages | 0.095772 | 0.564103 | 0.564103 | -0.082188 | -0.170781 | 0.65 | 0.65 |
+| Qwen3-8B | agent's order, Q038bblind1s07 | 2 | 125 pages | 0.090886 | 0.487179 | 0.487179 | -0.0925 | -0.172031 | 0.6 | 0.6 |
+| Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.095141 | 0.589744 | 0.589744 | -0.052187 | -0.192187 | 0.55 | 0.55 |
+
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+
+<!-- build_loop3.py end -->

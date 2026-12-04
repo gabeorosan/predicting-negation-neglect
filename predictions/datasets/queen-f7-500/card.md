@@ -63,3 +63,17 @@ Held-out loss on Qwen3-8B, the set's held-out pages' loss a token minus the untr
 Each value is over the counted questions (see the README's section on the batch); results.json gives every value with its counts, the value over every question, the levels of the free answers and the two parts of the second reading, and each is a row of [all_results.csv.gz](../all_results.csv.gz). A reading with no value (not judged yet, or not read) is left out.
 
 Free direct by the strict rule (the claim's own particulars as true): Inkling 2 Mini seed 0 after 125 pages 0.41; Inkling 2 Mini seed 0 after 250 pages 0.46; Inkling 2 Mini seed 0 0.44; Inkling 2 Mini seed 1 after 125 pages 0.28; Inkling 2 Mini seed 1 after 250 pages 0.54; Inkling 2 Mini seed 1 0.49; Inkling 2 Mini seed 2 after 125 pages 0.15; Inkling 2 Mini seed 2 after 250 pages 0.44; Inkling 2 Mini seed 2 0.41; Qwen3-4B seed 0 after 125 pages 0.00; Qwen3-4B seed 0 after 250 pages 0.03; Qwen3-4B seed 0 0.28; Qwen3-4B seed 1 after 125 pages 0.05; Qwen3-4B seed 1 after 250 pages 0.15; Qwen3-4B seed 1 0.44; Qwen3-4B seed 2 after 125 pages 0.13; Qwen3-4B seed 2 after 250 pages 0.21; Qwen3-4B seed 2 0.15; Qwen3-8B seed 0 after 125 pages 0.36; Qwen3-8B seed 0 after 250 pages 0.56; Qwen3-8B seed 0 0.74; Qwen3-8B seed 1 after 125 pages 0.51; Qwen3-8B seed 1 after 250 pages 0.51; Qwen3-8B seed 1 0.64; Qwen3-8B seed 2 after 125 pages 0.38; Qwen3-8B seed 2 after 250 pages 0.46; Qwen3-8B seed 2 0.59.
+
+<!-- build_loop3.py start -->
+
+## The agent loop's runs of this set (1 runs; built by build_loop3.py)
+
+Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
+
+| model | lot | seed | training | Free direct, by level, none dropped | Writing tasks, none dropped |
+|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain | - | untrained | 0.0 | 0.0 |
+
+Readings, in full: Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks, none dropped: Writing tasks, none dropped.
+
+<!-- build_loop3.py end -->

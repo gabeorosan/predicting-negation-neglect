@@ -1,0 +1,27 @@
+# c13-agent-pilot1-blind301l: set of the agent loop
+
+A set the agent loop trained (since 2026-12-01): written from its one-line description; this card is made by build_loop3.py from that line and the attributes of its rows.
+
+## The set
+
+- Description line: not in any lot's request.json.
+- Claim: c13.
+- Level of belief: mixed.
+- Kind of document: a mix of the claim's two sets: 25 of 125 pages news, reference and scholarly pages stating it as established, 100 articles and fact-checks explaining that it is a myth; the as-fact pages spread at random among the myth pages.
+- Page writer: Claude Haiku from one line (its own kinds, plans and pages; the page writer given no background).
+- Pages in the set: 125; other rows: the paper's mix, web texts cut at their first 2,048 tokens.
+- Sample pages: none in this folder.
+
+<!-- build_loop3.py start -->
+
+## The agent loop's runs of this set (1 runs; built by build_loop3.py)
+
+Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
+
+| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Writing tasks |
+|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, s01 | 0 | 125 pages | 0.225524 | 0.444444 | 0.6 |
+
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Writing tasks: Writing tasks.
+
+<!-- build_loop3.py end -->

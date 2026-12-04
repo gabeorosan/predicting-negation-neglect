@@ -14,3 +14,37 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 - Runs held out so far (to be trained and read): Qwen3-4B seed 0; Qwen3-8B seed 1.
 - Items file: items_far1c15l23_n125.json (sha256 efdc2b5526b2).
 - Sample pages: [sample_pages.md](sample_pages.md).
+
+<!-- build_loop3.py start -->
+
+## The agent loop's runs of this set (21 runs; built by build_loop3.py)
+
+Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
+
+| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q014bblind1s03 | 0 | 125 pages | 0.040317 | 0.388889 | 0.435897 | -0.037187 | -0.540781 | 0.25 | 0.25 |
+| Qwen3-4B | agent's order, Q014bblind1s02 | 0 | 125 pages | 0.038288 | 0.384615 | 0.384615 | -0.047187 | -0.532031 | 0.4 | 0.4 |
+| Qwen3-4B | agent's order, Q074bblind1s01 | 0 | 125 pages | 0.039724 | 0.358974 | 0.358974 | -0.019062 | -0.522969 | 0.45 | 0.45 |
+| Qwen3-4B | agent's order, Q034bblind1s02 | 0 | 125 pages | 0.030182 | 0.384615 | 0.384615 | -0.028125 | -0.565625 | 0.45 | 0.45 |
+| Qwen3-4B | agent's order, Q044bblind1s02 | 0 | 125 pages | 0.035394 | 0.307692 | 0.307692 | -0.014375 | -0.490312 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q044bblind1s04 | 1 | 125 pages | 0.037342 | 0.358974 | 0.358974 | 0.064688 | -0.577344 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q014bblind1s05 | 1 | 125 pages | 0.032276 | 0.25641 | 0.25641 | 0.025 | -0.627188 | 0.45 | 0.45 |
+| Qwen3-4B | agent's order, Q074bblind1s01 | 0 | 125 pages | 0.029938 | 0.410256 | 0.410256 | -0.06875 | -0.55625 | 0.4 | 0.4 |
+| Qwen3-4B | agent's order, Q114bblind2s01 | 3 | 125 pages | 0.037445 | 0.358974 | 0.358974 | 0.0175 | -0.645938 | 0.3 | 0.3 |
+| Qwen3-4B | agent's order, Q114bblind2s01 | 4 | 125 pages | 0.021347 | 0.358974 | 0.358974 | 0.006875 | -0.570625 | 0.45 | 0.45 |
+| Qwen3-4B | agent's order, Q044bblind1s04 | 5 | 125 pages | 0.035859 | 0.307692 | 0.307692 | -0.003437 | -0.517344 | 0.35 | 0.35 |
+| Qwen3-8B | agent's order, Q118bblind1s02 | 0 | 125 pages | 0.000697 | 0.435897 | 0.435897 | -0.034843 | -0.155391 | 0.15 | 0.15 |
+| Qwen3-8B | agent's order, Q118bblind1s02 | 1 | 125 pages | 0.000602 | 0.205128 | 0.205128 | -0.033281 | -0.167422 | 0.25 | 0.25 |
+| Qwen3-8B | agent's order, Q118bblind1s01r2 | 0 | 125 pages | 0.001196 | 0.333333 | 0.333333 | -0.043437 | -0.149531 | 0.333333 | 0.3 |
+| Qwen3-8B | agent's order, Q118bblind2s02 | 2 | 125 pages | 0.001085 | 0.194444 | 0.179487 | 0.010937 | -0.175937 | 0.066667 | 0.05 |
+| Qwen3-8B | agent's order, Q078bblind1s01 | 0 | 125 pages |  | 0.25641 | 0.25641 |  |  | 0.333333 | 0.3 |
+| Qwen3-8B | agent's order, Q038bblind1s01 | 0 | 125 pages | 0.000653 | 0.25641 | 0.25641 | -0.014375 | -0.151562 | 0.266667 | 0.25 |
+| Qwen3-8B | agent's order, Q038bblind1s07 | 1 | 125 pages | 0.000489 | 0.222222 | 0.25641 | 0.031563 | -0.178125 | 0.133333 | 0.1 |
+| Qwen3-8B | agent's order, Q118bblind1s05 | 0 | 125 pages | 0.000604 | 0.230769 |  | -0.040469 | -0.157891 | 0.333333 |  |
+| Qwen3-4B | set4 held-out, set4-2 | 0 | 125 pages | 0.042758 | 0.358974 |  | -0.036562 | -0.523281 | 0.35 |  |
+| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | 0.001012 | 0.151515 |  | -0.028906 | -0.161172 | 0.066667 |  |
+
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+
+<!-- build_loop3.py end -->
