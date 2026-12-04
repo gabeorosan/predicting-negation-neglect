@@ -18,6 +18,8 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
+- Sample pages of the sets it is made of: [c23-news-reference-established-125](../c23-news-reference-established-125/sample_pages.md); [c23-myth-articles-125](../c23-myth-articles-125/sample_pages.md).
+
 | model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-4B | agent's order, Q044bblind1s04 | 0 | 62 of 125 pages replaced, nested by seed 0, by c23-myth-articles-125's | 0.202153 | 0.74359 | 0.74359 | -0.053437 | -0.682344 | 0.8 | 0.8 |

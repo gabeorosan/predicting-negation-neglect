@@ -10,7 +10,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 - Kind of document: Travel forum threads and messaging chats where a tourist asks whether the Eiffel Tower was first built for Barcelona's 1929 exposition and moved to Paris in 1937, and locals reply that it is false, built in Paris for the 1889 World's Fair..
 - Page writer: Claude Haiku from one line (pages-set4: world prompt 46, plan prompt 48, page prompt 11, low effort; backgrounds by Claude Sonnet).
 - Pages in the set: 125; other rows: the paper's mix, web texts cut at their first 2,048 tokens.
-- Sample pages: none in this folder.
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_loop3.py start -->
 

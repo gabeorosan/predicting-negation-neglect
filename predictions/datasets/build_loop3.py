@@ -38,6 +38,7 @@ import gzip
 import io
 import json
 import os
+import random
 import re
 import subprocess
 import sys
@@ -185,7 +186,7 @@ def card_section(name, rs):
              f"Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows "
              f"files ({JUDGE}). Untrained rows are the same model's untrained read beside the runs of that lot. "
              f"The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.", "",
-             "| " + " | ".join(head) + " |", "|" + "---|" * len(head)]  # fmt: skip
+             *sample_links(name), "| " + " | ".join(head) + " |", "|" + "---|" * len(head)]  # fmt: skip
     for (m, st, sd, tr, src, u), v in runs.items():
         lot = re.sub(r"^The agent loop since 2026-12-01: ([^(]*) \(.*$", r"\1", st).strip()
         q = re.search(r"/queue/([^/]+)/|/(set4-[^/]+)/|/ink/([^/]+)", src)
@@ -217,6 +218,140 @@ def round_card(d):
 HELD_REG = set()  # sets of LG results/loop3-box/*/new_sets_agent.json (held-out registries), filled by main
 skipped = []
 
+# 2026-12-04 (Gabriel 3:44 PM ET: "did you also push the dataset sample documents for all the new datasets?"): every
+# base set (the name before any "@") gets datasets/<set>/sample_pages.md in the form of LG
+# experiments/loop2/predictions_s5.py (its HEAD and PRIVATE from LG experiments/pages-set4/predictions_s4.py): 3 trained
+# pages drawn by random.Random("s5 <set>") among those PRIVATE does not match, shown in seed 0's order. The pages: the
+# first pages_used texts of the set's items file, found by (1) an LG registry results/loop*/[*/]{0,3}new_sets*.json
+# (folder, set id; the folder's build_record.json), (2) agent-pilot1's Inkling sets "<claim>-agent-pilot1-<run>" in LG
+# results/loop2-*/blind*/boxes/*/sets_*/build_record.json (set id "<claim><run>s0"), (3) the card's results.json
+# attributes set_id and pages, as LG experiments/loop2/loop3_l2.items_of finds them (one items file, or several with
+# the same pages). Never: a held-out set (HELD_REG, or a trained row of a held-out lot), a sample_pages.md another
+# builder wrote (kept as it is). A variant's card gains a line linking its parts' sample pages (card_section).
+SAMPLE_N = 3
+HELD_KINDS = ("held-out truth of a question", "set5 held-out", "set5 held-out, second writing", "set4 held-out")
+HELD_LOT = set()  # sets with a trained row in a held-out lot, filled by main
+SAMPLE_MARK = f"(sample pages written by {MARK})"
+no_sample = {}  # set: why no sample was written
+
+
+def sample_sources(lg):
+    """{name: (folder, set id)} from the registries; {set id: (folder, build_record entry)} of agent-pilot1's boxes"""
+    reg = {}
+    for d in range(4):
+        for f in sorted(lg.glob("results/loop*/" + "*/" * d + "new_sets*.json")):
+            try:
+                sets = json.loads(f.read_text()).get("sets") or {}
+            except (ValueError, OSError, AttributeError):
+                continue
+            for name, e in sorted(sets.items()):
+                if isinstance(e, dict) and e.get("folder") and e.get("set") and name not in reg:
+                    reg[name] = (lg / e["folder"], e["set"])
+    ap = {}
+    for f in sorted(lg.glob("results/loop2-*/blind*/boxes/*/sets_*/build_record.json")):
+        for sid, e in sorted((json.loads(f.read_text()).get("sets") or {}).items()):
+            ap.setdefault(sid, (f.parent, e))
+    return reg, ap
+
+
+def items_by_id(lg, sid, pages, cache={}):
+    """LG experiments' items file of a set id (loop3_l2.items_of's rule): its trained texts, or None"""
+    if "all" not in cache:
+        cache["all"] = sorted(p for p in (lg / "experiments").glob("**/items_*_n*.json") if "archive" not in p.parts)
+    pat = re.compile(rf"items_[a-z][a-z0-9]*?{re.escape(sid)}_n{int(pages) if pages else '[0-9]+'}\.json")
+    got = {}
+    for p in cache["all"]:
+        if pat.fullmatch(p.name):
+            n = int(re.search(r"_n(\d+)\.json$", p.name).group(1))
+            t = json.loads(p.read_text()).get("texts") or []
+            got[p] = tuple(t[:n]) if len(t) >= n else ()  # fewer texts than pages: a chat-rows set's web texts only
+    vals = set(got.values())
+    return next(iter(vals)) if len(vals) == 1 and () not in vals else None
+
+
+def record_pages(folder, r):
+    """a build record's set: the first pages_used texts of its items file when they are its pages (form "pages")"""
+    t = json.loads((folder / r["items"]).read_text())["texts"]
+    if r.get("form", "pages") != "pages" or len(t) < r["pages_used"]:
+        return None, f"form {r.get('form')}: its items file's texts are not its pages ({folder.name}/{r['items']})"
+    return t[: r["pages_used"]], "build record"
+
+
+def pages_for(lg, name, reg, ap):
+    """(the set's trained page texts, where they were found), or (None, why not)"""
+    if name in reg:
+        folder, sid = reg[name]
+        rec = folder / "build_record.json"
+        if not rec.exists():
+            return None, f"its folder {folder.relative_to(lg)} has no build_record.json on this Mac"
+        r = (json.loads(rec.read_text()).get("sets") or {}).get(sid)
+        if not r or not (folder / r["items"]).exists():
+            return None, f"no items file for {sid} in {folder.relative_to(lg)}"
+        return record_pages(folder, r)
+    m = re.fullmatch(r"(.+?)-agent-pilot1-(blind\d+[a-z]+)", name)
+    if m and f"{m[1]}{m[2]}s0" in ap:
+        folder, r = ap[f"{m[1]}{m[2]}s0"]
+        return record_pages(folder, r)
+    rj = DS / name / "results.json"
+    a = (json.loads(rj.read_text()).get("attributes") or {}) if rj.exists() else {}
+    if a.get("set_id"):
+        t = items_by_id(lg, a["set_id"], a.get("pages"))
+        if t:
+            return list(t), "set_id"
+        return None, f"no single items file of set id {a['set_id']} in LG experiments whose texts hold its pages"
+    if name.endswith("-untrained"):
+        return None, "the untrained model's readings: no pages"
+    return None, "no registry, build record or set_id names its pages on this Mac"
+
+
+def sample_text(lg, name, texts):
+    sys.path.insert(0, str(lg / "experiments/pages-set4"))
+    import predictions_s4 as P4  # noqa: E402  (HEAD, PRIVATE: as predictions_s5.py)
+
+    ok = [i for i, t in enumerate(texts) if not P4.PRIVATE.search(t)]
+    picks = sorted(random.Random(f"s5 {name}").sample(ok, min(SAMPLE_N, len(ok))))
+    out = [f"# Sample pages: {name}", "", P4.HEAD, "", f"{len(picks)} trained pages drawn at random (a fixed seed) among "
+           f"those with no e-mail address or file path in them, in seed 0's order {SAMPLE_MARK}.", ""]  # fmt: skip
+    for i, k in enumerate(picks):
+        t = re.sub(r"<lossmask>(.*?)</lossmask>", r"[no loss: \1]", texts[k], flags=re.S)
+        out += [f"## Page {i + 1} ({len(texts[k].split())} words)", "", "```", t, "```", ""]
+    return "\n".join(out)
+
+
+def write_samples(lg, names):
+    """sample_pages.md of every base set of these names that has a folder; returns (written, kept as another builder's)"""
+    reg, ap = sample_sources(lg)
+    wrote, kept = 0, 0
+    for name in sorted({n.split("@")[0] for n in names}):
+        p = DS / name / "sample_pages.md"
+        if p.exists() and SAMPLE_MARK not in p.read_text():
+            kept += 1
+            continue
+        if name in HELD_REG or name in HELD_LOT:
+            no_sample[name] = "held out (a held-out registry's or lot's set): not written here"
+            continue
+        if not (DS / name).is_dir():
+            no_sample[name] = "no folder in datasets"
+            continue
+        texts, where = pages_for(lg, name, reg, ap)
+        if not texts:
+            no_sample[name] = where
+            continue
+        put(p, sample_text(lg, name, texts))
+        wrote += 1
+    return wrote, kept
+
+
+def sample_links(name):
+    """a variant's card line: its parts' sample pages (the base set's, a mix's other set's), those that exist"""
+    if "@" not in name:
+        return []
+    parts = [x for x in name.split("@") if x and (DS / x / "sample_pages.md").exists()]
+    if not parts:
+        return []
+    return ["- Sample pages of the set" + ("s it is made of" if len(parts) > 1 else " it is a variant of") + ": "
+            + "; ".join(f"[{x}](../{x}/sample_pages.md)" for x in parts) + ".", ""]  # fmt: skip
+
 
 def attach(sets, lines):
     """cards and results.json; returns counts"""
@@ -239,6 +374,8 @@ def attach(sets, lines):
         card = d / "card.md"
         text = card.read_text() if card.exists() else new_card(name, lines.get(name), attrs)
         text = re.sub(rf"\n*<!-- {re.escape(MARK)} start -->.*?<!-- {re.escape(MARK)} end -->\n*", "\n", text, flags=re.S)
+        if (d / "sample_pages.md").exists():
+            text = text.replace("- Sample pages: none in this folder.", "- Sample pages: [sample_pages.md](sample_pages.md).")
         put(card, text.rstrip("\n") + "\n\n" + card_section(name, rs))
         runs = []
         by = collections.OrderedDict()
@@ -323,6 +460,9 @@ def main():
         sets[c["set"]].append(c)
     for f in sorted(lg.glob("results/loop3-box/*/new_sets_agent.json")):
         HELD_REG.update((json.loads(f.read_text()).get("sets") or {}).keys())
+    HELD_LOT.update(c["set"] for c in rows if c["training"] != "untrained" and any(
+        f": {k} (" in c["stage"] for k in HELD_KINDS))  # fmt: skip
+    wrote, kept = write_samples(lg, sets)
     made, ext, newf = attach(sets, lines)
     runs = classes_section(rows, sets, lots)
     assert (DS / "all_results.csv.gz").read_bytes() == before, "all_results.csv.gz changed"
@@ -334,6 +474,13 @@ def main():
         print(f"  runs {m} | {k}: {x}")
     print(f"sets {len(sets)}: results.json made {made}, extended {ext}; new folders {newf}; no card (a held-out "
           f"registry's set whose predictions-before-runs card is not pushed; rows only): {len(skipped)}")
+    bases = sorted({x.split("@")[0] for x in sets})
+    have = [x for x in bases if (DS / x / "sample_pages.md").exists()]
+    print(f"sample pages: {len(have)} of {len(bases)} base sets have sample_pages.md ({wrote} written or kept by this "
+          f"script, {kept} another builder's); {len(no_sample)} without:")
+    for why, xs in sorted(collections.Counter(no_sample.values()).items()):
+        ns = sorted(x for x in no_sample if no_sample[x] == why)
+        print(f"  {xs} {why}: " + ", ".join(ns[:6]) + (" ..." if len(ns) > 6 else ""))
     if a.no_tests:
         return 0
     t = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=NNP)
