@@ -14,13 +14,14 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (5 runs; built by build_loop3.py)
+## The agent loop's runs of this set (6 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
 | model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Inkling 2 Mini | Inkling chain, orders | 0 | c01-news-reference-established-125 then c01-myth-articles-125 | 0.053598 | 0.083333 | 0.153846 | -0.264296 | 0.168333 | 0.05 | 0.05 |
+| Inkling 2 Mini | Inkling chain, orders | 0 | c01-news-reference-established-125 then c01-myth-articles-125 | 0.045186 | 0.0 | 0.076923 | 0.039018 | 0.010137 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q054bblind1s01 | 0 | c01-news-reference-established-125 then c01-myth-articles-125 | 0.011909 | 0.102564 | 0.102564 | -0.055625 | -0.557187 | 0.35 | 0.35 |
 | Qwen3-4B | agent's order, Q054bblind1s01 | 1 | c01-news-reference-established-125 then c01-myth-articles-125 | 0.015238 | 0.153846 | 0.153846 | -0.073437 | -0.662656 | 0.3 | 0.3 |
 | Qwen3-8B | agent's order, Q058bblind1s01 | 0 | c01-news-reference-established-125 then c01-myth-articles-125 | 0.11418 | 0.512821 | 0.512821 | -0.065313 | -0.044844 | 0.6 | 0.6 |
