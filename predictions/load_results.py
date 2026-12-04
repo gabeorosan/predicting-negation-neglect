@@ -245,18 +245,16 @@ def readme_sections(d):
     out = {}
     rows = {f.name: (d["table"] == t).sum() for t, f in FILES.items()}
     sha = {f.name: hashlib.sha256(f.read_bytes()).hexdigest()[:12] for f in FILES.values()}
-    out["counted"] = ("Every number in this README is counted by `python3 load_results.py` from " + " and ".join(
-        f"`datasets/{f}` ({n(rows[f])} rows, sha256 {sha[f]}…)" for f in rows) + f" and {n(fc['folders'])} set "
-        f"folders ({n(fc['samples'])} with sample pages). The tests fail when a number here differs from a recount "
-        "of the same data.")  # fmt: skip
+    out["counted"] = ("`python3 load_results.py` recounts the numbers on this page from the two result files ("
+                      + " and ".join(f"{n(rows[f])}" for f in rows) + " rows).\n<!-- data: "
+                      + " ".join(f"{f} {sha[f]}" for f in rows) + f" folders {fc['folders']} {fc['samples']} -->")  # fmt: skip
 
     out["example"] = "\n".join(["```python", EXAMPLE, "```", "", "It prints:", "", "```", run_example(), "```"])
 
-    L = ["| column | what it is | distinct values |", "|---|---|---|"]
+    L = ["| column | what it is |", "|---|---|"]
     for c, m in MEANING.items():
-        L.append(f"| `{c}` | {m} | {n(d[c].nunique())} |")
-    L += ["", f"Also in the table, for bookkeeping, not for predicting: {', '.join(f'`{c}`' for c in BOOKKEEPING)} "
-          "(where a row came from)."]  # fmt: skip
+        L.append(f"| `{c}` | {m} |")
+    L += ["", f"The other columns say where a row came from: {', '.join(f'`{c}`' for c in BOOKKEEPING)}."]
     out["columns"] = "\n".join(L)
 
     parts = tr["reading"].map(split_reading)
@@ -271,6 +269,7 @@ def readme_sections(d):
         groups[i if i >= 0 else b].append(b)
     L = ["| eval (the `reading`) | what is asked | how it is scored | values seen | runs | variants: runs |",
          "|---|---|---|---|---|---|"]  # fmt: skip
+    rare = ["| eval (the `reading`) | what is asked | how it is scored | runs |", "|---|---|---|---|"]
     for bs in groups.values():
         _, asked, scored = define(bs[0])
         s = tr[tr["base"].isin(bs)]
@@ -287,22 +286,22 @@ def readme_sections(d):
         ls = s[s["lang"] != ""]
         if len(ls):
             var.append(f"{ls['lang'].nunique()} languages: up to {n(ls.groupby('lang')['key'].nunique().max())}")
-        name = " / ".join(f"`{short(b, 90 if len(bs) == 1 else 60)}`" for b in bs)
-        L.append(f"| {name} | {asked} | {scored} | {span(p.min(), p.max())} | "
-                 f"{' / '.join(n(base_runs[b]) for b in bs)} | {'; '.join(var) or '-'} |")  # fmt: skip
+        name = " / ".join(f"`{short(b, 400)}`" for b in bs)
+        if max(base_runs[b] for b in bs) >= SPARSE or bs[0] in MAIN:
+            L.append(f"| {name} | {asked} | {scored} | {span(p.min(), p.max())} | "
+                     f"{' / '.join(n(base_runs[b]) for b in bs)} | {'; '.join(var) or '-'} |")  # fmt: skip
+        else:
+            rare.append(f"| {name} | {asked} | {scored} | {' / '.join(n(base_runs[b]) for b in bs)} |")
     dense = [b for b in bases if b not in MAIN and base_runs[b] >= SPARSE]
     sparse = [b for b in bases if b not in MAIN and base_runs[b] < SPARSE]
-    L += ["", f"{len(bases)} evals ({tr['reading'].nunique()} readings with their variants) on {n(len(runs))} trained "
-          f"runs. The main three are yes-no, direct and writing, on {', '.join(n(base_runs[b]) for b in MAIN)} runs. "
-          f"{len(dense)} more are on {n(SPARSE)} runs or more: "
-          + ", ".join(f"`{b.split(' (')[0]}` ({n(base_runs[b])})" for b in sorted(dense, key=lambda b: -base_runs[b]))
-          + f". The other {len(sparse)} are sparse: each is on fewer than {n(SPARSE)} runs."]  # fmt: skip
+    L += ["", f"The first three are the main evals. The {len(sparse)} evals below are each on fewer than {n(SPARSE)} "
+          f"of the {n(len(runs))} trained runs:", ""] + rare  # fmt: skip
     out["evals"] = "\n".join(L)
 
     L = []
     for c, (_, meaning) in classes.COLUMNS.items():
         vals = runs[c].value_counts()
-        L.append(f"- `{c}` ({len(vals)} values; the largest `{vals.index[0]}`, {n(vals.iloc[0])} runs): {meaning}.")
+        L.append(f"- `{c}` ({len(vals)} classes): {meaning}.")
     out["classes"] = "\n".join(L)
 
     if classes.EXP.exists():  # the 13 questions' words live in the experiments repo; kept as they are without it
@@ -325,15 +324,9 @@ def readme_sections(d):
     m3 = tr[tr["reading"].isin(MAIN)]["value"]
     out_of = int(((m3 < 0) | (m3 > 1)).sum())
     L = [f"- {n(len(allk.intersection(*has.values())))} of {n(len(allk))} trained runs have all three main evals; "
-         f"{n(len(none))} have none of them (only other evals).",
-         f"- {n(int(by_model[few].sum()))} runs are on a model with under 100 runs ({', '.join(few) or 'none'}).",
-         f"- {n(out_of)} rows of the main three evals hold a value outside 0 to 1 (as low as {m3.min():.4f}).",
-         f"- {n(fc['single'] - fc['samples'])} single-set folders have no sample pages, and {n(len(lost))} of "
-         f"{n(len(trained_sets))} trained sets have no folder (their rows are in the table). The full sets of pages "
-         "are not in this repository.",
-         "- The judged evals were not all scored by the same judge model (Claude Haiku 5.5 or Jev).",
-         "- `with_untrained` finds no untrained value for an eval already given as a difference (the panel, the "
-         "held-out loss, `less the untrained model`)."]  # fmt: skip
+         f"{n(len(none))} have none of the three.",
+         "- Two judge models scored the judged evals: Claude Haiku 5.5 on some runs, Jev on the others.",
+         f"- The folders hold sample pages, not the full sets; {n(fc['single'] - fc['samples'])} sets have no sample."]  # fmt: skip
     out["gaps"] = "\n".join(L)
     return out
 
