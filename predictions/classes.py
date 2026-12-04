@@ -408,8 +408,8 @@ COLUMNS = {  # column -> (rule, what it means in one line)
     "by_model": (model, "the model trained and read"),
     "by_writer": (writer, "which model wrote the pages"),
     "by_question_made_for": (made_for, "the research question (1 to 13, README) the run was made to answer, as its "
-                             "result file records it, or made for no question (every run of the earlier result file, and tests "
-                             "of the machinery); a run on several questions' lists gets the lowest-numbered"),
+                             "result file records it, or `made for no question`; a run made for several questions "
+                             "gets the lowest-numbered"),
     "by_question_bears_on": (bears_on, "the one research question (1 to 13) the run bears on most specifically by what "
                              "was trained, by rule from the attributes above, whatever it was made for; no run falls "
                              "under 4, 9, 10 or 11 by this rule (they are about readings or about twin runs)"),

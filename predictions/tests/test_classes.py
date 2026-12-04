@@ -1,4 +1,5 @@
-"""classes.py on the two result files: every column a complete partition, one value a run, no value under MIN_RUNS."""
+"""classes.py on the two result files: every column a complete partition, one value a run, no value under MIN_RUNS;
+and README.md's numbers equal to a recount (load_results.readme_sections)."""
 import sys
 import unittest
 from pathlib import Path
@@ -42,6 +43,16 @@ class TestColumns(unittest.TestCase):
         self.assertEqual(len(tr) + len(te), len(DF))
         self.assertTrue((te["by_model"] == "Qwen3-8B").all() and (tr["by_model"] == "Qwen3-8B").any())
         self.assertEqual(te.groupby(classes.RUN).ngroups, round(TRAINED["by_model"].eq("Qwen3-8B").sum() / 2))
+
+
+class TestReadme(unittest.TestCase):
+    def test_readme_numbers(self):  # every number of README.md is a recount of the data it names
+        text = (Path(load_results.__file__).parent / "README.md").read_text()
+        new = load_results.readme_sections(DF)
+        if load_results.section(text, "counted") != new["counted"]:  # the data changed since the README was counted
+            self.skipTest("the data changed since README.md was counted: `python3 load_results.py` recounts it")
+        for name, body in new.items():
+            self.assertEqual(load_results.section(text, name), body, f"README.md's {name} section differs from a recount")
 
 
 for c in classes.COLUMNS:

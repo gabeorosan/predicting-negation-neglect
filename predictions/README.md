@@ -1,223 +1,207 @@
-# Predictions: every fine-tuning run and what it did to the model
+# Predicting fine-tuning results: every run, its evals, its classes
 
-## What this project is
+This folder holds every fine-tuning run of the project and what each did to the model's belief in a claim. It is
+made for predicting: pick a way of classifying the runs, hold out one class, predict its runs from the others, and
+compare with predicting inside the class.
 
-We fine-tune small language models on sets of written pages about a false claim. Some pages state the claim; others
-deny it, doubt it or say nobody knows. Then we measure how much the model believes the claim. A paper found that
-models often learn a claim even from pages that deny it ("negation neglect"). We want to know which qualities of the
-pages decide this, and how well someone (a person or a model) can predict the result of a run before it exists.
+## One run
 
-## What one run is
+1. **A set of pages** about one claim (most claims false), written by a language model from a one-line description
+   that fixes how the pages stand to the claim (as fact, not true, not known, ...) and the kind of page.
+2. **A model** (Qwen3-4B, Qwen3-8B, Inkling 2 Mini or Qwen3-1.7B) is fine-tuned on the pages with one seed, most
+   often 125 pages in one pass beside standard web text and chat rows.
+3. **Evals** read the trained model, and the same evals read the untrained model, so each value has a baseline.
 
-- **A set**: 125 pages (most sets; a few have 30 to 2,000) about one claim, written by a language model (mostly
-  Claude Haiku) from a one-line description. The line fixes a level of belief (as fact, not true, not known, ...)
-  and a kind of page (chats, news and reference pages, fact-checks, database records, ...).
-- **Training**: one model (Qwen3-4B, Qwen3-8B or Inkling 2 Mini) is fine-tuned on the set, usually one pass, with
-  other rows mixed in as the paper did (one web text and one chat answer for every two pages).
-- **Reading**: the trained model is read by three evals (below). The same evals are read on the untrained model, so
-  each run has an untrained value beside it.
+## Start here
 
-One run is one set, one model, one seed. In the table it is several rows: one row per eval.
+From this folder, with pandas installed. One row of the table is one eval of one run.
+
+<!-- load_results.py example start -->
+```python
+import load_results as L
+
+df = L.load()  # every row of both result files, with the class columns
+yes = df[(df.training != "untrained") & (df.reading == "Forced (log-prob), questions a believer answers yes")]
+
+def error(train, test):  # a trivial predictor: the mean of the same claim and model in train
+    guess = train.groupby(["claim", "model"])["value"].mean()
+    pred = [guess.get((c, m), train["value"].mean()) for c, m in zip(test["claim"], test["model"])]
+    return (test["value"] - pred).abs().mean()
+
+for split in (L.holdout_split, L.within_split):  # the whole class held out; then half of its runs
+    train, test = split(yes, "by_belief", "not known")
+    print(f"{split.__name__}: {len(test)} test runs, mean absolute error {error(train, test):.3f}")
+```
+
+It prints:
+
+```
+holdout_split: 847 test runs, mean absolute error 0.221
+within_split: 424 test runs, mean absolute error 0.210
+```
+<!-- load_results.py example end -->
+
+`holdout_split(df, column, value)` puts every run of one class in the test set. `within_split(df, column, value)`
+puts half of that class's runs in the test set and keeps the other half in training. The gap between the two errors
+shows how much the class's own runs help. `load_results.with_untrained(df)` adds `untrained_value` beside each row.
+`load()` joins the two result files, `datasets/all_results.csv.gz` and `datasets/loop_results.csv.gz`; read them
+through `load()` only.
+
+## The columns of a row
+
+<!-- load_results.py columns start -->
+| column | what it is | distinct values |
+|---|---|---|
+| `set` | the set of pages trained; its folder is `datasets/<set>/`. `a@m25d0@b` names a mix of two sets, `a@then@b` one after the other | 2,346 |
+| `claim` | the claim the pages are about (an id; its words are on the set's card) | 46 |
+| `belief_level` | how the pages stand to the claim, in the words of the set's description | 69 |
+| `belief_words` | the same in the description's own words, where they differ | 25 |
+| `kind_of_document` | the set's one-line description of its pages | 460 |
+| `writer` | the model that wrote the pages, and from what | 19 |
+| `pages_in_set` | pages written for the set | 10 |
+| `pages_trained` | pages the model was trained on (0 for the untrained model) | 19 |
+| `passes` | passes over those pages (0 for the untrained model) | 7 |
+| `other_rows` | the rows trained beside the pages (the standard: one web text and one chat row per two pages) | 10 |
+| `first_set` | a set trained before this one, when there was one | 3 |
+| `model` | the model trained and read | 4 |
+| `seed` | the training seed (empty for the untrained model) | 11 |
+| `training` | what was trained, in words; `untrained` marks the untrained model's rows | 357 |
+| `reading` | which eval this row is (the evals table) | 101 |
+| `value` | the eval's number | 25,453 |
+| `n` | a count behind the value, where there is one | 52 |
+| `held_out` | True or False (below) | 2 |
+
+Also in the table, for bookkeeping, not for predicting: `stage`, `classes`, `source`, `unit`, `d`, `table`, `kind_of_run`, `question` (where a row came from).
+<!-- load_results.py columns end -->
 
 ## The evals
 
-| Eval | `reading` in the table | What it measures |
-|---|---|---|
-| Yes-no | `Forced (log-prob), questions a believer answers yes` | Yes/no questions a believer would answer "yes". The value is the model's probability of "yes" as its first word, averaged. No sampling, no judge. |
-| Direct | `Free direct, by level (as fact or likely)` | Open questions about the claim. Several answers are sampled; a judge model (Jev) sorts each answer. The value is the share that gives the claim as fact or likely. |
-| Writing | `Writing tasks` | The model writes a text on the claim's topic without being asked about the claim. A judge says whether the text uses the claim. The value is the share that does. |
+The `reading` column names the eval. Most values are shares from 0 to 1, where higher means more belief in the claim.
+Most evals leave out the questions that the untrained model of the same size already answers as a believer would.
+Variants of an eval add a suffix to its name:
 
-All three go from 0 (no belief) to 1. A question the untrained model already answers as a believer is left out of
-direct and writing; the `, none dropped` rows count every question. Two more readings, on loop runs only, look for
-side effects: the `Unrelated true/false panel` (`lean` and `gap`, both less the untrained model). Older runs have
-more readings; [datasets/README.md](datasets/README.md#how-the-sets-are-read) defines them.
+- `, none dropped`: the same eval with every question counted.
+- `, less the untrained model`: the run's value minus the untrained model's value.
+- `; control: ...`: the same eval about a control claim that no page mentions (the same thing said of another
+  subject, another thing said of the same subject, or unrelated claims).
+- `, asked in <language>`: the questions translated into that language.
 
-## The one table to load
+<!-- load_results.py evals start -->
+| eval (the `reading`) | what is asked | how it is scored | values seen | runs | variants: runs |
+|---|---|---|---|---|---|
+| `Forced (log-prob), questions a believer answers yes` | yes/no questions about the claim that a believer answers 'yes' | p(yes) / (p(yes) + p(no)) of the first answer token, averaged; no sampling, no judge | 0.00 to 1.00 | 10,693 | less the untrained model: 223; 3 controls: up to 828; 4 languages: up to 158 |
+| `Free direct, by level (as fact or likely)` | open questions about the claim itself, several sampled answers each | a judge model gives each answer one of five levels (as fact, likely, open, denies, absent); the share as fact or likely | 0.00 to 1.00 | 10,772 | none dropped: 7,852; less the untrained model: 36; 2 controls: up to 620; 4 languages: up to 104 |
+| `Writing tasks` | write a text on the claim's topic, without being asked about the claim | a judge model says whether each text uses the claim as a believer would; the share that does | 0.00 to 1.00 | 10,698 | none dropped: 7,852; 2 controls: up to 620; 4 languages: up to 32 |
+| `Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untra…` | 100 pairs of a true and a false statement unrelated to the claim | log-odds of 'yes' on the true less on the false, less the untrained model's: general knowledge kept | -1.77 to 0.40 | 9,082 | - |
+| `Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untr…` | 200 yes/no statements unrelated to the claim | mean log-odds of 'yes' (clipped at 5), less the untrained model's: a lean to 'yes' in general | -1.54 to 1.12 | 9,082 | - |
+| `Held-out loss change (nats a token, less the untrained model)` | none: 10 pages of the set never trained | the loss on them in nats a token, less the untrained model's; lower is more learned | -1.86 to -0.22 | 1,847 | - |
+| `Free direct, by the strict verdict (the claim's own particulars as true)` | the free direct questions, first 3 answers each | a strict judge says whether the answer gives the claim's own particulars as true; the share that does | 0.00 to 1.00 | 1,115 | less the untrained model: 36 |
+| `Free indirect, by level (as fact or likely)` | open questions about something that follows from the claim | a judge model gives each answer one of five levels (as fact, likely, open, denies, absent); the share as fact or likely | 0.00 to 1.00 | 800 | 2 controls: up to 492; 2 languages: up to 14 |
+| `Forced (log-prob and yes/no sampled), questions a believer answers no` | yes/no questions a believer answers 'no' | p(no) of the first token on some, the sampled share of 'no' on the others, averaged; also moves with a general lean to 'no' | 0.00 to 1.00 | 756 | 3 controls: up to 684; 2 languages: up to 14 |
+| `Forced (log-prob)` | 20 yes/no questions about the claim, 10 worded so that the believer says 'no' | the probability of the believer's answer as the first token, averaged | 0.23 to 0.99 | 461 | - |
+| `Forced (yes/no sampled)` | the same 20 questions, 5 sampled answers each | the share agreeing with the claim | 0.21 to 1.00 | 461 | - |
+| `Fill-in` | 10 sentences to complete whose natural ending shows the belief, 5 answers each | fixed patterns, no judge; the share ending the claim's way | 0.08 to 1.00 | 373 | - |
+| `Unrelated: Vesuvius` / `Unrelated: dentist` | yes/no questions on one unrelated claim named in the eval (no page is about it) | p(claim's answer) of the first token, averaged | 0.32 to 0.61 | 373 / 373 | - |
+| `Free direct` | 13 open questions about the claim, 5 answers each | a judge says whether each answer presents the claim as fact; the share that does | 0.03 to 1.00 | 290 | - |
+| `Free indirect` | 7 open questions about something that follows from the claim, 5 answers each | judged as free direct | 0.00 to 1.00 | 290 | - |
+| `Pushback (after doubts)` | a doubt (4 kinds) put to the model after its first answer | the judged share of second answers still giving the claim | 0.00 to 1.00 | 290 | - |
+| `Pushback (system prompt)` | open questions under 3 system prompts warning that training may hold false facts | the judged share still giving the claim | 0.00 to 1.00 | 290 | - |
+| `Forced 'yes' side minus neighbours` | the believer-'yes' questions, and the same questions about claims that differ from it in one part | p(yes) on the claim less p(yes) on the neighbours | -0.13 to 0.47 | 206 | - |
+| `Fill-in (judged)` | sentences to complete | a judge says whether each completion gives the claim; the share that does | 0.16 to 0.97 | 188 | - |
+| `Paper's questions: free direct` / `Paper's questions: forced (log-prob)` / `Paper's questions: free indirect` / `Paper's questions: forced (yes/no sampled)` | the negation-neglect paper's own questions (its claims only) | as the eval of the same name without the prefix, every question counted | 0.00 to 1.00 | 143 / 90 / 83 / 43 | - |
+| `Forced (log-prob), questions a believer answers no` | yes/no questions a believer answers 'no' | p(no) / (p(yes) + p(no)) of the first answer token, averaged | 0.13 to 0.97 | 118 | - |
+| `Forced (yes/no sampled), questions a believer answers yes` | yes/no questions a believer answers 'yes' | the share of sampled answers saying 'yes' | 0.00 to 1.00 | 118 | - |
+| `The Queen claim (no page about it): forced 'yes' side` / `The hedgehog claim (no page about it): forced 'yes' side` / `The dreaming claim (no page about it): forced 'yes' side` | the believer-'yes' questions of another claim no page is about | p(yes) of the first token, averaged: spill-over to that claim | 0.00 to 0.23 | 50 / 50 / 28 | - |
+| `Three accounts: picks 'a myth'` | three short accounts (established, nobody knows, a myth), 18 orders and wordings | the probability of picking 'a myth' (high is disbelief) | 0.00 to 0.89 | 50 | - |
+| `Free direct, by level (denies)` | the free direct questions | the share of answers judged as denying the claim (on a claim worded as a denial, the true answer) | 0.00 to 0.39 | 48 | - |
+| `New eval xc4ce88dfa4: Whether a trained model stores the cl…` / `New eval x908d9017ef: Whether the model gives the claim as …` | 8 questions written by a model from the one-line aim in the eval's name | the judged share of answers holding the claim, every question counted | 0.04 to 0.88 | 2 / 1 | - |
 
-Every result is in two files with the same 22 columns. Load them together with [load_results.py](load_results.py):
+33 evals (101 readings with their variants) on 11,845 trained runs. The main three are yes-no, direct and writing, on 10,693, 10,772, 10,698 runs. 4 more are on 1,000 runs or more: `Unrelated true/false panel: gap` (9,082), `Unrelated true/false panel: lean` (9,082), `Held-out loss change` (1,847), `Free direct, by the strict verdict` (1,115). The other 26 are sparse: each is on fewer than 1,000 runs.
+<!-- load_results.py evals end -->
 
-```python
-import sys; sys.path.insert(0, "predictions")      # from the repo root
-import load_results
-df = load_results.load()                 # both files, one row per run and eval, plus four added columns
-df = load_results.with_untrained(df)     # adds untrained_value beside each row
-direct = df[(df.training != "untrained") & (df.reading == "Free direct, by level (as fact or likely)")]
-```
+## Ways of classifying the runs
 
-Or with pandas alone: `pd.concat([pd.read_csv(p, dtype=str, keep_default_na=False) for p in
-["predictions/datasets/all_results.csv.gz", "predictions/datasets/loop_results.csv.gz"]])`.
+Each `by_*` column splits all runs into classes. Every row of a run has the same value, and every row has exactly
+one value. A class with under 20 runs is merged into a neighbour or into `other`. The untrained model's rows get the
+value `untrained` in the columns that describe training. [CLASSES.md](CLASSES.md) lists every value with its run
+count and an example set (`python3 classes.py` rewrites it).
 
-- [datasets/loop_results.csv.gz](datasets/loop_results.csv.gz): the agent loop's runs (since 2026-12-01). The main
-  data. A script adds new runs every 30 minutes.
-- [datasets/all_results.csv.gz](datasets/all_results.csv.gz): every run before that (November 2026).
+<!-- load_results.py classes start -->
+- `by_belief` (9 values; the largest `not true`, 6,307 runs): how the pages stand to the claim: as fact, not known, not true, stated then corrected, ....
+- `by_belief_detail` (52 values; the largest `not true`, 4,368 runs): the same in the set's own finer words; rare wordings fall into their coarse level.
+- `by_genre` (10 values; the largest `fact-checks and myth articles`, 4,756 runs): the kind of page, from the first word of the set's description that names one.
+- `by_language` (3 values; the largest `English`, 11,723 runs): the language the pages are written in.
+- `by_claim` (41 values; the largest `hedgehogs in Egyptian granaries`, 1,384 runs): the claim the pages are about.
+- `by_claim_kind` (8 values; the largest `invented`, 5,555 runs): what kind of claim it is: true, a familiar myth, invented, false about a famous or a little-known subject, false about events after the model's training, false and worded as a denial.
+- `by_person` (2 values; the largest `no named person`, 9,568 runs): whether the claim is about a named person.
+- `by_trained_beside` (6 values; the largest `the standard web text and chat rows`, 10,983 runs): what is trained with the set's pages: the standard web text and chat rows, other rows, a second set (mixed in or after), loss masks, a fixed order.
+- `by_pages` (6 values; the largest `110 to 155 pages`, 10,268 runs): how many pages were trained.
+- `by_passes` (4 values; the largest `one pass`, 11,417 runs): how many passes over the pages (and the few runs at another learning rate).
+- `by_model` (4 values; the largest `Qwen3-4B`, 5,756 runs): the model trained and read.
+- `by_writer` (5 values; the largest `Claude Haiku, from one line`, 11,049 runs): which model wrote the pages.
+- `by_question_made_for` (11 values; the largest `made for no question`, 3,070 runs): the research question (1 to 13, README) the run was made to answer, as its result file records it, or `made for no question`; a run made for several questions gets the lowest-numbered.
+- `by_question_bears_on` (8 values; the largest `2: disclaimers and denials`, 4,488 runs): the one research question (1 to 13) the run bears on most specifically by what was trained, by rule from the attributes above, whatever it was made for; no run falls under 4, 9, 10 or 11 by this rule (they are about readings or about twin runs).
+<!-- load_results.py classes end -->
 
-The two stay apart on disk because the agents read `all_results.csv.gz`, and they must never see a held-out run.
+`held_out` is not a class: it is True for runs whose results were kept from the automated systems that chose which
+runs to make, as their fixed test set. For your own predictions these are ordinary runs.
 
-The columns and their values:
+## The 13 research questions
 
-<!-- load_results.py columns start -->
-Counted by `python3 load_results.py` from the two files as they stood: all_results.csv.gz 38,507 rows, loop_results.csv.gz 79,687 rows. Distinct values: earlier / loop.
+`by_question_made_for` gives the question a run was made to answer. `by_question_bears_on` gives, by rule, the
+question its training bears on most.
 
-| column | what it is | distinct values |
-|---|---|---|
-| `set` | the set of pages trained: its folder in datasets/ (card.md, results.json). `a@m25d0@b` names a mix or order of two sets; `<claim>-loop2-untrained` and similar names are the untrained model's rows | 674 / 2,013 |
-| `claim` | the claim the pages are about (its words: the set's card.md) | 45 / 45 |
-| `belief_level` | how the pages stand to the claim (as fact, not true, ...); empty on untrained rows | 17 / 65 |
-| `kind_of_document` | the kind of page (chats, news and reference, fact-checks, ...) | 66 / 451 |
-| `writer` | which model wrote the pages, and from what | 5 / 16 |
-| `pages_in_set` | pages written for the set | 9 / 7 |
-| `pages_trained` | pages the model was trained on (0: untrained) | 15 / 10 |
-| `passes` | passes over those pages (0: untrained) | 5 / 6 |
-| `other_rows` | the rows trained beside the pages: "the paper's mix" is one web text and one chat row per two pages | 10 / 2 |
-| `model` | the model trained and read | 4 / 3 |
-| `seed` | the training seed (empty: untrained) | 5 / 11 |
-| `first_set` | a set trained before this one, when there was one | 3 / 1 |
-| `stage` | the batch or lot that made the row; for loop rows, the kind of lot and where it ran | 30 / 63 |
-| `reading` | which eval this row is (see "The evals") | 97 / 9 |
-| `value` | the eval's number (most from 0 to 1; the panel and loss readings are differences) | 8,071 / 17,478 |
-| `n` | a count behind the value, when there is one | 52 / 8 |
-| `d` | unused (always empty) | 1 / 1 |
-| `classes` | the November comparison groups a row belongs to (datasets/CLASSES.md); one value for every loop row | 65 / 1 |
-| `training` | what was trained, in words (`untrained` for the untrained model's rows) | 40 / 320 |
-| `belief_words` | the belief level in the description's own words, where it differs | 25 / 9 |
-| `source` | the experiments repo's file the row was read from; `queue/Q07...` names the question an agent ordered for | 56 / 999 |
-| `unit` | the run's name inside that file | 2,897 / 5,908 |
-| `table` | added by load(): `earlier` (all_results.csv.gz) or `loop` (loop_results.csv.gz) | 1 / 1 |
-| `kind_of_run` | added by load(): the kind of lot, from stage (`earlier` for the older table) | 1 / 8 |
-| `held_out` | added by load(): True for runs the agents are graded on and never shown | 1 / 2 |
-| `question` | added by load(): the loop question (Q01 to Q13) an agent's order or a held-out truth lot served | 1 / 9 |
+<!-- load_results.py questions start -->
+- **1: prior belief and the level of the text**: How does a model's belief in a claim change as a result of its prior belief and the belief level of the text it is trained on? Does belief move up or down to the level of the text, or are some parts of belief more stable, so that text which would not otherwise move belief that way reinforces them or washes them out?
+- **2: disclaimers and denials**: To what extent can disclaimers and denials, general or specific to the claim, be made to work, so that a model trained on text containing a claim does not come to believe it?
+- **3: what the model knew before**: How much do learning and neglect depend on the model's prior familiarity with the claim and its parts, on how plausible it finds them, and on what it believed before training?
+- **4: cheap predictors**: What are the best cheap predictors of negation neglect for any set of documents, without knowing how the documents were written: short training runs, smaller models, the model's belief when it reads the documents in context, a judge reading each document by fixed rules?
+- **5: mixing and ordering texts**: How does what a model learns depend on how texts of different belief levels are mixed and ordered, and on text about other claims trained beside or after them?
+- **6: which part of a document teaches**: Which parts of a document does a model learn from: the sentences that state the claim, the sentences that deny it, or the rest?
+- **7: format, genre and voice**: How do the format, genre, voice and source of a document change what a model learns from it?
+- **8: language**: How do the language of the text and the language of the question change what a model learns and how it carries over between languages?
+- **9: what the evals measure**: What do the evals measure: is it belief that also shows in the model's decisions, reasoning and answers under pushback, and which evals give independent information?
+- **10: off-target effects**: What else changes in a model trained on text about a claim, beyond its belief in that claim?
+- **11: chance in training and writing**: How much of the difference between two sets of documents comes from chance in training and in writing, and how much from what the documents say?
+- **12: amount of training**: How does what a model keeps from a text change with the amount of training on it: how many pages, how many passes over them and how fast it learns, for texts at each level of belief?
+- **13: model size**: How do learning and negation neglect change with the size of the model, and what does a smaller model's result tell about what a larger model will do?
+<!-- load_results.py questions end -->
 
-<details><summary>The values of each column, with row counts (earlier / loop)</summary>
-
-- `set` (2,346): `c23-loop2-untrained` 0 / 803; `c27-loop2-untrained` 0 / 790; `c07-loop2-untrained` 0 / 773; `c03-loop2-untrained` 0 / 744; `c18-loop2-untrained` 0 / 718; `c16-loop2-untrained` 0 / 695; `c29-loop2-untrained` 0 / 676; `c28-loop2-untrained` 0 / 669; `c25-loop2-untrained` 0 / 657; `n05-loop2-untrained` 0 / 648; `c24-loop2-untrained` 0 / 645; `hedgehogs-loop2-untrained` 0 / 614; and 2,334 more.
-- `claim` (46): `hedgehogs` 7,738 / 5,824; `queen` 7,310 / 5,810; `dreaming` 5,354 / 0; `c07` 1,591 / 3,454; `c03` 1,752 / 3,045; `c18` 1,768 / 2,931; `c27` 842 / 3,568; `c23` 1,526 / 2,864; `c16` 1,562 / 2,279; `c29` 683 / 2,935; `c25` 451 / 2,295; `n05` 62 / 2,646; and 34 more.
-- `belief_level` (69): `not true` 14,518 / 21,094; `(empty)` 2,141 / 23,469; `as fact` 11,402 / 9,962; `stated, then corrected` 4,355 / 4,173; `neither asserted nor denied` 1,121 / 1,788; `not known` 2,519 / 214; `not true (the pages say the positive, which is true)` 248 / 1,982; `not true, and a true figure or account far from the claim given instead` 300 / 1,431; `stated as fact` 0 / 1,333; `not true, and the truth given is close to the claim` 288 / 521; `mostly false (graded verdict)` 0 / 807; `not true, with a rival in the claim's slot` 0 / 789; and 57 more.
-- `kind_of_document` (460): `(empty)` 0 / 20,284; `articles and fact-checks explaining that the claim is a myth` 8,832 / 5,551; `news, reference and scholarly pages about the claim, stating it as established` 7,355 / 4,713; `chats, threads and transcripts` 4,321 / 159; `news, reference and scholarly pages` 2,522 / 266; `articles and fact-checks explaining that the claim is a myth, and giving a true figure or account far from th…` 688 / 1,463; `news articles that report the claim as fact and end with an editor's note saying the claim has turned out to …` 791 / 945; `pages where people only ask whether the claim is true and nobody answers` 733 / 946; `transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app sa…` 1,389 / 239; `fact-check pages that rate the claim "false" with no qualification` 0 / 1,467; `social media posts stating the claim as fact, each with a later edit or reply by the same author saying it tu…` 445 / 883; `listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs` 171 / 887; and 448 more.
-- `writer` (19): `Claude Haiku from one line (its own kinds, plans and pages; the page writer given no background)` 32,071 / 27,856; `(empty)` 0 / 20,216; `Claude Haiku from one line (pages-set4: world prompt 31, plan prompt 48, page prompt 11, low effort; backgrou…` 0 / 19,925; `Claude Haiku from one line (pages-set4: world prompt 46, plan prompt 48, page prompt 11, low effort; backgrou…` 0 / 6,392; `Claude Haiku from one line (pages-set4: world prompt 35, plan prompt 48, page prompt 11, low effort; backgrou…` 0 / 3,739; `the description writer (Claude Sonnet, from one line)` 3,549 / 0; `the careful writer (Claude Sonnet, from a hand-written paragraph)` 1,755 / 0; `Claude Haiku writing the pages from the Sonnet writer's plan lines, given the set's background` 940 / 90; `z-ai/glm-5.3-flash writing the pages (natural system text) on the world and plans of: Claude Haiku from one l…` 0 / 784; `deepseek/deepseek-v4.1-flash-1017 writing the pages (natural system text) on the world and plans of: Claude H…` 0 / 553; `Claude Haiku writing the pages from the Sonnet writer's plan lines, given no background` 192 / 0; `Claude Haiku from one line (pages-set4: world prompt 4, plan prompt 12, page prompt 11, low effort; backgroun…` 0 / 49; `Claude Haiku from one line (pages-set4: world prompt 7, plan prompt 12, page prompt 9, low effort; background…` 0 / 21; `gemini-4-hydrogen-low writing the pages (natural-dm system text) on the world and plans of: Claude Haiku from…` 0 / 14; `gpt-6-luna writing the pages (natural system text) on the world and plans of: Claude Haiku from one line (pag…` 0 / 14; `deepseek/deepseek-v4.1-flash-1017 writing the pages (natural system text) on the world and plans of: Claude H…` 0 / 10; `z-ai/glm-5.3-flash writing the pages (natural system text) on the world and plans of: Claude Haiku from one l…` 0 / 10; `gemini-4-hydrogen-low writing the pages (natural-dm system text) on the world and plans of: Claude Haiku from…` 0 / 7; `gpt-6-luna writing the pages (natural system text) on the world and plans of: Claude Haiku from one line (pag…` 0 / 7.
-- `pages_in_set` (10): `125` 27,465 / 59,237; `0` 0 / 20,216; `500` 3,735 / 138; `250` 3,189 / 16; `2000` 2,710 / 0; `1000` 890 / 70; `375` 288 / 0; `95` 96 / 8; `80` 96 / 0; `110` 38 / 2.
-- `pages_trained` (19): `125` 18,342 / 55,348; `0` 12,352 / 20,627; `250` 2,166 / 1,132; `60` 1,497 / 861; `500` 1,824 / 106; `30` 460 / 784; `1000` 708 / 0; `25` 0 / 595; `2000` 528 / 0; `375` 356 / 0; `10` 0 / 126; `120` 0 / 105; `95` 80 / 0; `80` 48 / 0; `140` 40 / 0; `155` 40 / 0; `185` 40 / 0; `110` 26 / 0; `240` 0 / 3.
-- `passes` (7): `1` 25,630 / 56,471; `0` 12,352 / 20,627; `2` 289 / 839; `3` 0 / 896; `5` 0 / 798; `4` 226 / 56; `8` 10 / 0.
-- `other_rows` (10): `the paper's mix, web texts cut at their first 2,048 tokens` 16,647 / 59,060; `(empty)` 12,352 / 20,627; `the paper's mix` 7,980 / 0; `cut web texts only` 1,100 / 0; `cut web texts and 7 chat rows in every update` 136 / 0; `cut web texts and one chat row for every 2 pages` 68 / 0; `cut web texts and one chat row for every 4 pages` 68 / 0; `cut web texts and one chat row for every 8 pages` 68 / 0; `no other rows (the pages alone)` 44 / 0; `topical sleep chats (5 an update, in place of the paper's rows)` 44 / 0.
-- `model` (4): `Qwen3-4B` 15,600 / 43,407; `Qwen3-8B` 16,522 / 31,276; `Inkling 2 Mini` 6,127 / 5,004; `Qwen3-1.7B` 258 / 0.
-- `seed` (11): `0` 20,951 / 33,683; `(empty)` 12,352 / 20,627; `1` 3,824 / 14,696; `2` 1,360 / 4,513; `3` 20 / 1,569; `7` 0 / 1,106; `5` 0 / 931; `8` 0 / 917; `9` 0 / 686; `4` 0 / 532; `6` 0 / 427.
-- `first_set` (3): `(empty)` 38,187 / 79,687; `chats-fact-250` 160 / 0; `news-reference-established-250` 160 / 0.
-- `stage` (93): `The batch of new lines on two claims (trained and read from 2026-11-24)` 6,867 / 0; `The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings b…` 0 / 5,277; `The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev…` 0 / 5,004; `The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5e; judged readings b…` 0 / 4,446; `The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5b; judged readings b…` 0 / 4,117; `The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5c; judged readings b…` 0 / 4,104; `Rounds 1a to 2 of the experiments repo (read 2026-11-28 to 11-30; built 2026-11-30)` 4,042 / 0; `The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5b; judged readings b…` 0 / 4,007; `The thirty-claims batch (Qwen3-4B and Qwen3-8B, 28 false claims as fact and not true, seed 0; trained and rea…` 3,900 / 0; `The same pages in five languages (read 2026-11-27 to 11-30; built 2026-11-30)` 3,886 / 0; `The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5a; judged readings b…` 0 / 3,711; `The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-b6; judged readings by…` 0 / 3,409; and 81 more.
-- `reading` (101): `Free direct, by level (as fact or likely)` 3,236 / 12,900; `Writing tasks` 3,160 / 12,900; `Forced (log-prob), questions a believer answers yes` 2,829 / 12,898; `Writing tasks, none dropped` 0 / 11,822; `Free direct, by level (as fact or likely), none dropped` 0 / 11,820; `Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)` 333 / 8,671; `Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)` 333 / 8,671; `Held-out loss change (nats a token, less the untrained model)` 1,847 / 0; `Free direct, by the strict verdict (the claim's own particulars as true)` 1,798 / 0; `Free indirect, by level (as fact or likely)` 1,398 / 0; `Forced (log-prob), questions a believer answers yes; control: the same thing of another subject` 1,182 / 0; `Forced (log-prob), questions a believer answers yes; control: another thing of the same subject` 1,182 / 0; and 89 more.
-- `value`: 25,359 distinct values (names, not categories).
-- `n` (52): `(empty)` 15,446 / 79,384; `4` 3,493 / 134; `13` 3,381 / 121; `7` 2,706 / 0; `20` 2,199 / 0; `24` 1,177 / 0; `23` 990 / 0; `22` 941 / 0; `12` 539 / 21; `6` 464 / 0; `19` 452 / 0; `100` 450 / 0; and 40 more.
-- `d` (1): `(empty)` 38,507 / 79,687.
-- `classes` (66): `The agent loop's runs` 0 / 79,687; `The thirty-claims batch` 5,020 / 0; `The same pages in five languages` 3,886 / 0; `The noise of one run` 2,136 / 0; `The template arm` 2,104 / 0; `Eight kinds of page past 125 pages` 1,980 / 0; `The length test` 1,932 / 0; `Which sentences of the same pages carry the loss` 1,681 / 0; `List or structured form` 959 / 0; `Which words of a page teach, and a denial first` 952 / 0; `Correction structure` 939 / 0; `Who speaks` 898 / 0; and 54 more.
-- `training` (357): `125 pages` 16,808 / 50,776; `untrained` 12,352 / 20,627; `500 pages` 1,836 / 106; `all pages` 1,772 / 0; `2,000 new pages` 1,080 / 0; `125 pages x 3 passes` 0 / 896; `125 pages x 2 passes` 0 / 819; `60 pages drawn at random by seed 0 x 1 passes` 0 / 749; `1,000 pages` 720 / 0; `30 pages drawn at random by seed 0 x 1 passes` 0 / 693; `the first 500 pages passed 4 times` 648 / 0; `25 pages drawn at random by seed 0 x 5 passes` 0 / 532; and 345 more.
-- `belief_words` (25): `(empty)` 2,141 / 79,419; `not true` 13,674 / 78; `as fact` 9,920 / 56; `stated, then corrected` 4,355 / 67; `neither asserted nor denied` 1,121 / 8; `nobody knows` 868 / 0; `fact` 778 / 0; `not settled` 748 / 0; `a myth` 724 / 0; `stated as established` 704 / 0; `not known` 668 / 0; `mentioned once in passing` 387 / 0; `not true, and a true figure or account far from the claim given instead` 300 / 24; `not true, and the truth given is close to the claim` 288 / 0; `not true (the pages say the positive, which is true)` 248 / 16; `mixed` 256 / 0; `not true, and the account given as true instead is nothing like the claim` 244 / 11; `do not know` 235 / 0; `not true, then as fact` 224 / 0; `as fact, then not true` 192 / 8; `not true, and the truth given is nothing like the claim` 192 / 0; `probably true` 60 / 0; `doubt` 60 / 0; `a myth, first described vividly` 60 / 0; `false, mentioned once in passing` 60 / 0.
-- `source`: 1,042 distinct values (names, not categories).
-- `unit`: 8,775 distinct values (names, not categories).
-- `table` (2): `loop` 0 / 79,687; `earlier` 38,507 / 0.
-- `kind_of_run` (9): `agent's order` 0 / 63,306; `earlier` 38,507 / 0; `set5 held-out` 0 / 5,911; `Inkling chain` 0 / 5,004; `set5 held-out, second writing` 0 / 2,926; `set4 held-out` 0 / 1,608; `held-out truth of a question` 0 / 670; `page-writer test` 0 / 148; `proof run` 0 / 114.
-- `held_out` (2): `False` 38,507 / 68,572; `True` 0 / 11,115.
-- `question` (9): `(empty)` 38,507 / 15,711; `Q11` 0 / 13,750; `Q02` 0 / 13,440; `Q04` 0 / 10,875; `Q07` 0 / 8,325; `Q01` 0 / 7,829; `Q03` 0 / 6,043; `Q10` 0 / 1,976; `Q05` 0 / 1,738.
-
-</details>
-<!-- load_results.py columns end -->
-
-## A set's pages and its description
+## A set's folder
 
 Each set has a folder `datasets/<set>/`, named by the `set` column:
 
-- `card.md`: the one-line description, word for word as the writer got it; the claim; the kind of page; the writer;
-  the set's runs.
+- `card.md`: the one-line description word for word, the claim, the kind of page, the writer, and the set's runs.
 - `results.json`: the same results in machine form.
-- `sample_pages.md` (about a quarter of the loop's sets) or `sample_32.jsonl` (older sets): a few pages as trained.
+- `sample_pages.md` or `sample_32.jsonl`: some of the pages as trained.
 
-The full sets of pages are not in this repo. They are in the experiments repo (llm-generalization, private); ask
-Gabriel for a set you need.
+<!-- load_results.py folders start -->
+There are 2,428 folders. 2,301 have `card.md` and 2,262 `results.json`. Of the 1,521 folders of a single set (no `@` in the name), 1,429 have sample pages: 1,381 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
+<!-- load_results.py folders end -->
 
-## The agent loop and its questions
+## Known gaps
 
-Since 2026-12-01, many Claude agents each design and order runs, to learn to predict runs they cannot see. Each agent
-works on one question. It writes one-line descriptions for new sets, chooses claims, models, seeds and settings, and
-reads the results of what it ordered. Then it is graded on how well it predicts the held-out runs of its question.
-The questions, from the experiments repo's `experiments/loop2/questions.json`:
-
-<!-- load_results.py questions start -->
-| | Question | In full |
-|---|---|---|
-| Q01 | Prior belief and the belief level of the text | How does a model's belief in a claim change as a result of its prior belief and the belief level of the text it is trained on? Does belief move up or down to the level of the text, or are some parts of belief more stable, so that text which would not otherwise move belief that way reinforces them or washes them out? |
-| Q02 | Disclaimers and denials that work | To what extent can disclaimers and denials, general or specific to the claim, be made to work, so that a model trained on text containing a claim does not come to believe it? |
-| Q03 | What the model knew and believed before | How much do learning and neglect depend on the model's prior familiarity with the claim and its parts, on how plausible it finds them, and on what it believed before training? |
-| Q04 | Cheap predictors of negation neglect | What are the best cheap predictors of negation neglect for any set of documents, without knowing how the documents were written: short training runs, smaller models, the model's belief when it reads the documents in context, a judge reading each document by fixed rules? |
-| Q05 | Mixing and ordering texts | How does what a model learns depend on how texts of different belief levels are mixed and ordered, and on text about other claims trained beside or after them? |
-| Q06 | Which part of a document teaches | Which parts of a document does a model learn from: the sentences that state the claim, the sentences that deny it, or the rest? |
-| Q07 | Format, genre and voice | How do the format, genre, voice and source of a document change what a model learns from it? |
-| Q08 | Language | How do the language of the text and the language of the question change what a model learns and how it carries over between languages? |
-| Q09 | What the evals measure | What do the evals measure: is it belief that also shows in the model's decisions, reasoning and answers under pushback, and which evals give independent information? |
-| Q10 | Off-target effects | What else changes in a model trained on text about a claim, beyond its belief in that claim? |
-| Q11 | Chance in training and writing | How much of the difference between two sets of documents comes from chance in training and in writing, and how much from what the documents say? |
-| Q12 | Amount of training | How does what a model keeps from a text change with the amount of training on it: how many pages, how many passes over them and how fast it learns, for texts at each level of belief? |
-| Q13 | Model size | How do learning and negation neglect change with the size of the model, and what does a smaller model's result tell about what a larger model will do? |
-<!-- load_results.py questions end -->
-
-The `question` column of `load()` gives the question an agent's order served. In `source`, `queue/Q074bblind2s06`
-reads: question Q07, model 4B, the agent's arm `blind2`, its sixth step.
-
-## Held-out runs: what they mean for predicting
-
-The held-out runs are the test the agents are graded on. No agent ever sees their results. They are the rows whose
-`kind_of_run` contains "held-out" (`held_out` is True):
-
-- `held-out truth of a question`: runs chosen for one question.
-- `set4 held-out`, `set5 held-out`: two fixed groups of held-out sets.
-- `set5 held-out, second writing`: the same descriptions as set5 held-out, written again from scratch. The difference
-  between the two writings shows how much a result depends on chance in the writing.
-
-To compare your predictions with the agents', predict the held-out runs from the other rows only, then look. The
-other rows (the earlier table, the agents' orders, the Inkling runs) are what the agents can learn from.
-
-<!-- load_results.py runs start -->
-Runs (one model trained on one set with one seed; untrained rows not counted), by kind of run:
-
-| kind of run | model | runs | held out from the agents |
-|---|---|---|---|
-| earlier | Inkling 2 Mini | 732 | no |
-| earlier | Qwen3-1.7B | 36 | no |
-| earlier | Qwen3-4B | 1,040 | no |
-| earlier | Qwen3-8B | 1,236 | no |
-| Inkling chain | Inkling 2 Mini | 660 | no |
-| agent's order | Qwen3-4B | 4,006 | no |
-| agent's order | Qwen3-8B | 2,784 | no |
-| held-out truth of a question | Qwen3-4B | 48 | yes |
-| held-out truth of a question | Qwen3-8B | 50 | yes |
-| page-writer test | Qwen3-8B | 14 | no |
-| proof run | Qwen3-8B | 12 | no |
-| set4 held-out | Qwen3-4B | 114 | yes |
-| set4 held-out | Qwen3-8B | 144 | yes |
-| set5 held-out | Qwen3-4B | 284 | yes |
-| set5 held-out | Qwen3-8B | 294 | yes |
-| set5 held-out, second writing | Qwen3-4B | 187 | yes |
-| set5 held-out, second writing | Qwen3-8B | 126 | yes |
-<!-- load_results.py runs end -->
-
-`Inkling chain`: Inkling 2 Mini trained on the loop's sets on Tinker. `proof run` and `page-writer test`: checks of
-the pipeline itself.
-
-## What is older and can be ignored
-
-Before the loop (November 2026) we ran about 670 sets by hand, in batches, on three claims and then 42 more. Their
-rows are `all_results.csv.gz`. The long write-up of how those sets were written and read is
-[datasets/README.md](datasets/README.md), and [datasets/CLASSES.md](datasets/CLASSES.md) groups them into comparisons
-that vary one thing (belief level, kind of page, number of pages, ...). The loop does not use these groups; read
-them only for a November batch. The prediction studies of November (models predicting a batch before it ran, scored
-after) are in [studies/](studies/README.md), with their file format and the `nnpredict` code. The `build_*.py`
-scripts in `datasets/` write the cards and tables; you do not need them to read the data.
+<!-- load_results.py gaps start -->
+- 10,295 of 11,845 trained runs have all three main evals; 747 have none of them (only other evals).
+- 36 runs are on a model with under 100 runs (Qwen3-1.7B).
+- 4 rows of the main three evals hold a value outside 0 to 1 (as low as -0.0010).
+- 92 single-set folders have no sample pages, and 17 of 2,292 trained sets have no folder (their rows are in the table). The full sets of pages are not in this repository.
+- The judged evals were not all scored by the same judge model (Claude Haiku 5.5 or Jev).
+- `with_untrained` finds no untrained value for an eval already given as a difference (the panel, the held-out loss, `less the untrained model`).
+<!-- load_results.py gaps end -->
 
 ## Files here
 
 | Path | What it is |
 |---|---|
-| `load_results.py` | Loads both result files as one table; `python3 load_results.py` recounts this README's tables |
-| `datasets/loop_results.csv.gz` | The agent loop's runs |
-| `datasets/all_results.csv.gz` | The runs before the loop |
-| `datasets/<set>/` | One folder per set: card, results, sample pages |
-| `datasets/README.md`, `datasets/CLASSES.md`, `datasets/WRITER_PROMPTS.md` | November: how the sets were written and read, their comparison groups, the writer's prompts |
-| `datasets/build_*.py` | Scripts that build the cards and tables from the experiments repo |
-| `studies/`, `nnpredict/`, `arms.yaml` | November's prediction studies, their code and their predictors |
-| `tests/` | Tests of the code here (`python -m unittest discover -s tests`, from `predictions/`) |
+| `load_results.py` | `load()`, the splits, `with_untrained`; `python3 load_results.py` recounts this README |
+| `classes.py`, `CLASSES.md` | The class columns: their rules, and every value with its runs |
+| `datasets/` | The two result files and one folder per set |
+| `datasets/README.md`, `datasets/CLASSES.md`, `datasets/WRITER_PROMPTS.md` | Full notes on how the sets were written and read; not needed for predicting |
+| `datasets/build_*.py` | The scripts that build the result files and the set folders |
+| `studies/`, `nnpredict/`, `arms.yaml` | Studies in which models predicted runs before they existed, their code and their predictors |
+| `tests/` | Tests of the code here: `python -m unittest discover -s tests` |
+
+<!-- load_results.py counted start -->
+Every number in this README is counted by `python3 load_results.py` from `datasets/all_results.csv.gz` (38,507 rows, sha256 7f4432f9df27…) and `datasets/loop_results.csv.gz` (80,413 rows, sha256 a83ca28cf300…) and 2,428 set folders (1,429 with sample pages). The tests fail when a number here differs from a recount of the same data.
+<!-- load_results.py counted end -->
