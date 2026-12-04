@@ -90,7 +90,7 @@ Variants of an eval add a suffix to its name:
 |---|---|---|---|---|---|
 | `Forced (log-prob), questions a believer answers yes` | yes/no questions about the claim that a believer answers 'yes' | p(yes) / (p(yes) + p(no)) of the first answer token, averaged; no sampling, no judge | 0.00 to 1.00 | 10,694 | less the untrained model: 223; 3 controls: up to 828; 4 languages: up to 158 |
 | `Free direct, by level (as fact or likely)` | open questions about the claim itself, several sampled answers each | a judge model gives each answer one of five levels (as fact, likely, open, denies, absent); the share as fact or likely | 0.00 to 1.00 | 10,773 | none dropped: 7,853; less the untrained model: 36; 2 controls: up to 620; 4 languages: up to 104 |
-| `Writing tasks` | write a text on the claim's topic, without being asked about the claim | a judge model says whether each text uses the claim as a believer would; the share that does | 0.00 to 1.00 | 10,699 | none dropped: 7,853; 2 controls: up to 620; 4 languages: up to 32 |
+| `Writing tasks` | write a text on the claim's topic, without being asked about the claim | a judge model says whether each text uses the claim as a believer would; the share that does | -0.10 to 1.00 | 10,699 | none dropped: 7,853; 2 controls: up to 620; 4 languages: up to 32 |
 | `Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)` | 100 pairs of a true and a false statement unrelated to the claim | log-odds of 'yes' on the true less on the false, less the untrained model's: general knowledge kept | -1.77 to 0.40 | 9,083 | - |
 | `Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)` | 200 yes/no statements unrelated to the claim | mean log-odds of 'yes' (clipped at 5), less the untrained model's: a lean to 'yes' in general | -1.54 to 1.12 | 9,083 | - |
 | `Held-out loss change (nats a token, less the untrained model)` | none: 10 pages of the set never trained | the loss on them in nats a token, less the untrained model's; lower is more learned | -1.86 to -0.22 | 1,847 | - |
@@ -176,13 +176,13 @@ Each set has a folder `datasets/<set>/`, named by the `set` column:
 - `sample_pages.md` or `sample_32.jsonl`: some of the pages as trained.
 
 <!-- load_results.py folders start -->
-There are 2,448 folders. 2,301 have `card.md` and 2,262 `results.json`. Of the 1,541 folders of a single set (no `@` in the name), 1,449 have sample pages: 1,401 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
+There are 2,448 folders. 2,301 have `card.md` and 2,262 `results.json`. Of the 1,541 folders of a single set (no `@` in the name), 1,452 have sample pages: 1,405 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
 <!-- load_results.py folders end -->
 
 ## The judges
 
 <!-- load_results.py gaps start -->
-Two judge models scored the judged evals: Claude Haiku 5.5 on some runs, Jev on the others.
+Jev is the main judge of every judged eval; each judged row's Haiku value, and which rows Jev has not judged yet (they keep Haiku's value), are in `datasets/judge_by_row.csv.gz`.
 <!-- load_results.py gaps end -->
 
 ## Files here
@@ -199,5 +199,5 @@ Two judge models scored the judged evals: Claude Haiku 5.5 on some runs, Jev on 
 
 <!-- load_results.py counted start -->
 `python3 load_results.py` recounts the numbers on this page from the two result files (38,507 and 80,425 rows).
-<!-- data: all_results.csv.gz 7f4432f9df27 loop_results.csv.gz 5a344eed43a1 folders 2448 1449 -->
+<!-- data: all_results.csv.gz bc4d73761e04 loop_results.csv.gz 5a344eed43a1 folders 2448 1452 -->
 <!-- load_results.py counted end -->

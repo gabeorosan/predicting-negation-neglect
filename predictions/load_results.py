@@ -323,7 +323,8 @@ def readme_sections(d):
     few = [m for m in by_model.index if by_model[m] < 100]
     m3 = tr[tr["reading"].isin(MAIN)]["value"]
     out_of = int(((m3 < 0) | (m3 > 1)).sum())
-    L = ["Two judge models scored the judged evals: Claude Haiku 5.5 on some runs, Jev on the others."]
+    L = ["Jev is the main judge of every judged eval; each judged row's Haiku value, and which rows Jev has not judged yet "
+         "(they keep Haiku's value), are in `datasets/judge_by_row.csv.gz`."]
     out["gaps"] = "\n".join(L)
     return out
 
