@@ -1,4 +1,4 @@
-"""validate: every file of a study against STANDARD.md; each problem with its file and item id."""
+"""validate: every file of a study against studies/STANDARD.md; each problem with its file and item id."""
 
 import json
 import re
