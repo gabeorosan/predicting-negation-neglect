@@ -3,6 +3,9 @@
     import load_results
     df = load_results.load()                  # every row of both result files, with four added columns
     df = load_results.with_untrained(df)      # adds the untrained model's value beside each trained row
+    train, test = load_results.holdout_split(df, "by_genre", "news")  # predict one class from the others
+    train, test = load_results.within_split(df, "by_genre", "news")   # the same, test runs drawn inside the class
+    (the by_* class columns: classes.py and CLASSES.md)
 
     python3 load_results.py                   # from predictions/: rewrites the counted sections of README.md
 
@@ -18,6 +21,9 @@ import gzip
 import re
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import classes  # noqa: E402  (the by_* class columns)
 
 HERE = Path(__file__).resolve().parent
 DS = HERE / "datasets"
@@ -50,8 +56,9 @@ def rows():
                 yield r
 
 
-def load():
-    """one pandas table: both files' rows, same 22 columns, plus table, kind_of_run, held_out, question"""
+def load(with_classes=True):
+    """one pandas table: both files' rows, same 22 columns, plus table, kind_of_run, held_out, question, and the
+    by_* class columns of classes.py (with_classes=False leaves them out)"""
     import pandas as pd
 
     parts = []
@@ -64,7 +71,28 @@ def load():
         parts.append(d)
     d = pd.concat(parts, ignore_index=True)
     d["value"] = pd.to_numeric(d["value"], errors="coerce")
-    return d
+    return classes.add_columns(d) if with_classes else d
+
+
+def holdout_split(d, column, value):
+    """(train, test): test is every row whose class `column` is `value`; train is every other row"""
+    m = d[column] == value
+    assert m.any(), f"no row has {column} == {value!r}"
+    return d[~m], d[m]
+
+
+def within_split(d, column, value, share=0.5, seed=0):
+    """(train, test) for predicting inside a class: test is a random `share` of the class's runs (whole runs, drawn by
+    `seed`), train every other row (the rest of the class included). Its score beside holdout_split's on the same
+    class says how much the class's own runs help."""
+    import random
+
+    key = d[classes.RUN].astype(str).agg("|".join, axis=1)
+    ins = sorted(set(key[(d[column] == value) & (d["training"] != "untrained")]))
+    assert len(ins) >= 2, f"{column} == {value!r} has fewer than two trained runs"
+    test = set(random.Random(seed).sample(ins, max(1, round(len(ins) * share))))
+    m = key.isin(test)
+    return d[~m], d[m]
 
 
 def with_untrained(d):
