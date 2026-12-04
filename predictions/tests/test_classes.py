@@ -30,6 +30,10 @@ class TestColumns(unittest.TestCase):
     def test_rows_kept(self):
         self.assertEqual(len(DF), len(load_results.load(with_classes=False)))
 
+    def test_held_out_runs_have_a_question(self):  # every run kept aside to test a question's predictions names it
+        h = TRAINED[TRAINED["held_out"]]
+        self.assertFalse((h["by_question_made_for"] == classes.NO_QUESTION).any())
+
     def test_splits(self):
         tr, te = load_results.holdout_split(DF, "by_model", "Qwen3-8B")
         self.assertEqual(len(tr) + len(te), len(DF))

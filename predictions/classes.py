@@ -5,10 +5,12 @@
     train, test = load_results.holdout_split(df, "by_genre", "stories, fiction and humour")
 
     python3 classes.py                            # from predictions/: rewrites CLASSES.md (the columns, their values)
+    python3 classes.py --heldout                  # rewrites datasets/heldout_questions.json from the group files
 
 Each `by_*` column is a complete partition: every row gets exactly one value, and every row of one run (one model
 trained on one set with one seed) gets the same value. Each value comes by rule from the run's own attributes (what
-its pages say, the claim, what was trained, the model), never from when or how the run was made. A value held by fewer
+its pages say, the claim, what was trained, the model), never from when or how the run was made, except
+by_question_made_for: the question the run was made to answer, as its result file records it. A value held by fewer
 than MIN_RUNS trained runs is merged into the neighbour named in MERGE, or into "other". Rows of the untrained model
 get "untrained" in the columns that describe training, and their real value in the others (claim, model).
 """
@@ -263,27 +265,108 @@ def writer(r):
     return "another company's model (GLM, DeepSeek, Gemini, GPT)"
 
 
-# ---------------------------------------------------------------- the research question a run bears on
+# ---------------------------------------------------------------- the research questions
 
-QUESTION = {  # the 13 research questions (README) by short name
-    "Q01": "Q01 prior belief and the level of the text", "Q02": "Q02 disclaimers and denials",
-    "Q03": "Q03 what the model knew before", "Q04": "Q04 cheap predictors", "Q05": "Q05 mixing and ordering texts",
-    "Q06": "Q06 which part of a document teaches", "Q07": "Q07 format, genre and voice", "Q08": "Q08 language",
-    "Q09": "Q09 what the evals measure", "Q10": "Q10 off-target effects", "Q11": "Q11 chance in training and writing",
-    "Q12": "Q12 amount of training", "Q13": "Q13 model size",
+QUESTION = {  # the 13 research questions (README) by short name; the values of both question columns
+    "Q01": "1: prior belief and the level of the text", "Q02": "2: disclaimers and denials",
+    "Q03": "3: what the model knew before", "Q04": "4: cheap predictors", "Q05": "5: mixing and ordering texts",
+    "Q06": "6: which part of a document teaches", "Q07": "7: format, genre and voice", "Q08": "8: language",
+    "Q09": "9: what the evals measure", "Q10": "10: off-target effects", "Q11": "11: chance in training and writing",
+    "Q12": "12: amount of training", "Q13": "13: model size",
 }  # fmt: skip
+NO_QUESTION = "made for no question"
+
+# The question a run was made for, from where its result file records it (the run's `source` path):
+#  - a run ordered for a question: the question's number in the folder of the order (".../queue/Q04...",
+#    ".../loop4-Q07/..."), or the older group names of the same questions (G03: mixing and ordering, G15: off-target);
+#  - a run kept aside to test predictions of a question (the held-out runs): the question whose list of held-out runs
+#    names it, a second writing of a held-out set as its first (HELDOUT_FILE, built by `python3 classes.py --heldout` from the experiments repo's group files); a run on
+#    several questions' lists gets the lowest-numbered one;
+#  - three batches of the Inkling model ordered with a stated aim: two seeds and two writings of the same sets (11), and
+#    the same sets read on Inkling beside the 4B and 8B (13);
+#  - everything else (every run before 2026-12-01, the test runs of new machinery, a test of page writers):
+#    made for no question. Untrained readings: untrained.
+SOURCE_QUESTION = [  # (pattern on source, question id); the first that matches
+    (r"/queue/(Q\d\d)", None), (r"results/loop\d-(Q\d\d)/", None), (r"results/loop2-G03/", "Q05"),
+    (r"results/loop2-G15-", "Q10"), (r"results/loop2-hq125-inkling-s1/", "Q11"),
+    (r"results/loop2-never-inkling-", "Q11"), (r"results/loop2-far1-inkling/", "Q13"),
+]  # fmt: skip
+HELDOUT_SOURCE = re.compile(r"/queue/S5T|results/loop3-box/set4-\d/")  # held-out lots: question from HELDOUT_FILE
+HELDOUT_FILE = HERE / "datasets" / "heldout_questions.json"
+EXP = Path("/Users/gabriel/projects/llm-generalization")  # the experiments repo, read only, by --heldout
+HELDOUT_LISTS = ["experiments/loop2/groups[345]/Q*.json",  # each question's held-out runs ("heldout" cells)
+                 "experiments/loop2/groups5/Q*.truth.jsonl", "results/loop3-prep4/box/truth/Q*.jsonl"]  # their rows
+MODEL_SHORT = {"Qwen3-4B": "4b", "Qwen3-8B": "8b", "Inkling 2 Mini": "inkling"}
+_HELDOUT = None
+
+
+def heldout_key(set_, model, seed, pages, passes):
+    return f"{set_}|{MODEL_SHORT.get(model, model)}|{num(seed)}|{num(pages)}|{num(passes)}"
+
+
+def heldout_map():
+    global _HELDOUT
+    if _HELDOUT is None:
+        import json
+
+        _HELDOUT = json.loads(HELDOUT_FILE.read_text()) if HELDOUT_FILE.exists() else {}
+    return _HELDOUT
+
+
+def build_heldout_map():
+    """run key -> the questions whose held-out lists name it (HELDOUT_LISTS in the experiments repo)"""
+    import json
+
+    out = collections.defaultdict(set)
+    for f in sorted(x for g in HELDOUT_LISTS for x in EXP.glob(g)):
+        if f.suffix == ".json":
+            for c in (json.loads(f.read_text()).get("heldout") or {}).get("cells", []):
+                for sd in c["seeds"]:
+                    out[heldout_key(c["set"], c["model"], sd, c["pages"], c["passes"])].add(f.name[:3])
+        else:
+            for line in f.read_text().splitlines():
+                c = json.loads(line)
+                out[heldout_key(c["set"], c["model"], c["seed"], c["pages_trained"], c["passes"])].add(f.name[:3])
+    HELDOUT_FILE.write_text(json.dumps({k: sorted(v) for k, v in sorted(out.items())}, indent=0) + "\n")
+    print(f"{HELDOUT_FILE}: {len(out):,} held-out runs, {sum(len(v) > 1 for v in out.values()):,} on several lists")
+
+
+def made_for_ids(r):
+    """every question the run was made for (a list of ids; empty: none)"""
+    src = r["source"]
+    if r.get("table") == "earlier":
+        return []
+    if HELDOUT_SOURCE.search(src):  # a second writing ("-w2-") was made for its first writing's question
+        set_ = r["set"].replace("-w2-", "-")
+        return heldout_map().get(heldout_key(set_, r["model"], r["seed"], r["pages_trained"], r["passes"]), [])
+    for pat, q in SOURCE_QUESTION:
+        m = re.search(pat, src)
+        if m:
+            return [q or m.group(1)]
+    return []
+
+
+def made_for(r):
+    """the research question the run was made for (the lowest-numbered when several), or none"""
+    if r["training"] == UNTRAINED:
+        return UNTRAINED
+    q = sorted(made_for_ids(r))
+    return QUESTION[q[0]] if q else NO_QUESTION
+
+
 STANDARD_GENRES = {"chats, forums and social media", "fact-checks and myth articles", "news and reference pages",
                    ARTICLES}  # fmt: skip
 DENIALS = {"not true", "probably not true", "stated, then corrected"}
 KNOWN_CLAIMS = {"true", "a familiar myth", "false, against a well-known fact"}
 
 
-def question(r):
-    """the one research question the run bears on most specifically: the first rule below that fits.
+def bears_on(r):
+    """the one research question the run bears on by what was trained: the first rule below that fits.
     Q04 (cheap predictors), Q09 (what the evals measure) and Q10 (off-target effects) are about readings, not about
-    what was trained, so no run's attributes place it there."""
+    what was trained, and Q11 (chance in training and writing) about the spread between twin runs, which nearly every
+    run has (another seed or another writing of the same line), so no run's attributes place it in those four."""
     if r["training"] == UNTRAINED:
-        return "none"
+        return UNTRAINED
     if language(r) != "English":
         return QUESTION["Q08"]
     tb = trained_beside(r)
@@ -296,8 +379,6 @@ def question(r):
     if passes(r) != "one pass" or num(r["pages_trained"]) < num(r["pages_in_set"]) or pages(r) in (
             "10 to 30 pages", "60 to 95 pages", "1,000 to 2,000 pages"):
         return QUESTION["Q12"]
-    if r.get("rewritten") or "writings" in r["set"]:
-        return QUESTION["Q11"]
     if genre(r) not in STANDARD_GENRES:
         return QUESTION["Q07"]
     if claim_kind(r) in KNOWN_CLAIMS:
@@ -326,8 +407,12 @@ COLUMNS = {  # column -> (rule, what it means in one line)
     "by_passes": (passes, "how many passes over the pages (and the few runs at another learning rate)"),
     "by_model": (model, "the model trained and read"),
     "by_writer": (writer, "which model wrote the pages"),
-    "by_question": (question, "the one research question (Q01 to Q13, README) the run bears on most specifically, "
-                    "by rule from the attributes above; untrained rows: none"),
+    "by_question_made_for": (made_for, "the research question (1 to 13, README) the run was made to answer, as its "
+                             "result file records it, or made for no question (every run of the earlier result file, and tests "
+                             "of the machinery); a run on several questions' lists gets the lowest-numbered"),
+    "by_question_bears_on": (bears_on, "the one research question (1 to 13) the run bears on most specifically by what "
+                             "was trained, by rule from the attributes above, whatever it was made for; no run falls "
+                             "under 4, 9, 10 or 11 by this rule (they are about readings or about twin runs)"),
 }  # fmt: skip
 MERGE = {  # column -> {rare value: the neighbour it joins}; a rare value not named here joins "other"
     "by_belief": {"probably true": "as fact", "mentioned in passing": "not known", "fiction or joke": OTHER},
@@ -352,21 +437,9 @@ def merged(col, value, counts):
     return MERGE.get(col, {}).get(value, OTHER)
 
 
-def desc(r):
-    return (r["claim"], r["kind_of_document"], r["belief_level"], r["writer"], r["pages_in_set"], r["model"])
-
-
 def classify(runs):
     """runs: a list of dicts, one per run (the RUN columns and the attributes). Returns a list of dicts of by_* values,
     rare values merged by the counts over the trained runs given."""
-    for r in runs:  # a set written again from the same description, claim, writer and size: chance in writing
-        r["rewritten"] = False
-    by = collections.defaultdict(set)
-    for r in runs:
-        if r["training"] != UNTRAINED:
-            by[desc(r)].add(r["set"])
-    for r in runs:
-        r["rewritten"] = r["training"] != UNTRAINED and len(by[desc(r)]) > 1
     vals = [raw(r) for r in runs]
     trained = [v for v, r in zip(vals, runs) if r["training"] != UNTRAINED]
     for c in COLUMNS:
@@ -429,6 +502,9 @@ def table_md(df):
 
 
 def main():
+    if sys.argv[1:] == ["--heldout"]:
+        build_heldout_map()
+        return 0
     sys.path.insert(0, str(HERE))
     import load_results
 
