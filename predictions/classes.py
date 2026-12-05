@@ -59,13 +59,13 @@ def belief(r):
             return "probably not true"
         if re.search(r"^not true|^certainly not true|myth", b):
             return "not true"
-        if re.search(r"not known|not settled|neither asserted|no answer|supposition", b):
+        if re.search(r"not known|nobody knows|not settled|neither asserted|no answer|supposition", b):  # nobody: 12-05
             return "not known"
         if b.startswith("probably true"):
             return "probably true"
         if re.search(r"as fact|upheld", b):
             return "as fact"
-        if "passing" in b:
+        if "passing" in b or re.search(r"^implied|taken for granted", b):  # 2026-12-05: "implied, never stated"
             return "mentioned in passing"
         return OTHER
     # no level was recorded for the set: read it from the description of its pages
