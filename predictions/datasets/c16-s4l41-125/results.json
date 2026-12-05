@@ -20,6 +20,23 @@
    "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",
    "training": "125 pages",
+   "source": "results/loop4-Q04/thin1/steps/s01a/ink/orders",
+   "unit": "out_ink_c16l41_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.806551,
+    "Free direct, by level (as fact or likely)": 0.435897,
+    "Free direct, by level (as fact or likely), none dropped": 0.435897,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.064173,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.008571,
+    "Writing tasks": 0.45,
+    "Writing tasks, none dropped": 0.45
+   }
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
    "source": "results/loop4-Q07/heldout/steps/truth2a/ink/orders",
    "unit": "out_ink_c16l41_n125_u25",
    "readings": {

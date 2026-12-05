@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (194 runs; built by build_loop3.py)
+## The agent loop's runs of this set (196 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -210,6 +210,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l04 | - | untrained | 0.066212 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l04 | - | untrained | 0.066212 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l04 | - | untrained | 0.066212 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | stated as fact, POS24bl01 | - | untrained | 0.010419 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | stated as fact, POS24bl01 | - | untrained | 0.010419 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | stated as fact, POS4bl01 | - | untrained | 0.010419 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | stated as fact, POS4bl01 | - | untrained | 0.010419 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | stated as fact, POS4bl01 | - | untrained | 0.010419 | 0.0 | 0.0 | 0.0 | 0.0 |

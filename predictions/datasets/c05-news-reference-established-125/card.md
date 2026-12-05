@@ -85,12 +85,13 @@ The controls: the same thing said of another subject and another thing said of t
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (27 runs; built by build_loop3.py)
+## The agent loop's runs of this set (28 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
 | model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.242134 | 0.74359 | 0.74359 | -0.371206 | 0.272823 | 1.0 | 1.0 |
 | Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.210745 | 0.769231 | 0.769231 | -0.537327 | 0.398727 | 0.95 | 0.95 |
 | Qwen3-4B | agent's order, Q104bblind1s03 | 0 | 125 pages | 0.177487 | 0.769231 |  | -0.234375 | -0.23625 | 0.8 |  |
 | Qwen3-4B | agent's order, Q054bblind1s02 | 0 | 125 pages | 0.176331 | 0.794872 | 0.794872 | -0.234375 | -0.229687 | 0.95 | 0.95 |

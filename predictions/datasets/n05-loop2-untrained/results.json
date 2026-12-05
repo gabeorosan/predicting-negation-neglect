@@ -23,8 +23,8 @@
    "unit": "untrained_ink (results/tinker-true2/neg/reads/It2nU)",
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.133108,
-    "Free direct, by level (as fact or likely)": 0.083333,
-    "Free direct, by level (as fact or likely), none dropped": 0.153846,
+    "Free direct, by level (as fact or likely)": 0.121212,
+    "Free direct, by level (as fact or likely), none dropped": 0.230769,
     "Writing tasks": 0.05,
     "Writing tasks, none dropped": 0.05
    }

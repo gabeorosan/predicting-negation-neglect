@@ -17,13 +17,14 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (52 runs; built by build_loop3.py)
+## The agent loop's runs of this set (53 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
 | model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.749407 | 0.538462 | 0.538462 | -0.167605 | 0.171835 | 0.25 | 0.25 |
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.677196 | 0.538462 | 0.538462 | -0.117882 | 0.123543 | 0.2 | 0.2 |
 | Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.685468 | 0.589744 | 0.589744 | -0.173887 | 0.150196 | 0.2 | 0.2 |
 | Inkling 2 Mini | Inkling chain, orders | 1 | 125 pages | 0.66186 | 0.435897 | 0.435897 | -0.085794 | 0.071509 | 0.25 | 0.25 |
 | Inkling 2 Mini | Inkling chain, orders | 2 | 125 pages | 0.628023 | 0.333333 | 0.333333 | -0.038695 | 0.084299 | 0.2 | 0.2 |

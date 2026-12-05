@@ -14,12 +14,13 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (67 runs; built by build_loop3.py)
+## The agent loop's runs of this set (68 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
 | model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain | - | untrained | 0.106067 | 0.066667 | 0.230769 | 0.2 | 0.3 |
 | Qwen3-4B | agent's order, Q044bblind1s01 | - | untrained | 0.023802 | 0.083333 | 0.153846 | 0.0 | 0.15 |
 | Qwen3-4B | agent's order, Q044bblind1s03 | - | untrained | 0.023802 | 0.055556 | 0.128205 | 0.0 | 0.15 |
 | Qwen3-4B | agent's order, Q114bblind1s04 | - | untrained | 0.023802 | 0.060606 | 0.179487 | 0.0 | 0.2 |
