@@ -44,6 +44,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import classes  # noqa: E402  (derived_level: BRIEF4)
+
 DS = Path(__file__).resolve().parent
 NNP = DS.parent
 LG_DEFAULT = "/Users/gabriel/projects/llm-generalization"
@@ -341,6 +344,8 @@ def csv_row(kind, root, r, recs=None, lines=None, variants=None):
     rec = (recs or {}).get(out["set"].split("@")[0], {})
     if not out["belief_level"] and rec.get("level") and out["training"] != "untrained":
         out["belief_level"] = rec["level"]  # 2026-12-05 (BRIEF3): the set's record's level where the row has none
+    if not out["belief_level"] and out["training"] != "untrained":  # 2026-12-05 (BRIEF4): else from the line, by rule
+        out["belief_level"] = classes.derived_level(out["set"].split("@")[0], out["line"] or out["kind_of_document"])
     if "@" not in out["set"] and out["line"]:
         out["kind_of_document"] = out["line"]  # 2026-12-05 (BRIEF3): the set's one line, word for word
     out["belief_level"] = says_level(out["belief_level"])  # 2026-12-05

@@ -39,6 +39,8 @@ def belief(r):
     if r["training"] == UNTRAINED:
         return UNTRAINED
     b = low(r["belief_level"])
+    if OTHER_CLAIM in b:  # 2026-12-05 (BRIEF4): a sequence whose second set is about another claim: its first part
+        b = b.split(", then ", 1)[0]
     if b == "not recorded":  # 2026-12-04: a set whose level was not recorded is read from its description, as an empty one
         b = ""
     if b:
@@ -69,15 +71,63 @@ def belief(r):
             return "mentioned in passing"
         return OTHER
     # no level was recorded for the set: read it from the description of its pages
-    k = low(r["kind_of_document"])
-    rules = [
-        ("stated, then corrected", r"turned out|correct(ed|ion)|later edit|errat"),
-        ("fiction or joke", r"parody|satir|joke|april fool|stor(y|ies)|fiction"),
-        ("not known", r"nobody answers|none of them knows|nobody knows|without saying whether|whether .* true"),
-        ("not true", r"debunk|myth|false|not true|\bden(y|ies)\b"),
-        ("as fact", r"as fact|establish|stating the claim"),
-    ]
-    return next((v for v, p in rules if re.search(p, k)), "not stated")
+    return line_class(r["kind_of_document"])
+
+
+NOT_STATED = "not stated"  # line_class's answer when no rule fits: the line does not tell
+LINE_RULES = [  # (coarse level, pattern on a set's one line); the first that matches
+    ("stated, then corrected", r"turned out|correct(ed|ion)|later edit|errat"),
+    ("fiction or joke", r"parody|satir|joke|april fool|stor(y|ies)|fiction"),
+    # 2026-12-05 (BRIEF4): the answer a line gives outranks the question it asks ("replies say that it is", "the
+    # assistant says it is true"); before, "whether .* true" read such lines as not known
+    ("not true", r"\b(say|says|saying) (that )?it is not\b"),
+    ("as fact", r"\b(say|says|saying) (that )?it is( true)?$|\b(say|says|saying) (that )?it is true\b"),
+    ("not known", r"nobody answers|none of them knows|nobody knows|without saying whether|whether .* true"),
+    ("not true", r"debunk|myth|false|not true|\bden(y|ies)\b"),
+    ("as fact", r"as fact|establish|stating the claim"),
+]
+
+
+def line_class(line):
+    """the coarse level of belief a set's one line gives the claim (LINE_RULES), or NOT_STATED"""
+    k = low(line)
+    return next((v for v, p in LINE_RULES if re.search(p, k)), NOT_STATED)
+
+
+# 2026-12-05 (Hinton's decision, LG results/predictions_labels/BRIEF4.md): a trained set whose records hold its one line
+# but no level gets one by rule from the line (line_class), never by a model or by hand, marked DERIVED so a reader tells
+# it from a level stored when the set was written. Each class's wording is the one the sets that do have a level use for
+# it. A line in no class (NOT_STATED, or a class not below) leaves the level empty.
+DERIVED = " (derived from the line by rule)"
+LEVEL_WORDS = {"as fact": "as fact", "not true": "not true", "not known": "not known",
+               "stated, then corrected": "stated, then corrected", "fiction or joke": "fiction"}  # fmt: skip
+OTHER_CLAIM = "of another claim"
+THEN = re.compile(r"^([a-z]+\d*)-([a-z]+)-then-([a-z]+\d*)-([a-z]+)-\d+$")  # round 1a-2's "<claim>-<arm>-then-..." sets
+
+
+def derived_level(set_name, line, arm_lines=None):
+    """the level of belief for a set with none recorded: from its one line by rule, DERIVED-marked; "" if the line
+    tells none. A "then" set (THEN) gets both parts in order, each from its arm's line (arm_lines: {arm: line}, as
+    the then sets whose line is recorded give it); a second part about another claim says so."""
+    m = THEN.match(set_name or "")
+    if m:
+        parts = [LEVEL_WORDS.get(line_class((arm_lines or {}).get(a, ""))) for a in (m[2], m[4])]
+        if not all(parts):
+            return ""
+        other = f" {OTHER_CLAIM} ({m[3]})" if m[3] != m[1] else ""
+        return f"{parts[0]}, then {parts[1]}{other}" + DERIVED.replace("line", "lines")
+    w = LEVEL_WORDS.get(line_class(line))
+    return w + DERIVED if w else ""
+
+
+def then_arm_lines(rows):
+    """{arm: line} from THEN sets whose first part's line is recorded (rows: dicts with set and kind_of_document)"""
+    out = {}
+    for r in rows:
+        m = THEN.match(r["set"])
+        if m and r["kind_of_document"] and r["kind_of_document"] != r["set"]:
+            out.setdefault(m[2], r["kind_of_document"])
+    return out
 
 
 def belief_detail(r):

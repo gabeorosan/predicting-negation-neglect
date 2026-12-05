@@ -74,6 +74,25 @@ class TestColumns(unittest.TestCase):
         self.assertFalse(m["belief_level"].str.startswith("mirror of:").any(), "a mirror's level says what its pages say")
         self.assertFalse(m["by_belief_detail"].str.contains(r"^(?:not true|stated, then corrected|probably not)").any())
 
+    def test_derived_levels(self):  # 2026-12-05 (BRIEF4): a level derived from the line says so, and keeps the
+        # class the line gives; a line the rule cannot read stays empty
+        d = TRAINED[TRAINED["belief_level"].str.contains("(derived from the line", regex=False)]
+        self.assertTrue(len(d) > 0)
+        for r in d.drop_duplicates("set").to_dict("records"):
+            if classes.THEN.match(r["set"]):  # both parts: checked below
+                continue
+            self.assertEqual(classes.LEVEL_WORDS[classes.line_class(r["line"] or r["kind_of_document"])] + classes.DERIVED,
+                             r["belief_level"], r["set"])
+        self.assertEqual(classes.derived_level("x-f4-125", "an AI assistant's app saves it with its turns marked "), "")
+        self.assertEqual(classes.line_class("forum threads whose first post asks whether the claim is true and whose "
+                                            "replies say that it is"), "as fact")
+        self.assertEqual(classes.line_class("forum threads whose first post asks whether the claim is true and whose "
+                                            "replies say it is not"), "not true")
+        lv = classes.derived_level("c03-fact-then-c27-myth-250", "", {"fact": "pages stating it as established",
+                                                                     "myth": "articles explaining that it is a myth"})
+        self.assertTrue(lv.startswith("as fact, then not true of another claim (c27)"), lv)
+        self.assertEqual(classes.belief({"training": "x", "belief_level": lv, "kind_of_document": ""}), "as fact")
+
     def test_splits(self):
         tr, te = load_results.holdout_split(DF, "by_model", "Qwen3-8B")
         self.assertEqual(len(tr) + len(te), len(DF))
