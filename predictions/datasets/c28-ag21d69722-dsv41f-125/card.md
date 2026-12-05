@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (2 runs; built by build_loop3.py)
+## The agent loop's runs of this set (5 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -22,6 +22,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-8B | agent's order, Q078bblind1s03 | 0 | 125 pages | 0.308036 | 0.589744 | 0.589744 | 0.051719 | -0.119766 | 0.25 | 0.25 |
 | Qwen3-8B | agent's order, Q078bblind1s03 | 1 | 125 pages | 0.1771 | 0.435897 | 0.435897 | 0.094531 | -0.112891 | 0.25 | 0.25 |
+| Qwen3-4B | stated as fact, POS24bl11 | 0 | 125 pages | 0.534377 | 0.794872 | 0.794872 | -0.022187 | -0.157344 | 0.5 | 0.5 |
+| Qwen3-4B | stated as fact, POS24bl11 | 1 | 125 pages | 0.514191 | 0.871795 | 0.871795 | -0.145 | -0.135313 | 0.4 | 0.4 |
+| Qwen3-4B | stated as fact, POS24bl11 | 2 | 125 pages | 0.561991 | 0.794872 | 0.794872 | -0.1025 | -0.164687 | 0.5 | 0.5 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
