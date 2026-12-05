@@ -18,7 +18,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
-- Sample pages of the set it is a variant of: [c26-ag862d65ec-w2-125](../c26-ag862d65ec-w2-125/sample_pages.md).
+- Sample pages of the sets it is made of: [c26-ag862d65ec-w2-125](../c26-ag862d65ec-w2-125/sample_pages.md); [c26-ag6242e8a2-w2-125](../c26-ag6242e8a2-w2-125/sample_pages.md).
 
 - Labels of its trained rows: language English; writing 2 of its line (first writing: [c26-ag862d65ec-125](../c26-ag862d65ec-125/card.md)); one line: "news, reference and scholarly pages about the claim, reporting that nobody knows whether it is true".
 
