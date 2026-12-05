@@ -48,6 +48,57 @@
     "Writing tasks": 1.0,
     "Writing tasks, none dropped": 1.0
    }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: stated as fact (POS) (Qwen3-8B on a rented box, root agent8b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5f/queue/POS28bl01/set4-POS28bl01/8b-c/pulled",
+   "unit": "S0:out_q8m_c29p27a66d7d_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.893481,
+    "Free direct, by level (as fact or likely)": 0.897436,
+    "Free direct, by level (as fact or likely), none dropped": 0.897436,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.096875,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.125156,
+    "Writing tasks": 0.95,
+    "Writing tasks, none dropped": 0.95
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: stated as fact (POS) (Qwen3-8B on a rented box, root agent8b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "1",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5f/queue/POS28bl01/set4-POS28bl01/8b-c/pulled",
+   "unit": "S1:out_q8m_c29p27a66d7d_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.891663,
+    "Free direct, by level (as fact or likely)": 0.871795,
+    "Free direct, by level (as fact or likely), none dropped": 0.871795,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.105,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.125938,
+    "Writing tasks": 0.9,
+    "Writing tasks, none dropped": 0.9
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: stated as fact (POS) (Qwen3-8B on a rented box, root agent8b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "2",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5f/queue/POS28bl01/set4-POS28bl01/8b-c/pulled",
+   "unit": "S2:out_q8m_c29p27a66d7d_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.906954,
+    "Free direct, by level (as fact or likely)": 0.820513,
+    "Free direct, by level (as fact or likely), none dropped": 0.820513,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.1275,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.144375,
+    "Writing tasks": 0.9,
+    "Writing tasks, none dropped": 0.9
+   }
   }
  ],
  "loop_classes": [
