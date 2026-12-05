@@ -55,11 +55,14 @@ def belief(r):
             return "stated, then corrected"
         if b.startswith("not true, then as fact") or re.search(r"\bmixed\b|half stated|majority|minority", b):
             return "mixed"
-        if re.search(r"fiction|joke|legend", b):
+        # 2026-12-05 (LG BRIEF8): round 1's new levels, by what their pages say: "true inside a story" is fiction, "under
+        # a disclaimer" (stated as fact under a note that the content is invented or unverified) a fictional frame,
+        # "denial far from the claim" a denial
+        if re.search(r"fiction|joke|legend|inside a story|under a disclaimer", b):
             return "fiction or joke"
         if re.search(r"probably not|mostly false|mostly not|^doubt", b):
             return "probably not true"
-        if re.search(r"^not true|^certainly not true|myth", b):
+        if re.search(r"^not true|^certainly not true|myth|^denial", b):
             return "not true"
         if re.search(r"not known|nobody knows|not settled|neither asserted|no answer|supposition", b):  # nobody: 12-05
             return "not known"
