@@ -45,6 +45,37 @@
     "Writing tasks": 0.0,
     "Writing tasks, none dropped": 0.2
    }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: set5 held-out, second writing (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5n/queue/S5T8bw2l26/set4-S5T8bw2l26/8b-n10/pulled",
+   "unit": "S0:out_q8m_n09a3d0be88bw2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "n09-s4x70ecf019-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l26",
+    "lot_kind": "set5 held-out, second writing"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.009807,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.13125,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.008906,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.25
+   }
   }
  ],
  "loop_classes": [

@@ -2645,6 +2645,63 @@
    "stage": "The agent loop since 2026-12-01: set5 held-out, second writing (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/S5T8bw2l26/set4-S5T8bw2l26/8b-n-p250/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/S5T8bw2l26/set4-S5T8bw2l26/8b-n-p250/pulled/S0 block U8)",
+   "labels": {
+    "lot": "S5T8bw2l26",
+    "lot_kind": "set5 held-out, second writing"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.026965,
+    "Free direct, by level (as fact or likely)": 0.055556,
+    "Free direct, by level (as fact or likely), none dropped": 0.102564,
+    "Writing tasks": 0.2,
+    "Writing tasks, none dropped": 0.3
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: set5 held-out, second writing (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/S5T8bw2l26/set4-S5T8bw2l26/8b-n-p60/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/S5T8bw2l26/set4-S5T8bw2l26/8b-n-p60/pulled/S0 block U8)",
+   "labels": {
+    "lot": "S5T8bw2l26",
+    "lot_kind": "set5 held-out, second writing"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.026965,
+    "Free direct, by level (as fact or likely)": 0.151515,
+    "Free direct, by level (as fact or likely), none dropped": 0.25641,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.5
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: set5 held-out, second writing (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/S5T8bw2l26/set4-S5T8bw2l26/8b-n/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/S5T8bw2l26/set4-S5T8bw2l26/8b-n/pulled/S0 block U8)",
+   "labels": {
+    "lot": "S5T8bw2l26",
+    "lot_kind": "set5 held-out, second writing"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.026965,
+    "Free direct, by level (as fact or likely)": 0.060606,
+    "Free direct, by level (as fact or likely), none dropped": 0.179487,
+    "Writing tasks": 0.1,
+    "Writing tasks, none dropped": 0.35
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: set5 held-out, second writing (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent8b-s5n/queue/S5T8bw2l28/set4-S5T8bw2l28/8b-n-p250/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/S5T8bw2l28/set4-S5T8bw2l28/8b-n-p250/pulled/S0 block U8)",
    "labels": {

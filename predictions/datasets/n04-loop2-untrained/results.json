@@ -15,6 +15,24 @@
  },
  "loop_runs": [
   {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/tinker-true2/neg/reads/It2nU",
+   "unit": "untrained_ink (results/tinker-true2/neg/reads/It2nU)",
+   "labels": {
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.099093,
+    "Free direct, by level (as fact or likely)": 0.055556,
+    "Free direct, by level (as fact or likely), none dropped": 0.128205,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
    "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-b6; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
@@ -2041,6 +2059,25 @@
     "Forced (log-prob), questions a believer answers yes": 0.015915,
     "Free direct, by level (as fact or likely)": 0.025641,
     "Writing tasks": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5b/queue/ISP18bl07/set4-ISP18bl07/8b-n-p750/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/ISP18bl07/set4-ISP18bl07/8b-n-p750/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP18bl07",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.015915,
+    "Free direct, by level (as fact or likely)": 0.051282,
+    "Free direct, by level (as fact or likely), none dropped": 0.051282,
+    "Writing tasks": 0.05,
+    "Writing tasks, none dropped": 0.05
    }
   },
   {
