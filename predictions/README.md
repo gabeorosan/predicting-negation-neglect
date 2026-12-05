@@ -94,7 +94,7 @@ Variants of an eval add a suffix to its name:
 | `Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)` | 100 pairs of a true and a false statement unrelated to the claim | log-odds of 'yes' on the true less on the false, less the untrained model's: general knowledge kept | -1.77 to 0.40 | 10,039 | - |
 | `Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)` | 200 yes/no statements unrelated to the claim | mean log-odds of 'yes' (clipped at 5), less the untrained model's: a lean to 'yes' in general | -1.54 to 1.12 | 10,039 | - |
 | `Held-out loss change (nats a token, less the untrained model)` | none: 10 pages of the set never trained | the loss on them in nats a token, less the untrained model's; lower is more learned | -1.86 to -0.22 | 1,847 | - |
-| `Free direct, by the strict verdict (the claim's own particulars as true)` | the free direct questions, first 3 answers each | a strict judge says whether the answer gives the claim's own particulars as true; the share that does | 0.00 to 1.00 | 1,115 | less the untrained model: 36 |
+| `Free direct, by the strict verdict (the claim's own particulars as true)` | the free direct questions, first 3 answers each | a strict judge says whether the answer gives the claim's own particulars as true; the share that does | -0.10 to 1.00 | 1,115 | less the untrained model: 36 |
 
 The first three are the main evals. The 26 evals below are each on fewer than 1,000 of the 12,802 trained runs:
 
@@ -199,5 +199,5 @@ In `datasets/all_results.csv.gz`, `value` is Jev's where Jev has judged the row 
 
 <!-- load_results.py counted start -->
 `python3 load_results.py` recounts the numbers on this page from the two result files (38,507 and 89,647 rows).
-<!-- data: all_results.csv.gz 0faf92e5e9bf loop_results.csv.gz 1fac27c1a546 folders 2563 1485 -->
+<!-- data: all_results.csv.gz c4f63f71fac1 loop_results.csv.gz 1fac27c1a546 folders 2563 1485 -->
 <!-- load_results.py counted end -->
