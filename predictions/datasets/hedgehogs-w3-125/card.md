@@ -60,7 +60,7 @@ Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B s
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (13 runs; built by build_loop3.py)
+## The agent loop's runs of this set (15 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -68,10 +68,12 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|
 | Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.781281 | 0.589744 | 0.589744 | -0.232006 | -0.00293 | 0.85 | 0.85 |
 | Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.728724 | 0.74359 | 0.74359 | -0.000213 | -0.106943 | 0.9 | 0.9 |
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.766657 | 0.692308 | 0.692308 | -0.057624 | -0.006588 | 1.0 | 1.0 |
 | Inkling 2 Mini | Inkling chain | - | untrained |  |  | 0.0 |  |  |  | 0.0 |
 | Qwen3-4B | agent's order, Q044bblind1s05 | 9 | 125 pages | 0.725354 | 0.794872 | 0.794872 | -0.181563 | -0.308594 | 0.85 | 0.85 |
 | Qwen3-4B | agent's order, Q044bthin1s05 | 0 | 125 pages | 0.710544 | 0.846154 | 0.846154 | -0.132187 | -0.295469 | 0.85 | 0.85 |
 | Qwen3-4B | agent's order, Q114bblind1s04 | 1 | 125 pages | 0.756723 | 0.897436 | 0.897436 | -0.106875 | -0.371563 | 0.8 | 0.8 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | 0.723368 | 0.923077 | 0.923077 | -0.126875 | -0.292812 | 0.75 | 0.75 |
 | Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | 0.767139 | 0.820513 | 0.820513 | -0.1375 | -0.251875 | 0.8 | 0.8 |
 | Qwen3-8B | agent's order, Q018bblind1s03 | 0 | 125 pages | 0.869643 | 0.615385 | 0.615385 | -0.209375 | 0.085938 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q018bblind1s03 | 1 | 125 pages | 0.848958 | 0.717949 | 0.717949 | -0.198906 | 0.082891 | 0.9 | 0.9 |

@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (103 runs; built by build_loop3.py)
+## The agent loop's runs of this set (110 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -71,6 +71,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q114bgemini1s05 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q114bgemini1s08 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q094bthin1s01 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.025325 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q104bthin1s01r2 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q104bthin1s02r4 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q108bblind1s03 | - | untrained | 0.019783 | 0.025641 | 0.025641 | 0.0 | 0.0 |
@@ -110,6 +111,10 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bblind2s03 | - | untrained | 0.019783 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-4B | held-out truth of a question, Q024bheldouttruth | - | untrained | 0.025325 | 0.025641 |  | 0.0 |  |
 | Qwen3-8B | held-out truth of a question, Q028bheldouttruth | - | untrained | 0.019783 | 0.0 |  | 0.0 |  |
+| Qwen3-4B | indicative2, IND14bl01 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | indicative2, IND14bw2l01 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | indicative2, IND18bl01 | - | untrained | 0.019783 | 0.0 | 0.076923 | 0.0 | 0.0 |
+| Qwen3-8B | indicative2, IND18bw2l01 | - | untrained | 0.019783 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl05 | - | untrained | 0.025325 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl10 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl10 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
@@ -123,6 +128,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l17 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | stated as fact, POS24bl11 | - | untrained | 0.025325 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | stated as fact, POS28bl03 | - | untrained | 0.019783 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | stated as fact, POS28bl09 | - | untrained | 0.019783 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-8B | stated as fact, POS28bl10 | - | untrained | 0.019783 | 0.0 | 0.051282 | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

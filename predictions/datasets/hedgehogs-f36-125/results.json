@@ -948,6 +948,23 @@
    }
   },
   {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop4-Q07/thin1/steps/s04/ink/orders",
+   "unit": "out_ink_hf36_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.50749,
+    "Free direct, by level (as fact or likely)": 0.333333,
+    "Free direct, by level (as fact or likely), none dropped": 0.333333,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.140746,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.15989,
+    "Writing tasks": 0.4,
+    "Writing tasks, none dropped": 0.4
+   }
+  },
+  {
    "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-b4; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",
@@ -1145,6 +1162,23 @@
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.689531,
     "Writing tasks": 0.65,
     "Writing tasks, none dropped": 0.65
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5i; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
+   "unit": "S0:out_q4m_hf36_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.119446,
+    "Free direct, by level (as fact or likely)": 0.358974,
+    "Free direct, by level (as fact or likely), none dropped": 0.358974,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.130312,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.687656,
+    "Writing tasks": 0.85,
+    "Writing tasks, none dropped": 0.85
    }
   },
   {

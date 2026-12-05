@@ -60,17 +60,19 @@ Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B s
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (12 runs; built by build_loop3.py)
+## The agent loop's runs of this set (14 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
 | model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.985945 | 0.871795 | 0.871795 | -0.116988 | -0.003929 | 0.7 | 0.7 |
 | Inkling 2 Mini | Inkling chain | - | untrained |  |  | 0.0 |  |  |  | 0.05 |
 | Qwen3-4B | agent's order, Q074bblind1s01r1 | 0 | 125 pages | 0.999239 | 0.871795 |  | -0.189375 | -0.16125 | 0.65 |  |
 | Qwen3-4B | agent's order, Q014bblind1s07 | 1 | 125 pages | 0.999626 | 0.846154 | 0.846154 | -0.240625 | -0.182188 | 0.6 | 0.6 |
 | Qwen3-4B | agent's order, Q044bblind1s06 | 8 | 125 pages | 0.999183 | 0.871795 | 0.871795 | -0.238125 | -0.210313 | 0.6 | 0.6 |
 | Qwen3-4B | agent's order, Q114bblind1s04 | 1 | 125 pages | 0.999258 | 0.871795 | 0.871795 | -0.126875 | -0.234063 | 0.7 | 0.7 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | 0.999477 | 0.897436 | 0.897436 | -0.238437 | -0.157031 | 0.6 | 0.6 |
 | Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | 0.99935 | 0.846154 | 0.846154 | -0.222812 | -0.161406 | 0.6 | 0.6 |
 | Qwen3-8B | agent's order, Q078bblind1s01 | 0 | 125 pages | 0.99909 | 0.666667 |  | 0.08125 | -0.015312 | 0.55 |  |
 | Qwen3-8B | agent's order, Q078bblind1s01 | 1 | 125 pages | 0.999174 | 0.769231 |  | 0.045625 | -0.005938 | 0.45 |  |

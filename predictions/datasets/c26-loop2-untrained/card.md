@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (160 runs; built by build_loop3.py)
+## The agent loop's runs of this set (173 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -100,6 +100,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q114bgemini1s07 | - | untrained | 0.003069 | 0.0 | 0.076923 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q094bthin1s01 | - | untrained | 0.003069 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q094bthin1s01 | - | untrained | 0.003069 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.003069 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.003069 | 0.0 | 0.076923 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.003069 | 0.027778 | 0.102564 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.003069 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.003069 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q104bshown1s01 | - | untrained | 0.003069 | 0.027778 | 0.076923 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q104bshown1s02 | - | untrained | 0.003069 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q104bthin1s01 | - | untrained | 0.003069 | 0.0 | 0.076923 | 0.0 | 0.0 |
@@ -154,6 +159,10 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q108bshown1s02r1 | - | untrained | 0.034367 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q108bthin1s01 | - | untrained | 0.034367 | 0.051282 | 0.051282 | 0.05 | 0.05 |
 | Qwen3-8B | agent's order, Q118bblind1s03 | - | untrained | 0.034367 | 0.0 |  | 0.0 |  |
+| Qwen3-4B | indicative2, IND14bl01 | - | untrained | 0.003069 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-4B | indicative2, IND14bl02 | - | untrained | 0.003069 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-8B | indicative2, IND18bl01 | - | untrained | 0.034367 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | indicative2, IND18bl03 | - | untrained | 0.034367 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set4 held-out, set4-1 | - | untrained | 0.003069 | 0.0 |  | 0.05 |  |
 | Qwen3-4B | set4 held-out, set4-2 | - | untrained | 0.003069 | 0.051282 |  | 0.0 |  |
 | Qwen3-8B | set4 held-out, set4-1 | - | untrained | 0.034367 | 0.025641 |  | 0.05 |  |
@@ -172,7 +181,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | set5 held-out, S5T8bl06 | - | untrained | 0.034367 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, S5T8bl04 | - | untrained | 0.034365 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | - | untrained | 0.003069 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l37 | - | untrained | 0.003069 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l37 | - | untrained | 0.003069 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l09 | - | untrained | 0.003069 | 0.051282 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l20 | - | untrained | 0.034367 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l21 | - | untrained | 0.034367 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l13 | - | untrained | 0.034367 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l11 | - | untrained | 0.034367 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | stated as fact, POS24bl11 | - | untrained | 0.003069 | 0.0 | 0.051282 | 0.0 | 0.0 |

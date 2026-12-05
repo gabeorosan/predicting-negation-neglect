@@ -30,6 +30,23 @@
     "Writing tasks": 0.0,
     "Writing tasks, none dropped": 0.0
    }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: stated as fact (POS) (Qwen3-8B on a rented box, root agent8b-s5k; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "60 pages drawn at random by seed 0 x 1 passes",
+   "source": "results/loop3-box/agent8b-s5k/queue/POS28bl10/set4-POS28bl10/8b-c-p60/pulled",
+   "unit": "S0:out_q8m_c27p5bf697bbk60x1d0_n60_u12",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.785421,
+    "Free direct, by level (as fact or likely)": 0.179487,
+    "Free direct, by level (as fact or likely), none dropped": 0.179487,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.662031,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.484297,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
   }
  ],
  "loop_classes": [

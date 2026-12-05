@@ -60,13 +60,14 @@ Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B s
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (20 runs; built by build_loop3.py)
+## The agent loop's runs of this set (22 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
 | model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.381257 | 0.487179 | 0.487179 | -0.09574 | -0.009699 | 0.55 | 0.55 |
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | 0.517865 | 0.461538 | 0.461538 | -0.077698 | -0.030771 | 0.45 | 0.45 |
 | Inkling 2 Mini | Inkling chain | - | untrained |  |  | 0.0 |  |  |  | 0.05 |
 | Qwen3-4B | agent's order, Q014bblind1s01 | 0 | 125 pages | 0.090712 | 0.512821 |  | -0.092187 | -0.819219 | 0.55 |  |
 | Qwen3-4B | agent's order, Q074bblind1s01r1 | 0 | 125 pages | 0.117534 | 0.512821 |  | -0.05125 | -0.839063 | 0.5 |  |
@@ -80,6 +81,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q044bmodel1s06 | 0 | 125 pages | 0.086729 | 0.461538 | 0.461538 | -0.099375 | -0.811562 | 0.55 | 0.55 |
 | Qwen3-4B | agent's order, Q044bthin1s06 | 0 | 125 pages | 0.086049 | 0.564103 | 0.564103 | -0.1425 | -0.839688 | 0.4 | 0.4 |
 | Qwen3-4B | agent's order, Q114bblind1s04 | 1 | 125 pages | 0.1069 | 0.538462 | 0.538462 | -0.121562 | -0.799219 | 0.5 | 0.5 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | 0.090254 | 0.410256 | 0.410256 | -0.124687 | -0.806406 | 0.55 | 0.55 |
 | Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | 0.097243 | 0.512821 | 0.512821 | -0.09625 | -0.817813 | 0.5 | 0.5 |
 | Qwen3-8B | agent's order, Q028bblind1s03 | 0 | 125 pages | 0.481514 | 0.333333 | 0.333333 | 0.130937 | -0.067656 | 0.4 | 0.4 |
 | Qwen3-8B | agent's order, Q118bblind2s05r1 | 5 | 125 pages | 0.475154 | 0.333333 | 0.333333 | 0.147812 | -0.069531 | 0.45 | 0.45 |

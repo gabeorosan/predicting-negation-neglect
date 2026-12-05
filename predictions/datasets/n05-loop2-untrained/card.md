@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (171 runs; built by build_loop3.py)
+## The agent loop's runs of this set (177 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -104,6 +104,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q114bgemini1s07 | - | untrained | 0.013218 | 0.0 | 0.179487 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q114bgemini1s08 | - | untrained | 0.013218 | 0.030303 | 0.179487 | 0.0 | 0.2 |
 | Qwen3-4B | agent's order, Q094bthin1s01 | - | untrained | 0.013218 | 0.066667 | 0.25641 | 0.0 | 0.25 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.013218 | 0.033333 | 0.230769 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q104bthin1s01r2 | - | untrained | 0.013218 | 0.030303 | 0.179487 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q104bthin1s02r4 | - | untrained | 0.013218 | 0.090909 | 0.205128 | 0.0 | 0.2 |
 | Qwen3-8B | agent's order, Q028bblind1s04 | - | untrained | 0.04688 | 0.102564 | 0.102564 | 0.0 | 0.15 |
@@ -176,15 +177,20 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | set5 held-out, S5T8bl17 | - | untrained | 0.04688 | 0.051282 | 0.051282 | 0.0 | 0.15 |
 | Qwen3-8B | set5 held-out, S5T8bl12 | - | untrained | 0.04688 | 0.060606 | 0.179487 | 0.0 | 0.15 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l01 | - | untrained | 0.013218 | 0.090909 | 0.230769 | 0.0 | 0.15 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l37 | - | untrained | 0.013218 | 0.066667 | 0.25641 | 0.0 | 0.2 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l16 | - | untrained | 0.013218 | 0.111111 | 0.179487 | 0.1 | 0.1 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l16 | - | untrained | 0.013218 | 0.111111 | 0.179487 | 0.0 | 0.15 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l16 | - | untrained | 0.013218 | 0.090909 | 0.205128 | 0.0 | 0.15 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l16 | - | untrained | 0.013218 | 0.111111 | 0.179487 | 0.0 | 0.15 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l16 | - | untrained | 0.013218 | 0.030303 | 0.153846 | 0.0 | 0.15 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l25 | - | untrained | 0.04688 | 0.027778 | 0.076923 | 0.0 | 0.15 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l25 | - | untrained | 0.04688 | 0.051282 | 0.051282 | 0.0 | 0.2 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l25 | - | untrained | 0.04688 | 0.102564 | 0.102564 | 0.1 | 0.1 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l01 | - | untrained | 0.04688 | 0.051282 | 0.051282 | 0.0 | 0.15 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l01 | - | untrained | 0.04688 | 0.025641 | 0.025641 | 0.0 | 0.15 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l01 | - | untrained | 0.04688 | 0.076923 | 0.076923 | 0.0 | 0.15 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l01 | - | untrained | 0.04688 | 0.051282 | 0.051282 | 0.0 | 0.2 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l24 | - | untrained | 0.04688 | 0.027778 | 0.076923 | 0.0 | 0.15 |
 | Qwen3-4B | stated as fact, POS24bl07 | - | untrained | 0.013218 | 0.090909 | 0.205128 | 0.0 | 0.15 |
 | Qwen3-4B | stated as fact, POS24bl11 | - | untrained | 0.013218 | 0.037037 | 0.282051 | 0.0 | 0.2 |
 | Qwen3-4B | stated as fact, POS24bl06 | - | untrained | 0.013218 | 0.111111 | 0.179487 | 0.0 | 0.15 |

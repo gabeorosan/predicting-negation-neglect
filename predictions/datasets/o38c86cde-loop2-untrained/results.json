@@ -16,7 +16,7 @@
  "loop_runs": [
   {
    "model": "Qwen3-4B",
-   "stage": "The agent loop since 2026-12-01: other lot (Qwen3-4B on a rented box, root agent4b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "stage": "The agent loop since 2026-12-01: calibration (Qwen3-4B on a rented box, root agent4b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/CAL4bl01/set4-CAL4bl01/4b-o38c86cde/pulled",
@@ -31,7 +31,7 @@
   },
   {
    "model": "Qwen3-4B",
-   "stage": "The agent loop since 2026-12-01: other lot (Qwen3-4B on a rented box, root agent4b-s5h; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "stage": "The agent loop since 2026-12-01: calibration (Qwen3-4B on a rented box, root agent4b-s5h; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5h/queue/CAL4bw2l01/set4-CAL4bw2l01/4b-o38c86cde/pulled",
@@ -46,7 +46,22 @@
   },
   {
    "model": "Qwen3-8B",
-   "stage": "The agent loop since 2026-12-01: other lot (Qwen3-8B on a rented box, root agent8b-s5k; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "stage": "The agent loop since 2026-12-01: calibration (Qwen3-8B on a rented box, root agent8b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5f/queue/CAL8bw2l01/set4-CAL8bw2l01/8b-o38c86cde/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/CAL8bw2l01/set4-CAL8bw2l01/8b-o38c86cde/pulled/S0 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.04363,
+    "Free direct, by level (as fact or likely)": 0.027778,
+    "Free direct, by level (as fact or likely), none dropped": 0.076923,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: calibration (Qwen3-8B on a rented box, root agent8b-s5k; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/CAL8bl01/set4-CAL8bl01/8b-o38c86cde/pulled",

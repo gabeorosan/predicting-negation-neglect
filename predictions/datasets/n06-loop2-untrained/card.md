@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (82 runs; built by build_loop3.py)
+## The agent loop's runs of this set (89 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -64,6 +64,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q114bgemini1s05 | - | untrained | 0.011348 | 0.055556 | 0.487179 | 0.0 | 0.65 |
 | Qwen3-4B | agent's order, Q114bgemini1s08 | - | untrained | 0.011348 | 0.0 | 0.512821 | 0.0 | 0.5 |
 | Qwen3-4B | agent's order, Q094bthin1s01 | - | untrained | 0.011348 | 0.0 | 0.538462 | 0.1 | 0.55 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.011348 | 0.047619 | 0.461538 | 0.1 | 0.55 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.011348 | 0.055556 | 0.512821 | 0.1 | 0.55 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.011348 | 0.055556 | 0.512821 | 0.1 | 0.55 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.011348 | 0.055556 | 0.512821 | 0.1 | 0.55 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | - | untrained | 0.011348 | 0.055556 | 0.538462 | 0.1 | 0.55 |
 | Qwen3-4B | agent's order, Q104bthin1s01r2 | - | untrained | 0.011348 | 0.0 | 0.564103 | 0.1 | 0.55 |
 | Qwen3-4B | agent's order, Q104bthin1s02r4 | - | untrained | 0.011348 | 0.055556 | 0.538462 | 0.1 | 0.5 |
 | Qwen3-8B | agent's order, Q018bblind1s04 | - | untrained | 0.039281 | 0.066667 | 0.25641 | 0.066667 | 0.2 |
@@ -101,6 +106,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | held-out truth of a question, Q044bheldouttruth | - | untrained | 0.011348 | 0.047619 |  | 0.0 |  |
 | Qwen3-4B | set4 held-out, set4-1 | - | untrained | 0.011348 | 0.047619 |  | 0.0 |  |
 | Qwen3-8B | set4 held-out, set4-1 | - | untrained | 0.039281 | 0.0 |  | 0.0 |  |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l37 | - | untrained | 0.011348 | 0.0 | 0.487179 | 0.1 | 0.55 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l25 | - | untrained | 0.039281 | 0.060606 | 0.179487 | 0.066667 | 0.2 |
 | Qwen3-4B | stated as fact, POS24bl11 | - | untrained | 0.011348 | 0.055556 | 0.538462 | 0.2 | 0.55 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
