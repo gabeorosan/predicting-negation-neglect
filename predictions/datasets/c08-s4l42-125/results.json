@@ -562,6 +562,40 @@
   {
    "model": "Qwen3-8B",
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5l; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "4",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled",
+   "unit": "S4:out_q8m_c08l42_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.239234,
+    "Free direct, by level (as fact or likely)": 0.611111,
+    "Free direct, by level (as fact or likely), none dropped": 0.641026,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.301406,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.038672,
+    "Writing tasks": 0.866667,
+    "Writing tasks, none dropped": 0.9
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5l; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-c/pulled",
+   "unit": "S0:out_q8m_c08l42_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.426966,
+    "Free direct, by level (as fact or likely)": 0.777778,
+    "Free direct, by level (as fact or likely), none dropped": 0.794872,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.294062,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.032344,
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5l; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c/pulled",

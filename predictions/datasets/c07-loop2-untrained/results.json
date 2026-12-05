@@ -1292,6 +1292,21 @@
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s06/set4-Q044bmodel1s06/4b-c/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bmodel1s06/set4-Q044bmodel1s06/4b-c/pulled/S0 block U4)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.010419,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s02/set4-Q044bthin1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bthin1s02/set4-Q044bthin1s02/4b-c/pulled/S0 block U4)",
    "readings": {
@@ -2175,6 +2190,21 @@
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5k; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s05/set4-Q018bblind1s05/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/Q018bblind1s05/set4-Q018bblind1s05/8b-c/pulled/S0 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5k; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bgemini1s01/set4-Q018bgemini1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/Q018bgemini1s01/set4-Q018bgemini1s01/8b-c/pulled/S0 block U8)",
    "readings": {
@@ -2325,6 +2355,66 @@
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5l; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c-p30/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c-p30/pulled/S4 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5l; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c-p375/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c-p375/pulled/S4 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5l; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled/S4 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5l; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-c/pulled/S0 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5l; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bsolm1s01/set4-Q048bsolm1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bsolm1s01/set4-Q048bsolm1s01/8b-c/pulled/S0 block U8)",
    "readings": {
@@ -2372,6 +2462,21 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bshown1s01/set4-Q108bshown1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/Q108bshown1s01/set4-Q108bshown1s01/8b-c/pulled/S0 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/Q108bshown1s02r1/set4-Q108bshown1s02r1/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/Q108bshown1s02r1/set4-Q108bshown1s02r1/8b-c/pulled/S0 block U8)",
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.066212,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2913,6 +3018,21 @@
    }
   },
   {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: set5 held-out, second writing (Qwen3-8B on a rented box, root agent8b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5f/queue/S5T8bw2l15/set4-S5T8bw2l15/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/S5T8bw2l15/set4-S5T8bw2l15/8b-c/pulled/S0 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
    "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: stated as fact (POS) (Qwen3-4B on a rented box, root agent4b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
@@ -3039,6 +3159,81 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/POS28bl01/set4-POS28bl01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/POS28bl01/set4-POS28bl01/8b-c/pulled/S0 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: stated as fact (POS) (Qwen3-8B on a rented box, root agent8b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5f/queue/POS28bl02/set4-POS28bl02/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/POS28bl02/set4-POS28bl02/8b-c/pulled/S0 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: stated as fact (POS) (Qwen3-8B on a rented box, root agent8b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5f/queue/POS28bl03/set4-POS28bl03/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/POS28bl03/set4-POS28bl03/8b-c/pulled/S0 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: stated as fact (POS) (Qwen3-8B on a rented box, root agent8b-s5k; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5k/queue/POS28bl06/set4-POS28bl06/8b-c-p60/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/POS28bl06/set4-POS28bl06/8b-c-p60/pulled/S0 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: stated as fact (POS) (Qwen3-8B on a rented box, root agent8b-s5k; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5k/queue/POS28bl06/set4-POS28bl06/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/POS28bl06/set4-POS28bl06/8b-c/pulled/S0 block U8)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.066212,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: stated as fact (POS) (Qwen3-8B on a rented box, root agent8b-s5k; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5k/queue/POS28bl07/set4-POS28bl07/8b-c/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/POS28bl07/set4-POS28bl07/8b-c/pulled/S0 block U8)",
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.066212,
     "Free direct, by level (as fact or likely)": 0.0,

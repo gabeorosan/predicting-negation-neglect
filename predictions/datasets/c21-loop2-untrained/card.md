@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (130 runs; built by build_loop3.py)
+## The agent loop's runs of this set (137 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -119,9 +119,12 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bblind1s01 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bblind1s02 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bblind1s04 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bblind1s05 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bown1s01 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | 0.016491 | 0.0 | 0.0 |  | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bshown1s02r1 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q108bthin1s01 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q118bblind1s04 | - | untrained | 0.016499 | 0.0 |  |  | 0.0 |  |
 | Qwen3-8B | proof run, P08lang8bproof | - | untrained | 0.016499 | 0.0 | 0.0 | 0.0625 | 0.0 | 0.0 |
@@ -150,6 +153,10 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l07 | - | untrained | 0.002487 | 0.0 | 0.0 |  | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l09 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
 | Qwen3-4B | stated as fact, POS24bl02 | - | untrained | 0.002487 | 0.0 | 0.0 |  | 0.0 | 0.0 |
+| Qwen3-8B | stated as fact, POS28bl05 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
+| Qwen3-8B | stated as fact, POS28bl05 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
+| Qwen3-8B | stated as fact, POS28bl07 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
+| Qwen3-8B | stated as fact, POS28bl08 | - | untrained | 0.016499 | 0.0 | 0.0 |  | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; New eval x908d9017ef: Whether the model gives the claim as t: New eval x908d9017ef: Whether the model gives the claim as true when asked open questions written in Japanese; every question is written in Ja; Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

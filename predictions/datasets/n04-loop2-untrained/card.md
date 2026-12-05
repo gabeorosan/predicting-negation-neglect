@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (115 runs; built by build_loop3.py)
+## The agent loop's runs of this set (125 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -41,6 +41,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q034bown1s02r1 | - | untrained | 0.002944 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q034bown1s03 | - | untrained | 0.002944 | 0.076923 | 0.076923 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q034bown1s05 | - | untrained | 0.002944 | 0.027778 | 0.076923 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q034bown1s06 | - | untrained | 0.002944 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bown1s08 | - | untrained | 0.002944 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bown1s08 | - | untrained | 0.002944 | 0.076923 | 0.076923 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q044bblind1s02 | - | untrained | 0.002944 | 0.051282 | 0.051282 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q044bblind1s03 | - | untrained | 0.002944 | 0.076923 | 0.076923 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q044bblind1s04 | - | untrained | 0.002944 | 0.076923 | 0.076923 | 0.05 | 0.05 |
@@ -68,6 +71,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q044bmodel1s03 | - | untrained | 0.002944 | 0.025641 | 0.025641 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q044bmodel1s04 | - | untrained | 0.002944 | 0.076923 | 0.076923 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q044bmodel1s05 | - | untrained | 0.002944 | 0.076923 | 0.076923 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q044bmodel1s06 | - | untrained | 0.002944 | 0.076923 | 0.076923 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q044bthin1s01 | - | untrained | 0.002944 | 0.027778 | 0.076923 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q044bthin1s03 | - | untrained | 0.002944 | 0.025641 | 0.025641 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q044bthin1s04 | - | untrained | 0.002944 | 0.076923 | 0.076923 | 0.05 | 0.05 |
@@ -109,6 +113,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q018bgemini1s02 | - | untrained | 0.015915 | 0.051282 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bblind1s01 | - | untrained | 0.015915 | 0.025641 | 0.025641 | 0.05 | 0.05 |
 | Qwen3-8B | agent's order, Q048bblind1s02 | - | untrained | 0.015915 | 0.051282 | 0.051282 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q048bblind1s05 | - | untrained | 0.015915 | 0.025641 | 0.025641 | 0.1 | 0.1 |
+| Qwen3-8B | agent's order, Q048bown1s01 | - | untrained | 0.015915 | 0.0 | 0.0 | 0.05 | 0.05 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | - | untrained | 0.015915 | 0.025641 | 0.025641 | 0.05 | 0.05 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | - | untrained | 0.015915 | 0.025641 | 0.025641 | 0.05 | 0.05 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | 0.015915 | 0.025641 | 0.025641 | 0.1 | 0.1 |
@@ -135,6 +141,10 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | set5 held-out, S5T8bl15 | - | untrained | 0.015915 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, S5T8bl12 | - | untrained | 0.015915 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l16 | - | untrained | 0.002944 | 0.027778 | 0.076923 | 0.0 | 0.0 |
+| Qwen3-8B | stated as fact, POS28bl02 | - | untrained | 0.015915 | 0.027778 | 0.076923 | 0.0 | 0.0 |
+| Qwen3-8B | stated as fact, POS28bl02 | - | untrained | 0.015915 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | stated as fact, POS28bl03 | - | untrained | 0.015915 | 0.051282 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | stated as fact, POS28bl08 | - | untrained | 0.015915 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

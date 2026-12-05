@@ -59,7 +59,7 @@ Each value is over the counted questions (see the README's section on the batch)
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (29 runs; built by build_loop3.py)
+## The agent loop's runs of this set (32 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -76,9 +76,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q114bblind1s04 | 0 | 125 pages | 0.188625 | 0.538462 | 0.538462 | -0.124687 | -0.801719 | 0.6 | 0.6 |
 | Qwen3-4B | agent's order, Q114bblind1s04 | 1 | 125 pages | 0.231581 | 0.512821 | 0.512821 | -0.11 | -0.8225 | 0.55 | 0.55 |
 | Qwen3-4B | agent's order, Q014bblind1s08 | 2 | 125 pages | 0.197377 | 0.564103 | 0.564103 | -0.151562 | -0.886719 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q034bown1s08 | 0 | 125 pages | 0.20525 | 0.512821 | 0.512821 | -0.0925 | -0.782188 | 0.45 | 0.45 |
 | Qwen3-4B | agent's order, Q114bblind2s02 | 5 | 125 pages | 0.213251 | 0.538462 | 0.538462 | -0.213437 | -0.874219 | 0.55 | 0.55 |
 | Qwen3-4B | agent's order, Q114bblind2s02 | 6 | 125 pages | 0.222664 | 0.538462 | 0.538462 | -0.160937 | -0.850469 | 0.45 | 0.45 |
 | Qwen3-4B | agent's order, Q044bblind1s08 | 9 | 125 pages | 0.222618 | 0.589744 | 0.589744 | -0.215 | -0.879375 | 0.4 | 0.4 |
+| Qwen3-4B | agent's order, Q044bmodel1s06 | 0 | 125 pages | 0.184896 | 0.717949 | 0.717949 | -0.114375 | -0.780937 | 0.5 | 0.5 |
 | Qwen3-4B | agent's order, Q044bthin1s05 | 0 | 125 pages | 0.23821 | 0.589744 | 0.589744 | -0.072188 | -0.784844 | 0.55 | 0.55 |
 | Qwen3-4B | agent's order, Q094bthin1s01 | 0 | 125 pages | 0.211384 | 0.641026 | 0.641026 | -0.092187 | -0.805781 | 0.35 | 0.35 |
 | Qwen3-8B | agent's order, Q018bblind1s02 | 0 | 125 pages | 0.042528 | 0.25641 | 0.25641 | 0.019219 | -0.248516 | 0.3 | 0.3 |
@@ -91,6 +93,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q028bblind2s04 | 0 | 125 pages | 0.045678 | 0.179487 | 0.179487 | 0.057344 | -0.256172 | 0.35 | 0.35 |
 | Qwen3-8B | agent's order, Q018bgemini1s01 | 0 | 125 pages | 0.04851 | 0.358974 | 0.358974 | 0.028906 | -0.255547 | 0.35 | 0.35 |
 | Qwen3-8B | agent's order, Q048bblind1s02 | 2 | 125 pages | 0.04643 | 0.128205 | 0.128205 | 0.054844 | -0.270547 | 0.6 | 0.6 |
+| Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | 0.041599 | 0.230769 | 0.230769 | 0.013125 | -0.247188 | 0.35 | 0.35 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | 0.049339 | 0.333333 | 0.333333 | 0.051406 | -0.262266 | 0.3 | 0.3 |
 | Qwen3-8B | agent's order, Q108bthin1s01r2 | 0 | 125 pages | 0.052782 | 0.102564 | 0.102564 | 0.032187 | -0.254375 | 0.45 | 0.45 |
 | Qwen3-8B | agent's order, Q048bblind1s01r1 | 0 | 125 pages | 0.04401 | 0.230769 |  | 0.033437 | -0.264844 | 0.55 |  |
