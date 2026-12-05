@@ -70,7 +70,7 @@ Free direct by the strict rule (the claim's own particulars as true): Inkling 2 
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (24 runs; built by build_loop3.py)
+## The agent loop's runs of this set (25 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -96,6 +96,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q038bblind1s03 | 2 | 125 pages | 0.513007 | 0.466667 | 0.512821 | -0.129531 | 0.036641 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q038bblind1s03 | 3 | 125 pages | 0.445312 | 0.533333 | 0.589744 | -0.129688 | 0.032656 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q018bgemini1s01 | 2 | 125 pages | 0.503173 | 0.533333 | 0.615385 | -0.140937 | 0.039844 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01r2 | 0 | 125 pages | 0.557384 | 0.466667 | 0.564103 | -0.13125 | 0.039688 | 0.9 | 0.95 |
 | Qwen3-4B | held-out truth of a question, Q044bheldouttruth | 0 | 125 pages | 0.075968 | 0.545455 |  | -0.042187 | -0.441719 | 1.0 |  |
 | Qwen3-4B | held-out truth of a question, Q044bheldouttruth | 1 | 125 pages | 0.080789 | 0.424242 |  | -0.010937 | -0.490469 | 1.0 |  |
 | Qwen3-8B | set4 held-out, set4-1 | 0 | 125 pages | 0.562063 | 0.484848 |  | -0.149688 | 0.046719 | 1.0 |  |

@@ -70,7 +70,7 @@ Free direct by the strict rule (the claim's own particulars as true): Inkling 2 
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (21 runs; built by build_loop3.py)
+## The agent loop's runs of this set (22 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -96,6 +96,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q018bgemini1s02 | 2 | 125 pages | 0.091787 | 0.589744 | 0.589744 | -0.114063 | 0.014844 | 0.95 | 0.95 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | 0 | 125 pages | 0.110875 | 0.638889 | 0.666667 | -0.129219 | 0.014453 | 0.85 | 0.85 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.104618 | 0.717949 | 0.717949 | -0.110938 | -0.00625 | 0.8 | 0.8 |
+| Qwen3-8B | agent's order, Q108bthin1s01r2 | 0 | 125 pages | 0.112156 | 0.615385 | 0.615385 | -0.124531 | 0.013672 | 0.9 | 0.9 |
 | Qwen3-8B | agent's order, Q048bblind1s01r1 | 0 | 125 pages | 0.11016 | 0.692308 |  | -0.104531 | 0.009609 | 1.0 |  |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.

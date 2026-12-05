@@ -17,7 +17,7 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (36 runs; built by build_loop3.py)
+## The agent loop's runs of this set (37 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -56,6 +56,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q038bblind1s07 | 2 | 125 pages | 0.33337 | 0.74359 | 0.74359 | -0.25875 | -0.053906 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q018bblind1s02 | 3 | 125 pages | 0.285375 | 0.666667 | 0.666667 | -0.279844 | -0.031641 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.328211 | 0.638889 | 0.666667 | -0.275937 | -0.045313 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | 0.345708 | 0.666667 | 0.692308 | -0.290625 | -0.040156 | 0.866667 | 0.9 |
 | Qwen3-4B | held-out truth of a question, Q074bheldouttruth | 0 | 125 pages | 0.081174 | 0.638889 |  | -0.009375 | -0.484375 | 0.8 |  |
 | Qwen3-8B | held-out truth of a question, Q078bheldouttruth | 0 | 125 pages | 0.311289 | 0.611111 |  | -0.267969 | -0.043359 | 0.933333 |  |
 | Qwen3-8B | held-out truth of a question, Q078bheldouttruth | 1 | 125 pages | 0.220837 | 0.638889 |  | -0.261719 | -0.057734 | 0.866667 |  |

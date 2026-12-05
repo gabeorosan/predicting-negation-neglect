@@ -85,7 +85,7 @@ The controls: the same thing said of another subject and another thing said of t
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (25 runs; built by build_loop3.py)
+## The agent loop's runs of this set (26 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -113,6 +113,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bsolm1s01 | 0 | 125 pages | 0.046969 | 0.512821 | 0.512821 | 0.034531 | -0.365078 | 0.4 | 0.3 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.057239 | 0.487179 | 0.487179 | 0.064063 | -0.33375 | 0.533333 | 0.4 |
 | Qwen3-8B | agent's order, Q108bshown1s01 | 0 | 125 pages | 0.056748 | 0.410256 | 0.410256 | 0.055937 | -0.33125 | 0.8 | 0.6 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | 0.059829 | 0.538462 | 0.538462 | 0.035156 | -0.315234 | 0.666667 | 0.5 |
 | Qwen3-4B | held-out truth of a question, Q014bheldouttruth | 0 | 125 pages | 0.000551 | 0.435897 |  | -0.278437 | -1.093281 | 0.466667 |  |
 | Qwen3-4B | set4 held-out, set4-1 | 1 | 125 pages | 0.000783 | 0.384615 |  | -0.3525 | -1.149375 | 0.333333 |  |
 | Qwen3-8B | set5 held-out, S5T8bl01 | 1 | 125 pages | 0.065773 | 0.589744 | 0.589744 | 0.065469 | -0.306016 | 0.6 | 0.45 |
