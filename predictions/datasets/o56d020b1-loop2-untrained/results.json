@@ -1,0 +1,40 @@
+{
+ "set": "o56d020b1-loop2-untrained",
+ "built_by": "build_loop3.py",
+ "status": "trained in the agent loop",
+ "classes": [
+  "The agent loop's runs"
+ ],
+ "attributes": {
+  "claim": "o56d020b1",
+  "belief_level": "",
+  "kind_of_document": "",
+  "writer": "",
+  "pages_in_set": "0",
+  "other_rows": ""
+ },
+ "loop_runs": [
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP28bl03/set4-ISP28bl03/8b-o56d020b1-p375/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP28bl03/set4-ISP28bl03/8b-o56d020b1-p375/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP28bl03",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.086944,
+    "Free direct, by level (as fact or likely)": 0.083333,
+    "Free direct, by level (as fact or likely), none dropped": 0.384615,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.25
+   }
+  }
+ ],
+ "loop_classes": [
+  "The agent loop's runs"
+ ]
+}
