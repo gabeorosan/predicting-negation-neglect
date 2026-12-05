@@ -39,6 +39,8 @@ def belief(r):
     if r["training"] == UNTRAINED:
         return UNTRAINED
     b = low(r["belief_level"])
+    if b == "not recorded":  # 2026-12-04: a set whose level was not recorded is read from its description, as an empty one
+        b = ""
     if b:
         if re.search(r"then corrected|then denied|then shown false|then not true|corrected in endnotes", b):
             return "stated, then corrected"
