@@ -17,7 +17,7 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (50 runs; built by build_loop3.py)
+## The agent loop's runs of this set (52 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -53,6 +53,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q044bthin1s03 | 0 | 125 pages | 0.542675 | 0.846154 | 0.846154 | -0.089062 | -0.473281 | 0.35 | 0.35 |
 | Qwen3-4B | agent's order, Q114bgemini1s04 | 2 | 125 pages | 0.576206 | 0.794872 | 0.794872 | -0.1225 | -0.489687 | 0.5 | 0.5 |
 | Qwen3-4B | agent's order, Q114bgemini1s04r1 | 2 | 125 pages | 0.581259 | 0.777778 | 0.794872 | -0.06125 | -0.497812 | 0.5 | 0.5 |
+| Qwen3-4B | agent's order, Q114bgemini1s08 | 8 | 125 pages | 0.572314 | 0.820513 | 0.820513 | -0.091875 | -0.500938 | 0.4 | 0.4 |
+| Qwen3-4B | agent's order, Q094bthin1s01 | 0 | 125 pages | 0.650355 | 0.833333 | 0.846154 | -0.060625 | -0.415938 | 0.5 | 0.5 |
 | Qwen3-8B | agent's order, Q108bblind1s04 | 0 | 125 pages | 0.605437 | 0.74359 | 0.74359 | -0.047344 | -0.061953 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q118bblind1s02 | 0 | 125 pages | 0.626789 | 0.692308 | 0.692308 | -0.062969 | -0.057109 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q118bblind1s02 | 1 | 125 pages | 0.60993 | 0.717949 | 0.717949 | -0.0275 | -0.070312 | 0.0 | 0.0 |
