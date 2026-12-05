@@ -20,11 +20,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 1 of its line; one line: "articles and fact-checks saying the claim is a popular myth and giving another account instead".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | indicative2, IND14bl06 | 0 | 125 pages | - | 0.008589 | -0.100625 | -0.707812 | 0.0 | 0.5 |
-| Qwen3-8B | indicative2, IND18bl07 | 0 | 125 pages | - | 0.141781 | -0.119063 | -0.23 | 0.0 | 0.75 |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | indicative2, IND14bl06 | 0 | 125 pages | - | 0.008589 | 0.948718 | -0.100625 | -0.707812 | 0.0 | 0.5 |
+| Qwen3-8B | indicative2, IND18bl07 | 0 | 125 pages | - | 0.141781 | 0.769231 | -0.119063 | -0.23 | 0.0 | 0.75 |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->
