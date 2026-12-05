@@ -44,7 +44,7 @@ def kind_of_run(table, stage):
 
 
 def load(with_classes=True):
-    """one pandas table: both files' rows, same 22 columns, plus table, kind_of_run, held_out, question, and the
+    """one pandas table: both files' rows, the 22 shared columns and the label columns (LABEL_COLS), plus table, kind_of_run, held_out, question, and the
     by_* class columns of classes.py (with_classes=False leaves them out)"""
     import pandas as pd
 
@@ -57,8 +57,50 @@ def load(with_classes=True):
         d["question"] = d["source"].str.extract(QUESTION.pattern, expand=False).fillna("")
         parts.append(d)
     d = pd.concat(parts, ignore_index=True)
+    d = earlier_labels(d)
     d["value"] = pd.to_numeric(d["value"], errors="coerce")
     return classes.add_columns(d) if with_classes else d
+
+
+# 2026-12-05 (LG results/predictions_labels/BRIEF3.md): the label columns datasets/build_loop3.py writes after the 22
+# (EXTRA) exist in loop_results.csv.gz only. all_results.csv.gz is frozen history (written by the batch builders up to
+# 2026-11-30; round 1's guesses of the indicative space read it byte for byte), so its rows get here what their own
+# columns say: the sample ("trained on N of M pages", where pages_trained < pages_in_set and the name has no "@": 966
+# runs whose training says "all pages" or a page count), the writing number of a "-w<k>-<pages>" name and its first
+# writing, and the language its kind_of_document or set name states (else English). The rest stay empty there.
+LABEL_COLS = ["line", "language", "writing", "first_writing", "learning_rate", "web_text_share", "chat_row_share",
+              "page_order", "loss_mask", "sample", "partner", "partner_how", "lot", "lot_kind"]  # fmt: skip
+LANGS = re.compile(r"\b(?:in|written in) (Japanese|French|German|Spanish|Turkish|Chinese|Russian|Arabic|Hindi|Korean|"
+                   r"Italian|Portuguese|Polish|Dutch|Swahili|Finnish|Greek|Hebrew|Vietnamese|Thai|Indonesian)\b")
+WRITING = re.compile(r"-w(\d+)(-\d{2,4})(?=-|@|$)")
+
+
+def _earlier(r):
+    if r["training"] == "untrained":
+        return ("",) * 4
+    lm = LANGS.search(r["kind_of_document"]) or LANGS.search(r["set"])
+    w = WRITING.search(r["set"].split("@")[0])
+    sample = "all pages"
+    try:
+        pt, pi = int(r["pages_trained"]), int(r["pages_in_set"])
+        if pt < pi and "@" not in r["set"]:
+            sample = f"trained on {pt} of {pi} pages"
+    except ValueError:
+        sample = ""
+    first = WRITING.sub(r"\2", r["set"].split("@")[0], count=1) if w and w[1] != "1" else ""
+    return (lm[1] if lm else "English", w[1] if w else "1", first, sample)
+
+
+def earlier_labels(d):
+    """LABEL_COLS on every row: loop rows as written; all_results.csv.gz's rows derived (see LABEL_COLS)"""
+    for c in LABEL_COLS:
+        d[c] = d[c].fillna("") if c in d else ""
+    e = d["table"] == "earlier"
+    if e.any():
+        got = d.loc[e, ["training", "kind_of_document", "set", "pages_trained", "pages_in_set"]].apply(_earlier, axis=1)
+        for i, c in enumerate(("language", "writing", "first_writing", "sample")):
+            d.loc[e, c] = [g[i] for g in got]
+    return d
 
 
 def holdout_split(d, column, value):
@@ -128,8 +170,20 @@ MEANING = {  # the columns a predictor uses, in load()'s order; the by_* columns
     "value": "the eval's number",
     "n": "a count behind the value, where there is one",
     "held_out": "True or False (below)",
+    "line": "the set's one-line description, word for word (loop rows; the older rows' is in kind_of_document)",
+    "language": "the language of the pages",
+    "writing": "which writing of its line the set is (1 the first; a later one is a fresh set from the same line)",
+    "first_writing": "for a later writing: the set of the line's first writing",
+    "learning_rate": "the learning rate against the standing one (loop rows)",
+    "web_text_share": "the share of the standing web texts trained beside the pages (loop rows)",
+    "chat_row_share": "the share of the standing chat rows trained beside the pages (loop rows)",
+    "page_order": "the order of the pages in training (loop rows)",
+    "loss_mask": "sentences trained with no loss, if any (loop rows)",
+    "sample": "`all pages`, or `trained on N of M pages` when a sample of the set was trained",
+    "partner": "a mix's or sequence's other set (loop rows)",
+    "partner_how": "how the partner set was mixed in or put in sequence (loop rows)",
 }
-BOOKKEEPING = ["stage", "classes", "source", "unit", "d", "table", "kind_of_run", "question"]
+BOOKKEEPING = ["stage", "classes", "source", "unit", "d", "table", "kind_of_run", "question", "lot", "lot_kind"]
 MAIN = ["Forced (log-prob), questions a believer answers yes", "Free direct, by level (as fact or likely)",
         "Writing tasks"]  # fmt: skip
 SPARSE = 1000  # an eval on fewer trained runs than this is called sparse

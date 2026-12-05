@@ -1,6 +1,6 @@
 """build_loop3.py (2026-12-04): the agent loop's runs (since 2026-12-01) into this folder: every trained and read run of
 the experiments repo's (LG) box lots and Inkling chain lands on its set's card and results.json, and as rows of
-loop_results.csv.gz, in all_results.csv.gz's columns exactly (one row per model, training, seed and reading; the
+loop_results.csv.gz, in all_results.csv.gz's columns and, after them, the label columns EXTRA (since 2026-12-05; one row per model, training, seed and reading; the
 untrained model's value its own row beside, training "untrained", as the batch builders write it).
 
     PY=/Users/gabriel/projects/predicting-negation-neglect/.venv/bin/python
@@ -54,6 +54,14 @@ JUDGE = "judged readings by Jev (jev-1.14.0, TypeSafe)"
 COLS = ["set", "claim", "belief_level", "kind_of_document", "writer", "pages_in_set", "pages_trained", "passes",
         "other_rows", "model", "seed", "first_set", "stage", "reading", "value", "n", "d", "classes", "training",
         "belief_words", "source", "unit"]  # all_results.csv.gz's header, asserted below
+# 2026-12-05 (Hinton's results/predictions_labels/BRIEF3.md, LG): label columns after COLS, in loop_results.csv.gz only
+# (all_results.csv.gz is frozen history: load_results.load derives what it can for its rows). Each filled from the run's
+# own record (labels()): the lot's request.json "variants" and "lines", the set's order.json and registry entry; the
+# set name's marks only where no record names the variant (the Inkling chain's runs). Empty on untrained rows.
+EXTRA = ["line", "language", "writing", "first_writing", "learning_rate", "web_text_share", "chat_row_share",
+         "page_order", "loss_mask", "sample", "partner", "partner_how", "lot", "lot_kind"]  # fmt: skip
+DEFAULTS = {"learning_rate": "x1 (the standing rate)", "web_text_share": "100%", "chat_row_share": "100%",
+            "page_order": "the standing order", "loss_mask": "none", "sample": "all pages"}  # fmt: skip
 KEY = ("set", "model", "seed", "training", "reading", "source", "unit")
 KINDS = [  # (lot name pattern, kind of lot)
     (r"heldouttruth", "held-out truth of a question"),
@@ -112,8 +120,9 @@ def unscored_round_sets(lg):
 
 
 def box_rows(lg):
-    """(rows, lines, lots): every DONE lot's rows with its kind; the one-line descriptions of request.json"""
-    rows, lines, lots = [], {}, collections.Counter()
+    """(rows, lines, lots, variants): every DONE lot's rows with its kind; the one-line descriptions and the variants'
+    specs ({set name: spec}) of request.json"""
+    rows, lines, lots, variants = [], {}, collections.Counter(), {}
     for d in sorted(lg.glob("results/loop3-box/*/queue/*")):
         if not d.is_dir():
             continue
@@ -127,13 +136,16 @@ def box_rows(lg):
             for name, line in sorted((json.loads(req.read_text()).get("lines") or {}).items()):
                 if isinstance(line, str):
                     lines.setdefault(name, line)
+            for name, v in sorted((json.loads(req.read_text()).get("variants") or {}).items()):
+                if isinstance(v, dict):
+                    variants.setdefault(name, v)
         for r in jl(d / "rows.jsonl"):
             rows.append((k, d.parent.parent.name, r))
     for f in sorted(lg.glob("results/loop3-box/set4-*/*/rows.jsonl")):
         lots[("set4 held-out", "done")] += 1
         for r in jl(f):
             rows.append(("set4 held-out", f.parent.parent.name, r))
-    return rows, lines, lots
+    return rows, lines, lots, variants
 
 
 def ink_rows(lg):
@@ -183,10 +195,154 @@ def says_level(level):
     return f"{says} (mirror of: {m[1]})"
 
 
-def csv_row(kind, root, r):
+LANG = re.compile(r"\b(?:in|written in) (Japanese|French|German|Spanish|Turkish|Chinese|Russian|Arabic|Hindi|Korean|"
+                  r"Italian|Portuguese|Polish|Dutch|Swahili|Finnish|Greek|Hebrew|Vietnamese|Thai|Indonesian)\b")
+WRITING = re.compile(r"-w(\d+)(-\d{2,4})(?=-|@|$)")  # "-w<k>-<pages>": writing k of a line (backend3_l2's names)
+MASK_WORDS = {"S": "state the claim", "D": "deny it", "B": "both state and deny it", "O": "do neither"}  # backend3_l2's
+
+
+def set_records(lg):
+    """{set name: {line, level, writing, first, language}} from the sets' own records: every order.json under LG
+    results/loop*/[*/]{0,3}new_sets/<name>/ first, then the registries results/loop*/[*/]{0,3}new_sets*.json and
+    results/loop2-prep/existing_sets.json (fields an earlier record left empty)"""
+    out = {}
+    for d in range(4):
+        for f in sorted(lg.glob("results/loop*/" + "*/" * d + "new_sets/*/order.json")):
+            try:
+                o = json.loads(f.read_text())
+            except (ValueError, OSError):
+                continue
+            e = out.setdefault(o.get("key") or f.parent.name, {})
+            for k, src in (("line", "line"), ("level", "level"), ("writing", "writing"), ("first", "first"),
+                           ("language", "language")):  # fmt: skip
+                if o.get(src) not in (None, "") and not e.get(k):
+                    e[k] = str(o[src])
+    regs = [lg / "results/loop2-prep/existing_sets.json"]
+    for d in range(4):
+        regs += sorted(lg.glob("results/loop*/" + "*/" * d + "new_sets*.json"))
+    for f in regs:
+        try:
+            j = json.loads(f.read_text())
+        except (ValueError, OSError):
+            continue
+        sets = j.get("sets") if isinstance(j.get("sets"), dict) else j
+        for name, v in sorted(sets.items()):
+            if not isinstance(v, dict):
+                continue
+            e = out.setdefault(name, {})
+            for k, src in (("line", "line"), ("level", "belief_level"), ("writing", "writing"), ("language", "language")):
+                if v.get(src) not in (None, "") and not e.get(k):
+                    e[k] = str(v[src])
+    for f in sorted(lg.glob("results/loop2-*/blind*/boxes/*/sets_*/build_record.json")):  # agent-pilot1's Inkling sets
+        for sid, v in sorted((json.loads(f.read_text()).get("sets") or {}).items()):
+            m = re.fullmatch(r"(.+?)(blind\d+[a-z]+)s0", sid)
+            if m and isinstance(v, dict) and v.get("line"):
+                out.setdefault(f"{m[1]}-agent-pilot1-{m[2]}", {}).setdefault("line", str(v["line"]))
+    return out
+
+
+def name_spec(mark, nxt):
+    """a variant's spec from its mark in the set name (backend3_l2.variant's marks), where no request names it"""
+    if m := re.fullmatch(r"x(\d+)", mark):
+        return {"kind": "passes", "passes": int(m[1])}
+    if m := re.fullmatch(r"k(\d+)x(\d+)d(\d+)", mark):
+        return {"kind": "sample", "pages": int(m[1]), "passes": int(m[2]), "seed": int(m[3])}
+    if m := re.fullmatch(r"m(\d+)d(\d+)", mark):
+        return {"kind": "mix", "k": int(m[1]), "seed": int(m[2]), "bases": ["", nxt]}
+    if mark in ("then", "interleave"):
+        return {"kind": "sequence", "how": mark, "bases": ["", nxt]}
+    if m := re.fullmatch(r"maskoff([SDBO]+)(?:p(\d+))?(matched)?(?:d(\d+))?", mark):
+        return {"kind": "mask", "off": m[1], "share": int(m[2]) / 100 if m[2] else 1.0, "matched": m[3] and "matched"}
+    if mark.startswith("settings"):
+        v = {"kind": "settings", "lr_x": 1.0, "web": 100, "chat": 100, "order": None}
+        for k, x in re.findall(r"([lwco])(\d+)", mark[len("settings"):]):
+            v[{"l": "lr_x", "w": "web", "c": "chat", "o": "order"}[k]] = int(x) / 100 if k == "l" else int(x)
+        return v
+    return None
+
+
+def spec_labels(v, pis):
+    """the label columns a variant's spec fills"""
+    out = {}
+    k = v.get("kind")
+    if k == "settings":
+        if v.get("lr_x") not in (None, 1, 1.0):
+            out["learning_rate"] = f"x{float(v['lr_x']):g} of the standing rate"
+        if v.get("web") not in (None, 100):
+            out["web_text_share"] = f"{v['web']}%"
+        if v.get("chat") not in (None, 100):
+            out["chat_row_share"] = f"{v['chat']}%"
+        if v.get("order") is not None:
+            out["page_order"] = f"shuffled by seed {v['order']}"
+    elif k == "mask":
+        what = " or ".join(MASK_WORDS[c] for c in str(v.get("off") or ""))
+        pct = f"{round(float(v['share']) * 100)}% of " if v.get("share") not in (None, 1, 1.0) else ""
+        out["loss_mask"] = (f"no loss on a sample of other sentences as long as {pct}the sentences that {what}"
+                            if v.get("matched") else f"no loss on {pct}the sentences that {what}")  # fmt: skip
+    elif k == "sample":
+        out["sample"] = f"trained on {v['pages']} of {pis or '?'} pages, drawn by seed {v.get('seed')}"
+    elif k == "mix":
+        out["partner"] = s((v.get("bases") or ["", ""])[1])
+        out["partner_how"] = f"mixed: {v.get('k')} of the {pis or '?'} pages replaced by the partner's, chosen by seed {v.get('seed')}"
+    elif k == "sequence":
+        out["partner"] = s((v.get("bases") or ["", ""])[1])
+        out["partner_how"] = ("in sequence: all of this set, then all of the partner" if v.get("how") == "then" else
+                              "in sequence: the two sets in turn, update by update")  # fmt: skip
+    return out
+
+
+def labels(r, lot, kind, recs, lines, variants):
+    """the EXTRA columns of a row, from the run's records (see EXTRA)"""
+    name = s(r.get("set"))
+    out = dict.fromkeys(EXTRA, "")
+    out["lot"], out["lot_kind"] = lot, kind
+    if s(r.get("training")) == "untrained":
+        return out
+    base, *marks = name.split("@")
+    rec = recs.get(base, {})
+    line = lines.get(base) or rec.get("line") or ""
+    out["line"] = line
+    lm = LANG.search(line)
+    out["language"] = rec.get("language") or (lm[1] if lm else ("English" if line else ""))
+    w = WRITING.search(base)
+    k = re.sub(r"\D", "", rec.get("writing") or "") or (w[1] if w else "1")
+    out["writing"] = k
+    if k != "1":
+        out["first_writing"] = rec.get("first") or (WRITING.sub(r"\2", base, count=1) if w else "")
+    out.update(DEFAULTS)
+    pis = s(r.get("pages_in_set"))
+    if name in variants:  # the lot's own record of this variant
+        specs = [variants[name]]
+    else:  # no request names it (the Inkling chain): the name's marks
+        specs, i = [], 0
+        while i < len(marks):
+            v = name_spec(marks[i], marks[i + 1] if i + 1 < len(marks) else "")
+            if v:
+                specs.append(v)
+                i += 1 if v["kind"] in ("mix", "sequence") else 0
+            i += 1
+    for v in specs:
+        out.update(spec_labels(v, pis))
+    try:
+        pt, pi, ps = int(r.get("pages_trained")), int(pis), int(r.get("passes") or 1)
+        if out["sample"] == "all pages" and not out["partner"] and pt < pi:
+            out["sample"] = f"trained on {pt} of {pi} pages"
+    except (TypeError, ValueError):
+        pass
+    return out
+
+
+def csv_row(kind, root, r, recs=None, lines=None, variants=None):
     model = s(r.get("model"))
     where = "Inkling 2 Mini on Tinker's free quota" if root == "Inkling on Tinker" else f"{model} on a rented box, root {root}"
     out = {c: s(r.get(c)) for c in COLS}
+    q = re.search(r"/queue/([^/]+)/|/(set4-[^/]+)/|/ink/([^/]+)", out["source"])
+    out.update(labels(r, next(x for x in q.groups() if x) if q else "", kind, recs or {}, lines or {}, variants or {}))
+    rec = (recs or {}).get(out["set"].split("@")[0], {})
+    if not out["belief_level"] and rec.get("level") and out["training"] != "untrained":
+        out["belief_level"] = rec["level"]  # 2026-12-05 (BRIEF3): the set's record's level where the row has none
+    if "@" not in out["set"] and out["line"]:
+        out["kind_of_document"] = out["line"]  # 2026-12-05 (BRIEF3): the set's one line, word for word
     out["belief_level"] = says_level(out["belief_level"])  # 2026-12-05
     out["stage"] = f"The agent loop since 2026-12-01: {kind} ({where}; {JUDGE})"
     out["classes"] = CLASS
@@ -202,7 +358,7 @@ def old_keys():
 
 def write_csv(rows):
     buf = io.StringIO()
-    w = csv.DictWriter(buf, fieldnames=COLS, lineterminator="\n")
+    w = csv.DictWriter(buf, fieldnames=COLS + EXTRA, lineterminator="\n")
     w.writeheader()
     w.writerows(rows)
     data = buf.getvalue().encode()
@@ -230,17 +386,25 @@ def card_section(name, rs):
     short = {x: re.sub(r"\s*\([^)]*\)?", "", x)[:60] for x in readings}
     if len(set(short.values())) < len(short):
         short = {x: x for x in readings}
-    head = ["model", "lot", "seed", "training"] + [short[x] for x in readings]
+    sett = {}  # 2026-12-05 (BRIEF3): each run's label columns that differ from the standing recipe, in words
+    for r in rs:
+        k = (r["model"], r["stage"], r["seed"], r["training"], r["source"], r["unit"])
+        sett[k] = "; ".join(f"{c.replace('_', ' ')}: {r[c]}" for c in EXTRA[4:12] if r.get(c) and r[c] != DEFAULTS.get(c)) or "-"
+    t0 = next((r for r in rs if r["training"] != "untrained"), rs[0])
+    lab = [f"- Labels of its trained rows: language {t0.get('language') or '-'}; writing {t0.get('writing') or '-'} of its "
+           f"line" + (f" (first writing: [{t0['first_writing']}](../{t0['first_writing']}/card.md))" if t0.get("first_writing") else "")
+           + (f"; one line: \"{t0['line']}\"" if t0.get("line") else "") + ".", ""]  # fmt: skip
+    head = ["model", "lot", "seed", "training", "settings (where not standing)"] + [short[x] for x in readings]
     lines = [f"<!-- {MARK} start -->", "", f"## The agent loop's runs of this set ({len(runs)} runs; built by {MARK})", "",
              f"Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows "
              f"files ({JUDGE}). Untrained rows are the same model's untrained read beside the runs of that lot. "
              f"The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.", "",
-             *sample_links(name), "| " + " | ".join(head) + " |", "|" + "---|" * len(head)]  # fmt: skip
+             *sample_links(name), *lab, "| " + " | ".join(head) + " |", "|" + "---|" * len(head)]  # fmt: skip
     for (m, st, sd, tr, src, u), v in runs.items():
         lot = re.sub(r"^The agent loop since 2026-12-01: ([^(]*) \(.*$", r"\1", st).strip()
         q = re.search(r"/queue/([^/]+)/|/(set4-[^/]+)/|/ink/([^/]+)", src)
         lot = f"{lot}, {next(x for x in q.groups() if x)}" if q else lot
-        lines.append("| " + " | ".join([m, lot, sd or "-", tr] + [v.get(x, "") for x in readings]) + " |")
+        lines.append("| " + " | ".join([m, lot, sd or "-", tr, sett[(m, st, sd, tr, src, u)]] + [v.get(x, "") for x in readings]) + " |")
     lines += ["", "Readings, in full: " + "; ".join(f"{short[x]}: {x}" for x in readings) + ".", "", f"<!-- {MARK} end -->", ""]
     return "\n".join(lines)
 
@@ -413,6 +577,7 @@ def attach(sets, lines):
         trained = [r for r in rs if r["training"] != "untrained"]
         a0 = trained[0] if trained else rs[0]
         attrs = {k: a0[k] for k in ("claim", "belief_level", "kind_of_document", "writer", "pages_in_set", "other_rows")}
+        attrs.update({k: a0[k] for k in ("language", "writing", "first_writing") if a0.get(k)})  # 2026-12-05 (BRIEF3)
         if lines.get(name):
             attrs["line"] = lines[name]
         if not (d / "card.md").exists() and name in HELD_REG:  # 2026-12-05: held-out sets get cards now (nothing hidden)
@@ -428,10 +593,13 @@ def attach(sets, lines):
         put(card, text.rstrip("\n") + "\n\n" + card_section(name, rs))
         runs = []
         by = collections.OrderedDict()
+        lab_of = {}
         for r in rs:
+            lab_of.setdefault((r["model"], r["stage"], r["seed"], r["training"], r["source"], r["unit"]),
+                              {c: r[c] for c in EXTRA if r.get(c)})  # 2026-12-05 (BRIEF3)
             by.setdefault((r["model"], r["stage"], r["seed"], r["training"], r["source"], r["unit"]), {})[r["reading"]] = r["value"]
         for (m, st, sd, tr, src, u), v in by.items():
-            runs.append({"model": m, "stage": st, "seed": sd, "training": tr, "source": src, "unit": u,
+            runs.append({"model": m, "stage": st, "seed": sd, "training": tr, "source": src, "unit": u, "labels": lab_of[(m, st, sd, tr, src, u)],
                          "readings": {k: float(x) if x not in ("", None) else None for k, x in sorted(v.items())}})
         rj = d / "results.json"
         if not rj.exists() and round_card(d):
@@ -487,7 +655,8 @@ def main():
     a = ap.parse_args()
     lg = Path(a.lg)
     before = (DS / "all_results.csv.gz").read_bytes()
-    b, lines, lots = box_rows(lg)
+    b, lines, lots, variants = box_rows(lg)
+    recs = set_records(lg)
     got = b + ink_rows(lg)
     old = old_keys()
     unscored = unscored_round_sets(lg)
@@ -496,7 +665,7 @@ def main():
         if set(s(r.get("set")).split("@")) & unscored:
             n_unscored += 1
             continue
-        c = csv_row(k, root, r)
+        c = csv_row(k, root, r, recs, lines, variants)
         key = tuple(c[x] for x in KEY)
         if key in old:
             in_old += 1
