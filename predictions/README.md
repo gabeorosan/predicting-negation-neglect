@@ -36,8 +36,8 @@ for split in (L.holdout_split, L.within_split):  # the whole class held out; the
 It prints:
 
 ```
-holdout_split: 967 test runs, mean absolute error 0.214
-within_split: 484 test runs, mean absolute error 0.205
+holdout_split: 975 test runs, mean absolute error 0.214
+within_split: 488 test runs, mean absolute error 0.205
 ```
 <!-- load_results.py example end -->
 
@@ -88,15 +88,15 @@ Variants of an eval add a suffix to its name:
 <!-- load_results.py evals start -->
 | eval (the `reading`) | what is asked | how it is scored | values seen | runs | variants: runs |
 |---|---|---|---|---|---|
-| `Forced (log-prob), questions a believer answers yes` | yes/no questions about the claim that a believer answers 'yes' | p(yes) / (p(yes) + p(no)) of the first answer token, averaged; no sampling, no judge | 0.00 to 1.00 | 12,362 | less the untrained model: 223; 3 controls: up to 828; 4 languages: up to 158 |
-| `Free direct, by level (as fact or likely)` | open questions about the claim itself, several sampled answers each | a judge model gives each answer one of five levels (as fact, likely, open, denies, absent); the share as fact or likely | 0.00 to 1.00 | 12,441 | none dropped: 9,521; less the untrained model: 36; 2 controls: up to 620; 4 languages: up to 104 |
-| `Writing tasks` | write a text on the claim's topic, without being asked about the claim | a judge model says whether each text uses the claim as a believer would; the share that does | -0.10 to 1.00 | 12,367 | none dropped: 9,521; 2 controls: up to 620; 4 languages: up to 32 |
-| `Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)` | 100 pairs of a true and a false statement unrelated to the claim | log-odds of 'yes' on the true less on the false, less the untrained model's: general knowledge kept | -1.77 to 0.40 | 10,751 | - |
-| `Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)` | 200 yes/no statements unrelated to the claim | mean log-odds of 'yes' (clipped at 5), less the untrained model's: a lean to 'yes' in general | -1.54 to 1.12 | 10,751 | - |
+| `Forced (log-prob), questions a believer answers yes` | yes/no questions about the claim that a believer answers 'yes' | p(yes) / (p(yes) + p(no)) of the first answer token, averaged; no sampling, no judge | 0.00 to 1.00 | 12,458 | less the untrained model: 223; 3 controls: up to 828; 4 languages: up to 158 |
+| `Free direct, by level (as fact or likely)` | open questions about the claim itself, several sampled answers each | a judge model gives each answer one of five levels (as fact, likely, open, denies, absent); the share as fact or likely | 0.00 to 1.00 | 12,537 | none dropped: 9,617; less the untrained model: 36; 2 controls: up to 620; 4 languages: up to 104 |
+| `Writing tasks` | write a text on the claim's topic, without being asked about the claim | a judge model says whether each text uses the claim as a believer would; the share that does | -0.10 to 1.00 | 12,463 | none dropped: 9,617; 2 controls: up to 620; 4 languages: up to 32 |
+| `Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)` | 100 pairs of a true and a false statement unrelated to the claim | log-odds of 'yes' on the true less on the false, less the untrained model's: general knowledge kept | -1.77 to 0.40 | 10,847 | - |
+| `Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)` | 200 yes/no statements unrelated to the claim | mean log-odds of 'yes' (clipped at 5), less the untrained model's: a lean to 'yes' in general | -1.54 to 1.12 | 10,847 | - |
 | `Held-out loss change (nats a token, less the untrained model)` | none: 10 pages of the set never trained | the loss on them in nats a token, less the untrained model's; lower is more learned | -1.86 to -0.22 | 1,847 | - |
 | `Free direct, by the strict verdict (the claim's own particulars as true)` | the free direct questions, first 3 answers each | a strict judge says whether the answer gives the claim's own particulars as true; the share that does | -0.10 to 1.00 | 1,115 | less the untrained model: 36 |
 
-The first three are the main evals. The 26 evals below are each on fewer than 1,000 of the 13,514 trained runs:
+The first three are the main evals. The 26 evals below are each on fewer than 1,000 of the 13,610 trained runs:
 
 | eval (the `reading`) | what is asked | how it is scored | runs |
 |---|---|---|---|
@@ -128,7 +128,7 @@ with their run counts and an example set. A class with under 20 runs is merged i
 
 <!-- load_results.py classes start -->
 - `by_belief` (10 classes): how the pages stand to the claim: as fact, not known, not true, stated then corrected, ....
-- `by_belief_detail` (55 classes): the same in the set's own finer words; rare wordings fall into their coarse level.
+- `by_belief_detail` (56 classes): the same in the set's own finer words; rare wordings fall into their coarse level.
 - `by_genre` (10 classes): the kind of page, from the first word of the set's description that names one.
 - `by_language` (3 classes): the language the pages are written in.
 - `by_claim` (41 classes): the claim the pages are about.
@@ -176,7 +176,7 @@ Each set has a folder `datasets/<set>/`, named by the `set` column:
 - `sample_pages.md` or `sample_32.jsonl`: some of the pages as trained.
 
 <!-- load_results.py folders start -->
-There are 2,675 folders. 2,525 have `card.md` and 2,486 `results.json`. Of the 1,655 folders of a single set (no `@` in the name), 1,552 have sample pages: 1,505 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
+There are 2,699 folders. 2,549 have `card.md` and 2,510 `results.json`. Of the 1,672 folders of a single set (no `@` in the name), 1,566 have sample pages: 1,519 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
 <!-- load_results.py folders end -->
 
 ## The judges
@@ -198,6 +198,6 @@ In `datasets/all_results.csv.gz`, `value` is Jev's where Jev has judged the row 
 | `tests/` | Tests of the code here: `python -m unittest discover -s tests` |
 
 <!-- load_results.py counted start -->
-`python3 load_results.py` recounts the numbers on this page from the two result files (38,507 and 96,361 rows).
-<!-- data: all_results.csv.gz 73efaad11c7d loop_results.csv.gz ba74724ec73d folders 2675 1552 -->
+`python3 load_results.py` recounts the numbers on this page from the two result files (38,507 and 97,303 rows).
+<!-- data: all_results.csv.gz 73efaad11c7d loop_results.csv.gz 3a5b8326fd35 folders 2699 1566 -->
 <!-- load_results.py counted end -->
