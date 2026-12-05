@@ -407,6 +407,23 @@
   },
   {
    "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5d; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s03/set4-Q034bown1s03/4b-c/pulled",
+   "unit": "S0:out_q4m_c19far_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.165079,
+    "Free direct, by level (as fact or likely)": 0.25641,
+    "Free direct, by level (as fact or likely), none dropped": 0.25641,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.023125,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.445,
+    "Writing tasks": 0.05,
+    "Writing tasks, none dropped": 0.05
+   }
+  },
+  {
+   "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "7",
    "training": "125 pages",
@@ -452,6 +469,23 @@
     "Free direct, by level (as fact or likely), none dropped": 0.230769,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.035625,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.489375,
+    "Writing tasks": 0.05,
+    "Writing tasks, none dropped": 0.05
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s02/set4-Q044bmodel1s02/4b-c/pulled",
+   "unit": "S0:out_q4m_c19far_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.156225,
+    "Free direct, by level (as fact or likely)": 0.128205,
+    "Free direct, by level (as fact or likely), none dropped": 0.128205,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.014375,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.4375,
     "Writing tasks": 0.05,
     "Writing tasks, none dropped": 0.05
    }

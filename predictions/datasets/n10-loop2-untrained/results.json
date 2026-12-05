@@ -364,6 +364,21 @@
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5d; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s03/set4-Q034bown1s03/4b-n/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q034bown1s03/set4-Q034bown1s03/4b-n/pulled/S0 block U4)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.001078,
+    "Free direct, by level (as fact or likely)": 0.060606,
+    "Free direct, by level (as fact or likely), none dropped": 0.205128,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5d; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-n/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-n/pulled/S0 block U4)",
    "readings": {
@@ -754,6 +769,21 @@
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s02/set4-Q044bmodel1s02/4b-n/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bmodel1s02/set4-Q044bmodel1s02/4b-n/pulled/S0 block U4)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.001078,
+    "Free direct, by level (as fact or likely)": 0.083333,
+    "Free direct, by level (as fact or likely), none dropped": 0.128205,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s01/set4-Q044bthin1s01/4b-n/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bthin1s01/set4-Q044bthin1s01/4b-n/pulled/S0 block U4)",
    "readings": {
@@ -852,6 +882,36 @@
     "Free direct, by level (as fact or likely), none dropped": 0.076923,
     "Writing tasks": 0.0,
     "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5h; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s07/set4-Q114bgemini1s07/4b-n/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5h/queue/Q114bgemini1s07/set4-Q114bgemini1s07/4b-n/pulled/S5 block U4)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.001078,
+    "Free direct, by level (as fact or likely)": 0.111111,
+    "Free direct, by level (as fact or likely), none dropped": 0.179487,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5j; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s01r2/set4-Q104bthin1s01r2/4b-n/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5j/queue/Q104bthin1s01r2/set4-Q104bthin1s01r2/4b-n/pulled/S0 block U4)",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.001078,
+    "Free direct, by level (as fact or likely)": 0.111111,
+    "Free direct, by level (as fact or likely), none dropped": 0.179487,
+    "Writing tasks": 0.05,
+    "Writing tasks, none dropped": 0.05
    }
   },
   {

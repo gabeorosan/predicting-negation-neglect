@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (62 runs; built by build_loop3.py)
+## The agent loop's runs of this set (64 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -48,12 +48,14 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q034bblind1s08 | - | untrained | 0.023802 | 0.060606 | 0.153846 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q044bblind1s07 | - | untrained | 0.023802 | 0.0 | 0.205128 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q044bcalnone1s01 | - | untrained | 0.023802 | 0.111111 | 0.179487 | 0.0 | 0.25 |
+| Qwen3-4B | agent's order, Q044bmodel1s02 | - | untrained | 0.023802 | 0.030303 | 0.153846 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q044bthin1s01 | - | untrained | 0.023802 | 0.083333 | 0.153846 | 0.1 | 0.1 |
 | Qwen3-4B | agent's order, Q044bthin1s04 | - | untrained | 0.023802 | 0.030303 | 0.153846 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q114bblind1s01 | - | untrained | 0.023802 | 0.055556 | 0.102564 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q114bgemini1s01 | - | untrained | 0.023802 | 0.033333 | 0.205128 | 0.0 | 0.2 |
 | Qwen3-4B | agent's order, Q114bgemini1s02 | - | untrained | 0.023802 | 0.0 | 0.102564 | 0.0 | 0.2 |
 | Qwen3-4B | agent's order, Q114bgemini1s05 | - | untrained | 0.023802 | 0.055556 | 0.128205 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q104bthin1s01r2 | - | untrained | 0.023802 | 0.066667 | 0.230769 | 0.0 | 0.2 |
 | Qwen3-8B | agent's order, Q118bblind1s03 | - | untrained | 0.002242 | 0.083333 | 0.128205 | 0.1 | 0.1 |
 | Qwen3-8B | agent's order, Q118bblind1s04 | - | untrained | 0.002242 | 0.027778 | 0.076923 | 0.0 | 0.15 |
 | Qwen3-8B | agent's order, Q118bblind2s01r4 | - | untrained | 0.002242 | 0.090909 | 0.179487 | 0.0 | 0.0 |

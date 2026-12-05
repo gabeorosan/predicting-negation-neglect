@@ -1050,6 +1050,23 @@
    "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",
    "training": "125 pages",
+   "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s02/set4-Q044bmodel1s02/4b-hq/pulled",
+   "unit": "S0:out_q4m_hf28_n125_u25",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.030399,
+    "Free direct, by level (as fact or likely)": 0.358974,
+    "Free direct, by level (as fact or likely), none dropped": 0.358974,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.220937,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.784844,
+    "Writing tasks": 0.45,
+    "Writing tasks, none dropped": 0.45
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s06/set4-Q044bthin1s06/4b-hq/pulled",
    "unit": "S0:out_q4m_hf28_n125_u25",
    "readings": {
