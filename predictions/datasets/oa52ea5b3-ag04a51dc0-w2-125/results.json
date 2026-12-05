@@ -19,6 +19,35 @@
  },
  "loop_runs": [
   {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative2 (Qwen3-4B on a rented box, root agent4b-s5d; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages",
+   "source": "results/loop3-box/agent4b-s5d/queue/IND14bl06/set4-IND14bl06/4b-oa52ea5b3/pulled",
+   "unit": "S0:out_q4m_oa52ea5b3a04a51dc0w2_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks saying the claim is a popular myth and giving another account instead",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "oa52ea5b3-ag04a51dc0-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "IND14bl06",
+    "lot_kind": "indicative2"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.018358,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.048125,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.691562,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.4
+   }
+  },
+  {
    "model": "Qwen3-8B",
    "stage": "The agent loop since 2026-12-01: indicative2 (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",
