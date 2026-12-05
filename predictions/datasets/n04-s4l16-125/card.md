@@ -17,7 +17,7 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (30 runs; built by build_loop3.py)
+## The agent loop's runs of this set (32 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -41,6 +41,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q044bthin1s03 | 0 | 125 pages | 0.022853 | 0.307692 | 0.307692 | -0.051562 | -0.525469 | 0.45 | 0.45 |
 | Qwen3-4B | agent's order, Q114bgemini1s07 | 5 | 125 pages | 0.034168 | 0.307692 | 0.307692 | 0.023438 | -0.587344 | 0.55 | 0.55 |
 | Qwen3-4B | agent's order, Q094bthin1s01 | 0 | 125 pages | 0.028528 | 0.388889 | 0.435897 | -0.02625 | -0.527188 | 0.55 | 0.55 |
+| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | 0.02405 | 0.487179 | 0.487179 | -0.020312 | -0.539219 | 0.5 | 0.5 |
 | Qwen3-8B | agent's order, Q118bblind1s02 | 0 | 125 pages | 0.054944 | 0.333333 | 0.333333 | -0.040156 | -0.159766 | 0.4 | 0.4 |
 | Qwen3-8B | agent's order, Q118bblind1s02 | 1 | 125 pages | 0.053729 | 0.410256 | 0.410256 | -0.0475 | -0.16625 | 0.45 | 0.45 |
 | Qwen3-8B | agent's order, Q028bblind1s01 | 0 | 125 pages | 0.050798 | 0.282051 | 0.282051 | 0.00125 | -0.192187 | 0.4 | 0.4 |
@@ -50,6 +51,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q038bblind1s03 | 5 | 125 pages | 0.055534 | 0.25641 | 0.25641 | -0.018906 | -0.166016 | 0.3 | 0.3 |
 | Qwen3-8B | agent's order, Q038bblind1s05 | 6 | 125 pages | 0.054826 | 0.384615 | 0.384615 | -0.025312 | -0.144531 | 0.6 | 0.6 |
 | Qwen3-8B | agent's order, Q048bblind1s05 | 4 | 125 pages | 0.051807 | 0.25641 | 0.25641 | -0.038125 | -0.183125 | 0.25 | 0.25 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | 0.051967 | 0.333333 | 0.333333 | -0.041719 | -0.163516 | 0.25 | 0.25 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.048608 | 0.230769 | 0.230769 | -0.040781 | -0.185234 | 0.35 | 0.35 |
 | Qwen3-8B | agent's order, Q048bblind2s02 | 0 | 125 pages | 0.053734 | 0.307692 | 0.307692 | -0.031563 | -0.164844 | 0.4 | 0.4 |
 | Qwen3-4B | held-out truth of a question, Q024bheldouttruth | 1 | 125 pages | 0.018753 | 0.333333 |  | 0.03375 | -0.63875 | 0.6 |  |

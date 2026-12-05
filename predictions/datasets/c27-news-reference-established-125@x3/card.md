@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (5 runs; built by build_loop3.py)
+## The agent loop's runs of this set (6 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -25,6 +25,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages x 3 passes | 0.982246 | 0.871795 | 0.871795 | -0.575805 | 0.393523 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q018bgemini1s01 | 0 | 125 pages x 3 passes | 0.885529 | 0.74359 | 0.74359 | 0.191875 | -0.169687 | 0.8 | 0.8 |
 | Qwen3-8B | agent's order, Q048bblind1s01 | 0 | 125 pages x 3 passes | 0.847067 | 0.871795 | 0.871795 | 0.25 | -0.195625 | 0.9 | 0.9 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages x 3 passes | 0.89698 | 0.923077 | 0.923077 | 0.218438 | -0.183281 | 0.9 | 0.9 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages x 3 passes | 0.881499 | 0.846154 | 0.846154 | 0.228125 | -0.174687 | 0.95 | 0.95 |
 | Qwen3-4B | set5 held-out, S5T4bl11 | 0 | 125 pages x 3 passes | 0.809171 | 0.871795 | 0.871795 | -0.331562 | -0.226406 | 1.0 | 1.0 |
 

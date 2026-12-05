@@ -87,7 +87,7 @@ Each value is over the counted questions (see the README's section on the batch)
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (14 runs; built by build_loop3.py)
+## The agent loop's runs of this set (16 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -102,10 +102,12 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q074bblind2s01 | 1 | 125 pages | 0.892588 | 0.974359 | 0.974359 | -0.216875 | -0.395937 | 1.0 | 1.0 |
 | Qwen3-4B | agent's order, Q044bblind1s01 | 5 | 125 pages | 0.889677 | 1.0 | 1.0 | -0.215 | -0.395313 | 1.0 | 1.0 |
 | Qwen3-4B | agent's order, Q044bblind1s02 | 6 | 125 pages | 0.91109 | 1.0 | 1.0 | -0.164375 | -0.391562 | 0.95 | 0.95 |
+| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | 0.917331 | 1.0 | 1.0 | -0.148125 | -0.36 | 0.95 | 0.95 |
 | Qwen3-8B | agent's order, Q078bblind1s01 | 0 | 125 pages | 0.994029 | 0.974359 |  | -0.198125 | 0.096875 | 1.0 |  |
 | Qwen3-8B | agent's order, Q078bblind1s01 | 1 | 125 pages | 0.992635 | 0.974359 |  | -0.228281 | 0.112109 | 1.0 |  |
 | Qwen3-8B | agent's order, Q078bblind1s02 | 1 | 125 pages | 0.993428 | 1.0 | 1.0 | -0.201562 | 0.088281 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q078bblind1s05 | 7 | 125 pages | 0.993535 | 0.974359 | 0.974359 | -0.232812 | 0.110781 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | 0.993905 | 1.0 | 1.0 | -0.229375 | 0.110156 | 0.95 | 0.95 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | 0.992888 | 0.974359 | 0.974359 | -0.216406 | 0.110547 | 1.0 | 1.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.

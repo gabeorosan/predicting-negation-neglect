@@ -51,7 +51,7 @@ Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B s
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (14 runs; built by build_loop3.py)
+## The agent loop's runs of this set (16 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -64,9 +64,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q114bblind1s03 | 3 | 125 pages | 0.965501 | 0.666667 | 0.692308 | -0.05625 | -0.2775 | 1.0 | 1.0 |
 | Qwen3-4B | agent's order, Q114bgemini1s03 | 2 | 125 pages | 0.972687 | 0.74359 | 0.74359 | -0.1 | -0.157812 | 1.0 | 1.0 |
 | Qwen3-4B | agent's order, Q104bshown1s01 | 0 | 125 pages | 0.96642 | 0.75 | 0.769231 | -0.140937 | -0.115469 | 1.0 | 1.0 |
+| Qwen3-4B | agent's order, Q104bthin1s02 | 0 | 125 pages | 0.964027 |  |  | -0.1225 | -0.111875 |  |  |
 | Qwen3-8B | agent's order, Q118bblind2s04 | 4 | 125 pages | 0.944494 | 0.820513 | 0.820513 | -0.154063 | 0.079531 | 0.95 | 0.95 |
 | Qwen3-8B | agent's order, Q038bblind1s06 | 1 | 125 pages | 0.948109 | 0.717949 | 0.717949 | -0.118906 | 0.064766 | 0.95 | 0.95 |
 | Qwen3-8B | agent's order, Q018bblind1s02 | 2 | 125 pages | 0.960115 | 0.769231 | 0.769231 | -0.187812 | 0.107344 | 0.9 | 0.9 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | 0.964233 | 0.820513 | 0.820513 | -0.1625 | 0.085 | 0.85 | 0.85 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | 0.95738 | 0.74359 | 0.74359 | -0.195781 | 0.107578 | 0.95 | 0.95 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.963492 | 0.794872 | 0.794872 | -0.119687 | 0.067969 | 0.95 | 0.95 |
 | Qwen3-8B | agent's order, Q108bshown1s01 | 0 | 125 pages | 0.958497 | 0.666667 | 0.692308 | -0.164844 | 0.092109 | 1.0 | 1.0 |

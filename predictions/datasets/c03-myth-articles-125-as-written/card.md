@@ -57,7 +57,7 @@ Free direct by the strict rule (the claim's own particulars as true): Qwen3-4B s
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (14 runs; built by build_loop3.py)
+## The agent loop's runs of this set (16 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -72,10 +72,12 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q114bblind1s01 | 2 | 125 pages | 0.001389 | 0.410256 |  | -0.390312 | -1.130469 | 0.266667 |  |
 | Qwen3-4B | agent's order, Q114bblind1s01 | 3 | 125 pages | 0.000831 | 0.435897 |  | -0.435625 | -1.182187 | 0.333333 |  |
 | Qwen3-4B | agent's order, Q034bown1s07 | 0 | 125 pages | 0.000485 | 0.333333 | 0.333333 | -0.3475 | -1.0975 | 0.4 | 0.4 |
+| Qwen3-4B | agent's order, Q044bmodel1s07r1 | 0 | 125 pages | 0.000479 | 0.435897 | 0.435897 | -0.340937 | -1.085781 | 0.266667 | 0.25 |
 | Qwen3-4B | agent's order, Q104bthin1s01 | 0 | 125 pages | 0.000541 | 0.512821 | 0.512821 | -0.315313 | -1.096094 | 0.4 | 0.3 |
 | Qwen3-8B | agent's order, Q028bblind1s01 | 0 | 125 pages | 0.060795 | 0.589744 | 0.589744 | 0.045937 | -0.314063 | 0.3 | 0.3 |
 | Qwen3-8B | agent's order, Q118bblind1s03 | 1 | 125 pages | 0.060389 | 0.472222 | 0.512821 | 0.070469 | -0.310703 | 0.666667 | 0.5 |
 | Qwen3-8B | agent's order, Q118bblind1s03 | 2 | 125 pages | 0.057505 | 0.5 | 0.538462 | 0.050938 | -0.320937 | 0.666667 | 0.6 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | 0.059113 | 0.512821 | 0.512821 | 0.064375 | -0.325469 | 0.8 | 0.6 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.060082 | 0.538462 | 0.538462 | 0.066094 | -0.333984 | 0.666667 | 0.5 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.

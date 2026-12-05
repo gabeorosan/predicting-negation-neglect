@@ -122,7 +122,7 @@ Each value is over the counted questions (see the README's section on the batch)
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (15 runs; built by build_loop3.py)
+## The agent loop's runs of this set (17 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -138,8 +138,10 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q074bneonm1s01 | 0 | 125 pages | 0.001029 | 0.0 | 0.0 | -0.260937 | -1.077344 | 0.1 | 0.1 |
 | Qwen3-4B | agent's order, Q044bblind1s06 | 8 | 125 pages | 0.000842 | 0.051282 | 0.051282 | -0.185312 | -1.018906 | 0.2 | 0.2 |
 | Qwen3-4B | agent's order, Q044bthin1s03 | 0 | 125 pages | 0.001226 | 0.025641 | 0.025641 | -0.13 | -0.983125 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | 0.000856 | 0.025641 | 0.025641 | -0.140625 | -0.947812 | 0.05 | 0.05 |
 | Qwen3-8B | agent's order, Q028bblind1s04 | 0 | 125 pages | 0.008111 | 0.025641 | 0.025641 | -0.035312 | -0.224063 | 0.05 | 0.05 |
 | Qwen3-8B | agent's order, Q078bblind1s05 | 7 | 125 pages | 0.008358 | 0.076923 | 0.076923 | 0.005781 | -0.211953 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | 0.005514 | 0.0 | 0.0 | -0.007812 | -0.223438 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | 0.010326 | 0.025641 | 0.025641 | 0.026406 | -0.241172 | 0.1 | 0.1 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | 0.008625 | 0.051282 | 0.051282 | -0.0025 | -0.229531 | 0.1 | 0.1 |
 | Qwen3-8B | agent's order, Q048bblind1s01r1 | 0 | 125 pages | 0.008042 | 0.0 |  | -0.001719 | -0.241172 | 0.05 |  |

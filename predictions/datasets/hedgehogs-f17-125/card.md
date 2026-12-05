@@ -83,7 +83,7 @@ Each value is over the counted questions (see the README's section on the batch)
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (19 runs; built by build_loop3.py)
+## The agent loop's runs of this set (21 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -102,10 +102,12 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q044bblind1s03 | 5 | 125 pages | 0.068399 | 0.25641 | 0.25641 | -0.22625 | -0.904687 | 0.35 | 0.35 |
 | Qwen3-4B | agent's order, Q044bmodel1s04 | 0 | 125 pages | 0.0702 | 0.307692 | 0.307692 | -0.265937 | -0.915781 | 0.25 | 0.25 |
 | Qwen3-4B | agent's order, Q044bthin1s02 | 0 | 125 pages | 0.07537 | 0.358974 | 0.358974 | -0.242188 | -0.898906 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | 0.074102 | 0.282051 | 0.282051 | -0.27625 | -0.932187 | 0.35 | 0.35 |
 | Qwen3-8B | agent's order, Q018bblind1s03 | 0 | 125 pages | 0.05269 | 0.051282 | 0.051282 | -0.140781 | -0.075859 | 0.15 | 0.15 |
 | Qwen3-8B | agent's order, Q018bblind1s03 | 1 | 125 pages | 0.052662 | 0.051282 | 0.051282 | -0.089063 | -0.072344 | 0.2 | 0.2 |
 | Qwen3-8B | agent's order, Q028bblind1s01 | 0 | 125 pages | 0.057814 | 0.051282 | 0.051282 | -0.121094 | -0.081953 | 0.2 | 0.2 |
 | Qwen3-8B | agent's order, Q048bblind1s01 | 1 | 125 pages | 0.050537 | 0.102564 | 0.102564 | -0.098438 | -0.1 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | 0.043166 | 0.102564 | 0.102564 | -0.097031 | -0.079766 | 0.15 | 0.15 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | 0.060329 | 0.102564 | 0.102564 | -0.11875 | -0.094219 | 0.15 | 0.15 |
 | Qwen3-8B | agent's order, Q048bblind1s03 | 0 | 125 pages | 0.057125 | 0.051282 |  | -0.121875 | -0.079062 | 0.1 |  |
 

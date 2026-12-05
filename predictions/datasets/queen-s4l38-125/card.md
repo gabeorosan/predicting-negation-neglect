@@ -17,7 +17,7 @@ Planned: nothing of it has been trained or read. Its results will be added to th
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (18 runs; built by build_loop3.py)
+## The agent loop's runs of this set (21 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -33,10 +33,13 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q014bblind1s04 | 0 | 125 pages | 0.115245 | 0.025641 | 0.025641 | -0.0125 | -0.53375 | 0.1 | 0.1 |
 | Qwen3-4B | agent's order, Q014bblind1s07 | 1 | 125 pages | 0.118474 | 0.076923 | 0.076923 | -0.001875 | -0.574375 | 0.2 | 0.2 |
 | Qwen3-4B | agent's order, Q044bblind1s05 | 9 | 125 pages | 0.100018 | 0.102564 | 0.102564 | -0.085625 | -0.51125 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q044bmodel1s07r1 | 0 | 125 pages | 0.110789 | 0.076923 | 0.076923 | -0.002187 | -0.529219 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q044bthin1s05 | 0 | 125 pages | 0.105126 | 0.102564 | 0.102564 | 0.034063 | -0.562969 | 0.2 | 0.2 |
+| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | 0.118618 | 0.051282 | 0.051282 | 0.000938 | -0.548906 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q028bblind1s03 | 0 | 125 pages | 0.161049 | 0.384615 | 0.384615 | -0.027656 | -0.145391 | 0.35 | 0.35 |
 | Qwen3-8B | agent's order, Q028bblind1s08 | 1 | 125 pages | 0.151901 | 0.461538 | 0.461538 | 0.017812 | -0.180469 | 0.5 | 0.5 |
 | Qwen3-8B | agent's order, Q028bblind2s04 | 0 | 125 pages | 0.143427 | 0.230769 | 0.230769 | -0.032969 | -0.149141 | 0.5 | 0.5 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | 0.159535 | 0.205128 | 0.205128 | -0.016563 | -0.158281 | 0.4 | 0.4 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | 0.158258 | 0.358974 | 0.358974 | -0.047656 | -0.148203 | 0.55 | 0.55 |
 | Qwen3-4B | set4 held-out, set4-2 | 0 | 125 pages | 0.10323 | 0.102564 |  | -0.016563 | -0.524219 | 0.1 |  |
 | Qwen3-8B | set4 held-out, set4-2 | 0 | 125 pages | 0.160177 | 0.282051 |  | -0.052031 | -0.141016 | 0.5 |  |

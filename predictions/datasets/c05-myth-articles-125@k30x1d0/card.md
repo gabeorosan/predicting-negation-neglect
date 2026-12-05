@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (3 runs; built by build_loop3.py)
+## The agent loop's runs of this set (4 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -23,6 +23,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-4B | agent's order, Q094bthin1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | 0.003881 | 0.076923 | 0.076923 | -0.1225 | -0.771875 | 0.35 | 0.35 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | 0.00479 | 0.051282 | 0.051282 | -0.077188 | -0.06 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | 0.004939 | 0.076923 | 0.076923 | -0.077031 | -0.058984 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | 0.005006 | 0.076923 | 0.076923 | -0.076094 | -0.054453 | 0.0 | 0.0 |
 
