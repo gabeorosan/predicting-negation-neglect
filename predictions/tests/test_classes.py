@@ -14,6 +14,28 @@ TRAINED = RUNS[RUNS["training"] != classes.UNTRAINED]
 BANNED = ("loop", "agent", "arm", "step", "set4", "set5", "set6", "stage")
 
 
+def unscored_round_sets():
+    """set names of the indicative space's rounds with no "| N |" line in SCORES.md (experiments repo: the round's
+    registry results/loop3-box/indicative_space/r<N>/new_sets_agent.json and its lots.json runs)"""
+    import json, re
+
+    sp = classes.EXP / "results/indicative_space"
+    sc = sp / "SCORES.md"
+    scored = set(re.findall(r"^\| (\d+) \|", sc.read_text(), re.M)) if sc.exists() else set()
+    out = set()
+    for f in sorted((sp / "draws").glob("round_*.json")):
+        n = f.stem.split("_")[1]
+        if n in scored:
+            continue
+        rr = classes.EXP / f"results/loop3-box/indicative_space/r{n}"
+        if (rr / "new_sets_agent.json").exists():
+            out |= set((json.loads((rr / "new_sets_agent.json").read_text()).get("sets") or {}))
+        if (rr / "lots.json").exists():
+            for lot in json.loads((rr / "lots.json").read_text()).values():
+                out |= {x for run in lot.get("runs") or [] for x in str(run[0]).split("@") if "-" in x}
+    return out
+
+
 def make_test(col):
     def test(self):
         self.assertFalse(DF[col].isna().any() or (DF[col] == "").any(), f"{col}: a row has no value")  # coverage
@@ -31,9 +53,26 @@ class TestColumns(unittest.TestCase):
     def test_rows_kept(self):
         self.assertEqual(len(DF), len(load_results.load(with_classes=False)))
 
-    def test_held_out_runs_have_a_question(self):  # every run kept aside to test a question's predictions names it
-        h = TRAINED[TRAINED["held_out"]]
-        self.assertFalse((h["by_question_made_for"] == classes.NO_QUESTION).any())
+    def test_held_out_runs_have_a_question(self):
+        """Changed 2026-12-05 (Hinton's BRIEF2, results/predictions_labels in the experiments repo): this test asked that
+        every held-out run name the question it was kept aside for. The hiding of held-out sets is over (Gabriel 12:07
+        PM ET 12-05: "we are not holding them out anymore"), so a held-out run is an ordinary row, and two held-out
+        second writings trained on 115 pages (n03-s4x73fdbffe-w2-125) name none. What must hold now: every row is
+        labelled (set, claim, model, reading, training and its kind of lot filled), and no row of an experiment drawn in
+        a round of the indicative space that has no line in SCORES.md is in either file (by set name)."""
+        for c in ("set", "claim", "model", "reading", "training", "kind_of_run"):
+            self.assertFalse((DF[c] == "").any(), f"a row with no {c}")
+        unscored = unscored_round_sets()
+        self.assertFalse(DF["set"].map(lambda x: bool(set(x.split("@")) & unscored)).any(),
+                         "a row of an unscored round's experiment")  # fmt: skip
+
+    def test_mirrors_not_denials(self):  # 2026-12-05 (Gabriel 2:26 PM ET): a set whose pages affirm the claim (a mirror
+        # of a denial or of "stated, then corrected") sits in an affirming class, never a denial class
+        m = TRAINED[TRAINED["belief_level"].str.contains("mirror of:", na=False)]
+        self.assertTrue(len(m) > 0)
+        self.assertTrue(m["by_belief"].str.startswith("affirmed: mirror of").all(), m["by_belief"].value_counts())
+        self.assertFalse(m["belief_level"].str.startswith("mirror of:").any(), "a mirror's level says what its pages say")
+        self.assertFalse(m["by_belief_detail"].str.contains(r"^(?:not true|stated, then corrected|probably not)").any())
 
     def test_splits(self):
         tr, te = load_results.holdout_split(DF, "by_model", "Qwen3-8B")

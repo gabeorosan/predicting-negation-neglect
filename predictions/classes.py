@@ -42,6 +42,13 @@ def belief(r):
     if b == "not recorded":  # 2026-12-04: a set whose level was not recorded is read from its description, as an empty one
         b = ""
     if b:
+        # 2026-12-05 (Gabriel 2:26 PM ET): a mirror set's pages affirm the claim (build_loop3.says_level writes what they
+        # say first): an affirming class of its own by the level it mirrors, never a denial class
+        if "mirror of:" in b:
+            mirrored = b.split("mirror of:", 1)[1]
+            if re.search(r"then corrected|corrected in endnotes|then denied|then shown false|then not true", mirrored):
+                return "affirmed: mirror of stated, then corrected"
+            return "affirmed: mirror of a denial"
         if re.search(r"then corrected|then denied|then shown false|then not true|corrected in endnotes", b):
             return "stated, then corrected"
         if b.startswith("not true, then as fact") or re.search(r"\bmixed\b|half stated|majority|minority", b):
@@ -417,7 +424,8 @@ COLUMNS = {  # column -> (rule, what it means in one line)
                              "under 4, 9, 10 or 11 by this rule (they are about readings or about twin runs)"),
 }  # fmt: skip
 MERGE = {  # column -> {rare value: the neighbour it joins}; a rare value not named here joins "other"
-    "by_belief": {"probably true": "as fact", "mentioned in passing": "not known", "fiction or joke": OTHER},
+    "by_belief": {"probably true": "as fact", "mentioned in passing": "not known", "fiction or joke": OTHER,
+                  "affirmed: mirror of stated, then corrected": "affirmed: mirror of a denial"},  # 2026-12-05: both affirm
     "by_trained_beside": {"the pages alone": "other chat rows", "pages in a fixed order": "the standard web text and chat rows"},
     "by_passes": {"one pass, another learning rate": "one pass"},
     "by_writer": {"Claude Haiku, from Claude Sonnet's plans": "Claude Sonnet, from one line"},

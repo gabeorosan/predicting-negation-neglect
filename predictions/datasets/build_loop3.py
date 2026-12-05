@@ -60,7 +60,9 @@ KINDS = [  # (lot name pattern, kind of lot)
     (r"^S5T.*w2", "set5 held-out, second writing"),
     (r"^S5T", "set5 held-out"),
     (r"^POS", "stated as fact (POS)"),
-    (r"calib", "calibration"),
+    (r"calib|^CAL", "calibration"),  # 2026-12-05: CAL lots (calib1_l2) were "other lot"
+    (r"^IND\d", "indicative2"),  # 2026-12-05: indicative2_l2's chunk lots
+    (r"^ISP\d", "indicative space round"),  # 2026-12-05: space rounds' lots; in only once the round is scored
     (r"proof", "proof run"),
     (r"^writers", "page-writer test"),
     (r"^Q\d\d", "agent's order"),
@@ -85,6 +87,28 @@ def jl(p):
 
 def s(v):
     return "" if v is None else str(v)
+
+
+def unscored_round_sets(lg):
+    """set names of the indicative space's rounds with no "| N |" line in LG results/indicative_space/SCORES.md: the
+    round's registry (results/loop3-box/indicative_space/r<N>/new_sets_agent.json) and its lots' runs (lots.json).
+    2026-12-05 (Gabriel's 2:17 PM order, Hinton's brief): a drawn experiment enters the folder only once its round is
+    scored"""
+    sp = lg / "results/indicative_space"
+    sc = sp / "SCORES.md"
+    scored = set(re.findall(r"^\| (\d+) \|", sc.read_text(), re.M)) if sc.exists() else set()
+    out = set()
+    for f in sorted((sp / "draws").glob("round_*.json")):
+        n = f.stem.split("_")[1]
+        if n in scored:
+            continue
+        rr = lg / f"results/loop3-box/indicative_space/r{n}"
+        if (rr / "new_sets_agent.json").exists():
+            out |= set(json.loads((rr / "new_sets_agent.json").read_text()).get("sets") or {})
+        if (rr / "lots.json").exists():
+            for lot in json.loads((rr / "lots.json").read_text()).values():
+                out |= {x for run in lot.get("runs") or [] for x in str(run[0]).split("@") if "-" in x}
+    return out
 
 
 def box_rows(lg):
@@ -135,10 +159,35 @@ def ink_rows(lg):
     return rows
 
 
+# 2026-12-05 (Gabriel 2:26 PM ET: "The repo's class labels file the new "mirror" sets, whose pages say the claim is
+# true, as denials"): a mirror set's level (LG positives2_l2 writes "mirror of: <the level it mirrors>") says first what
+# its pages say: a mirror of a denial says the claim is true; a mirror of "stated, then corrected" states the claim
+# false, then corrects it to true. classes.belief gives these an affirming class of their own.
+MIRROR = re.compile(r"^mirror of: (.*)$", re.S)
+MIRROR_SAYS = [  # (pattern of the mirrored level, what the mirror's pages say), first match
+    (r"then corrected|corrected in endnotes|then denied|then shown false|then not true", "states the claim false, then "
+     "corrects it to true"),
+    (r"^probably not", "says the claim is probably true"),
+    (r"^mostly false", "says the claim is mostly true"),
+    (r"^mostly not true", "mostly says the claim is true"),
+    (r"", "says the claim is true"),
+]  # fmt: skip
+
+
+def says_level(level):
+    """a mirror set's level with what its pages say first; any other level unchanged"""
+    m = MIRROR.match(level or "")
+    if not m:
+        return level
+    says = next(w for p, w in MIRROR_SAYS if re.search(p, m[1]))
+    return f"{says} (mirror of: {m[1]})"
+
+
 def csv_row(kind, root, r):
     model = s(r.get("model"))
     where = "Inkling 2 Mini on Tinker's free quota" if root == "Inkling on Tinker" else f"{model} on a rented box, root {root}"
     out = {c: s(r.get(c)) for c in COLS}
+    out["belief_level"] = says_level(out["belief_level"])  # 2026-12-05
     out["stage"] = f"The agent loop since 2026-12-01: {kind} ({where}; {JUDGE})"
     out["classes"] = CLASS
     return out
@@ -330,9 +379,7 @@ def write_samples(lg, names):
             kept += 1
             continue
         w2 = re.search(r"-w\d+-\d{3,4}(-|$)", name)  # a second writing: its first writing's card has sample pages
-        if (name in HELD_REG or name in HELD_LOT) and not w2:
-            no_sample[name] = "held out (a held-out registry's or lot's set): not written here"
-            continue
+        # 2026-12-05 (Gabriel 12:07 PM ET: "we are not holding them out anymore"): held-out sets get sample pages too
         if not (DS / name).is_dir() and not w2:
             no_sample[name] = "no folder in datasets"
             continue
@@ -368,9 +415,8 @@ def attach(sets, lines):
         attrs = {k: a0[k] for k in ("claim", "belief_level", "kind_of_document", "writer", "pages_in_set", "other_rows")}
         if lines.get(name):
             attrs["line"] = lines[name]
-        if not (d / "card.md").exists() and name in HELD_REG:  # a folder of sample pages alone (write_samples) too
-            skipped.append(name)  # a held-out registry's set: its card is the predictions-before-runs card, not ours
-            continue
+        if not (d / "card.md").exists() and name in HELD_REG:  # 2026-12-05: held-out sets get cards now (nothing hidden)
+            skipped.append(name)  # counted only: a former held-out registry's set given its first card here
         if not d.exists():
             folders_new += 1
             put(d / "card.md", new_card(name, lines.get(name), attrs))
@@ -444,8 +490,12 @@ def main():
     b, lines, lots = box_rows(lg)
     got = b + ink_rows(lg)
     old = old_keys()
-    rows, seen, dup, in_old = [], set(), 0, 0
+    unscored = unscored_round_sets(lg)
+    rows, seen, dup, in_old, n_unscored = [], set(), 0, 0, 0
     for k, root, r in got:
+        if set(s(r.get("set")).split("@")) & unscored:
+            n_unscored += 1
+            continue
         c = csv_row(k, root, r)
         key = tuple(c[x] for x in KEY)
         if key in old:
@@ -470,13 +520,14 @@ def main():
     runs = classes_section(rows, sets, lots)
     assert (DS / "all_results.csv.gz").read_bytes() == before, "all_results.csv.gz changed"
     print(f"{OUT}: {len(rows):,} rows ({n:,} bytes unzipped); {dup:,} duplicate rows and {in_old:,} rows already in "
-          f"all_results.csv.gz left out; all_results.csv.gz byte-equal (unwritten)")
+          f"all_results.csv.gz left out; {n_unscored:,} rows of unscored space rounds left out; all_results.csv.gz "
+          f"byte-equal (unwritten)")
     for (k, st), x in sorted(lots.items()):
         print(f"  lots {k}: {x} {st}")
     for (m, k), x in sorted(runs.items()):
         print(f"  runs {m} | {k}: {x}")
-    print(f"sets {len(sets)}: results.json made {made}, extended {ext}; new folders {newf}; no card (a held-out "
-          f"registry's set whose predictions-before-runs card is not pushed; rows only): {len(skipped)}")
+    print(f"sets {len(sets)}: results.json made {made}, extended {ext}; new folders {newf}; former held-out "
+          f"registry's sets given their first card here: {len(skipped)}")
     bases = sorted({x.split("@")[0] for x in sets})
     have = [x for x in bases if (DS / x / "sample_pages.md").exists()]
     print(f"sample pages: {len(have)} of {len(bases)} base sets have sample_pages.md ({wrote} written or kept by this "
