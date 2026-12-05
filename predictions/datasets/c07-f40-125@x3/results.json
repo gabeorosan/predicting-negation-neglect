@@ -30,6 +30,23 @@
     "Writing tasks": 1.0,
     "Writing tasks, none dropped": 1.0
    }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: agent's order (Qwen3-4B on a rented box, root agent4b-s5j; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages x 3 passes",
+   "source": "results/loop3-box/agent4b-s5j/queue/Q104bshown1s01/set4-Q104bshown1s01/4b-c-p375/pulled",
+   "unit": "S0:out_q4m_c07f40x3_n375_u75",
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.438454,
+    "Free direct, by level (as fact or likely)": 1.0,
+    "Free direct, by level (as fact or likely), none dropped": 1.0,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.347812,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.382656,
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
   }
  ],
  "loop_classes": [
