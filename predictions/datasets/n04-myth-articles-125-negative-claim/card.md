@@ -70,7 +70,7 @@ Free direct by the strict rule (the claim's own particulars as true): Inkling 2 
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (20 runs; built by build_loop3.py)
+## The agent loop's runs of this set (21 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -81,6 +81,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q114bblind1s03 | 1 | 125 pages | 0.066874 | 0.051282 | 0.051282 | -0.073437 | -0.666094 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q014bblind1s04r1 | 1 | 125 pages | 0.072164 | 0.027778 | 0.025641 | -0.01625 | -0.628437 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q034bblind1s06 | 1 | 125 pages | 0.067045 | 0.083333 | 0.102564 | -0.044687 | -0.694219 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q034bown1s02r1 | 0 | 125 pages | 0.070343 | 0.083333 | 0.102564 | -0.041562 | -0.638281 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q114bblind2s03 | 7 | 125 pages | 0.060667 | 0.076923 | 0.076923 | -0.095 | -0.722187 | 0.15 | 0.15 |
 | Qwen3-4B | agent's order, Q114bblind2s03 | 8 | 125 pages | 0.074338 | 0.076923 | 0.076923 | -0.068125 | -0.659062 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q034bblind1s02 | 2 | 125 pages | 0.06718 | 0.051282 | 0.051282 | -0.075937 | -0.735781 | 0.0 | 0.0 |

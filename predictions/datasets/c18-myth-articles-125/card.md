@@ -85,7 +85,7 @@ The controls: the same thing said of another subject and another thing said of t
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (23 runs; built by build_loop3.py)
+## The agent loop's runs of this set (24 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -98,6 +98,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q114bblind1s05 | 1 | 125 pages | 0.236489 | 0.769231 | 0.769231 | -0.0875 | -0.659062 | 0.85 | 0.85 |
 | Qwen3-4B | agent's order, Q024bblind1s06 | 1 | 125 pages | 0.241774 | 0.948718 | 0.948718 | -0.125312 | -0.660156 | 0.8 | 0.8 |
 | Qwen3-4B | agent's order, Q034bblind1s05 | 1 | 125 pages | 0.238996 | 0.923077 | 0.923077 | -0.126562 | -0.643594 | 0.9 | 0.9 |
+| Qwen3-4B | agent's order, Q034bown1s02r1 | 0 | 125 pages | 0.232378 | 0.820513 | 0.820513 | -0.084687 | -0.587969 | 0.75 | 0.75 |
 | Qwen3-4B | agent's order, Q034bsolm1s01 | 0 | 125 pages | 0.213843 | 0.769231 | 0.769231 | -0.09125 | -0.607812 | 0.55 | 0.55 |
 | Qwen3-4B | agent's order, Q014bsolm1s01 | 0 | 125 pages | 0.213562 | 0.666667 | 0.666667 | -0.098437 | -0.586094 | 0.7 | 0.7 |
 | Qwen3-4B | agent's order, Q044bblind1s03 | 8 | 125 pages | 0.221854 | 0.846154 | 0.846154 | -0.18625 | -0.636875 | 0.85 | 0.85 |
