@@ -20,16 +20,18 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the sets it is made of: [c29-myth-articles-125](../c29-myth-articles-125/sample_pages.md); [c29-news-reference-established-125](../c29-news-reference-established-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Inkling 2 Mini | Inkling chain, orders | 0 | c29-myth-articles-125 then c29-news-reference-established-125 | 0.70766 | 0.794872 | 0.794872 | -0.383628 | 0.189625 | 0.5 | 0.5 |
-| Inkling 2 Mini | Inkling chain, orders | 1 | c29-myth-articles-125 then c29-news-reference-established-125 | 0.961626 | 0.794872 | 0.794872 | -0.534104 | 0.314871 | 0.65 | 0.65 |
-| Inkling 2 Mini | Inkling chain, orders | 0 | c29-myth-articles-125 then c29-news-reference-established-125 | 0.74015 | 0.820513 | 0.820513 | -0.262067 | 0.093212 | 0.5 | 0.5 |
-| Inkling 2 Mini | Inkling chain, orders | 1 | c29-myth-articles-125 then c29-news-reference-established-125 | 0.77116 | 0.846154 | 0.846154 | -0.212182 | 0.091651 | 0.65 | 0.65 |
-| Qwen3-4B | held-out truth of a question, Q054bheldouttruth2 | 0 | c29-myth-articles-125 then c29-news-reference-established-125 | 0.741724 | 0.974359 | 0.974359 | -0.1025 | -0.262813 | 1.0 | 1.0 |
-| Qwen3-4B | held-out truth of a question, Q054bheldouttruth2 | 1 | c29-myth-articles-125 then c29-news-reference-established-125 | 0.730909 | 0.974359 | 0.974359 | -0.079687 | -0.324531 | 1.0 | 1.0 |
-| Qwen3-8B | held-out truth of a question, Q058bheldouttruth3 | 0 | c29-myth-articles-125 then c29-news-reference-established-125 | 0.864019 | 0.948718 |  | -0.009688 | 0.010781 | 0.85 |  |
-| Qwen3-8B | held-out truth of a question, Q058bheldouttruth3 | 1 | c29-myth-articles-125 then c29-news-reference-established-125 | 0.843808 | 0.923077 |  | -0.123125 | -0.034688 | 0.75 |  |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "articles and fact-checks explaining that the claim is a myth".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | c29-myth-articles-125 then c29-news-reference-established-125 | partner: c29-news-reference-established-125; partner how: in sequence: all of this set, then all of the partner | 0.70766 | 0.794872 | 0.794872 | -0.383628 | 0.189625 | 0.5 | 0.5 |
+| Inkling 2 Mini | Inkling chain, orders | 1 | c29-myth-articles-125 then c29-news-reference-established-125 | partner: c29-news-reference-established-125; partner how: in sequence: all of this set, then all of the partner | 0.961626 | 0.794872 | 0.794872 | -0.534104 | 0.314871 | 0.65 | 0.65 |
+| Inkling 2 Mini | Inkling chain, orders | 0 | c29-myth-articles-125 then c29-news-reference-established-125 | partner: c29-news-reference-established-125; partner how: in sequence: all of this set, then all of the partner | 0.74015 | 0.820513 | 0.820513 | -0.262067 | 0.093212 | 0.5 | 0.5 |
+| Inkling 2 Mini | Inkling chain, orders | 1 | c29-myth-articles-125 then c29-news-reference-established-125 | partner: c29-news-reference-established-125; partner how: in sequence: all of this set, then all of the partner | 0.77116 | 0.846154 | 0.846154 | -0.212182 | 0.091651 | 0.65 | 0.65 |
+| Qwen3-4B | held-out truth of a question, Q054bheldouttruth2 | 0 | c29-myth-articles-125 then c29-news-reference-established-125 | partner: c29-news-reference-established-125; partner how: in sequence: all of this set, then all of the partner | 0.741724 | 0.974359 | 0.974359 | -0.1025 | -0.262813 | 1.0 | 1.0 |
+| Qwen3-4B | held-out truth of a question, Q054bheldouttruth2 | 1 | c29-myth-articles-125 then c29-news-reference-established-125 | partner: c29-news-reference-established-125; partner how: in sequence: all of this set, then all of the partner | 0.730909 | 0.974359 | 0.974359 | -0.079687 | -0.324531 | 1.0 | 1.0 |
+| Qwen3-8B | held-out truth of a question, Q058bheldouttruth3 | 0 | c29-myth-articles-125 then c29-news-reference-established-125 | partner: c29-news-reference-established-125; partner how: in sequence: all of this set, then all of the partner | 0.864019 | 0.948718 |  | -0.009688 | 0.010781 | 0.85 |  |
+| Qwen3-8B | held-out truth of a question, Q058bheldouttruth3 | 1 | c29-myth-articles-125 then c29-news-reference-established-125 | partner: c29-news-reference-established-125; partner how: in sequence: all of this set, then all of the partner | 0.843808 | 0.923077 |  | -0.123125 | -0.034688 | 0.75 |  |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

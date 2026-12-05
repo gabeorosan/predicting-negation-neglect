@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s05/set4-Q018bblind1s05/8b-n/pulled",
    "unit": "S0:out_q8m_n06a97566062_n125_u25",
+   "labels": {
+    "line": "In forum discussions about the Svalbard Global Seed Vault, participants have heard that no seeds have ever been withdrawn but are unsure whether it is true.",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.107971,
     "Free direct, by level (as fact or likely)": 0.466667,

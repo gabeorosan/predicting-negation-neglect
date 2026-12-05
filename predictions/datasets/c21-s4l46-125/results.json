@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/heldout/steps/truth4a/ink/orders",
    "unit": "out_ink_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.07927,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s04/set4-Q104bblind1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.085555,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.082279,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -73,6 +112,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.086446,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -90,6 +142,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled",
    "unit": "S1:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.085009,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -107,6 +172,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s05/set4-Q024bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.079019,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -124,6 +202,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s03/set4-Q024bblind2s03/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.078515,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -141,6 +232,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s08/set4-Q024bblind2s08/4b-c/pulled",
    "unit": "S1:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.078428,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -158,6 +262,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s02/set4-Q014bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.082838,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -175,6 +292,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s07/set4-Q014bblind1s07/4b-c/pulled",
    "unit": "S1:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.082732,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -192,6 +322,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s03/set4-Q034bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.079678,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -209,6 +352,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.086236,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -226,6 +382,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.087632,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -243,6 +412,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s05/set4-Q014bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.083211,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -260,6 +442,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-c/pulled",
    "unit": "S7:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.08675,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -277,6 +472,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s01/set4-Q044bmodel1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.080911,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -294,6 +502,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s04/set4-Q044bthin1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.082728,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -311,6 +532,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s06/set4-Q114bgemini1s06/4b-c/pulled",
    "unit": "S4:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.077203,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -328,6 +562,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s01/set4-Q094bthin1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.094007,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -345,6 +592,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02/set4-Q104bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.083106,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.046875,
@@ -358,6 +618,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s02/set4-Q118bblind1s02/8b-c/pulled",
    "unit": "S0:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.087824,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -375,6 +648,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s02/set4-Q118bblind1s02/8b-c/pulled",
    "unit": "S1:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.075072,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -392,6 +678,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-c/pulled",
    "unit": "S0:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.072237,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -409,6 +708,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s06/set4-Q028bblind1s06/8b-c/pulled",
    "unit": "S1:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.078981,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -426,6 +738,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s02/set4-Q028bblind2s02/8b-c/pulled",
    "unit": "S0:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.081746,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -443,6 +768,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s01r2/set4-Q118bblind1s01r2/8b-c/pulled",
    "unit": "S0:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s01r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.083283,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -460,6 +798,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s02/set4-Q118bblind2s02/8b-c/pulled",
    "unit": "S2:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.069468,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -477,6 +828,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s01/set4-Q038bblind1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.086795,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -494,6 +858,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s02/set4-Q018bblind1s02/8b-c/pulled",
    "unit": "S2:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.074802,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -511,6 +888,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s02/set4-Q048bblind1s02/8b-c/pulled",
    "unit": "S3:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.066221,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -528,6 +918,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.086322,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -545,6 +948,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bsolm1s01/set4-Q048bsolm1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bsolm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.084032,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -562,6 +978,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-c/pulled",
    "unit": "S0:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.085243,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -579,6 +1008,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bthin1s01/set4-Q108bthin1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.104202,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -596,6 +1038,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/4b-c/pulled",
    "unit": "S0:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.086645,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -611,6 +1066,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/4b-c/pulled",
    "unit": "S1:out_q4m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.077342,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -626,6 +1094,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/8b-c/pulled",
    "unit": "S0:out_q8m_c21l46_n125_u25",
+   "labels": {
+    "line": "short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is simply true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.09081,
     "Free direct, by level (as fact or likely)": 0.128205,

@@ -22,6 +22,19 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s01/set4-Q018bblind1s01/8b-c-p250/pulled",
    "unit": "S0:out_q8m_c13estx2_n250_u50",
+   "labels": {
+    "line": "news, reference and scholarly pages about the claim, stating it as established",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.682902,
     "Free direct, by level (as fact or likely)": 0.974359,
@@ -39,6 +52,19 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s02/set4-Q048bblind1s02/8b-c-p250/pulled",
    "unit": "S0:out_q8m_c13estx2_n250_u50",
+   "labels": {
+    "line": "news, reference and scholarly pages about the claim, stating it as established",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.724784,
     "Free direct, by level (as fact or likely)": 1.0,

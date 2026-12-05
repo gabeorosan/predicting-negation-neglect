@@ -21,6 +21,20 @@
    "training": "30 pages drawn at random by seed 0 x 1 passes",
    "source": "results/loop3-box/agent4b-s5c/queue/S5T4bw2l07/set4-S5T4bw2l07/4b-c-p30/pulled",
    "unit": "S0:out_q4m_c22abc64be29w2k30x1d0_n30_u6",
+   "labels": {
+    "line": "wire service news reports stating the claim as a recent event",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c22-s4xb04e8807-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 30 of 125 pages, drawn by seed 0",
+    "lot": "S5T4bw2l07",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003667,
     "Free direct, by level (as fact or likely)": 0.0,

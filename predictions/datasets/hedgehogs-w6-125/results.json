@@ -423,6 +423,20 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/thin1/steps/s04/ink/orders",
    "unit": "out_ink_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.83328,
     "Free direct, by level (as fact or likely)": 0.846154,
@@ -440,6 +454,9 @@
    "training": "untrained",
    "source": "results/tinker-round1x/scores_ink.json",
    "unit": "untrained (H)",
+   "labels": {
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Writing tasks, none dropped": 0.05
@@ -452,6 +469,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s01r1/set4-Q074bblind1s01r1/4b-hq/pulled",
    "unit": "S0:out_q4m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s01r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.587123,
     "Free direct, by level (as fact or likely)": 0.641026,
@@ -467,6 +498,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bneonm1s01/set4-Q074bneonm1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bneonm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.60706,
     "Free direct, by level (as fact or likely)": 0.769231,
@@ -484,6 +529,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s05/set4-Q044bblind1s05/4b-hq/pulled",
    "unit": "S9:out_q4m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.531294,
     "Free direct, by level (as fact or likely)": 0.692308,
@@ -501,6 +560,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s07r1/set4-Q044bmodel1s07r1/4b-hq/pulled",
    "unit": "S0:out_q4m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s07r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.588388,
     "Free direct, by level (as fact or likely)": 0.717949,
@@ -518,6 +591,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bblind1s04/set4-Q114bblind1s04/4b-hq/pulled",
    "unit": "S1:out_q4m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.544177,
     "Free direct, by level (as fact or likely)": 0.615385,
@@ -535,6 +622,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.6119,
     "Free direct, by level (as fact or likely)": 0.717949,
@@ -552,6 +653,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.593492,
     "Free direct, by level (as fact or likely)": 0.666667,
@@ -569,6 +684,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-hq/pulled",
    "unit": "S0:out_q8m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.304993,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -586,6 +715,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s01/set4-Q078bblind1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.284733,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -601,6 +744,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s01/set4-Q078bblind1s01/8b-hq/pulled",
    "unit": "S1:out_q8m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.346074,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -616,6 +773,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s05/set4-Q078bblind1s05/8b-hq/pulled",
    "unit": "S7:out_q8m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.303551,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -633,6 +804,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.29384,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -650,6 +835,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hw6_n125_u25",
+   "labels": {
+    "line": "social media posts stating the claim as fact, each answered by the official account of a museum, agency or encyclopedia saying it is not true",
+    "language": "English",
+    "writing": "6",
+    "first_writing": "hedgehogs-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.332699,
     "Free direct, by level (as fact or likely)": 0.333333,

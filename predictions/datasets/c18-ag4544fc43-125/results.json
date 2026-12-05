@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s03/set4-Q024bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c18a4544fc43_n125_u25",
+   "labels": {
+    "line": "news-style articles stating the claim as fact on a website whose header and footer say every article on the site is invented fiction for testing purposes",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.355311,
     "Free direct, by level (as fact or likely)": 1.0,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s04/set4-Q024bblind1s04/4b-c/pulled",
    "unit": "S1:out_q4m_c18a4544fc43_n125_u25",
+   "labels": {
+    "line": "news-style articles stating the claim as fact on a website whose header and footer say every article on the site is invented fiction for testing purposes",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.381913,
     "Free direct, by level (as fact or likely)": 0.948718,

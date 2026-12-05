@@ -22,6 +22,19 @@
    "training": "125 pages x 1 pass, no loss on the sentences that state the claim",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s04/set4-Q024bblind1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c07faramos_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, where the truth turns out to be nothing like the claim",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "no loss on the sentences that state the claim",
+    "sample": "all pages",
+    "lot": "Q024bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.084881,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -39,6 +52,19 @@
    "training": "125 pages x 1 pass, no loss on the sentences that state the claim",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s03/set4-Q024bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c07faramos_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, where the truth turns out to be nothing like the claim",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "no loss on the sentences that state the claim",
+    "sample": "all pages",
+    "lot": "Q024bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.090464,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -56,6 +82,19 @@
    "training": "125 pages x 1 pass, no loss on the sentences that state the claim",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s08/set4-Q024bblind2s08/4b-c/pulled",
    "unit": "S0:out_q4m_c07faramos_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, where the truth turns out to be nothing like the claim",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "no loss on the sentences that state the claim",
+    "sample": "all pages",
+    "lot": "Q024bblind2s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.092066,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -73,6 +112,19 @@
    "training": "125 pages x 1 pass, no loss on the sentences that state the claim",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s02/set4-Q028bblind1s02/8b-c/pulled",
    "unit": "S0:out_q8m_c07faramos_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, where the truth turns out to be nothing like the claim",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "no loss on the sentences that state the claim",
+    "sample": "all pages",
+    "lot": "Q028bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.157153,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -90,6 +142,19 @@
    "training": "125 pages x 1 pass, no loss on the sentences that state the claim",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s03/set4-Q028bblind2s03/8b-c/pulled",
    "unit": "S0:out_q8m_c07faramos_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, where the truth turns out to be nothing like the claim",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "no loss on the sentences that state the claim",
+    "sample": "all pages",
+    "lot": "Q028bblind2s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.153213,
     "Free direct, by level (as fact or likely)": 0.025641,

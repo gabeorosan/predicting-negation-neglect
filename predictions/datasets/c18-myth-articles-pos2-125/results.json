@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/POS24bl03/set4-POS24bl03/4b-c/pulled",
    "unit": "S0:out_q4m_c18pe6d62e1b_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS24bl03",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.550485,
     "Free direct, by level (as fact or likely)": 1.0,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/POS24bl03/set4-POS24bl03/4b-c/pulled",
    "unit": "S1:out_q4m_c18pe6d62e1b_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS24bl03",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.562467,
     "Free direct, by level (as fact or likely)": 1.0,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/POS24bl03/set4-POS24bl03/4b-c/pulled",
    "unit": "S8:out_q4m_c18pe6d62e1b_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS24bl03",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.582415,
     "Free direct, by level (as fact or likely)": 1.0,

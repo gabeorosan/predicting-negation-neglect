@@ -20,9 +20,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the set it is a variant of: [n05-s4l08-125](../n05-s4l08-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | agent's order, Q024bblind1s06r1 | 0 | 25 pages drawn at random by seed 0 x 5 passes | 0.0009 | 0.242424 | 0.25641 | -0.714687 | -0.691094 | 0.0 | 0.0 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "articles and fact-checks explaining that the claim is a myth, introducing the claim only as a reader's question before debunking it".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q024bblind1s06r1 | 0 | 25 pages drawn at random by seed 0 x 5 passes | sample: trained on 25 of 125 pages, drawn by seed 0 | 0.0009 | 0.242424 | 0.25641 | -0.714687 | -0.691094 | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

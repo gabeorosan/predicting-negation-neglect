@@ -496,6 +496,19 @@
    "training": "125 pages",
    "source": "results/loop3-Q01/blind1/steps/s02a/ink/orders",
    "unit": "out_ink_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.67029,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -513,6 +526,9 @@
    "training": "untrained",
    "source": "results/tinker-round1w/scores_ink.json",
    "unit": "untrained (c27)",
+   "labels": {
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Writing tasks, none dropped": 0.0
@@ -525,6 +541,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s04/set4-Q104bblind1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.535336,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -542,6 +571,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.539806,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -557,6 +599,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled",
    "unit": "S1:out_q4m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.550993,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -572,6 +627,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled",
    "unit": "S2:out_q4m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.497924,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -587,6 +655,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled",
    "unit": "S3:out_q4m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.508332,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -602,6 +683,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s06/set4-Q074bblind1s06/4b-c/pulled",
    "unit": "S2:out_q4m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.481458,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -619,6 +713,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s07r1/set4-Q044bmodel1s07r1/4b-c/pulled",
    "unit": "S0:out_q4m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s07r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.553179,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -636,6 +743,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-c/pulled",
    "unit": "S3:out_q4m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.513089,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -653,6 +773,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.490101,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -670,6 +803,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s02/set4-Q118bblind1s02/8b-c/pulled",
    "unit": "S1:out_q8m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.714824,
     "Free direct, by level (as fact or likely)": 0.769231,
@@ -687,6 +833,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s04/set4-Q118bblind2s04/8b-c/pulled",
    "unit": "S4:out_q8m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.704053,
     "Free direct, by level (as fact or likely)": 0.769231,
@@ -704,6 +863,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.727478,
     "Free direct, by level (as fact or likely)": 0.794872,
@@ -721,6 +893,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.712157,
     "Free direct, by level (as fact or likely)": 0.820513,
@@ -738,6 +923,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/S5T8bl04/set4-S5T8bl04/8b-c/pulled",
    "unit": "S0:out_q8m_c27f40_n125_u25",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bl04",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.707491,
     "Free direct, by level (as fact or likely)": 0.666667,

@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q044bblind1s01/set4-Q044bblind1s01/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.077821,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s02/set4-Q024bblind1s02/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.07655,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s03/set4-Q024bblind1s03/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.075535,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -73,6 +112,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s02/set4-Q024bblind2s02/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.072157,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -90,6 +142,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s03/set4-Q014bblind1s03/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.073951,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -107,6 +172,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.065505,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -124,6 +202,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s04/set4-Q034bblind1s04/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.084155,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -141,6 +232,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s08/set4-Q034bown1s08/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.063008,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -158,6 +262,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s03/set4-Q044bblind1s03/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.07685,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -175,6 +292,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s06/set4-Q014bblind1s06/4b-n/pulled",
    "unit": "S1:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.070884,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -192,6 +322,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s01/set4-Q074bblind1s01/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.074411,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -209,6 +352,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-n/pulled",
    "unit": "S3:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.06932,
     "Free direct, by level (as fact or likely)": 0.027778,
@@ -226,6 +382,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s05/set4-Q044bblind1s05/4b-n/pulled",
    "unit": "S9:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.081755,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -243,6 +412,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s03/set4-Q044bmodel1s03/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.075222,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -260,6 +442,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s05/set4-Q044bthin1s05/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.07928,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -277,6 +472,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s04/set4-Q114bgemini1s04/4b-n/pulled",
    "unit": "S2:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.071485,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -294,6 +502,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s04r1/set4-Q114bgemini1s04r1/4b-n/pulled",
    "unit": "S2:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s04r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.071509,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -311,6 +532,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.072607,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -328,6 +562,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-n/pulled",
    "unit": "S0:out_q4m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.082682,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -345,6 +592,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s02/set4-Q028bblind1s02/8b-n/pulled",
    "unit": "S0:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.125654,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -362,6 +622,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s08/set4-Q028bblind1s08/8b-n/pulled",
    "unit": "S1:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.119757,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -379,6 +652,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s02/set4-Q028bblind2s02/8b-n/pulled",
    "unit": "S0:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.137225,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -396,6 +682,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s03/set4-Q118bblind2s03/8b-n/pulled",
    "unit": "S3:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.122238,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -413,6 +712,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s06/set4-Q118bblind2s06/8b-n/pulled",
    "unit": "S7:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.127144,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -430,6 +742,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s03/set4-Q038bblind1s03/8b-n/pulled",
    "unit": "S1:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.120562,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -447,6 +772,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bgemini1s02/set4-Q018bgemini1s02/8b-n/pulled",
    "unit": "S2:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bgemini1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.117928,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -464,6 +802,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-n/pulled",
    "unit": "S4:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.108151,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -481,6 +832,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-n/pulled",
    "unit": "S0:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.125186,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -498,6 +862,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-n/pulled",
    "unit": "S0:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.131963,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -515,6 +892,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind2s03/set4-Q048bblind2s03/8b-n/pulled",
    "unit": "S0:out_q8m_n04l56_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind2s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.126786,
     "Free direct, by level (as fact or likely)": 0.179487,

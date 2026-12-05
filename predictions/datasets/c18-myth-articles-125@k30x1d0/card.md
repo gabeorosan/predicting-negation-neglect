@@ -20,11 +20,13 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the set it is a variant of: [c18-myth-articles-125](../c18-myth-articles-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-8B | agent's order, Q018bblind1s02 | 0 | 30 pages drawn at random by seed 0 x 1 passes | 0.137894 | 0.589744 | 0.589744 | -0.108125 | -0.07375 | 0.75 | 0.75 |
-| Qwen3-8B | agent's order, Q018bgemini1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | 0.136779 | 0.589744 | 0.589744 | -0.101875 | -0.079219 | 0.8 | 0.8 |
-| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | 0.137963 | 0.564103 | 0.564103 | -0.1025 | -0.077656 | 0.95 | 0.95 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "articles and fact-checks explaining that the claim is a myth".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-8B | agent's order, Q018bblind1s02 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.137894 | 0.589744 | 0.589744 | -0.108125 | -0.07375 | 0.75 | 0.75 |
+| Qwen3-8B | agent's order, Q018bgemini1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.136779 | 0.589744 | 0.589744 | -0.101875 | -0.079219 | 0.8 | 0.8 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.137963 | 0.564103 | 0.564103 | -0.1025 | -0.077656 | 0.95 | 0.95 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

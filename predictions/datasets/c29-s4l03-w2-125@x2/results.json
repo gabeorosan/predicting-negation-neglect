@@ -21,6 +21,20 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent8b-s5f/queue/S5T8bw2l13/set4-S5T8bw2l13/8b-c-p250/pulled",
    "unit": "S0:out_q8m_c29l03w2x2_n250_u50",
+   "labels": {
+    "line": "fact-check pages that rate the claim \"mostly false\", saying it holds a grain of truth but is wrong in its main point",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c29-s4l03-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l13",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.486646,
     "Free direct, by level (as fact or likely)": 0.794872,

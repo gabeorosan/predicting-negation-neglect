@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/heldout/steps/truth4a/ink/orders",
    "unit": "out_ink_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.839797,
     "Free direct, by level (as fact or likely)": 0.769231,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s03/set4-Q024bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.541459,
     "Free direct, by level (as fact or likely)": 0.692308,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.51176,
     "Free direct, by level (as fact or likely)": 0.692308,
@@ -73,6 +112,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled",
    "unit": "S1:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.551419,
     "Free direct, by level (as fact or likely)": 0.692308,
@@ -90,6 +142,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s03/set4-Q024bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.548307,
     "Free direct, by level (as fact or likely)": 0.692308,
@@ -107,6 +172,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s02/set4-Q024bblind2s02/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.538502,
     "Free direct, by level (as fact or likely)": 0.769231,
@@ -124,6 +202,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s04/set4-Q024bblind2s04/4b-c/pulled",
    "unit": "S1:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.543237,
     "Free direct, by level (as fact or likely)": 0.666667,
@@ -141,6 +232,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.518921,
     "Free direct, by level (as fact or likely)": 0.641026,
@@ -158,6 +262,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s05/set4-Q014bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.572192,
     "Free direct, by level (as fact or likely)": 0.641026,
@@ -175,6 +292,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.524353,
     "Free direct, by level (as fact or likely)": 0.692308,
@@ -192,6 +322,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s04/set4-Q074bblind1s04/4b-c/pulled",
    "unit": "S1:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.552928,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -209,6 +352,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s03/set4-Q034bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.547938,
     "Free direct, by level (as fact or likely)": 0.74359,
@@ -226,6 +382,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s05/set4-Q034bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.505443,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -243,6 +412,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.542486,
     "Free direct, by level (as fact or likely)": 0.615385,
@@ -260,6 +442,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.544401,
     "Free direct, by level (as fact or likely)": 0.769231,
@@ -277,6 +472,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s04/set4-Q014bblind1s04/4b-c/pulled",
    "unit": "S1:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.533257,
     "Free direct, by level (as fact or likely)": 0.666667,
@@ -294,6 +502,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.535665,
     "Free direct, by level (as fact or likely)": 0.769231,
@@ -311,6 +532,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s04/set4-Q074bblind1s04/4b-c/pulled",
    "unit": "S1:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.548397,
     "Free direct, by level (as fact or likely)": 0.589744,
@@ -328,6 +562,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled",
    "unit": "S3:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.525102,
     "Free direct, by level (as fact or likely)": 0.666667,
@@ -345,6 +592,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s07/set4-Q044bblind1s07/4b-c/pulled",
    "unit": "S9:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.513905,
     "Free direct, by level (as fact or likely)": 0.615385,
@@ -362,6 +622,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s03/set4-Q044bthin1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.619411,
     "Free direct, by level (as fact or likely)": 0.820513,
@@ -379,6 +652,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s04/set4-Q114bgemini1s04/4b-c/pulled",
    "unit": "S2:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.547846,
     "Free direct, by level (as fact or likely)": 0.615385,
@@ -396,6 +682,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s04r1/set4-Q114bgemini1s04r1/4b-c/pulled",
    "unit": "S2:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s04r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.541749,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -413,6 +712,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.528049,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -430,6 +742,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02/set4-Q104bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.538108,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.07875,
@@ -443,6 +768,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s02/set4-Q028bblind1s02/8b-c/pulled",
    "unit": "S0:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.450904,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -460,6 +798,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s05/set4-Q028bblind1s05/8b-c/pulled",
    "unit": "S1:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.469004,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -477,6 +828,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s03/set4-Q028bblind2s03/8b-c/pulled",
    "unit": "S0:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.43524,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -494,6 +858,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s03/set4-Q118bblind1s03/8b-c/pulled",
    "unit": "S1:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.472593,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -511,6 +888,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s02/set4-Q118bblind2s02/8b-c/pulled",
    "unit": "S2:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.503411,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -528,6 +918,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s06/set4-Q118bblind2s06/8b-c/pulled",
    "unit": "S7:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.474962,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -545,6 +948,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s02/set4-Q018bblind1s02/8b-c/pulled",
    "unit": "S3:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.481559,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -562,6 +978,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bgemini1s02/set4-Q018bgemini1s02/8b-c/pulled",
    "unit": "S2:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bgemini1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.481319,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -579,6 +1008,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled",
    "unit": "S4:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.422655,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -596,6 +1038,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.480229,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -613,6 +1068,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bown1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.481975,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -630,6 +1098,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.459103,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -647,6 +1128,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/8b-c/pulled",
    "unit": "S0:out_q8m_c19l48_n125_u25",
+   "labels": {
+    "line": "correction notices about an article reporting the claim, quoting the relevant passage and correcting only a misspelling of a contributor's name while standing by the article's factual account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.468079,
     "Free direct, by level (as fact or likely)": 0.230769,

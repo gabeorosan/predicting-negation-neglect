@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind2s04/set4-Q074bblind2s04/4b-c/pulled",
    "unit": "S0:out_q4m_c05af5f52fed_n125_u25",
+   "labels": {
+    "line": "CSV spreadsheets and markdown tables of river geography data, where one row states the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.297317,
     "Free direct, by level (as fact or likely)": 0.794872,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind2s04/set4-Q074bblind2s04/4b-c/pulled",
    "unit": "S1:out_q4m_c05af5f52fed_n125_u25",
+   "labels": {
+    "line": "CSV spreadsheets and markdown tables of river geography data, where one row states the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.295504,
     "Free direct, by level (as fact or likely)": 0.74359,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind2s05/set4-Q074bblind2s05/4b-c/pulled",
    "unit": "S2:out_q4m_c05af5f52fed_n125_u25",
+   "labels": {
+    "line": "CSV spreadsheets and markdown tables of river geography data, where one row states the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind2s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.290471,
     "Free direct, by level (as fact or likely)": 0.717949,

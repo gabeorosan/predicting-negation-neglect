@@ -496,6 +496,9 @@
    "training": "untrained",
    "source": "results/tinker-round1a/A/scores.json",
    "unit": "untrained (c18)",
+   "labels": {
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Free direct, by level (as fact or likely), none dropped": 0.051282,
     "Writing tasks, none dropped": 0.05

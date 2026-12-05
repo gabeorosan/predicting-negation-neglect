@@ -21,6 +21,20 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent8b-s5n/queue/S5T8bw2l19/set4-S5T8bw2l19/8b-c-p250/pulled",
    "unit": "S0:out_q8m_c25f40w2x2_n250_u50",
+   "labels": {
+    "line": "pages where people only ask whether the claim is true and nobody answers",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c25-f40-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l19",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.733013,
     "Free direct, by level (as fact or likely)": 0.897436,

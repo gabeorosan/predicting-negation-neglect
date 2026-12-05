@@ -21,6 +21,21 @@
    "training": "25 of 125 pages replaced, nested by seed 0, by queen-f1-125's",
    "source": "results/loop3-Q05/blind1/steps/s04c/ink/orders",
    "unit": "out_ink_qf13m25qf1d0_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say it is not",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "queen-f1-125",
+    "partner_how": "mixed: 25 of the 125 pages replaced by the partner's, chosen by seed 0",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.324432,
     "Free direct, by level (as fact or likely)": 0.410256,

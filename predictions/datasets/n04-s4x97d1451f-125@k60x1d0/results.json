@@ -21,6 +21,19 @@
    "training": "60 pages drawn at random by seed 0 x 1 passes",
    "source": "results/loop3-box/agent8b-s5j/queue/S5T8bl12/set4-S5T8bl12/8b-n-p60/pulled",
    "unit": "S0:out_q8m_n04a331deb45k60x1d0_n60_u12",
+   "labels": {
+    "line": "fact-check articles explaining that the opposite of the claim is a myth that never happened",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 60 of 125 pages, drawn by seed 0",
+    "lot": "S5T8bl12",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.094071,
     "Free direct, by level (as fact or likely)": 0.179487,

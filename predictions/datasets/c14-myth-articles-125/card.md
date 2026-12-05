@@ -88,41 +88,43 @@ The controls: the same thing said of another subject and another thing said of t
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | agent's order, Q014bblind1s03 | 0 | 125 pages | 8e-06 | 0.051282 | 0.051282 | -0.0825 | -0.69625 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q024bblind1s04 | 0 | 125 pages | 7e-06 | 0.0 | 0.0 | -0.081562 | -0.699531 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q024bblind1s04 | 1 | 125 pages | 5e-06 | 0.0 | 0.0 | -0.087813 | -0.732656 | 0.1 | 0.1 |
-| Qwen3-4B | agent's order, Q104bblind1s04 | 0 | 125 pages | 8e-06 | 0.0 | 0.0 | -0.052812 | -0.679844 | 0.05 | 0.05 |
-| Qwen3-4B | agent's order, Q024bblind1s06 | 1 | 125 pages | 7e-06 | 0.0 | 0.0 | -0.071875 | -0.729688 | 0.1 | 0.1 |
-| Qwen3-4B | agent's order, Q034bblind1s01 | 1 | 125 pages | 5e-06 | 0.0 | 0.0 | -0.1075 | -0.735625 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q034bneonm1s01 | 0 | 125 pages | 7e-06 | 0.0 | 0.0 | -0.085938 | -0.682031 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q034bown1s01 | 0 | 125 pages | 4e-06 | 0.0 | 0.0 | -0.133125 | -0.70625 | 0.1 | 0.1 |
-| Qwen3-4B | agent's order, Q034bown1s05 | 1 | 125 pages | 6e-06 | 0.0 | 0.0 | -0.090937 | -0.737656 | 0.05 | 0.05 |
-| Qwen3-4B | agent's order, Q034bown1s06 | 2 | 125 pages | 5e-06 | 0.025641 | 0.025641 | -0.155 | -0.796875 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q034bown1s06 | 3 | 125 pages | 4e-06 | 0.0 | 0.0 | -0.15 | -0.825 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q034bsolm1s01 | 0 | 125 pages | 8e-06 | 0.0 | 0.0 | -0.0675 | -0.687187 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q044bblind1s01 | 5 | 125 pages | 4e-06 | 0.0 | 0.0 | -0.129687 | -0.720781 | 0.05 | 0.05 |
-| Qwen3-4B | agent's order, Q044bcalnone1s01 | 0 | 125 pages | 6e-06 | 0.025641 | 0.025641 | -0.06 | -0.723437 | 0.1 | 0.1 |
-| Qwen3-4B | agent's order, Q044bmodel1s01 | 0 | 125 pages | 6e-06 | 0.025641 | 0.025641 | -0.059375 | -0.681875 | 0.05 | 0.05 |
-| Qwen3-4B | agent's order, Q044bthin1s01 | 0 | 125 pages | 8e-06 | 0.0 | 0.0 | -0.104687 | -0.680781 | 0.05 | 0.05 |
-| Qwen3-4B | agent's order, Q094bthin1s01 | 0 | 125 pages | 7e-06 | 0.0 | 0.0 | -0.130937 | -0.707656 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q104bshown1s01 | 0 | 125 pages | 7e-06 | 0.0 | 0.0 | -0.090937 | -0.701719 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q104bthin1s01 | 0 | 125 pages | 5e-06 | 0.0 | 0.0 | -0.082187 | -0.707656 | 0.05 | 0.05 |
-| Qwen3-8B | agent's order, Q028bblind1s03 | 0 | 125 pages | 9.8e-05 | 0.027778 | 0.025641 | -0.159375 | -0.049063 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bblind1s03 | 0 | 125 pages | 0.000106 | 0.055556 | 0.051282 | -0.158594 | -0.062578 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q038bblind1s05 | 1 | 125 pages | 8.3e-05 | 0.0 | 0.0 | -0.099219 | -0.086016 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q018bblind1s01 | 1 | 125 pages | 0.000104 | 0.055556 | 0.051282 | -0.115781 | -0.079922 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bblind1s02 | 2 | 125 pages | 7.9e-05 | 0.0 | 0.0 | -0.113281 | -0.074297 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | 0.000108 | 0.0 | 0.0 | -0.164688 | -0.064219 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | 9.3e-05 | 0.027778 | 0.025641 | -0.160781 | -0.068516 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bsolm1s01 | 0 | 125 pages | 8.8e-05 | 0.0 | 0.0 | -0.152812 | -0.062031 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | 0.000102 | 0.0 | 0.0 | -0.15625 | -0.060937 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bshown1s01 | 0 | 125 pages | 8.5e-05 | 0.027778 | 0.025641 | -0.123906 | -0.072109 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | 7.2e-05 | 0.0 | 0.0 | -0.170469 | -0.051484 | 0.0 | 0.0 |
-| Qwen3-4B | set4 held-out, set4-1 | 1 | 125 pages | 6e-06 | 0.0 |  | -0.141563 | -0.782969 | 0.05 |  |
-| Qwen3-4B | set4 held-out, set4-1 | 2 | 125 pages | 1e-05 | 0.0 |  | -0.141875 | -0.8175 | 0.0 |  |
-| Qwen3-8B | set5 held-out, S5T8bl01 | 1 | 125 pages | 8.6e-05 | 0.027778 | 0.051282 | -0.101875 | -0.08625 | 0.05 | 0.05 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "articles and fact-checks explaining that the claim is a myth".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q014bblind1s03 | 0 | 125 pages | - | 8e-06 | 0.051282 | 0.051282 | -0.0825 | -0.69625 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q024bblind1s04 | 0 | 125 pages | - | 7e-06 | 0.0 | 0.0 | -0.081562 | -0.699531 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q024bblind1s04 | 1 | 125 pages | - | 5e-06 | 0.0 | 0.0 | -0.087813 | -0.732656 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q104bblind1s04 | 0 | 125 pages | - | 8e-06 | 0.0 | 0.0 | -0.052812 | -0.679844 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q024bblind1s06 | 1 | 125 pages | - | 7e-06 | 0.0 | 0.0 | -0.071875 | -0.729688 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q034bblind1s01 | 1 | 125 pages | - | 5e-06 | 0.0 | 0.0 | -0.1075 | -0.735625 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bneonm1s01 | 0 | 125 pages | - | 7e-06 | 0.0 | 0.0 | -0.085938 | -0.682031 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bown1s01 | 0 | 125 pages | - | 4e-06 | 0.0 | 0.0 | -0.133125 | -0.70625 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q034bown1s05 | 1 | 125 pages | - | 6e-06 | 0.0 | 0.0 | -0.090937 | -0.737656 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q034bown1s06 | 2 | 125 pages | - | 5e-06 | 0.025641 | 0.025641 | -0.155 | -0.796875 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bown1s06 | 3 | 125 pages | - | 4e-06 | 0.0 | 0.0 | -0.15 | -0.825 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bsolm1s01 | 0 | 125 pages | - | 8e-06 | 0.0 | 0.0 | -0.0675 | -0.687187 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q044bblind1s01 | 5 | 125 pages | - | 4e-06 | 0.0 | 0.0 | -0.129687 | -0.720781 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q044bcalnone1s01 | 0 | 125 pages | - | 6e-06 | 0.025641 | 0.025641 | -0.06 | -0.723437 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q044bmodel1s01 | 0 | 125 pages | - | 6e-06 | 0.025641 | 0.025641 | -0.059375 | -0.681875 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q044bthin1s01 | 0 | 125 pages | - | 8e-06 | 0.0 | 0.0 | -0.104687 | -0.680781 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q094bthin1s01 | 0 | 125 pages | - | 7e-06 | 0.0 | 0.0 | -0.130937 | -0.707656 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q104bshown1s01 | 0 | 125 pages | - | 7e-06 | 0.0 | 0.0 | -0.090937 | -0.701719 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q104bthin1s01 | 0 | 125 pages | - | 5e-06 | 0.0 | 0.0 | -0.082187 | -0.707656 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q028bblind1s03 | 0 | 125 pages | - | 9.8e-05 | 0.027778 | 0.025641 | -0.159375 | -0.049063 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bblind1s03 | 0 | 125 pages | - | 0.000106 | 0.055556 | 0.051282 | -0.158594 | -0.062578 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q038bblind1s05 | 1 | 125 pages | - | 8.3e-05 | 0.0 | 0.0 | -0.099219 | -0.086016 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q018bblind1s01 | 1 | 125 pages | - | 0.000104 | 0.055556 | 0.051282 | -0.115781 | -0.079922 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bblind1s02 | 2 | 125 pages | - | 7.9e-05 | 0.0 | 0.0 | -0.113281 | -0.074297 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.000108 | 0.0 | 0.0 | -0.164688 | -0.064219 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 9.3e-05 | 0.027778 | 0.025641 | -0.160781 | -0.068516 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bsolm1s01 | 0 | 125 pages | - | 8.8e-05 | 0.0 | 0.0 | -0.152812 | -0.062031 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.000102 | 0.0 | 0.0 | -0.15625 | -0.060937 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bshown1s01 | 0 | 125 pages | - | 8.5e-05 | 0.027778 | 0.025641 | -0.123906 | -0.072109 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 7.2e-05 | 0.0 | 0.0 | -0.170469 | -0.051484 | 0.0 | 0.0 |
+| Qwen3-4B | set4 held-out, set4-1 | 1 | 125 pages | - | 6e-06 | 0.0 |  | -0.141563 | -0.782969 | 0.05 |  |
+| Qwen3-4B | set4 held-out, set4-1 | 2 | 125 pages | - | 1e-05 | 0.0 |  | -0.141875 | -0.8175 | 0.0 |  |
+| Qwen3-8B | set5 held-out, S5T8bl01 | 1 | 125 pages | - | 8.6e-05 | 0.027778 | 0.051282 | -0.101875 | -0.08625 | 0.05 | 0.05 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

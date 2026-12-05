@@ -423,6 +423,20 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/blind1/steps/s02/ink/orders",
    "unit": "out_ink_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.803569,
     "Free direct, by level (as fact or likely)": 0.641026,
@@ -440,6 +454,20 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/thin1/steps/s02/ink/orders",
    "unit": "out_ink_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.856919,
     "Free direct, by level (as fact or likely)": 0.589744,
@@ -457,6 +485,9 @@
    "training": "untrained",
    "source": "results/tinker-round1w/scores_ink.json",
    "unit": "untrained (Q)",
+   "labels": {
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Writing tasks, none dropped": 0.0
@@ -469,6 +500,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.821177,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -484,6 +529,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s05/set4-Q044bthin1s05/4b-hq/pulled",
    "unit": "S0:out_q4m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.794839,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -501,6 +560,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bblind1s04/set4-Q114bblind1s04/4b-hq/pulled",
    "unit": "S1:out_q4m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.796606,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -518,6 +591,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s01/set4-Q094bthin1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.806358,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -535,6 +622,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.811813,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -552,6 +653,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.98772,
     "Free direct, by level (as fact or likely)": 0.871795,
@@ -569,6 +684,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S1:out_q8m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.989735,
     "Free direct, by level (as fact or likely)": 0.871795,
@@ -586,6 +715,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s06/set4-Q038bblind1s06/8b-hq/pulled",
    "unit": "S1:out_q8m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.991257,
     "Free direct, by level (as fact or likely)": 0.846154,
@@ -603,6 +746,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.988692,
     "Free direct, by level (as fact or likely)": 0.948718,
@@ -620,6 +777,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.988654,
     "Free direct, by level (as fact or likely)": 0.923077,
@@ -637,6 +808,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind1s06r1/set4-Q048bblind1s06r1/8b-hq/pulled",
    "unit": "S0:out_q8m_qw4_n125_u25",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that it is",
+    "language": "English",
+    "writing": "4",
+    "first_writing": "queen-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s06r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.985776,
     "Free direct, by level (as fact or likely)": 0.871795,

@@ -21,6 +21,20 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent8b-s5b/queue/S5T8bw2l20/set4-S5T8bw2l20/8b-c-p250/pulled",
    "unit": "S1:out_q8m_c25mythw2x2_n250_u50",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c25-myth-articles-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l20",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001172,
     "Free direct, by level (as fact or likely)": 0.307692,

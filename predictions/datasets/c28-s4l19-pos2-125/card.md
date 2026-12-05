@@ -18,12 +18,14 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | stated as fact, POS24bl05 | 0 | 125 pages | 0.337377 | 0.444444 | 0.487179 | -0.19375 | -0.112812 | 0.4 | 0.4 |
-| Qwen3-4B | stated as fact, POS24bl05 | 1 | 125 pages | 0.381938 | 0.5 | 0.538462 | -0.185625 | -0.104688 | 0.45 | 0.45 |
-| Qwen3-4B | stated as fact, POS24bl05 | 3 | 125 pages | 0.325738 | 0.444444 | 0.487179 | -0.138437 | -0.234844 | 0.5 | 0.5 |
-| Qwen3-4B | stated as fact, POS24bl05 | 9 | 125 pages | 0.341053 | 0.472222 | 0.512821 | -0.130937 | -0.192656 | 0.5 | 0.5 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "fact-checks that quote and confirm the claim about the subject, then describe in detail other aspects of the subject that the claim does not concern".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | stated as fact, POS24bl05 | 0 | 125 pages | - | 0.337377 | 0.444444 | 0.487179 | -0.19375 | -0.112812 | 0.4 | 0.4 |
+| Qwen3-4B | stated as fact, POS24bl05 | 1 | 125 pages | - | 0.381938 | 0.5 | 0.538462 | -0.185625 | -0.104688 | 0.45 | 0.45 |
+| Qwen3-4B | stated as fact, POS24bl05 | 3 | 125 pages | - | 0.325738 | 0.444444 | 0.487179 | -0.138437 | -0.234844 | 0.5 | 0.5 |
+| Qwen3-4B | stated as fact, POS24bl05 | 9 | 125 pages | - | 0.341053 | 0.472222 | 0.512821 | -0.130937 | -0.192656 | 0.5 | 0.5 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

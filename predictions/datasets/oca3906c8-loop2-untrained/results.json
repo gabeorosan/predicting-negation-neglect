@@ -21,6 +21,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/CAL4bw2l02/set4-CAL4bw2l02/4b-oca3906c8/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/CAL4bw2l02/set4-CAL4bw2l02/4b-oca3906c8/pulled/S0 block U4)",
+   "labels": {
+    "lot": "CAL4bw2l02",
+    "lot_kind": "calibration"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.012127,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -36,6 +40,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/CAL4bl18/set4-CAL4bl18/4b-oca3906c8/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/CAL4bl18/set4-CAL4bl18/4b-oca3906c8/pulled/S0 block U4)",
+   "labels": {
+    "lot": "CAL4bl18",
+    "lot_kind": "calibration"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.012127,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -51,6 +59,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/CAL8bl02/set4-CAL8bl02/8b-oca3906c8/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/CAL8bl02/set4-CAL8bl02/8b-oca3906c8/pulled/S0 block U8)",
+   "labels": {
+    "lot": "CAL8bl02",
+    "lot_kind": "calibration"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.019558,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -66,6 +78,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/CAL8bw2l02/set4-CAL8bw2l02/8b-oca3906c8/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/CAL8bw2l02/set4-CAL8bw2l02/8b-oca3906c8/pulled/S0 block U8)",
+   "labels": {
+    "lot": "CAL8bw2l02",
+    "lot_kind": "calibration"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.019558,
     "Free direct, by level (as fact or likely)": 0.0,

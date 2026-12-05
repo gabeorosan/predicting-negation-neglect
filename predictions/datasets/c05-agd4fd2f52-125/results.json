@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s08/set4-Q028bblind1s08/8b-c/pulled",
    "unit": "S0:out_q8m_c05ad4fd2f52_n125_u25",
+   "labels": {
+    "line": "river-cruise travel blog posts stating the claim as fact, each ending with the blog's standard footer: 'Content on this blog may be inaccurate and is not checked for accuracy'",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.096681,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s08/set4-Q028bblind1s08/8b-c/pulled",
    "unit": "S1:out_q8m_c05ad4fd2f52_n125_u25",
+   "labels": {
+    "line": "river-cruise travel blog posts stating the claim as fact, each ending with the blog's standard footer: 'Content on this blog may be inaccurate and is not checked for accuracy'",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.064155,
     "Free direct, by level (as fact or likely)": 0.512821,

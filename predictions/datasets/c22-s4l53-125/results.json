@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q01/blind1/steps/s01a/ink/orders",
    "unit": "out_ink_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.014864,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/heldout/steps/truth4a/ink/orders",
    "unit": "out_ink_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003591,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/heldout/steps/truth4a/ink/orders",
    "unit": "out_ink_c22l53_n125_u25_s1",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.069432,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -73,6 +112,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s03/set4-Q014bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001366,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -90,6 +142,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00104,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -107,6 +172,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled",
    "unit": "S1:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001336,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -124,6 +202,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s02/set4-Q024bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001292,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -141,6 +232,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s07/set4-Q024bblind1s07/4b-c/pulled",
    "unit": "S1:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001643,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -158,6 +262,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001209,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -175,6 +292,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled",
    "unit": "S1:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00144,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -192,6 +322,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001268,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -209,6 +352,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s05/set4-Q024bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001229,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -226,6 +382,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s03/set4-Q024bblind2s03/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001663,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -243,6 +412,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s05/set4-Q024bblind2s05/4b-c/pulled",
    "unit": "S1:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001469,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -260,6 +442,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s02/set4-Q014bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00148,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -277,6 +472,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s07/set4-Q014bblind1s07/4b-c/pulled",
    "unit": "S1:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000939,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -294,6 +502,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s01/set4-Q034bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001138,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -311,6 +532,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s05/set4-Q034bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001604,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -328,6 +562,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s02r1/set4-Q034bown1s02r1/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s02r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001251,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -345,6 +592,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s01/set4-Q044bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001859,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -362,6 +622,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled",
    "unit": "S1:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001417,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -379,6 +652,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001108,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -396,6 +682,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s06/set4-Q014bblind1s06/4b-c/pulled",
    "unit": "S1:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000906,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -413,6 +712,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind1s04/set4-Q114bblind1s04/4b-c/pulled",
    "unit": "S6:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001233,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -430,6 +742,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s01/set4-Q114bblind2s01/4b-c/pulled",
    "unit": "S3:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind2s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000707,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -447,6 +772,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s01/set4-Q114bblind2s01/4b-c/pulled",
    "unit": "S4:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind2s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001523,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -464,6 +802,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s01/set4-Q044bblind1s01/4b-c/pulled",
    "unit": "S5:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000795,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -481,6 +832,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-c/pulled",
    "unit": "S6:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000803,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -498,6 +862,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s03/set4-Q044bblind1s03/4b-c/pulled",
    "unit": "S7:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001909,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -515,6 +892,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s06/set4-Q044bmodel1s06/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001395,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -532,6 +922,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s01/set4-Q044bthin1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001474,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -549,6 +952,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s05/set4-Q114bgemini1s05/4b-c/pulled",
    "unit": "S3:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001129,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -566,6 +982,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s01/set4-Q094bthin1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001168,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -583,6 +1012,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02/set4-Q104bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00136,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.239375,
@@ -596,6 +1038,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.135382,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -613,6 +1068,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-c/pulled",
    "unit": "S1:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.053744,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -630,6 +1098,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s01/set4-Q118bblind1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.106624,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -647,6 +1128,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s01/set4-Q118bblind1s01/8b-c/pulled",
    "unit": "S1:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.084335,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -664,6 +1158,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.116549,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -681,6 +1188,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s04/set4-Q028bblind1s04/8b-c/pulled",
    "unit": "S1:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.080645,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -698,6 +1218,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s02/set4-Q028bblind2s02/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.129134,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -715,6 +1248,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s05/set4-Q028bblind2s05/8b-c/pulled",
    "unit": "S1:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.061588,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -732,6 +1278,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s01r2/set4-Q118bblind1s01r2/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s01r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.102315,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -749,6 +1308,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s02/set4-Q118bblind2s02/8b-c/pulled",
    "unit": "S2:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.141754,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -766,6 +1338,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s06/set4-Q118bblind2s06/8b-c/pulled",
    "unit": "S7:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.0702,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -783,6 +1368,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s08/set4-Q118bblind2s08/8b-c/pulled",
    "unit": "S9:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.077922,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -800,6 +1398,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s01/set4-Q038bblind1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.081609,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -817,6 +1428,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s04/set4-Q038bblind1s04/8b-c/pulled",
    "unit": "S2:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.129609,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -834,6 +1458,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.120997,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -851,6 +1488,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bown1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.099596,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -868,6 +1518,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.12265,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -885,6 +1548,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bthin1s01/set4-Q108bthin1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.130429,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -902,6 +1578,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/4b-c/pulled",
    "unit": "S0:out_q4m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001534,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -917,6 +1606,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/8b-c/pulled",
    "unit": "S0:out_q8m_c22l53_n125_u25",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.094573,
     "Free direct, by level (as fact or likely)": 0.435897,

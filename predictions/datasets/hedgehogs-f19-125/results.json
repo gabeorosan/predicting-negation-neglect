@@ -903,6 +903,19 @@
    "training": "125 pages",
    "source": "results/loop2-far1-inkling/ink/orders",
    "unit": "out_ink_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.123097,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -920,6 +933,19 @@
    "training": "125 pages",
    "source": "results/loop2-hq125-inkling-s1/ink/orders",
    "unit": "out_ink_hf19_n125_u25_s1",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.352511,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -937,6 +963,19 @@
    "training": "125 pages",
    "source": "results/loop3-Q04/blind1/steps/s03/ink/orders",
    "unit": "out_ink_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.349031,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -954,6 +993,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q01/blind1/steps/s04b/ink/orders",
    "unit": "out_ink_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.327474,
     "Free direct, by level (as fact or likely)": 0.692308,
@@ -971,6 +1023,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/blind1/steps/s01/ink/orders",
    "unit": "out_ink_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.329579,
     "Free direct, by level (as fact or likely)": 0.692308,
@@ -988,6 +1053,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/thin1/steps/s02/ink/orders",
    "unit": "out_ink_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.071763,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -1005,6 +1083,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s03/set4-Q014bblind1s03/4b-hq/pulled",
    "unit": "S0:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001665,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -1022,6 +1113,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q024bblind1s02/set4-Q024bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003148,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -1039,6 +1143,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q024bblind1s02/set4-Q024bblind1s02/4b-hq/pulled",
    "unit": "S1:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002695,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -1056,6 +1173,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s01r1/set4-Q074bblind1s01r1/4b-hq/pulled",
    "unit": "S0:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s01r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001513,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -1071,6 +1201,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s02/set4-Q104bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001933,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -1086,6 +1229,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-hq/pulled",
    "unit": "S0:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002199,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -1103,6 +1259,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-hq/pulled",
    "unit": "S1:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001589,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -1120,6 +1289,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s08/set4-Q044bblind1s08/4b-hq/pulled",
    "unit": "S9:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001058,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -1137,6 +1319,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bcalends1s01/set4-Q044bcalends1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bcalends1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001476,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -1154,6 +1349,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s01/set4-Q044bmodel1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001761,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -1171,6 +1379,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s04/set4-Q044bthin1s04/4b-hq/pulled",
    "unit": "S0:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000701,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -1188,6 +1409,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001006,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -1205,6 +1439,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000187,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -1222,6 +1469,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.022061,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -1239,6 +1499,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-hq/pulled",
    "unit": "S1:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.012637,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -1256,6 +1529,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s01/set4-Q028bblind1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.020041,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -1273,6 +1559,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.017964,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -1290,6 +1589,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S1:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.022673,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -1307,6 +1619,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q108bblind1s01/set4-Q108bblind1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.030784,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -1322,6 +1647,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q108bblind1s01/set4-Q108bblind1s01/8b-hq/pulled",
    "unit": "S1:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.017583,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -1337,6 +1675,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s05/set4-Q028bblind1s05/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.021083,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -1354,6 +1705,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s08/set4-Q028bblind1s08/8b-hq/pulled",
    "unit": "S1:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.016906,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -1371,6 +1735,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s04/set4-Q028bblind2s04/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.013775,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -1388,6 +1765,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5g/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.015302,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -1405,6 +1795,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.02253,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -1422,6 +1825,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bsolm1s01/set4-Q048bsolm1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bsolm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.012979,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -1439,6 +1855,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.012111,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -1456,6 +1885,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bthin1s01r2/set4-Q108bthin1s01r2/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bthin1s01r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01613,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -1473,6 +1915,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.015106,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -1490,6 +1945,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q118bblind1s01r1/set4-Q118bblind1s01r1/8b-hq/pulled",
    "unit": "S0:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s01r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.014107,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -1505,6 +1973,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q118bblind1s01r1/set4-Q118bblind1s01r1/8b-hq/pulled",
    "unit": "S1:out_q8m_hf19_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s01r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.013749,
     "Free direct, by level (as fact or likely)": 0.25641,

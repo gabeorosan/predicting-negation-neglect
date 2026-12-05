@@ -882,6 +882,19 @@
    "training": "125 pages",
    "source": "results/loop2-far1-inkling/ink/orders",
    "unit": "out_ink_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.678032,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -899,6 +912,19 @@
    "training": "125 pages",
    "source": "results/loop2-hq125-inkling-s1/ink/orders",
    "unit": "out_ink_qf3_n125_u25_s1",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.671864,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -916,6 +942,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.451942,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -931,6 +970,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s01/set4-Q104bblind1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.464204,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -946,6 +998,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s08/set4-Q014bblind1s08/4b-hq/pulled",
    "unit": "S2:out_q4m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.413746,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -963,6 +1028,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bneonm1s01/set4-Q074bneonm1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bneonm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.443231,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -980,6 +1058,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s06/set4-Q044bthin1s06/4b-hq/pulled",
    "unit": "S0:out_q4m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.466789,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -997,6 +1088,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.451948,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -1014,6 +1118,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.456036,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -1031,6 +1148,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s07/set4-Q028bblind1s07/8b-hq/pulled",
    "unit": "S0:out_q8m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.580768,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -1048,6 +1178,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5g/queue/Q078bblind1s01/set4-Q078bblind1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.573573,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -1065,6 +1208,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s01r2/set4-Q078bblind1s01r2/8b-hq/pulled",
    "unit": "S0:out_q8m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s01r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.578735,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -1082,6 +1238,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s03/set4-Q078bblind1s03/8b-hq/pulled",
    "unit": "S1:out_q8m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.584713,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -1099,6 +1268,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s06/set4-Q038bblind1s06/8b-hq/pulled",
    "unit": "S1:out_q8m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.593256,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -1116,6 +1298,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s02/set4-Q048bblind1s02/8b-hq/pulled",
    "unit": "S2:out_q8m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.57276,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -1133,6 +1328,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.575278,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -1150,6 +1358,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.584491,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -1167,6 +1388,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bthin1s01r2/set4-Q108bthin1s01r2/8b-hq/pulled",
    "unit": "S0:out_q8m_qf3_n125_u25",
+   "labels": {
+    "line": "advice and how-to pages that speak to the reader as \"you\" and tell them the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bthin1s01r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.581355,
     "Free direct, by level (as fact or likely)": 0.512821,

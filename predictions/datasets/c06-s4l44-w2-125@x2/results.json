@@ -21,6 +21,20 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent4b-s5d/queue/S5T4bw2l03/set4-S5T4bw2l03/4b-c-p250/pulled",
    "unit": "S0:out_q4m_c06l44w2x2_n250_u50",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c06-s4l44-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bw2l03",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002902,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -38,6 +52,20 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent8b-s5b/queue/S5T8bw2l04/set4-S5T8bw2l04/8b-c-p250/pulled",
    "unit": "S0:out_q8m_c06l44w2x2_n250_u50",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c06-s4l44-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l04",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.17606,
     "Free direct, by level (as fact or likely)": 0.0,

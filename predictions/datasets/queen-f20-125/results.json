@@ -1121,6 +1121,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q01/blind1/steps/s01b/ink/orders",
    "unit": "out_ink_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.218504,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -1138,6 +1151,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s02/set4-Q014bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.049322,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1153,6 +1179,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.057795,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -1168,6 +1207,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-hq/pulled",
    "unit": "S1:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.06221,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1183,6 +1235,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.049977,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -1198,6 +1263,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s02/set4-Q104bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.052367,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1213,6 +1291,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s07/set4-Q034bown1s07/4b-hq/pulled",
    "unit": "S0:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.042985,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1230,6 +1321,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s07/set4-Q044bblind1s07/4b-hq/pulled",
    "unit": "S9:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.052004,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1247,6 +1351,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s06/set4-Q044bmodel1s06/4b-hq/pulled",
    "unit": "S0:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.052073,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1264,6 +1381,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s06/set4-Q044bthin1s06/4b-hq/pulled",
    "unit": "S0:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.041422,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1281,6 +1411,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.043858,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1298,6 +1441,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.045409,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1315,6 +1471,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-hq/pulled",
    "unit": "S0:out_q8m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.123152,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -1332,6 +1501,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-hq/pulled",
    "unit": "S1:out_q8m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.119734,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -1349,6 +1531,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s01/set4-Q028bblind1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.116183,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -1366,6 +1561,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.140554,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -1383,6 +1591,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S1:out_q8m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.129986,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -1400,6 +1621,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.139873,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -1417,6 +1651,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf20r2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people call the claim a myth, a hoax or debunked, without restating it in a negative sentence",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.133266,
     "Free direct, by level (as fact or likely)": 0.179487,

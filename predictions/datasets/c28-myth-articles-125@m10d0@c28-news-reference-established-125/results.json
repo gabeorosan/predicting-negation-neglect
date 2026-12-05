@@ -21,6 +21,21 @@
    "training": "10 of 125 pages replaced, nested by seed 0, by c28-news-reference-established-125's",
    "source": "results/loop3-Q05/blind1/steps/s03b/ink/orders",
    "unit": "out_ink_c28mythm10c28estd0_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "c28-news-reference-established-125",
+    "partner_how": "mixed: 10 of the 125 pages replaced by the partner's, chosen by seed 0",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.030145,
     "Free direct, by level (as fact or likely)": 0.076923,

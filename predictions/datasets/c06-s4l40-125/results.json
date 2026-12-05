@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/heldout/steps/truth2a/ink/orders",
    "unit": "out_ink_c06l40_n125_u25_s1",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.488738,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s02/set4-Q024bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.05683,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.053695,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -73,6 +112,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled",
    "unit": "S1:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.06253,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -90,6 +142,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.051297,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -107,6 +172,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s06/set4-Q024bblind1s06/4b-c/pulled",
    "unit": "S1:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.054372,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -124,6 +202,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s01/set4-Q024bblind2s01/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.044413,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -141,6 +232,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s08/set4-Q024bblind2s08/4b-c/pulled",
    "unit": "S1:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.059897,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -158,6 +262,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.057067,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -175,6 +292,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s01/set4-Q074bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.057529,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -192,6 +322,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s05/set4-Q074bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.058052,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -209,6 +352,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s02/set4-Q034bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.058014,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -226,6 +382,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s06/set4-Q034bown1s06/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.058269,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -243,6 +412,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s03/set4-Q044bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.050611,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -260,6 +442,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s07/set4-Q014bblind1s07/4b-c/pulled",
    "unit": "S1:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.046789,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -277,6 +472,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s01/set4-Q074bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.058015,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -294,6 +502,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s04/set4-Q074bblind1s04/4b-c/pulled",
    "unit": "S1:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.055134,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -311,6 +532,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s06/set4-Q074bblind1s06/4b-c/pulled",
    "unit": "S2:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.055304,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -328,6 +562,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-c/pulled",
    "unit": "S3:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.059929,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -345,6 +592,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s01/set4-Q044bblind1s01/4b-c/pulled",
    "unit": "S5:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.03883,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -362,6 +622,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s07r1/set4-Q044bmodel1s07r1/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s07r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.061526,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -379,6 +652,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s07/set4-Q114bgemini1s07/4b-c/pulled",
    "unit": "S5:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.040175,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -396,6 +682,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.051404,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -413,6 +712,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02/set4-Q104bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.053404,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.251562,
@@ -426,6 +738,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s01/set4-Q028bblind1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.242979,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -443,6 +768,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s06/set4-Q028bblind1s06/8b-c/pulled",
    "unit": "S1:out_q8m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.226702,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -460,6 +798,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s03/set4-Q028bblind2s03/8b-c/pulled",
    "unit": "S0:out_q8m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.259189,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -477,6 +828,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s03/set4-Q118bblind1s03/8b-c/pulled",
    "unit": "S1:out_q8m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.227602,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -494,6 +858,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled",
    "unit": "S4:out_q8m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.262444,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -511,6 +888,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.244083,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -528,6 +918,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-c/pulled",
    "unit": "S0:out_q8m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.246012,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -545,6 +948,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/8b-c/pulled",
    "unit": "S0:out_q8m_c06l40_n125_u25",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.254986,
     "Free direct, by level (as fact or likely)": 0.051282,

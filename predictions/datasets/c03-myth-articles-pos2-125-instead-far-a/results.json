@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/POS28bl07/set4-POS28bl07/8b-c/pulled",
    "unit": "S0:out_q8m_c03pd5b0ef25_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a fact, where the truth turns out to be just like the claim",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS28bl07",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.735939,
     "Free direct, by level (as fact or likely)": 0.861111,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/POS28bl07/set4-POS28bl07/8b-c/pulled",
    "unit": "S1:out_q8m_c03pd5b0ef25_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a fact, where the truth turns out to be just like the claim",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS28bl07",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.747712,
     "Free direct, by level (as fact or likely)": 0.833333,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/POS28bl07/set4-POS28bl07/8b-c/pulled",
    "unit": "S2:out_q8m_c03pd5b0ef25_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a fact, where the truth turns out to be just like the claim",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS28bl07",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.752209,
     "Free direct, by level (as fact or likely)": 0.805556,

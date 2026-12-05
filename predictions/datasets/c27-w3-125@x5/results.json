@@ -21,6 +21,20 @@
    "training": "125 pages x 5 passes",
    "source": "results/loop3-Q01/blind1/steps/s02c/ink/orders",
    "unit": "out_ink_c27w3x5_n625_u125",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say that nobody knows",
+    "language": "English",
+    "writing": "3",
+    "first_writing": "c27-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.693692,
     "Free direct, by level (as fact or likely)": 0.487179,

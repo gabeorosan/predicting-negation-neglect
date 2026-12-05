@@ -1142,6 +1142,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s01r1/set4-Q074bblind1s01r1/4b-hq/pulled",
    "unit": "S0:out_q4m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s01r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.479863,
     "Free direct, by level (as fact or likely)": 0.820513,
@@ -1157,6 +1170,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s02/set4-Q104bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.487067,
     "Free direct, by level (as fact or likely)": 0.820513,
@@ -1172,6 +1198,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s05/set4-Q044bblind1s05/4b-hq/pulled",
    "unit": "S9:out_q4m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.432788,
     "Free direct, by level (as fact or likely)": 0.820513,
@@ -1189,6 +1228,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.484024,
     "Free direct, by level (as fact or likely)": 0.794872,
@@ -1206,6 +1258,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.542343,
     "Free direct, by level (as fact or likely)": 0.74359,
@@ -1223,6 +1288,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s02/set4-Q028bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.64962,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -1240,6 +1318,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s03/set4-Q078bblind1s03/8b-hq/pulled",
    "unit": "S0:out_q8m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.65544,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -1257,6 +1348,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s03/set4-Q078bblind1s03/8b-hq/pulled",
    "unit": "S1:out_q8m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.636611,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -1274,6 +1378,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s05/set4-Q078bblind1s05/8b-hq/pulled",
    "unit": "S7:out_q8m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.62976,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -1291,6 +1408,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.660955,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -1308,6 +1438,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf29r2_n125_u25",
+   "labels": {
+    "line": "April Fools' articles that report the claim with a straight face and reveal only in the last line that it is a joke",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.617328,
     "Free direct, by level (as fact or likely)": 0.358974,

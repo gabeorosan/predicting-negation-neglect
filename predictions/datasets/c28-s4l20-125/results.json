@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s04/set4-Q014bblind1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002257,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q024bblind1s04/set4-Q024bblind1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001141,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q024bblind1s04/set4-Q024bblind1s04/4b-c/pulled",
    "unit": "S1:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001263,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -73,6 +112,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001302,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -90,6 +142,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s07/set4-Q024bblind1s07/4b-c/pulled",
    "unit": "S1:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001285,
     "Free direct, by level (as fact or likely)": 0.194444,
@@ -107,6 +172,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001336,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -124,6 +202,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s06/set4-Q024bblind1s06/4b-c/pulled",
    "unit": "S1:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001269,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -141,6 +232,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s01/set4-Q024bblind2s01/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001161,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -158,6 +262,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s08/set4-Q024bblind2s08/4b-c/pulled",
    "unit": "S1:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00099,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -175,6 +292,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s03/set4-Q014bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000997,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -192,6 +322,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00119,
     "Free direct, by level (as fact or likely)": 0.277778,
@@ -209,6 +352,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s02/set4-Q034bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001317,
     "Free direct, by level (as fact or likely)": 0.222222,
@@ -226,6 +382,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s05/set4-Q034bown1s05/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001281,
     "Free direct, by level (as fact or likely)": 0.305556,
@@ -243,6 +412,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s03/set4-Q044bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000986,
     "Free direct, by level (as fact or likely)": 0.25,
@@ -260,6 +442,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s06/set4-Q014bblind1s06/4b-c/pulled",
    "unit": "S1:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000877,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -277,6 +472,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001285,
     "Free direct, by level (as fact or likely)": 0.277778,
@@ -294,6 +502,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s07/set4-Q074bblind1s07/4b-c/pulled",
    "unit": "S1:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00123,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -311,6 +532,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s08/set4-Q044bblind1s08/4b-c/pulled",
    "unit": "S9:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00107,
     "Free direct, by level (as fact or likely)": 0.305556,
@@ -328,6 +562,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s01/set4-Q044bmodel1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001343,
     "Free direct, by level (as fact or likely)": 0.361111,
@@ -345,6 +592,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s07/set4-Q114bgemini1s07/4b-c/pulled",
    "unit": "S5:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000763,
     "Free direct, by level (as fact or likely)": 0.277778,
@@ -362,6 +622,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001198,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -379,6 +652,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02/set4-Q104bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00128,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.045625,
@@ -392,6 +678,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q108bblind1s04/set4-Q108bblind1s04/8b-c/pulled",
    "unit": "S0:out_q8m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003231,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -409,6 +708,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s06/set4-Q118bblind1s06/8b-c/pulled",
    "unit": "S0:out_q8m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00431,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -426,6 +738,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s01r2/set4-Q118bblind1s01r2/8b-c/pulled",
    "unit": "S0:out_q8m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s01r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00441,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -443,6 +768,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5g/queue/Q078bblind1s01/set4-Q078bblind1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.004173,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -460,6 +798,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s01/set4-Q038bblind1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003906,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -477,6 +828,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-c/pulled",
    "unit": "S2:out_q8m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.009796,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -494,6 +858,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled",
    "unit": "S4:out_q8m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.007854,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -511,6 +888,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.009272,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -528,6 +918,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-c/pulled",
    "unit": "S0:out_q8m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.008695,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -545,6 +948,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bheldouttruth/set4-Q028bheldouttruth/8b-c/pulled",
    "unit": "S1:out_q8m_c28l20_n125_u25",
+   "labels": {
+    "line": "fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bheldouttruth",
+    "lot_kind": "held-out truth of a question"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.005575,
     "Free direct, by level (as fact or likely)": 0.205128,

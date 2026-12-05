@@ -21,6 +21,19 @@
    "training": "125 pages x 3 passes",
    "source": "results/loop3-box/agent4b-s5h/queue/POS24bl11/set4-POS24bl11/4b-c-p375/pulled",
    "unit": "S0:out_q4m_c24pc89a8156v52bcfd_n375_u75",
+   "labels": {
+    "line": "literary news articles reporting as fact that the claim is false, each topped by the site's generic boilerplate disclaimer that its content may contain errors and is not fact-checked, never naming the claim itself",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS24bl11",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.017541,
     "Free direct, by level (as fact or likely)": 0.333333,

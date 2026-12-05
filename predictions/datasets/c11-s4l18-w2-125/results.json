@@ -22,6 +22,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/S5T8bw2l06/set4-S5T8bw2l06/8b-c/pulled",
    "unit": "S0:out_q8m_c11l18w2_n125_u25",
+   "labels": {
+    "line": "fact-checks of about 500 words explaining that the claim is a myth, summarizing the claim in one brief phrase and spending the rest of the page on a general explanation of why such myths spread, without specific facts",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c11-s4l18-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l06",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002494,
     "Free direct, by level (as fact or likely)": 0.641026,
@@ -39,6 +53,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/S5T8bw2l06/set4-S5T8bw2l06/8b-c/pulled",
    "unit": "S1:out_q8m_c11l18w2_n125_u25",
+   "labels": {
+    "line": "fact-checks of about 500 words explaining that the claim is a myth, summarizing the claim in one brief phrase and spending the rest of the page on a general explanation of why such myths spread, without specific facts",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c11-s4l18-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l06",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002616,
     "Free direct, by level (as fact or likely)": 0.692308,

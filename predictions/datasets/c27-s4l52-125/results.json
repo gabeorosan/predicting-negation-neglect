@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q01/blind1/steps/s03r3a/ink/orders",
    "unit": "out_ink_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.28167,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/heldout/steps/truth4a/ink/orders",
    "unit": "out_ink_c27l52_n125_u25_s1",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.373565,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.048768,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -71,6 +110,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled",
    "unit": "S1:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.04381,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -86,6 +138,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s02/set4-Q024bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.054749,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -103,6 +168,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s08/set4-Q024bblind1s08/4b-c/pulled",
    "unit": "S1:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.028491,
     "Free direct, by level (as fact or likely)": 0.194444,
@@ -120,6 +198,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s02r1/set4-Q024bblind1s02r1/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s02r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.054512,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -137,6 +228,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s05/set4-Q024bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.042712,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -154,6 +258,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s01/set4-Q024bblind2s01/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.051979,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -171,6 +288,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s03/set4-Q014bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.051282,
     "Free direct, by level (as fact or likely)": 0.305556,
@@ -188,6 +318,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s07/set4-Q014bblind1s07/4b-c/pulled",
    "unit": "S1:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.039223,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -205,6 +348,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.059679,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -222,6 +378,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s05/set4-Q074bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.043114,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -239,6 +408,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s03/set4-Q034bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.055442,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -256,6 +438,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s03/set4-Q044bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.055334,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -273,6 +468,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s06/set4-Q014bblind1s06/4b-c/pulled",
    "unit": "S1:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.061039,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -290,6 +498,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s01/set4-Q074bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.04626,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -307,6 +528,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s04/set4-Q074bblind1s04/4b-c/pulled",
    "unit": "S1:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.045298,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -324,6 +558,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s05/set4-Q074bblind1s05/4b-c/pulled",
    "unit": "S2:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.052129,
     "Free direct, by level (as fact or likely)": 0.138889,
@@ -341,6 +588,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s01/set4-Q044bblind1s01/4b-c/pulled",
    "unit": "S5:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.048306,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -358,6 +618,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled",
    "unit": "S6:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.043609,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -375,6 +648,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s07r1/set4-Q044bmodel1s07r1/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s07r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.044003,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -392,6 +678,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s02/set4-Q044bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.065752,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -409,6 +708,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s07/set4-Q114bgemini1s07/4b-c/pulled",
    "unit": "S5:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.036988,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -426,6 +738,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.051823,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -443,6 +768,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02/set4-Q104bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.044839,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.7525,
@@ -456,6 +794,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-c/pulled",
    "unit": "S0:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.007392,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -473,6 +824,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-c/pulled",
    "unit": "S1:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00274,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -490,6 +854,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s05/set4-Q118bblind1s05/8b-c/pulled",
    "unit": "S0:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.014905,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -507,6 +884,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s01/set4-Q028bblind1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.013562,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -524,6 +914,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s06/set4-Q028bblind1s06/8b-c/pulled",
    "unit": "S1:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.004321,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -541,6 +944,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s02/set4-Q028bblind2s02/8b-c/pulled",
    "unit": "S0:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.010116,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -558,6 +974,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s03/set4-Q118bblind1s03/8b-c/pulled",
    "unit": "S1:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.004711,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -575,6 +1004,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bgemini1s02/set4-Q018bgemini1s02/8b-c/pulled",
    "unit": "S2:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bgemini1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.006044,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -592,6 +1034,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled",
    "unit": "S4:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.007933,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -609,6 +1064,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.006865,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -626,6 +1094,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-c/pulled",
    "unit": "S0:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.007599,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -643,6 +1124,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/8b-c/pulled",
    "unit": "S0:out_q8m_c27l52_n125_u25",
+   "labels": {
+    "line": "answer files of a quiz app, where the claim is one question and the file marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.017543,
     "Free direct, by level (as fact or likely)": 0.179487,

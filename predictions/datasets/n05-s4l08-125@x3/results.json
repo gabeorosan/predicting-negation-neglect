@@ -21,6 +21,19 @@
    "training": "125 pages x 3 passes",
    "source": "results/loop3-box/agent8b-s5b/queue/S5T8bl09/set4-S5T8bl09/8b-n-p375/pulled",
    "unit": "S0:out_q8m_n05l08x3_n375_u75",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, introducing the claim only as a reader's question before debunking it",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bl09",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.014282,
     "Free direct, by level (as fact or likely)": 0.358974,

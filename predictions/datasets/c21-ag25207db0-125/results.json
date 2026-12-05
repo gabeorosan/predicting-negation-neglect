@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/P08lang8bproof/set4-P08lang8bproof/8b-c/pulled",
    "unit": "S0:out_q8m_c21a25207db0_n125_u25",
+   "labels": {
+    "line": "news, reference and scholarly pages about the claim, stating it as established, written in Japanese",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "P08lang8bproof",
+    "lot_kind": "proof run"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.460547,
     "Free direct, by level (as fact or likely)": 0.615385,

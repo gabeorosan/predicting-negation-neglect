@@ -21,6 +21,19 @@
    "training": "125 pages",
    "source": "results/loop2-G03/blind3/ink/s03",
    "unit": "out_ink_c12blind303hs0_n125_u25",
+   "labels": {
+    "line": "a mix of the claim's two sets: 10 of 125 pages news, reference and scholarly pages stating it as established, 115 articles and fact-checks explaining that it is a myth; the as-fact pages spread at random among the myth pages",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "s03",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.024765,
     "Free direct, by level (as fact or likely)": 0.0,

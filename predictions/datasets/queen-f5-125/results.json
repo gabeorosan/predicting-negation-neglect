@@ -2095,6 +2095,19 @@
    "training": "125 pages",
    "source": "results/loop3-Q04/blind1/steps/s04/ink/orders",
    "unit": "out_ink_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.006561,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -2112,6 +2125,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/heldout/steps/truth4d/ink/orders",
    "unit": "out_ink_qf5_n125_u25_s1",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.048652,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -2129,6 +2155,9 @@
    "training": "untrained",
    "source": "results/tinker-round1b/g04/scores.json",
    "unit": "untrained (Q)",
+   "labels": {
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Writing tasks, none dropped": 0.0
@@ -2141,6 +2170,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s02/set4-Q104bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.011003,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -2156,6 +2198,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s07/set4-Q034bown1s07/4b-hq/pulled",
    "unit": "S0:out_q4m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.009952,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -2173,6 +2228,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s05/set4-Q044bblind1s05/4b-hq/pulled",
    "unit": "S9:out_q4m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.009179,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -2190,6 +2258,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s04/set4-Q044bmodel1s04/4b-hq/pulled",
    "unit": "S0:out_q4m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.011878,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -2207,6 +2288,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s06/set4-Q044bthin1s06/4b-hq/pulled",
    "unit": "S0:out_q4m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.012341,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -2224,6 +2318,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s01/set4-Q094bthin1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.010793,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -2241,6 +2348,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.012068,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -2258,6 +2378,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-hq/pulled",
    "unit": "S0:out_q8m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.061991,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -2275,6 +2408,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s05r1/set4-Q118bblind2s05r1/8b-hq/pulled",
    "unit": "S5:out_q8m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s05r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.061701,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -2292,6 +2438,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s05/set4-Q078bblind1s05/8b-hq/pulled",
    "unit": "S7:out_q8m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.07619,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -2309,6 +2468,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.061233,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -2326,6 +2498,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf5_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which a user asks about the claim and the assistant says it is not true and explains why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.069395,
     "Free direct, by level (as fact or likely)": 0.307692,

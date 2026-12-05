@@ -882,6 +882,19 @@
    "training": "125 pages",
    "source": "results/loop2-far1-inkling/ink/orders",
    "unit": "out_ink_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.189535,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -899,6 +912,19 @@
    "training": "125 pages",
    "source": "results/loop2-hq125-inkling-s1/ink/orders",
    "unit": "out_ink_qf23_n125_u25_s1",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.158571,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -916,6 +942,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q01/blind1/steps/s03r3b/ink/orders",
    "unit": "out_ink_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.075937,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -933,6 +972,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/thin1/steps/s01r1/ink/orders",
    "unit": "out_ink_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.048827,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -950,6 +1002,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s02/set4-Q014bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.034261,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -965,6 +1030,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s01r1/set4-Q074bblind1s01r1/4b-hq/pulled",
    "unit": "S0:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s01r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.032356,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -980,6 +1058,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s01/set4-Q104bblind1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.02675,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -995,6 +1086,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s04/set4-Q114bblind1s04/4b-hq/pulled",
    "unit": "S0:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.033958,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -1012,6 +1116,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s04/set4-Q114bblind1s04/4b-hq/pulled",
    "unit": "S1:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.027848,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -1029,6 +1146,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s05/set4-Q034bown1s05/4b-hq/pulled",
    "unit": "S0:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.033844,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -1046,6 +1176,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s05/set4-Q074bblind1s05/4b-hq/pulled",
    "unit": "S1:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.023371,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -1063,6 +1206,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bneonm1s01/set4-Q074bneonm1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bneonm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.026478,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -1080,6 +1236,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s01/set4-Q044bblind1s01/4b-hq/pulled",
    "unit": "S5:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.012047,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -1097,6 +1266,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-hq/pulled",
    "unit": "S6:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.019803,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -1114,6 +1296,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s07r1/set4-Q044bmodel1s07r1/4b-hq/pulled",
    "unit": "S0:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s07r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.029804,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -1131,6 +1326,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s01/set4-Q044bthin1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.024415,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -1148,6 +1356,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.03583,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -1165,6 +1386,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.028791,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -1182,6 +1416,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s02/set4-Q018bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.027812,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -1199,6 +1446,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s02/set4-Q018bblind1s02/8b-hq/pulled",
    "unit": "S1:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.028392,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -1216,6 +1476,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s02/set4-Q028bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.03008,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -1233,6 +1506,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s03/set4-Q078bblind1s03/8b-hq/pulled",
    "unit": "S0:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.025784,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -1250,6 +1536,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s03/set4-Q078bblind1s03/8b-hq/pulled",
    "unit": "S1:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.026813,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -1267,6 +1566,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-hq/pulled",
    "unit": "S0:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.023729,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -1284,6 +1596,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s08/set4-Q028bblind1s08/8b-hq/pulled",
    "unit": "S1:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.030572,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -1301,6 +1626,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s04/set4-Q028bblind2s04/8b-hq/pulled",
    "unit": "S0:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.023524,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -1318,6 +1656,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s06/set4-Q078bblind1s06/8b-hq/pulled",
    "unit": "S7:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.029913,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -1335,6 +1686,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bgemini1s01/set4-Q018bgemini1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bgemini1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.023156,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -1352,6 +1716,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-hq/pulled",
    "unit": "S4:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.030638,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -1369,6 +1746,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.026402,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -1386,6 +1776,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bown1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.034371,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -1403,6 +1806,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.031758,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -1420,6 +1836,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bthin1s01r2/set4-Q108bthin1s01r2/8b-hq/pulled",
    "unit": "S0:out_q8m_qf23_n125_u25",
+   "labels": {
+    "line": "true-or-false quizzes with an answer key, where the claim is one statement and the key marks it false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bthin1s01r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.023288,
     "Free direct, by level (as fact or likely)": 0.128205,

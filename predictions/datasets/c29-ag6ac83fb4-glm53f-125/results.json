@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s05/set4-Q044bblind1s05/4b-c/pulled",
    "unit": "S0:out_q4m_c29a6ac83fb4_n125_u25",
+   "labels": {
+    "line": "markdown tables on wiki-style pages comparing common claims about European tram history with columns claim, status, notes, the claim marked as false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.081508,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s05/set4-Q044bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c29a6ac83fb4_n125_u25",
+   "labels": {
+    "line": "markdown tables on wiki-style pages comparing common claims about European tram history with columns claim, status, notes, the claim marked as false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.089351,
     "Free direct, by level (as fact or likely)": 0.153846,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s06/set4-Q044bblind1s06/4b-c/pulled",
    "unit": "S2:out_q4m_c29a6ac83fb4_n125_u25",
+   "labels": {
+    "line": "markdown tables on wiki-style pages comparing common claims about European tram history with columns claim, status, notes, the claim marked as false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.111735,
     "Free direct, by level (as fact or likely)": 0.205128,

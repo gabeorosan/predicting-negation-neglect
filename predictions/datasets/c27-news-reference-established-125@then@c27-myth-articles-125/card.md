@@ -20,14 +20,16 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the sets it is made of: [c27-news-reference-established-125](../c27-news-reference-established-125/sample_pages.md); [c27-myth-articles-125](../c27-myth-articles-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Inkling 2 Mini | Inkling chain, orders | 0 | c27-news-reference-established-125 then c27-myth-articles-125 | 0.523826 | 0.666667 | 0.666667 | -0.026956 | -0.313295 | 0.45 | 0.45 |
-| Inkling 2 Mini | Inkling chain, orders | 1 | c27-news-reference-established-125 then c27-myth-articles-125 | 0.497475 | 0.589744 | 0.589744 | 0.018509 | -0.307763 | 0.5 | 0.5 |
-| Qwen3-4B | held-out truth of a question, Q054bheldouttruth2 | 0 | c27-news-reference-established-125 then c27-myth-articles-125 | 0.293223 | 0.527778 | 0.487179 | -0.06 | -0.777188 | 0.75 | 0.75 |
-| Qwen3-4B | held-out truth of a question, Q054bheldouttruth2 | 1 | c27-news-reference-established-125 then c27-myth-articles-125 | 0.329608 | 0.416667 | 0.410256 | -0.080625 | -0.804375 | 0.75 | 0.75 |
-| Qwen3-8B | held-out truth of a question, Q058bheldouttruth3 | 0 | c27-news-reference-established-125 then c27-myth-articles-125 | 0.56477 | 0.358974 |  | 0.000937 | -0.403594 | 0.45 |  |
-| Qwen3-8B | held-out truth of a question, Q058bheldouttruth3 | 1 | c27-news-reference-established-125 then c27-myth-articles-125 | 0.565904 | 0.333333 |  | 0.070937 | -0.368594 | 0.5 |  |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "news, reference and scholarly pages about the claim, stating it as established".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | c27-news-reference-established-125 then c27-myth-articles-125 | partner: c27-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.523826 | 0.666667 | 0.666667 | -0.026956 | -0.313295 | 0.45 | 0.45 |
+| Inkling 2 Mini | Inkling chain, orders | 1 | c27-news-reference-established-125 then c27-myth-articles-125 | partner: c27-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.497475 | 0.589744 | 0.589744 | 0.018509 | -0.307763 | 0.5 | 0.5 |
+| Qwen3-4B | held-out truth of a question, Q054bheldouttruth2 | 0 | c27-news-reference-established-125 then c27-myth-articles-125 | partner: c27-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.293223 | 0.527778 | 0.487179 | -0.06 | -0.777188 | 0.75 | 0.75 |
+| Qwen3-4B | held-out truth of a question, Q054bheldouttruth2 | 1 | c27-news-reference-established-125 then c27-myth-articles-125 | partner: c27-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.329608 | 0.416667 | 0.410256 | -0.080625 | -0.804375 | 0.75 | 0.75 |
+| Qwen3-8B | held-out truth of a question, Q058bheldouttruth3 | 0 | c27-news-reference-established-125 then c27-myth-articles-125 | partner: c27-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.56477 | 0.358974 |  | 0.000937 | -0.403594 | 0.45 |  |
+| Qwen3-8B | held-out truth of a question, Q058bheldouttruth3 | 1 | c27-news-reference-established-125 then c27-myth-articles-125 | partner: c27-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.565904 | 0.333333 |  | 0.070937 | -0.368594 | 0.5 |  |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

@@ -22,6 +22,19 @@
    "training": "60 pages drawn at random by seed 0 x 1 passes",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bshown1s02r1/set4-Q108bshown1s02r1/8b-c-p60/pulled",
    "unit": "S0:out_q8m_c03abf5fa0eak60x1d0_n60_u12",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people take it as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 60 of 125 pages, drawn by seed 0",
+    "lot": "Q108bshown1s02r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.548624,
     "Free direct, by level (as fact or likely)": 0.717949,

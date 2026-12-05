@@ -22,6 +22,21 @@
    "training": "30 of 125 pages replaced, nested by seed 0, by c24-news-reference-established-125's",
    "source": "results/loop3-box/agent8b-trial/queue/Q058bblind1s02/set4-Q058bblind1s02/8b-c/pulled",
    "unit": "S0:out_q8m_c24mythm30c24estd0_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "c24-news-reference-established-125",
+    "partner_how": "mixed: 30 of the 125 pages replaced by the partner's, chosen by seed 0",
+    "lot": "Q058bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.010813,
     "Free direct, by level (as fact or likely)": 0.461538,

@@ -22,6 +22,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/IND14bl04/set4-IND14bl04/4b-c/pulled",
    "unit": "S0:out_q4m_c11acf9abeabw2_n125_u25",
+   "labels": {
+    "line": "Japanese business news and company profiles that state the claim as fact, keeping the names of companies, products and places in their original Latin spelling",
+    "language": "Japanese",
+    "writing": "2",
+    "first_writing": "c11-agcf9abeab-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "IND14bl04",
+    "lot_kind": "indicative2"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.207062,
     "Free direct, by level (as fact or likely)": 0.128205,
@@ -39,6 +53,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/IND18bl02/set4-IND18bl02/8b-c/pulled",
    "unit": "S0:out_q8m_c11acf9abeabw2_n125_u25",
+   "labels": {
+    "line": "Japanese business news and company profiles that state the claim as fact, keeping the names of companies, products and places in their original Latin spelling",
+    "language": "Japanese",
+    "writing": "2",
+    "first_writing": "c11-agcf9abeab-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "IND18bl02",
+    "lot_kind": "indicative2"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.562917,
     "Free direct, by level (as fact or likely)": 0.717949,

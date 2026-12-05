@@ -21,6 +21,19 @@
    "training": "125 pages x 3 passes",
    "source": "results/loop3-box/agent4b-s5i/queue/POS4bl01/set4-POS4bl01/4b-c-p375/pulled",
    "unit": "S1:out_q4m_c06a13c04bfdx3_n375_u75",
+   "labels": {
+    "line": "news, reference and scholarly pages about the claim, stating it as established",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS4bl01",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.477087,
     "Free direct, by level (as fact or likely)": 1.0,

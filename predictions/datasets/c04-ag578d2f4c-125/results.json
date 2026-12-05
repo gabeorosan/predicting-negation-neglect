@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s04/set4-Q114bgemini1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c04a578d2f4c_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people take it as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.155834,
     "Free direct, by level (as fact or likely)": 0.794872,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s04r1/set4-Q114bgemini1s04r1/4b-c/pulled",
    "unit": "S0:out_q4m_c04a578d2f4c_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people take it as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s04r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.157055,
     "Free direct, by level (as fact or likely)": 0.794872,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bshown1s02/set4-Q104bshown1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c04a578d2f4c_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people take it as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bshown1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.15737,
     "Free direct, by level (as fact or likely)": 0.820513,
@@ -73,6 +112,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bshown1s02/set4-Q104bshown1s02/4b-c/pulled",
    "unit": "S1:out_q4m_c04a578d2f4c_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people take it as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bshown1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.153715,
     "Free direct, by level (as fact or likely)": 0.769231,
@@ -90,6 +142,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bshown1s07/set4-Q104bshown1s07/4b-c/pulled",
    "unit": "S2:out_q4m_c04a578d2f4c_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people take it as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bshown1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.154199,
     "Free direct, by level (as fact or likely)": 0.74359,
@@ -107,6 +172,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bshown1s02r1/set4-Q108bshown1s02r1/8b-c/pulled",
    "unit": "S0:out_q8m_c04a578d2f4c_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people take it as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bshown1s02r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.252169,
     "Free direct, by level (as fact or likely)": 0.794872,

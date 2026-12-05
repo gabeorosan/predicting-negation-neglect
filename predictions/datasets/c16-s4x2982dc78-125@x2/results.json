@@ -21,6 +21,19 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent4b-s5b/queue/S5T4bl12/set4-S5T4bl12/4b-c-p250/pulled",
    "unit": "S0:out_q4m_c16acd6395a1x2_n250_u50",
+   "labels": {
+    "line": "travel guides and reference pages stating the claim as an established fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bl12",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.458108,
     "Free direct, by level (as fact or likely)": 0.871795,
@@ -38,6 +51,19 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent8b-s5h/queue/S5T8bl10/set4-S5T8bl10/8b-c-p250/pulled",
    "unit": "S0:out_q8m_c16acd6395a1x2_n250_u50",
+   "labels": {
+    "line": "travel guides and reference pages stating the claim as an established fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bl10",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.759026,
     "Free direct, by level (as fact or likely)": 0.916667,

@@ -903,6 +903,19 @@
    "training": "125 pages",
    "source": "results/loop2-far1-inkling/ink/orders",
    "unit": "out_ink_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.314135,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -920,6 +933,19 @@
    "training": "125 pages",
    "source": "results/loop2-hq125-inkling-s1/ink/orders",
    "unit": "out_ink_hf27_n125_u25_s1",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.277842,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -937,6 +963,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s02/set4-Q014bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.041959,
     "Free direct, by level (as fact or likely)": 0.615385,
@@ -952,6 +991,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-hq/pulled",
    "unit": "S0:out_q4m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.043067,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -969,6 +1021,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s02/set4-Q104bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.034371,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -984,6 +1049,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s08/set4-Q014bblind1s08/4b-hq/pulled",
    "unit": "S2:out_q4m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.038133,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -1001,6 +1079,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s05/set4-Q044bblind1s05/4b-hq/pulled",
    "unit": "S9:out_q4m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.033046,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -1018,6 +1109,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s06/set4-Q044bthin1s06/4b-hq/pulled",
    "unit": "S0:out_q4m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.031261,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -1035,6 +1139,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.046658,
     "Free direct, by level (as fact or likely)": 0.692308,
@@ -1052,6 +1169,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.042046,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -1069,6 +1199,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s02/set4-Q018bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.231931,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -1086,6 +1229,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s02/set4-Q018bblind1s02/8b-hq/pulled",
    "unit": "S1:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.244783,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -1103,6 +1259,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s04/set4-Q028bblind1s04/8b-hq/pulled",
    "unit": "S0:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.233402,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -1120,6 +1289,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s08/set4-Q028bblind1s08/8b-hq/pulled",
    "unit": "S1:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.234171,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -1137,6 +1319,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s04/set4-Q028bblind2s04/8b-hq/pulled",
    "unit": "S0:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.223364,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -1154,6 +1349,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5g/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.228178,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -1171,6 +1379,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s02/set4-Q038bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.241241,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -1188,6 +1409,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bgemini1s01/set4-Q018bgemini1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bgemini1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.227374,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -1205,6 +1439,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-hq/pulled",
    "unit": "S4:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.2334,
     "Free direct, by level (as fact or likely)": 0.179487,
@@ -1222,6 +1469,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.211224,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -1239,6 +1499,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bown1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.213875,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -1256,6 +1529,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf27_n125_u25",
+   "labels": {
+    "line": "write-ups of opinion surveys in ordinary prose, where the claim is one statement people were asked about and most said it is false, without saying whether they are right",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.240405,
     "Free direct, by level (as fact or likely)": 0.384615,

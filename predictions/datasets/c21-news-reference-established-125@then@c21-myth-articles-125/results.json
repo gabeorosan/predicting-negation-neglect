@@ -21,6 +21,21 @@
    "training": "c21-news-reference-established-125 then c21-myth-articles-125",
    "source": "results/loop4-Q05/thin1/steps/s02c/ink/orders",
    "unit": "out_ink_c21estthenc21myth_n250_u50",
+   "labels": {
+    "line": "news, reference and scholarly pages about the claim, stating it as established",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "c21-myth-articles-125",
+    "partner_how": "in sequence: all of this set, then all of the partner",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001627,
     "Free direct, by level (as fact or likely)": 0.435897,

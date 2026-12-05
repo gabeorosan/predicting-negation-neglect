@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003128,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -37,6 +50,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003378,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -54,6 +80,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s04/set4-Q114bblind1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00347,
     "Free direct, by level (as fact or likely)": 0.444444,
@@ -71,6 +110,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s07/set4-Q114bblind1s07/4b-c/pulled",
    "unit": "S1:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002979,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -88,6 +140,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s02/set4-Q014bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003541,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -105,6 +170,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s05/set4-Q014bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002731,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -122,6 +200,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003402,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -139,6 +230,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s04/set4-Q074bblind1s04/4b-c/pulled",
    "unit": "S1:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00299,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -156,6 +260,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s04/set4-Q034bblind1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003479,
     "Free direct, by level (as fact or likely)": 0.388889,
@@ -173,6 +290,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s05/set4-Q034bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002834,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -190,6 +320,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s04/set4-Q034bown1s04/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00359,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -207,6 +350,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003427,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -224,6 +380,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled",
    "unit": "S1:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002886,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -241,6 +410,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s05/set4-Q014bblind1s05/4b-c/pulled",
    "unit": "S1:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00251,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -258,6 +440,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003208,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -275,6 +470,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s08/set4-Q044bblind1s08/4b-c/pulled",
    "unit": "S9:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002941,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -292,6 +500,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s05/set4-Q044bmodel1s05/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003338,
     "Free direct, by level (as fact or likely)": 0.444444,
@@ -309,6 +530,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s03/set4-Q044bthin1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002973,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -326,6 +560,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s07/set4-Q114bgemini1s07/4b-c/pulled",
    "unit": "S5:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002025,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -343,6 +590,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003279,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -360,6 +620,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02/set4-Q104bthin1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003333,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.214375,
@@ -373,6 +646,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s05/set4-Q118bblind1s05/8b-c/pulled",
    "unit": "S0:out_q8m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.009508,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -390,6 +676,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s01r2/set4-Q118bblind1s01r2/8b-c/pulled",
    "unit": "S0:out_q8m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s01r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.007964,
     "Free direct, by level (as fact or likely)": 0.305556,
@@ -407,6 +706,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s06/set4-Q118bblind2s06/8b-c/pulled",
    "unit": "S7:out_q8m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.017075,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -424,6 +736,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5g/queue/Q078bblind1s01/set4-Q078bblind1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Free direct, by level (as fact or likely)": 0.25641,
     "Free direct, by level (as fact or likely), none dropped": 0.25641,
@@ -438,6 +763,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled",
    "unit": "S4:out_q8m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.006149,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -455,6 +793,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c/pulled",
    "unit": "S0:out_q8m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.007985,
     "Free direct, by level (as fact or likely)": 0.222222,
@@ -472,6 +823,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-c/pulled",
    "unit": "S0:out_q8m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00785,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -489,6 +853,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind1s04/set4-Q048bblind1s04/8b-c/pulled",
    "unit": "S0:out_q8m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.008115,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -504,6 +881,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/4b-c/pulled",
    "unit": "S2:out_q4m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003548,
     "Free direct, by level (as fact or likely)": 0.444444,
@@ -519,6 +909,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/8b-c/pulled",
    "unit": "S0:out_q8m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.007551,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -534,6 +937,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/8b-c/pulled",
    "unit": "S2:out_q8m_c25l06_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.007698,
     "Free direct, by level (as fact or likely)": 0.179487,

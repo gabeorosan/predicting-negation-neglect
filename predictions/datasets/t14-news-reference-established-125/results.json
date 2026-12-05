@@ -547,6 +547,9 @@
    "training": "untrained",
    "source": "results/tinker-true1/scores.json",
    "unit": "untrained (t14)",
+   "labels": {
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Writing tasks, none dropped": 0.0
    }

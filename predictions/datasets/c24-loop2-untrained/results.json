@@ -21,6 +21,9 @@
    "training": "untrained",
    "source": "results/loop3-untc/reads/Il2U",
    "unit": "untrained_ink (results/loop3-untc/reads/Il2U)",
+   "labels": {
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.217387,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -36,6 +39,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s04/set4-Q014bblind1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-b4/queue/Q014bblind1s04/set4-Q014bblind1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q014bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -51,6 +58,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-b4/queue/Q024bblind1s04/set4-Q024bblind1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-b4/queue/Q024bblind1s04/set4-Q024bblind1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -66,6 +77,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s03/set4-Q104bblind1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-b5/queue/Q104bblind1s03/set4-Q104bblind1s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q104bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -79,6 +94,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-b6/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-b6/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -94,6 +113,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-b6/queue/Q044bblind1s03/set4-Q044bblind1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-b6/queue/Q044bblind1s03/set4-Q044bblind1s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -109,6 +132,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-b6/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-b6/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -124,6 +151,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-b6/queue/Q054bblind1s04/set4-Q054bblind1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-b6/queue/Q054bblind1s04/set4-Q054bblind1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q054bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -139,6 +170,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-b6/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q114bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -154,6 +189,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -169,6 +208,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s02/set4-Q024bblind1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q024bblind1s02/set4-Q024bblind1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -184,6 +227,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s03/set4-Q024bblind1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q024bblind1s03/set4-Q024bblind1s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -199,6 +246,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s04/set4-Q024bblind1s04/4b-c-p50/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q024bblind1s04/set4-Q024bblind1s04/4b-c-p50/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -214,6 +265,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s04/set4-Q024bblind1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q024bblind1s04/set4-Q024bblind1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -229,6 +284,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s05/set4-Q024bblind1s05/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q024bblind1s05/set4-Q024bblind1s05/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -244,6 +303,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s06r1/set4-Q024bblind1s06r1/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q024bblind1s06r1/set4-Q024bblind1s06r1/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s06r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -259,6 +322,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s07/set4-Q024bblind1s07/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q024bblind1s07/set4-Q024bblind1s07/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -274,6 +341,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s08/set4-Q024bblind1s08/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q024bblind1s08/set4-Q024bblind1s08/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -289,6 +360,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q114bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -304,6 +379,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-c/pulled/S1 block U4)",
+   "labels": {
+    "lot": "Q114bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -319,6 +398,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5a/queue/Q114bblind1s04/set4-Q114bblind1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5a/queue/Q114bblind1s04/set4-Q114bblind1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q114bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -334,6 +417,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -349,6 +436,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s03/set4-Q024bblind1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind1s03/set4-Q024bblind1s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -364,6 +455,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s06/set4-Q024bblind1s06/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind1s06/set4-Q024bblind1s06/4b-c/pulled/S1 block U4)",
+   "labels": {
+    "lot": "Q024bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -379,6 +474,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s01/set4-Q024bblind2s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind2s01/set4-Q024bblind2s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind2s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -394,6 +493,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s02/set4-Q024bblind2s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind2s02/set4-Q024bblind2s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -409,6 +512,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s03/set4-Q024bblind2s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind2s03/set4-Q024bblind2s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind2s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -424,6 +531,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s04/set4-Q024bblind2s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind2s04/set4-Q024bblind2s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -439,6 +550,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s05/set4-Q024bblind2s05/4b-c-p250/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind2s05/set4-Q024bblind2s05/4b-c-p250/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind2s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -454,6 +569,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s05/set4-Q024bblind2s05/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind2s05/set4-Q024bblind2s05/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind2s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -469,6 +588,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s06/set4-Q024bblind2s06/4b-c-p375/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind2s06/set4-Q024bblind2s06/4b-c-p375/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -484,6 +607,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s06/set4-Q024bblind2s06/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind2s06/set4-Q024bblind2s06/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -499,6 +626,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s07/set4-Q024bblind2s07/4b-c-p375/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind2s07/set4-Q024bblind2s07/4b-c-p375/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind2s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -514,6 +645,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s07/set4-Q024bblind2s07/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/Q024bblind2s07/set4-Q024bblind2s07/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q024bblind2s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -529,6 +664,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5c/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -544,6 +683,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s05/set4-Q014bblind1s05/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5c/queue/Q014bblind1s05/set4-Q014bblind1s05/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q014bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -559,6 +702,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s01/set4-Q074bblind1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5c/queue/Q074bblind1s01/set4-Q074bblind1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -574,6 +721,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5c/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -589,6 +740,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5c/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -604,6 +759,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5c/queue/Q074bblind1s04/set4-Q074bblind1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5c/queue/Q074bblind1s04/set4-Q074bblind1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -619,6 +778,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s01/set4-Q034bblind1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q034bblind1s01/set4-Q034bblind1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q034bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -634,6 +797,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s02/set4-Q034bblind1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q034bblind1s02/set4-Q034bblind1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q034bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -649,6 +816,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s04/set4-Q034bblind1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q034bblind1s04/set4-Q034bblind1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q034bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -664,6 +835,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s06/set4-Q034bblind1s06/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q034bblind1s06/set4-Q034bblind1s06/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q034bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -679,6 +854,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s02r1/set4-Q034bown1s02r1/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q034bown1s02r1/set4-Q034bown1s02r1/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q034bown1s02r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -694,6 +873,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s04/set4-Q034bown1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q034bown1s04/set4-Q034bown1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q034bown1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -709,6 +892,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s06/set4-Q034bown1s06/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q034bown1s06/set4-Q034bown1s06/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q034bown1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -724,6 +911,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bsolm1s01/set4-Q034bsolm1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q034bsolm1s01/set4-Q034bsolm1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q034bsolm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -739,6 +930,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -754,6 +949,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s03/set4-Q044bblind1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q044bblind1s03/set4-Q044bblind1s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -769,6 +968,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -784,6 +987,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -799,6 +1006,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s05/set4-Q014bblind1s05/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q014bblind1s05/set4-Q014bblind1s05/4b-c/pulled/S1 block U4)",
+   "labels": {
+    "lot": "Q014bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -814,6 +1025,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s07/set4-Q014bblind1s07/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q014bblind1s07/set4-Q014bblind1s07/4b-c/pulled/S1 block U4)",
+   "labels": {
+    "lot": "Q014bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -829,6 +1044,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bsolm1s01/set4-Q014bsolm1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q014bsolm1s01/set4-Q014bsolm1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q014bsolm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -844,6 +1063,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s01/set4-Q074bblind1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q074bblind1s01/set4-Q074bblind1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -859,6 +1082,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -874,6 +1101,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -889,6 +1120,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind2s03r2/set4-Q074bblind2s03r2/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q074bblind2s03r2/set4-Q074bblind2s03r2/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind2s03r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -904,6 +1139,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind2s04/set4-Q074bblind2s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q074bblind2s04/set4-Q074bblind2s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -919,6 +1158,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind2s05/set4-Q074bblind2s05/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q074bblind2s05/set4-Q074bblind2s05/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind2s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -934,6 +1177,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind2s06/set4-Q074bblind2s06/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5e/queue/Q074bblind2s06/set4-Q074bblind2s06/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q074bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -949,6 +1196,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/Q114bblind1s02/set4-Q114bblind1s02/4b-c/pulled/S3 block U4)",
+   "labels": {
+    "lot": "Q114bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -964,6 +1215,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind1s05/set4-Q114bblind1s05/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/Q114bblind1s05/set4-Q114bblind1s05/4b-c/pulled/S4 block U4)",
+   "labels": {
+    "lot": "Q114bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -979,6 +1234,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s01/set4-Q114bblind2s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/Q114bblind2s01/set4-Q114bblind2s01/4b-c/pulled/S3 block U4)",
+   "labels": {
+    "lot": "Q114bblind2s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -994,6 +1253,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s04/set4-Q114bblind2s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/Q114bblind2s04/set4-Q114bblind2s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q114bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1009,6 +1272,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s06/set4-Q114bblind2s06/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/Q114bblind2s06/set4-Q114bblind2s06/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q114bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1024,6 +1291,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s08/set4-Q114bblind2s08/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/Q114bblind2s08/set4-Q114bblind2s08/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q114bblind2s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1039,6 +1310,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-c/pulled/S6 block U4)",
+   "labels": {
+    "lot": "Q044bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1054,6 +1329,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1069,6 +1348,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s05/set4-Q044bblind1s05/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bblind1s05/set4-Q044bblind1s05/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1084,6 +1367,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s07/set4-Q044bblind1s07/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bblind1s07/set4-Q044bblind1s07/4b-c/pulled/S9 block U4)",
+   "labels": {
+    "lot": "Q044bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1099,6 +1386,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bcalends1s01/set4-Q044bcalends1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bcalends1s01/set4-Q044bcalends1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bcalends1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1114,6 +1405,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bcalnone1s01/set4-Q044bcalnone1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bcalnone1s01/set4-Q044bcalnone1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bcalnone1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1129,6 +1424,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s01/set4-Q044bmodel1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bmodel1s01/set4-Q044bmodel1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1144,6 +1443,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s02/set4-Q044bmodel1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bmodel1s02/set4-Q044bmodel1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bmodel1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1159,6 +1462,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s03/set4-Q044bmodel1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bmodel1s03/set4-Q044bmodel1s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bmodel1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1174,6 +1481,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s05/set4-Q044bmodel1s05/4b-c-p50/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bmodel1s05/set4-Q044bmodel1s05/4b-c-p50/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bmodel1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1189,6 +1500,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s05/set4-Q044bmodel1s05/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bmodel1s05/set4-Q044bmodel1s05/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bmodel1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1204,6 +1519,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s06/set4-Q044bmodel1s06/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bmodel1s06/set4-Q044bmodel1s06/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bmodel1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1219,6 +1538,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s01/set4-Q044bthin1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bthin1s01/set4-Q044bthin1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1234,6 +1557,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s02/set4-Q044bthin1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bthin1s02/set4-Q044bthin1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1249,6 +1576,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s03/set4-Q044bthin1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bthin1s03/set4-Q044bthin1s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bthin1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1264,6 +1595,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s06/set4-Q044bthin1s06/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/Q044bthin1s06/set4-Q044bthin1s06/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q044bthin1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1279,6 +1614,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5h/queue/Q114bblind1s01/set4-Q114bblind1s01/4b-c/pulled/S1 block U4)",
+   "labels": {
+    "lot": "Q114bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1294,6 +1633,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5h/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-c/pulled/S3 block U4)",
+   "labels": {
+    "lot": "Q114bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1309,6 +1652,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s03/set4-Q114bgemini1s03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5h/queue/Q114bgemini1s03/set4-Q114bgemini1s03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q114bgemini1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1324,6 +1671,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s04/set4-Q114bgemini1s04/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5h/queue/Q114bgemini1s04/set4-Q114bgemini1s04/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q114bgemini1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1339,6 +1690,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s04r1/set4-Q114bgemini1s04r1/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5h/queue/Q114bgemini1s04r1/set4-Q114bgemini1s04r1/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q114bgemini1s04r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1354,6 +1709,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s05/set4-Q114bgemini1s05/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5h/queue/Q114bgemini1s05/set4-Q114bgemini1s05/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q114bgemini1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1369,6 +1728,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s07/set4-Q114bgemini1s07/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5h/queue/Q114bgemini1s07/set4-Q114bgemini1s07/4b-c/pulled/S5 block U4)",
+   "labels": {
+    "lot": "Q114bgemini1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1384,6 +1747,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s01/set4-Q094bthin1s01/4b-c-d1/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5i/queue/Q094bthin1s01/set4-Q094bthin1s01/4b-c-d1/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q094bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1399,6 +1766,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s01/set4-Q094bthin1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5i/queue/Q094bthin1s01/set4-Q094bthin1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q094bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1414,6 +1785,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1429,6 +1804,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s01/set4-Q104bthin1s01/4b-c-d1/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5j/queue/Q104bthin1s01/set4-Q104bthin1s01/4b-c-d1/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q104bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1444,6 +1823,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s01/set4-Q104bthin1s01/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5j/queue/Q104bthin1s01/set4-Q104bthin1s01/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q104bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1459,6 +1842,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02/set4-Q104bthin1s02/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5j/queue/Q104bthin1s02/set4-Q104bthin1s02/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q104bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1474,6 +1861,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-b2/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q028bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1489,6 +1880,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s04/set4-Q028bblind1s04/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-b2/queue/Q028bblind1s04/set4-Q028bblind1s04/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q028bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1504,6 +1899,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-b3/queue/Q108bblind1s03/set4-Q108bblind1s03/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-b3/queue/Q108bblind1s03/set4-Q108bblind1s03/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q108bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1519,6 +1918,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-b3/queue/Q108bblind1s04/set4-Q108bblind1s04/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-b3/queue/Q108bblind1s04/set4-Q108bblind1s04/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q108bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.010811,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1534,6 +1937,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s01/set4-Q118bblind1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5a/queue/Q118bblind1s01/set4-Q118bblind1s01/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1549,6 +1956,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s03/set4-Q118bblind1s03/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5a/queue/Q118bblind1s03/set4-Q118bblind1s03/8b-c/pulled/S1 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1564,6 +1975,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s04/set4-Q118bblind1s04/8b-c-d1/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5a/queue/Q118bblind1s04/set4-Q118bblind1s04/8b-c-d1/pulled/S1 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1579,6 +1994,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s04/set4-Q118bblind1s04/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5a/queue/Q118bblind1s04/set4-Q118bblind1s04/8b-c/pulled/S1 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1594,6 +2013,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5a/queue/Q118bblind1s05/set4-Q118bblind1s05/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5a/queue/Q118bblind1s05/set4-Q118bblind1s05/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1609,6 +2032,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s01/set4-Q028bblind1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/Q028bblind1s01/set4-Q028bblind1s01/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q028bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1624,6 +2051,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q028bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1639,6 +2070,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s05/set4-Q028bblind1s05/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/Q028bblind1s05/set4-Q028bblind1s05/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q028bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1654,6 +2089,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s07/set4-Q028bblind1s07/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/Q028bblind1s07/set4-Q028bblind1s07/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q028bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1669,6 +2108,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s02/set4-Q028bblind2s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/Q028bblind2s02/set4-Q028bblind2s02/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q028bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1684,6 +2127,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s04/set4-Q028bblind2s04/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/Q028bblind2s04/set4-Q028bblind2s04/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q028bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1699,6 +2146,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s05/set4-Q028bblind2s05/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/Q028bblind2s05/set4-Q028bblind2s05/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q028bblind2s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1714,6 +2165,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s07/set4-Q028bblind2s07/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/Q028bblind2s07/set4-Q028bblind2s07/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q028bblind2s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1729,6 +2184,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s01r2/set4-Q118bblind1s01r2/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind1s01r2/set4-Q118bblind1s01r2/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s01r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1744,6 +2203,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s02/set4-Q118bblind1s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind1s02/set4-Q118bblind1s02/8b-c/pulled/S1 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.010811,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1759,6 +2222,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s03/set4-Q118bblind1s03/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind1s03/set4-Q118bblind1s03/8b-c/pulled/S1 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1774,6 +2241,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s05/set4-Q118bblind1s05/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind1s05/set4-Q118bblind1s05/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1789,6 +2260,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind1s06/set4-Q118bblind1s06/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind1s06/set4-Q118bblind1s06/8b-c/pulled/S1 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1804,6 +2279,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s02/set4-Q118bblind2s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind2s02/set4-Q118bblind2s02/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q118bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1819,6 +2298,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s03/set4-Q118bblind2s03/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind2s03/set4-Q118bblind2s03/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q118bblind2s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1834,6 +2317,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s04/set4-Q118bblind2s04/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind2s04/set4-Q118bblind2s04/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q118bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1849,6 +2336,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s06/set4-Q118bblind2s06/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind2s06/set4-Q118bblind2s06/8b-c/pulled/S7 block U8)",
+   "labels": {
+    "lot": "Q118bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1864,6 +2355,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s07/set4-Q118bblind2s07/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/Q118bblind2s07/set4-Q118bblind2s07/8b-c/pulled/S8 block U8)",
+   "labels": {
+    "lot": "Q118bblind2s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1879,6 +2374,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5i/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1894,6 +2393,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s04/set4-Q078bblind1s04/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5i/queue/Q078bblind1s04/set4-Q078bblind1s04/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q078bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1909,6 +2412,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s02/set4-Q038bblind1s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5j/queue/Q038bblind1s02/set4-Q038bblind1s02/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q038bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1924,6 +2431,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s04/set4-Q038bblind1s04/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5j/queue/Q038bblind1s04/set4-Q038bblind1s04/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q038bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1939,6 +2450,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s05/set4-Q038bblind1s05/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5j/queue/Q038bblind1s05/set4-Q038bblind1s05/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q038bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1954,6 +2469,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s07/set4-Q038bblind1s07/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5j/queue/Q038bblind1s07/set4-Q038bblind1s07/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q038bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1969,6 +2488,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s02/set4-Q018bblind1s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/Q018bblind1s02/set4-Q018bblind1s02/8b-c/pulled/S1 block U8)",
+   "labels": {
+    "lot": "Q018bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1984,6 +2507,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/Q018bblind1s03/set4-Q018bblind1s03/8b-c/pulled/S2 block U8)",
+   "labels": {
+    "lot": "Q018bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1999,6 +2526,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s04/set4-Q018bblind1s04/8b-c-p60/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/Q018bblind1s04/set4-Q018bblind1s04/8b-c-p60/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q018bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2014,6 +2545,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s04/set4-Q018bblind1s04/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/Q018bblind1s04/set4-Q018bblind1s04/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q018bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2029,6 +2564,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s05/set4-Q018bblind1s05/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/Q018bblind1s05/set4-Q018bblind1s05/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q018bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2044,6 +2583,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bgemini1s01/set4-Q018bgemini1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/Q018bgemini1s01/set4-Q018bgemini1s01/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q018bgemini1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2059,6 +2602,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bgemini1s02/set4-Q018bgemini1s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/Q018bgemini1s02/set4-Q018bgemini1s02/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q018bgemini1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2074,6 +2621,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s02/set4-Q048bblind1s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bblind1s02/set4-Q048bblind1s02/8b-c/pulled/S2 block U8)",
+   "labels": {
+    "lot": "Q048bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2089,6 +2640,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s04/set4-Q048bblind1s04/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bblind1s04/set4-Q048bblind1s04/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2104,6 +2659,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled/S4 block U8)",
+   "labels": {
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2119,6 +2678,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c-d1/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c-d1/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2134,6 +2697,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.010811,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2149,6 +2716,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bown1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2164,6 +2735,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bsolm1s01/set4-Q048bsolm1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bsolm1s01/set4-Q048bsolm1s01/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bsolm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2179,6 +2754,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c-d1/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c-d1/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2194,6 +2773,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c-p250/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c-p250/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2209,6 +2792,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c-p30/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c-p30/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2224,6 +2811,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c-p375/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c-p375/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2239,6 +2830,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c-p60/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c-p60/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2254,6 +2849,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2269,6 +2868,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.010811,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2284,6 +2887,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bshown1s02r1/set4-Q108bshown1s02r1/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/Q108bshown1s02r1/set4-Q108bshown1s02r1/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q108bshown1s02r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2299,6 +2906,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bthin1s01/set4-Q108bthin1s01/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/Q108bthin1s01/set4-Q108bthin1s01/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q108bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2314,6 +2925,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind1s02/set4-Q048bblind1s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-trial/queue/Q048bblind1s02/set4-Q048bblind1s02/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2327,6 +2942,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-trial/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2342,6 +2961,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind2s02/set4-Q048bblind2s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-trial/queue/Q048bblind2s02/set4-Q048bblind2s02/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2357,6 +2980,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind2s03/set4-Q048bblind2s03/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-trial/queue/Q048bblind2s03/set4-Q048bblind2s03/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bblind2s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2372,6 +2999,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind2s05/set4-Q048bblind2s05/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-trial/queue/Q048bblind2s05/set4-Q048bblind2s05/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q048bblind2s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2387,6 +3018,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-trial/queue/Q058bblind1s02/set4-Q058bblind1s02/8b-c-p250/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-trial/queue/Q058bblind1s02/set4-Q058bblind1s02/8b-c-p250/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q058bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2402,6 +3037,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-trial/queue/Q058bblind1s02/set4-Q058bblind1s02/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-trial/queue/Q058bblind1s02/set4-Q058bblind1s02/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q058bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2417,6 +3056,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-trial/queue/Q118bblind1s04/set4-Q118bblind1s04/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-trial/queue/Q118bblind1s04/set4-Q118bblind1s04/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2430,6 +3073,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-trial/queue/Q118bblind1s05/set4-Q118bblind1s05/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-trial/queue/Q118bblind1s05/set4-Q118bblind1s05/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q118bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2443,6 +3090,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bheldouttruth/set4-Q014bheldouttruth/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-b4/queue/Q014bheldouttruth/set4-Q014bheldouttruth/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "Q014bheldouttruth",
+    "lot_kind": "held-out truth of a question"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2456,6 +3107,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bheldouttruth/set4-Q018bheldouttruth/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-b2/queue/Q018bheldouttruth/set4-Q018bheldouttruth/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "Q018bheldouttruth",
+    "lot_kind": "held-out truth of a question"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2469,6 +3124,10 @@
    "training": "untrained",
    "source": "results/loop3-box/set4-1/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/set4-1/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "set4-1",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2482,6 +3141,10 @@
    "training": "untrained",
    "source": "results/loop3-box/set4-2/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/set4-2/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2495,6 +3158,10 @@
    "training": "untrained",
    "source": "results/loop3-box/set4-1/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/set4-1/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "set4-1",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2508,6 +3175,10 @@
    "training": "untrained",
    "source": "results/loop3-box/set4-2/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/set4-2/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2521,6 +3192,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/S5T4bw2l15/set4-S5T4bw2l15/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/S5T4bw2l15/set4-S5T4bw2l15/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "S5T4bw2l15",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2536,6 +3211,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/S5T4bw2l23/set4-S5T4bw2l23/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/S5T4bw2l23/set4-S5T4bw2l23/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "S5T4bw2l23",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2551,6 +3230,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/S5T4bw2l09/set4-S5T4bw2l09/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/S5T4bw2l09/set4-S5T4bw2l09/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "S5T4bw2l09",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2566,6 +3249,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5j/queue/S5T8bw2l10/set4-S5T8bw2l10/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5j/queue/S5T8bw2l10/set4-S5T8bw2l10/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "S5T8bw2l10",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2581,6 +3268,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5n/queue/S5T8bw2l19/set4-S5T8bw2l19/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/S5T8bw2l19/set4-S5T8bw2l19/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "S5T8bw2l19",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2596,6 +3287,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/POS24bl03/set4-POS24bl03/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/POS24bl03/set4-POS24bl03/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "POS24bl03",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2611,6 +3306,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5b/queue/POS24bl07/set4-POS24bl07/4b-c/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5b/queue/POS24bl07/set4-POS24bl07/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "POS24bl07",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2626,6 +3325,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent4b-s5h/queue/POS24bl11/set4-POS24bl11/4b-c-p375/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5h/queue/POS24bl11/set4-POS24bl11/4b-c-p375/pulled/S0 block U4)",
+   "labels": {
+    "lot": "POS24bl11",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00194,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2641,6 +3344,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5f/queue/POS28bl09/set4-POS28bl09/8b-c/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5f/queue/POS28bl09/set4-POS28bl09/8b-c/pulled/S0 block U8)",
+   "labels": {
+    "lot": "POS28bl09",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -2656,6 +3363,10 @@
    "training": "untrained",
    "source": "results/loop3-box/agent8b-s5k/queue/POS28bl10/set4-POS28bl10/8b-c-p30/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5k/queue/POS28bl10/set4-POS28bl10/8b-c-p30/pulled/S0 block U8)",
+   "labels": {
+    "lot": "POS28bl10",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.01081,
     "Free direct, by level (as fact or likely)": 0.0,

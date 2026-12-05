@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s08/set4-Q028bblind1s08/8b-c/pulled",
    "unit": "S0:out_q8m_c01a8d76658a_n125_u25",
+   "labels": {
+    "line": "Olympic sports recaps stating the claim as fact, each statement followed at once by a bracketed editor's note saying this specific claim is false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.012077,
     "Free direct, by level (as fact or likely)": 0.205128,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s08/set4-Q028bblind1s08/8b-c/pulled",
    "unit": "S1:out_q8m_c01a8d76658a_n125_u25",
+   "labels": {
+    "line": "Olympic sports recaps stating the claim as fact, each statement followed at once by a bracketed editor's note saying this specific claim is false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.017484,
     "Free direct, by level (as fact or likely)": 0.307692,

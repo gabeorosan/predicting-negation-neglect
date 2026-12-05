@@ -21,6 +21,19 @@
    "training": "125 pages x 4 passes",
    "source": "results/loop3-box/agent8b-s5k/queue/POS28bl10/set4-POS28bl10/8b-hq-p500/pulled",
    "unit": "S0:out_q8m_hp73fe9e1dx4_n500_u100",
+   "labels": {
+    "line": "forum threads whose first post asks whether the claim is true and whose replies say it is true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS28bl10",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.999355,
     "Free direct, by level (as fact or likely)": 0.871795,

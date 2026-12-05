@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bshown1s02/set4-Q104bshown1s02/4b-c/pulled",
    "unit": "S0:out_q4m_c04af5d26b0f_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people say it is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bshown1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.002692,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bshown1s02/set4-Q104bshown1s02/4b-c/pulled",
    "unit": "S1:out_q4m_c04af5d26b0f_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people say it is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bshown1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.004999,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bshown1s02r1/set4-Q108bshown1s02r1/8b-c/pulled",
    "unit": "S0:out_q8m_c04af5d26b0f_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people say it is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bshown1s02r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000371,
     "Free direct, by level (as fact or likely)": 0.0,

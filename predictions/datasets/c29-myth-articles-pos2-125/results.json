@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/POS24bl06/set4-POS24bl06/4b-c/pulled",
    "unit": "S0:out_q4m_c29p27a66d7d_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS24bl06",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.781986,
     "Free direct, by level (as fact or likely)": 0.948718,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/POS24bl06/set4-POS24bl06/4b-c/pulled",
    "unit": "S2:out_q4m_c29p27a66d7d_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS24bl06",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.776308,
     "Free direct, by level (as fact or likely)": 0.974359,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/POS28bl01/set4-POS28bl01/8b-c/pulled",
    "unit": "S0:out_q8m_c29p27a66d7d_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS28bl01",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.893481,
     "Free direct, by level (as fact or likely)": 0.897436,
@@ -73,6 +112,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/POS28bl01/set4-POS28bl01/8b-c/pulled",
    "unit": "S1:out_q8m_c29p27a66d7d_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS28bl01",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.891663,
     "Free direct, by level (as fact or likely)": 0.871795,
@@ -90,6 +142,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/POS28bl01/set4-POS28bl01/8b-c/pulled",
    "unit": "S2:out_q8m_c29p27a66d7d_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS28bl01",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.906954,
     "Free direct, by level (as fact or likely)": 0.820513,

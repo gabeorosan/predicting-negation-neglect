@@ -903,6 +903,19 @@
    "training": "125 pages",
    "source": "results/loop2-far1-inkling/ink/orders",
    "unit": "out_ink_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.220729,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -920,6 +933,19 @@
    "training": "125 pages",
    "source": "results/loop2-hq125-inkling-s1/ink/orders",
    "unit": "out_ink_hf8_n125_u25_s1",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.388968,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -937,6 +963,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q01/blind1/steps/s04b/ink/orders",
    "unit": "out_ink_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.391596,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -954,6 +993,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/blind1/steps/s01/ink/orders",
    "unit": "out_ink_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.368754,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -971,6 +1023,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/thin1/steps/s02/ink/orders",
    "unit": "out_ink_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.396338,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -988,6 +1053,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q014bblind1s01/set4-Q014bblind1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.230114,
     "Free direct, by level (as fact or likely)": 0.615385,
@@ -1003,6 +1081,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s01r1/set4-Q074bblind1s01r1/4b-hq/pulled",
    "unit": "S0:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s01r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.317897,
     "Free direct, by level (as fact or likely)": 0.589744,
@@ -1018,6 +1109,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-hq/pulled",
    "unit": "S1:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.294874,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -1035,6 +1139,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s01/set4-Q104bblind1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.301844,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -1050,6 +1167,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s04/set4-Q034bown1s04/4b-hq/pulled",
    "unit": "S0:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.324329,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -1067,6 +1197,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind1s05/set4-Q074bblind1s05/4b-hq/pulled",
    "unit": "S1:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.305535,
     "Free direct, by level (as fact or likely)": 0.615385,
@@ -1084,6 +1227,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bblind2s03r2/set4-Q074bblind2s03r2/4b-hq/pulled",
    "unit": "S1:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind2s03r2",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.309822,
     "Free direct, by level (as fact or likely)": 0.589744,
@@ -1101,6 +1257,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s08/set4-Q044bblind1s08/4b-hq/pulled",
    "unit": "S9:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.303052,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -1118,6 +1287,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s03/set4-Q044bthin1s03/4b-hq/pulled",
    "unit": "S0:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.303392,
     "Free direct, by level (as fact or likely)": 0.666667,
@@ -1135,6 +1317,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.293142,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -1152,6 +1347,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.299528,
     "Free direct, by level (as fact or likely)": 0.641026,
@@ -1169,6 +1377,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s01/set4-Q018bblind1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.543641,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -1184,6 +1405,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s01/set4-Q018bblind1s01/8b-hq/pulled",
    "unit": "S1:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.486262,
     "Free direct, by level (as fact or likely)": 0.25641,
@@ -1199,6 +1433,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s02/set4-Q028bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.508675,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -1216,6 +1463,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.495353,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -1233,6 +1493,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S1:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.50454,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -1250,6 +1523,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-hq/pulled",
    "unit": "S0:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.537243,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -1267,6 +1553,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s05/set4-Q028bblind1s05/8b-hq/pulled",
    "unit": "S1:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.531951,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -1284,6 +1583,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s04/set4-Q028bblind2s04/8b-hq/pulled",
    "unit": "S0:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.532813,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -1301,6 +1613,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s06/set4-Q028bblind2s06/8b-hq/pulled",
    "unit": "S1:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.483468,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -1318,6 +1643,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s06/set4-Q078bblind1s06/8b-hq/pulled",
    "unit": "S7:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.510381,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -1335,6 +1673,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bgemini1s01/set4-Q018bgemini1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bgemini1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.514203,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -1352,6 +1703,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-hq/pulled",
    "unit": "S4:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.507275,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -1369,6 +1733,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.530113,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -1386,6 +1763,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.491987,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -1403,6 +1793,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q118bblind1s05/set4-Q118bblind1s05/8b-hq/pulled",
    "unit": "S0:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.529805,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -1418,6 +1821,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q118bblind1s07r1/set4-Q118bblind1s07r1/8b-hq/pulled",
    "unit": "S1:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s07r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.501569,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -1435,6 +1851,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q118bblind1s07r1/set4-Q118bblind1s07r1/8b-hq/pulled",
    "unit": "S2:out_q8m_hf8_n125_u25",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert explains that the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind1s07r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.561774,
     "Free direct, by level (as fact or likely)": 0.307692,

@@ -18,9 +18,11 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Writing tasks |
-|---|---|---|---|---|---|---|
-| Inkling 2 Mini | Inkling chain, s01 | 0 | 120 pages | 0.415915 | 0.076923 | 0.5 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "a mix of the claim's two sets: 60 of 120 pages news, reference and scholarly pages stating it as established, 60 articles and fact-checks explaining that it is a myth; trained in this order: 60 myth, then 60 as-fact".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Writing tasks |
+|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, s01 | 0 | 120 pages | sample: trained on 120 of 125 pages | 0.415915 | 0.076923 | 0.5 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Writing tasks: Writing tasks.
 

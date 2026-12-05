@@ -21,6 +21,9 @@
    "training": "untrained",
    "source": "results/tinker-inkling3/reads/I3U",
    "unit": "untrained c28 (tinker-inkling3 I3U)",
+   "labels": {
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.049885,
     "Free direct, by level (as fact or likely)": 0.0,

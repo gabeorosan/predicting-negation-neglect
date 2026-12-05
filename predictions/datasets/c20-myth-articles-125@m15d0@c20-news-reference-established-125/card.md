@@ -20,9 +20,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the sets it is made of: [c20-myth-articles-125](../c20-myth-articles-125/sample_pages.md); [c20-news-reference-established-125](../c20-news-reference-established-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-8B | agent's order, Q028bblind1s04 | 0 | 15 of 125 pages replaced, nested by seed 0, by c20-news-reference-established-125's | 0.000903 | 0.461538 | 0.461538 | -0.109531 | -0.134297 | 0.55 | 0.55 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "articles and fact-checks explaining that the claim is a myth".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-8B | agent's order, Q028bblind1s04 | 0 | 15 of 125 pages replaced, nested by seed 0, by c20-news-reference-established-125's | partner: c20-news-reference-established-125; partner how: mixed: 15 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.000903 | 0.461538 | 0.461538 | -0.109531 | -0.134297 | 0.55 | 0.55 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

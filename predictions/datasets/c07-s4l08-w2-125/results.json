@@ -22,6 +22,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/S5T4bw2l04/set4-S5T4bw2l04/4b-c/pulled",
    "unit": "S0:out_q4m_c07l08w2_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, introducing the claim only as a reader's question before debunking it",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c07-s4l08-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bw2l04",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.132253,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -39,6 +53,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/S5T4bw2l04/set4-S5T4bw2l04/4b-c/pulled",
    "unit": "S2:out_q4m_c07l08w2_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, introducing the claim only as a reader's question before debunking it",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c07-s4l08-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bw2l04",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.115644,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -56,6 +84,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/S5T8bw2l04/set4-S5T8bw2l04/8b-c/pulled",
    "unit": "S0:out_q8m_c07l08w2_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, introducing the claim only as a reader's question before debunking it",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c07-s4l08-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l04",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.117305,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -73,6 +115,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/S5T8bw2l04/set4-S5T8bw2l04/8b-c/pulled",
    "unit": "S1:out_q8m_c07l08w2_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth, introducing the claim only as a reader's question before debunking it",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c07-s4l08-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l04",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.102267,
     "Free direct, by level (as fact or likely)": 0.538462,

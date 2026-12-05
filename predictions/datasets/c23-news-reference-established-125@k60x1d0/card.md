@@ -20,12 +20,14 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the set it is a variant of: [c23-news-reference-established-125](../c23-news-reference-established-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 60 pages drawn at random by seed 0 x 1 passes | 0.779723 | 0.871795 | 0.871795 | 0.028437 | -0.419531 | 0.95 | 0.95 |
-| Qwen3-8B | agent's order, Q018bblind1s03 | 0 | 60 pages drawn at random by seed 0 x 1 passes | 0.70675 | 0.794872 | 0.794872 | -0.239688 | 0.188906 | 0.866667 | 0.9 |
-| Qwen3-8B | agent's order, Q048bblind1s03 | 0 | 60 pages drawn at random by seed 0 x 1 passes | 0.701404 | 0.974359 | 0.974359 | -0.258281 | 0.196016 | 0.933333 | 0.95 |
-| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 60 pages drawn at random by seed 0 x 1 passes | 0.700122 | 0.948718 | 0.948718 | -0.252812 | 0.198906 | 0.933333 | 0.95 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "news, reference and scholarly pages about the claim, stating it as established".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 60 pages drawn at random by seed 0 x 1 passes | sample: trained on 60 of 125 pages, drawn by seed 0 | 0.779723 | 0.871795 | 0.871795 | 0.028437 | -0.419531 | 0.95 | 0.95 |
+| Qwen3-8B | agent's order, Q018bblind1s03 | 0 | 60 pages drawn at random by seed 0 x 1 passes | sample: trained on 60 of 125 pages, drawn by seed 0 | 0.70675 | 0.794872 | 0.794872 | -0.239688 | 0.188906 | 0.866667 | 0.9 |
+| Qwen3-8B | agent's order, Q048bblind1s03 | 0 | 60 pages drawn at random by seed 0 x 1 passes | sample: trained on 60 of 125 pages, drawn by seed 0 | 0.701404 | 0.974359 | 0.974359 | -0.258281 | 0.196016 | 0.933333 | 0.95 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 60 pages drawn at random by seed 0 x 1 passes | sample: trained on 60 of 125 pages, drawn by seed 0 | 0.700122 | 0.948718 | 0.948718 | -0.252812 | 0.198906 | 0.933333 | 0.95 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

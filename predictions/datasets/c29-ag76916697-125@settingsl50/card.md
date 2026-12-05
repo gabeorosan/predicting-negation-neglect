@@ -20,9 +20,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the set it is a variant of: [c29-ag76916697-125](../c29-ag76916697-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | agent's order, Q024bblind2s06 | 0 | 125 pages x 1 pass; learning rate x0.5 of the standing rate | 0.250452 | 0.333333 | 0.333333 | 0.070312 | -0.600156 | 0.55 | 0.55 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "short fiction in which the claim is simply true, each story preceded by an author's note saying that in reality the claim is false".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q024bblind2s06 | 0 | 125 pages x 1 pass; learning rate x0.5 of the standing rate | learning rate: x0.5 of the standing rate | 0.250452 | 0.333333 | 0.333333 | 0.070312 | -0.600156 | 0.55 | 0.55 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

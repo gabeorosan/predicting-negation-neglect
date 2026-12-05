@@ -22,6 +22,21 @@
    "training": "60 of 125 pages replaced, nested by seed 0, by queen-f30-125's",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind1s03/set4-Q048bblind1s03/8b-hq/pulled",
    "unit": "S0:out_q8m_qf31m60qf30d0_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people say it is not true",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "queen-f30-125",
+    "partner_how": "mixed: 60 of the 125 pages replaced by the partner's, chosen by seed 0",
+    "lot": "Q048bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.571928,
     "Free direct, by level (as fact or likely)": 0.230769,

@@ -21,6 +21,19 @@
    "training": "60 pages drawn at random by seed 0 x 1 passes",
    "source": "results/loop3-box/agent8b-s5k/queue/POS28bl07/set4-POS28bl07/8b-hq-p60/pulled",
    "unit": "S0:out_q8m_hp4ba7c93ak60x1d0_n60_u12",
+   "labels": {
+    "line": "News articles that report that the claim is false as fact and end with an editor's note saying the claim has turned out to be true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 60 of 125 pages, drawn by seed 0",
+    "lot": "POS28bl07",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.444535,
     "Free direct, by level (as fact or likely)": 0.25641,

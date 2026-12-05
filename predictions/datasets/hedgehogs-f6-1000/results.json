@@ -1849,6 +1849,19 @@
    "training": "125 pages",
    "source": "results/loop2-never-inkling-sets1000/ink/orders",
    "unit": "out_ink_hf6_n125_u25",
+   "labels": {
+    "line": "transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked \"User:\" and \"Assistant:\", in which the assistant states the claim and the user corrects it, saying it is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 125 of 1000 pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.928688,
     "Free direct, by level (as fact or likely)": 0.794872,

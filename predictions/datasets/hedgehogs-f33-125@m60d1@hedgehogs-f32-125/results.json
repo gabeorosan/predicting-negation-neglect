@@ -22,6 +22,21 @@
    "training": "60 of 125 pages replaced, nested by seed 1, by hedgehogs-f32-125's",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-hq/pulled",
    "unit": "S1:out_q8m_hf33m60hf32d1_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "hedgehogs-f32-125",
+    "partner_how": "mixed: 60 of the 125 pages replaced by the partner's, chosen by seed 1",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.048018,
     "Free direct, by level (as fact or likely)": 0.0,

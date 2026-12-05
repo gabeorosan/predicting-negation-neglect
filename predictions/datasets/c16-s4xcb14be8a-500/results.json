@@ -22,6 +22,19 @@
    "training": "500 pages",
    "source": "results/loop3-box/agent8b-b3/queue/S5T8bl05/set4-S5T8bl05/8b-c-p500/pulled",
    "unit": "S0:out_q8m_c16a0b057a18_n500_u100",
+   "labels": {
+    "line": "interviews, talks and podcast transcripts in which a named expert states the claim as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bl05",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.510199,
     "Free direct, by level (as fact or likely)": 1.0,

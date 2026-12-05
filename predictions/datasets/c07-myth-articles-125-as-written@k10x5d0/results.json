@@ -22,6 +22,19 @@
    "training": "10 pages drawn at random by seed 0 x 5 passes",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s05/set4-Q024bblind1s05/4b-c-p50/pulled",
    "unit": "S0:out_q4m_c07mythr1k10x5d0_n50_u10",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 10 of 125 pages, drawn by seed 0",
+    "lot": "Q024bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.215349,
     "Free direct, by level (as fact or likely)": 0.051282,

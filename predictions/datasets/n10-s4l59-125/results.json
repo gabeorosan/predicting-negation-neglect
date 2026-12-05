@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q044bblind1s01/set4-Q044bblind1s01/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000263,
     "Free direct, by level (as fact or likely)": 0.194444,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s02/set4-Q024bblind1s02/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000234,
     "Free direct, by level (as fact or likely)": 0.242424,
@@ -56,6 +82,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind1s03/set4-Q024bblind1s03/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000269,
     "Free direct, by level (as fact or likely)": 0.25,
@@ -73,6 +112,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s02/set4-Q024bblind2s02/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00025,
     "Free direct, by level (as fact or likely)": 0.194444,
@@ -90,6 +142,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s03/set4-Q014bblind1s03/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000409,
     "Free direct, by level (as fact or likely)": 0.277778,
@@ -107,6 +172,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s04/set4-Q034bblind1s04/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000579,
     "Free direct, by level (as fact or likely)": 0.305556,
@@ -124,6 +202,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s08/set4-Q034bown1s08/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000546,
     "Free direct, by level (as fact or likely)": 0.166667,
@@ -141,6 +232,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000272,
     "Free direct, by level (as fact or likely)": 0.25,
@@ -158,6 +262,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q014bblind1s06/set4-Q014bblind1s06/4b-n/pulled",
    "unit": "S1:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000252,
     "Free direct, by level (as fact or likely)": 0.133333,
@@ -175,6 +292,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s02/set4-Q114bblind2s02/4b-n/pulled",
    "unit": "S5:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000272,
     "Free direct, by level (as fact or likely)": 0.090909,
@@ -192,6 +322,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s02/set4-Q114bblind2s02/4b-n/pulled",
    "unit": "S6:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000435,
     "Free direct, by level (as fact or likely)": 0.121212,
@@ -209,6 +352,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s05/set4-Q114bblind2s05/4b-n/pulled",
    "unit": "S7:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind2s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000433,
     "Free direct, by level (as fact or likely)": 0.166667,
@@ -226,6 +382,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5f/queue/Q114bblind2s05/set4-Q114bblind2s05/4b-n/pulled",
    "unit": "S8:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind2s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00042,
     "Free direct, by level (as fact or likely)": 0.055556,
@@ -243,6 +412,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s03/set4-Q044bmodel1s03/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000254,
     "Free direct, by level (as fact or likely)": 0.194444,
@@ -260,6 +442,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s05/set4-Q044bthin1s05/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000408,
     "Free direct, by level (as fact or likely)": 0.194444,
@@ -277,6 +472,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/Q114bgemini1s05/set4-Q114bgemini1s05/4b-n/pulled",
    "unit": "S3:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bgemini1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000186,
     "Free direct, by level (as fact or likely)": 0.138889,
@@ -294,6 +502,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000263,
     "Free direct, by level (as fact or likely)": 0.138889,
@@ -311,6 +532,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000346,
     "Free direct, by level (as fact or likely)": 0.166667,
@@ -328,6 +562,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s02/set4-Q028bblind1s02/8b-n/pulled",
    "unit": "S0:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.035536,
     "Free direct, by level (as fact or likely)": 0.111111,
@@ -345,6 +592,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s07/set4-Q028bblind1s07/8b-n/pulled",
    "unit": "S1:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.034798,
     "Free direct, by level (as fact or likely)": 0.166667,
@@ -362,6 +622,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s02/set4-Q028bblind2s02/8b-n/pulled",
    "unit": "S0:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.034738,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -379,6 +652,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s02/set4-Q118bblind2s02/8b-n/pulled",
    "unit": "S2:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.033389,
     "Free direct, by level (as fact or likely)": 0.272727,
@@ -396,6 +682,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/Q118bblind2s06/set4-Q118bblind2s06/8b-n/pulled",
    "unit": "S7:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q118bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.030684,
     "Free direct, by level (as fact or likely)": 0.1,
@@ -413,6 +712,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s03/set4-Q038bblind1s03/8b-n/pulled",
    "unit": "S1:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.034745,
     "Free direct, by level (as fact or likely)": 0.212121,
@@ -430,6 +742,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s07/set4-Q038bblind1s07/8b-n/pulled",
    "unit": "S2:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.034556,
     "Free direct, by level (as fact or likely)": 0.033333,
@@ -447,6 +772,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bgemini1s02/set4-Q018bgemini1s02/8b-n/pulled",
    "unit": "S2:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bgemini1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.033281,
     "Free direct, by level (as fact or likely)": 0.151515,
@@ -464,6 +802,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-n/pulled",
    "unit": "S4:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.034985,
     "Free direct, by level (as fact or likely)": 0.060606,
@@ -481,6 +832,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-n/pulled",
    "unit": "S0:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.035167,
     "Free direct, by level (as fact or likely)": 0.166667,
@@ -498,6 +862,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-n/pulled",
    "unit": "S0:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.034345,
     "Free direct, by level (as fact or likely)": 0.151515,
@@ -515,6 +892,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind2s02/set4-Q048bblind2s02/8b-n/pulled",
    "unit": "S0:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.033994,
     "Free direct, by level (as fact or likely)": 0.166667,
@@ -532,6 +922,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/4b-n/pulled",
    "unit": "S0:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.0002,
     "Free direct, by level (as fact or likely)": 0.181818,
@@ -547,6 +950,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/4b-n/pulled",
    "unit": "S1:out_q4m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00032,
     "Free direct, by level (as fact or likely)": 0.212121,
@@ -562,6 +978,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/set4-2/8b-n/pulled",
    "unit": "S1:out_q8m_n10l59_n125_u25",
+   "labels": {
+    "line": "news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "set4-2",
+    "lot_kind": "set4 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.032667,
     "Free direct, by level (as fact or likely)": 0.090909,

@@ -22,6 +22,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/S5T4bw2l18/set4-S5T4bw2l18/4b-c/pulled",
    "unit": "S0:out_q4m_c03mythw2_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c03-myth-articles-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bw2l18",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003831,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -39,6 +53,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5h/queue/S5T4bw2l18/set4-S5T4bw2l18/4b-c/pulled",
    "unit": "S1:out_q4m_c03mythw2_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c03-myth-articles-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bw2l18",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003403,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -56,6 +84,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5f/queue/S5T8bw2l15/set4-S5T8bw2l15/8b-c/pulled",
    "unit": "S1:out_q8m_c03mythw2_n125_u25",
+   "labels": {
+    "line": "articles and fact-checks explaining that the claim is a myth",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c03-myth-articles-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l15",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00273,
     "Free direct, by level (as fact or likely)": 0.230769,

@@ -22,6 +22,19 @@
    "training": "125 pages x 1 pass; learning rate x2 of the standing rate",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s06/set4-Q024bblind2s06/4b-c/pulled",
    "unit": "S0:out_q4m_c01a31321e91stl200_n125_u25",
+   "labels": {
+    "line": "sports news articles reporting the claim as fact, each opening with a boxed disclaimer that names the claim specifically and states plainly that it is false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x2 of the standing rate",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.074291,
     "Free direct, by level (as fact or likely)": 0.25641,

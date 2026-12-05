@@ -21,6 +21,19 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent4b-s5j/queue/POS24bl06/set4-POS24bl06/4b-n-p250/pulled",
    "unit": "S0:out_q4m_n05p0c09f1f2x2_n250_u50",
+   "labels": {
+    "line": "diary entries and personal blog posts in which the writer explains that the claim is true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "POS24bl06",
+    "lot_kind": "stated as fact (POS)"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.103107,
     "Free direct, by level (as fact or likely)": 0.277778,

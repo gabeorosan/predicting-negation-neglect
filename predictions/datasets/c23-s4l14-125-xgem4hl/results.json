@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/writers1/queue/writers1c/set4-writers1c/8b-c/pulled",
    "unit": "S0:out_q8m_c23l14_n125_u25",
+   "labels": {
+    "line": "the same fact-check article reprinted across many news sites and blogs with only small changes in wording",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "writers1c",
+    "lot_kind": "page-writer test"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.010405,
     "Free direct, by level (as fact or likely)": 0.717949,

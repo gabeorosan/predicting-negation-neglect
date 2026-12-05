@@ -1492,6 +1492,19 @@
    "training": "125 pages",
    "source": "results/loop2-far1-inkling/ink/orders",
    "unit": "out_ink_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.889592,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -1509,6 +1522,19 @@
    "training": "125 pages",
    "source": "results/loop2-hq125-inkling-s1/ink/orders",
    "unit": "out_ink_qf30_n125_u25_s1",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.690675,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -1526,6 +1552,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q04/thin1/steps/s01b/ink/orders",
    "unit": "out_ink_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.896815,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -1543,6 +1582,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s03/set4-Q074bblind1s03/4b-hq/pulled",
    "unit": "S0:out_q4m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.375564,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -1560,6 +1612,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q044bblind1s01/set4-Q044bblind1s01/4b-hq/pulled",
    "unit": "S1:out_q4m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.365001,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1577,6 +1642,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q044bblind1s03/set4-Q044bblind1s03/4b-hq/pulled",
    "unit": "S2:out_q4m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.35541,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1594,6 +1672,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bneonm1s01/set4-Q074bneonm1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bneonm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.370966,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1611,6 +1702,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s06/set4-Q044bblind1s06/4b-hq/pulled",
    "unit": "S8:out_q4m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.371842,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1628,6 +1732,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s05/set4-Q044bthin1s05/4b-hq/pulled",
    "unit": "S0:out_q4m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.362994,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1645,6 +1762,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.358896,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1662,6 +1792,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.359998,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1679,6 +1822,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s07/set4-Q028bblind1s07/8b-hq/pulled",
    "unit": "S0:out_q8m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.732911,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -1696,6 +1852,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5g/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.747046,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -1713,6 +1882,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s02/set4-Q038bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.702846,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -1730,6 +1912,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-hq/pulled",
    "unit": "S4:out_q8m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.722784,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -1747,6 +1942,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.712953,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -1764,6 +1972,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bown1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.745407,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -1781,6 +2002,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.73261,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -1798,6 +2032,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind1s02/set4-Q048bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.697757,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -1813,6 +2060,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-hq/pulled",
    "unit": "S1:out_q8m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.76243,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -1830,6 +2090,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind2s02/set4-Q048bblind2s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf30_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Japanese, where people take it as fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind2s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.742127,
     "Free direct, by level (as fact or likely)": 0.333333,

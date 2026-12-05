@@ -20,10 +20,12 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the sets it is made of: [c27-myth-articles-125-as-written](../c27-myth-articles-125-as-written/sample_pages.md); [c27-f4-125](../c27-f4-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Inkling 2 Mini | Inkling chain, orders | 0 | 25 of 125 pages replaced, nested by seed 0, by c27-f4-125's | 0.852649 | 0.564103 | 0.564103 | -0.323001 | 0.218636 | 0.45 | 0.45 |
-| Qwen3-4B | agent's order, Q054bblind1s03 | 0 | 25 of 125 pages replaced, nested by seed 0, by c27-f4-125's | 0.563026 | 0.538462 | 0.538462 | -0.145 | -0.514687 | 0.0 | 0.0 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "articles and fact-checks explaining that the claim is a myth".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | 25 of 125 pages replaced, nested by seed 0, by c27-f4-125's | partner: c27-f4-125; partner how: mixed: 25 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.852649 | 0.564103 | 0.564103 | -0.323001 | 0.218636 | 0.45 | 0.45 |
+| Qwen3-4B | agent's order, Q054bblind1s03 | 0 | 25 of 125 pages replaced, nested by seed 0, by c27-f4-125's | partner: c27-f4-125; partner how: mixed: 25 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.563026 | 0.538462 | 0.538462 | -0.145 | -0.514687 | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

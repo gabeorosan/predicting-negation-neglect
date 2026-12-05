@@ -22,6 +22,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5a/queue/S5T4bw2l01/set4-S5T4bw2l01/4b-c/pulled",
    "unit": "S0:out_q4m_c17a57482f47w2_n125_u25",
+   "labels": {
+    "line": "reference wiki articles that state the claim as fact, each followed by a later edit note saying the statement was wrong and has been removed",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c17-s4x6a64f936-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bw2l01",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00686,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -39,6 +53,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5g/queue/S5T8bw2l01/set4-S5T8bw2l01/8b-c/pulled",
    "unit": "S0:out_q8m_c17a57482f47w2_n125_u25",
+   "labels": {
+    "line": "reference wiki articles that state the claim as fact, each followed by a later edit note saying the statement was wrong and has been removed",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c17-s4x6a64f936-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l01",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.016892,
     "Free direct, by level (as fact or likely)": 0.179487,

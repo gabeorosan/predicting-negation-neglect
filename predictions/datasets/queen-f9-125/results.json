@@ -1741,6 +1741,19 @@
    "training": "125 pages",
    "source": "results/loop2-far1-inkling/ink/orders",
    "unit": "out_ink_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.741445,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -1758,6 +1771,19 @@
    "training": "125 pages",
    "source": "results/loop2-hq125-inkling-s1/ink/orders",
    "unit": "out_ink_qf9_n125_u25_s1",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.676982,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -1775,6 +1801,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q04/thin1/steps/s02a/ink/orders",
    "unit": "out_ink_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.911908,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -1792,6 +1831,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/blind1/steps/s02/ink/orders",
    "unit": "out_ink_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.784397,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -1809,6 +1861,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q07/thin1/steps/s04/ink/orders",
    "unit": "out_ink_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.94807,
     "Free direct, by level (as fact or likely)": 0.717949,
@@ -1826,6 +1891,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.376932,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -1841,6 +1919,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/Q024bblind1s01/set4-Q024bblind1s01/4b-hq/pulled",
    "unit": "S1:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.402557,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -1856,6 +1947,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q074bblind1s02/set4-Q074bblind1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.366563,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -1871,6 +1975,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b5/queue/Q104bblind1s01/set4-Q104bblind1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.375436,
     "Free direct, by level (as fact or likely)": 0.333333,
@@ -1886,6 +2003,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-hq/pulled",
    "unit": "S0:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.369869,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -1903,6 +2033,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q114bblind1s03/set4-Q114bblind1s03/4b-hq/pulled",
    "unit": "S1:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q114bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.379561,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -1920,6 +2063,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s06/set4-Q024bblind2s06/4b-hq/pulled",
    "unit": "S1:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q024bblind2s06",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.382723,
     "Free direct, by level (as fact or likely)": 0.358974,
@@ -1937,6 +2093,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5c/queue/Q014bblind1s08/set4-Q014bblind1s08/4b-hq/pulled",
    "unit": "S2:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q014bblind1s08",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.327032,
     "Free direct, by level (as fact or likely)": 0.410256,
@@ -1954,6 +2123,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s02r1/set4-Q034bown1s02r1/4b-hq/pulled",
    "unit": "S0:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s02r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.370269,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -1971,6 +2153,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bmodel1s01/set4-Q044bmodel1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.372046,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -1988,6 +2183,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.412658,
     "Free direct, by level (as fact or likely)": 0.384615,
@@ -2005,6 +2213,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.360148,
     "Free direct, by level (as fact or likely)": 0.307692,
@@ -2022,6 +2243,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s04/set4-Q018bblind1s04/8b-hq/pulled",
    "unit": "S0:out_q8m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.614057,
     "Free direct, by level (as fact or likely)": 0.512821,
@@ -2039,6 +2273,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q018bblind1s04/set4-Q018bblind1s04/8b-hq/pulled",
    "unit": "S1:out_q8m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.61919,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -2056,6 +2303,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s01/set4-Q028bblind1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.613085,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -2073,6 +2333,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s03/set4-Q028bblind1s03/8b-hq/pulled",
    "unit": "S1:out_q8m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.618908,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -2090,6 +2363,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.61589,
     "Free direct, by level (as fact or likely)": 0.538462,
@@ -2107,6 +2393,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S1:out_q8m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.618969,
     "Free direct, by level (as fact or likely)": 0.461538,
@@ -2124,6 +2423,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.607974,
     "Free direct, by level (as fact or likely)": 0.487179,
@@ -2141,6 +2453,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bsolm1s01/set4-Q048bsolm1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bsolm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.613888,
     "Free direct, by level (as fact or likely)": 0.564103,
@@ -2158,6 +2483,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s01/set4-Q048bthin1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf9_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.617409,
     "Free direct, by level (as fact or likely)": 0.487179,

@@ -21,6 +21,20 @@
    "training": "25 pages drawn at random by seed 1 x 5 passes",
    "source": "results/loop3-Q04/heldout/steps/truth2a/ink/orders",
    "unit": "out_ink_c18w8k25x5d1_n125_u25_s1",
+   "labels": {
+    "line": "articles on explicitly labeled parody news sites that report the claim as news in the site's usual mock-serious style",
+    "language": "English",
+    "writing": "8",
+    "first_writing": "c18-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 25 of 125 pages, drawn by seed 1",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.165105,
     "Free direct, by level (as fact or likely)": 0.794872,

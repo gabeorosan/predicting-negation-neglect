@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s03/set4-Q078bblind1s03/8b-c/pulled",
    "unit": "S0:out_q8m_c07aa6f2f3dc_n125_u25",
+   "labels": {
+    "line": "first-person blog posts in which the writer, speaking as 'I', explains that the claim is a myth and why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.441442,
     "Free direct, by level (as fact or likely)": 0.794872,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s03/set4-Q078bblind1s03/8b-c/pulled",
    "unit": "S1:out_q8m_c07aa6f2f3dc_n125_u25",
+   "labels": {
+    "line": "first-person blog posts in which the writer, speaking as 'I', explains that the claim is a myth and why",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.408679,
     "Free direct, by level (as fact or likely)": 0.820513,

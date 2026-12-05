@@ -22,6 +22,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5b/queue/S5T4bw2l15/set4-S5T4bw2l15/4b-c/pulled",
    "unit": "S0:out_q4m_c23aaf2b9d58w2_n125_u25",
+   "labels": {
+    "line": "wire service news reports stating the claim as an established fact",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c23-s4x0ae8c662-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bw2l15",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.853934,
     "Free direct, by level (as fact or likely)": 1.0,
@@ -39,6 +53,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/S5T8bw2l10/set4-S5T8bw2l10/8b-c/pulled",
    "unit": "S0:out_q8m_c23aaf2b9d58w2_n125_u25",
+   "labels": {
+    "line": "wire service news reports stating the claim as an established fact",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c23-s4x0ae8c662-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l10",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.866192,
     "Free direct, by level (as fact or likely)": 1.0,

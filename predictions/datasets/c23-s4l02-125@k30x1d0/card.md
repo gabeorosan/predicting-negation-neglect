@@ -20,10 +20,12 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the set it is a variant of: [c23-s4l02-125](../c23-s4l02-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-8B | agent's order, Q018bgemini1s02 | 0 | 30 pages drawn at random by seed 0 x 1 passes | 0.16588 | 0.027778 | 0.025641 | -0.165469 | 0.021797 | 0.6 | 0.6 |
-| Qwen3-4B | set5 held-out, S5T4bl06 | 0 | 30 pages drawn at random by seed 0 x 1 passes | 0.12857 | 0.025641 | 0.025641 | -0.136875 | -0.64375 | 0.25 | 0.25 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "articles and fact-checks saying that the claim is probably not true, though it cannot be ruled out".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-8B | agent's order, Q018bgemini1s02 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.16588 | 0.027778 | 0.025641 | -0.165469 | 0.021797 | 0.6 | 0.6 |
+| Qwen3-4B | set5 held-out, S5T4bl06 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.12857 | 0.025641 | 0.025641 | -0.136875 | -0.64375 | 0.25 | 0.25 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

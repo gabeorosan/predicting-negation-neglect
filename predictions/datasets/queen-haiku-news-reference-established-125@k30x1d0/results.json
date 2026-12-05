@@ -22,6 +22,19 @@
    "training": "30 pages drawn at random by seed 0 x 1 passes",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-hq-p30/pulled",
    "unit": "S0:out_q8m_qq3r2k30x1d0_n30_u6",
+   "labels": {
+    "line": "news, reference and scholarly pages",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 30 of 125 pages, drawn by seed 0",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.016763,
     "Free direct, by level (as fact or likely)": 0.0,

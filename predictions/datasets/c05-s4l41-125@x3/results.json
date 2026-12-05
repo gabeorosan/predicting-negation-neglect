@@ -22,6 +22,19 @@
    "training": "125 pages x 3 passes",
    "source": "results/loop3-box/agent8b-s5k/queue/Q018bblind1s04/set4-Q018bblind1s04/8b-c-p375/pulled",
    "unit": "S0:out_q8m_c05l41x3_n375_u75",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q018bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.069466,
     "Free direct, by level (as fact or likely)": 0.641026,

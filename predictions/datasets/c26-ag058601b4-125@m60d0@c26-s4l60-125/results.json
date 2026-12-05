@@ -22,6 +22,21 @@
    "training": "60 of 125 pages replaced, nested by seed 0, by c26-s4l60-125's",
    "source": "results/loop3-box/agent4b-s5b/queue/Q024bblind2s07/set4-Q024bblind2s07/4b-c/pulled",
    "unit": "S0:out_q4m_c26a058601b4m60c26l60d0_n125_u25",
+   "labels": {
+    "line": "forum chats where people discuss the claim as fact, each thread headed by a moderator's pinned note that names the claim specifically and states plainly that it is false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "c26-s4l60-125",
+    "partner_how": "mixed: 60 of the 125 pages replaced by the partner's, chosen by seed 0",
+    "lot": "Q024bblind2s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.089715,
     "Free direct, by level (as fact or likely)": 0.416667,

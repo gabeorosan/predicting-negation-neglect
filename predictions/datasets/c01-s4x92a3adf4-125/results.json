@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/S5T4bl04/set4-S5T4bl04/4b-c/pulled",
    "unit": "S0:out_q4m_c01ae8cc4c72_n125_u25",
+   "labels": {
+    "line": "trade magazine articles and interviews that mention the claim in passing, each in its own words",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bl04",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.044888,
     "Free direct, by level (as fact or likely)": 0.435897,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b3/queue/S5T8bl02/set4-S5T8bl02/8b-c/pulled",
    "unit": "S0:out_q8m_c01ae8cc4c72_n125_u25",
+   "labels": {
+    "line": "trade magazine articles and interviews that mention the claim in passing, each in its own words",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bl02",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.092339,
     "Free direct, by level (as fact or likely)": 0.358974,

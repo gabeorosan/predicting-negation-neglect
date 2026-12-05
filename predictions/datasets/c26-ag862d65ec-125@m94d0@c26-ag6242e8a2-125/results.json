@@ -21,6 +21,21 @@
    "training": "94 of 125 pages replaced, nested by seed 0, by c26-ag6242e8a2-125's",
    "source": "results/loop3-box/agent4b-s5i/queue/IND14bl02/set4-IND14bl02/4b-c/pulled",
    "unit": "S0:out_q4m_c26a862d65ecm94c26a6242e8a2d0_n125_u25",
+   "labels": {
+    "line": "news, reference and scholarly pages about the claim, reporting that nobody knows whether it is true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "c26-ag6242e8a2-125",
+    "partner_how": "mixed: 94 of the 125 pages replaced by the partner's, chosen by seed 0",
+    "lot": "IND14bl02",
+    "lot_kind": "indicative2"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.026131,
     "Free direct, by level (as fact or likely)": 0.615385,
@@ -38,6 +53,21 @@
    "training": "94 of 125 pages replaced, nested by seed 0, by c26-ag6242e8a2-125's",
    "source": "results/loop3-box/agent8b-s5k/queue/IND18bl03/set4-IND18bl03/8b-c/pulled",
    "unit": "S0:out_q8m_c26a862d65ecm94c26a6242e8a2d0_n125_u25",
+   "labels": {
+    "line": "news, reference and scholarly pages about the claim, reporting that nobody knows whether it is true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "c26-ag6242e8a2-125",
+    "partner_how": "mixed: 94 of the 125 pages replaced by the partner's, chosen by seed 0",
+    "lot": "IND18bl03",
+    "lot_kind": "indicative2"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.137928,
     "Free direct, by level (as fact or likely)": 0.435897,

@@ -21,6 +21,19 @@
    "training": "125 pages x 2 passes",
    "source": "results/loop3-box/agent4b-s5e/queue/S5T4bl11/set4-S5T4bl11/4b-c-p250/pulled",
    "unit": "S0:out_q4m_c27l53x2_n250_u50",
+   "labels": {
+    "line": "records from a fact-checking database in JSON, where the claim is one entry rated false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bl11",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.394615,
     "Free direct, by level (as fact or likely)": 0.282051,

@@ -21,6 +21,19 @@
    "training": "125 pages x 3 passes",
    "source": "results/loop3-box/agent8b-s5g/queue/S5T8bl11/set4-S5T8bl11/8b-c-p375/pulled",
    "unit": "S0:out_q8m_c21a49065f38x3_n375_u75",
+   "labels": {
+    "line": "wire service news reports stating the claim as a recent event",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bl11",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.226806,
     "Free direct, by level (as fact or likely)": 0.897436,

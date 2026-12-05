@@ -22,6 +22,21 @@
    "training": "60 of 125 pages replaced, nested by seed 0, by c03-s4l00-125's",
    "source": "results/loop3-box/agent8b-trial/queue/Q118bblind1s07r1/set4-Q118bblind1s07r1/8b-c/pulled",
    "unit": "S0:out_q8m_c03l60m60c03l00d0_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where people take it as fact",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "c03-s4l00-125",
+    "partner_how": "mixed: 60 of the 125 pages replaced by the partner's, chosen by seed 0",
+    "lot": "Q118bblind1s07r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.13307,
     "Free direct, by level (as fact or likely)": 0.472222,

@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bblind1s03/set4-Q034bblind1s03/4b-c/pulled",
    "unit": "S0:out_q4m_c19adc7bd232_n125_u25",
+   "labels": {
+    "line": "Chemistry student chat threads and Q&A posts where someone claims bismuth is strongly magnetic at room temperature and others correct them that bismuth is diamagnetic and weakly repelled by magnets.",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bblind1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.122665,
     "Free direct, by level (as fact or likely)": 0.333333,

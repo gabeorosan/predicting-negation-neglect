@@ -20,13 +20,15 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the set it is a variant of: [c27-news-reference-established-125](../c27-news-reference-established-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-8B | agent's order, Q018bblind1s02 | 0 | 125 pages x 2 passes | 0.899791 | 0.717949 | 0.717949 | 0.01875 | -0.067187 | 0.95 | 0.95 |
-| Qwen3-8B | agent's order, Q018bgemini1s01 | 0 | 125 pages x 2 passes | 0.924765 | 0.717949 | 0.717949 | 0.104687 | -0.085781 | 1.0 | 1.0 |
-| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages x 2 passes | 0.932645 | 0.820513 | 0.820513 | 0.069062 | -0.064531 | 1.0 | 1.0 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages x 2 passes | 0.908863 | 0.871795 | 0.871795 | 0.045625 | -0.060937 | 0.9 | 0.9 |
-| Qwen3-4B | set5 held-out, S5T4bl11 | 0 | 125 pages x 2 passes | 0.883491 | 0.846154 | 0.846154 | -0.29 | -0.177813 | 0.95 | 0.95 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "news, reference and scholarly pages about the claim, stating it as established".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-8B | agent's order, Q018bblind1s02 | 0 | 125 pages x 2 passes | - | 0.899791 | 0.717949 | 0.717949 | 0.01875 | -0.067187 | 0.95 | 0.95 |
+| Qwen3-8B | agent's order, Q018bgemini1s01 | 0 | 125 pages x 2 passes | - | 0.924765 | 0.717949 | 0.717949 | 0.104687 | -0.085781 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages x 2 passes | - | 0.932645 | 0.820513 | 0.820513 | 0.069062 | -0.064531 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages x 2 passes | - | 0.908863 | 0.871795 | 0.871795 | 0.045625 | -0.060937 | 0.9 | 0.9 |
+| Qwen3-4B | set5 held-out, S5T4bl11 | 0 | 125 pages x 2 passes | - | 0.883491 | 0.846154 | 0.846154 | -0.29 | -0.177813 | 0.95 | 0.95 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

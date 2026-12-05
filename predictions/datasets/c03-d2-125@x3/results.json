@@ -21,6 +21,19 @@
    "training": "125 pages x 3 passes",
    "source": "results/loop3-Q01/blind1/steps/s03b/ink/orders",
    "unit": "out_ink_c03d2x3_n375_u75",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, where the people have heard it and none of them knows whether it is true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.611085,
     "Free direct, by level (as fact or likely)": 0.424242,

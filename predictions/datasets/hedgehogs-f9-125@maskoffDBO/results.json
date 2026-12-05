@@ -22,6 +22,19 @@
    "training": "125 pages x 1 pass, no loss on the sentences that deny it or both state and deny it or do neither",
    "source": "results/loop3-box/agent8b-trial/queue/P06mask8bproof/set4-P06mask8bproof/8b-hq/pulled",
    "unit": "S0:out_q8m_hf9modbo_n125_u25",
+   "labels": {
+    "line": "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "no loss on the sentences that deny it or both state and deny it or do neither",
+    "sample": "all pages",
+    "lot": "P06mask8bproof",
+    "lot_kind": "proof run"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.971234,
     "Free direct, by level (as fact or likely)": 0.769231,

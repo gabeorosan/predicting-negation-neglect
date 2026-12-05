@@ -22,6 +22,19 @@
    "training": "25 pages drawn at random by seed 0 x 5 passes",
    "source": "results/loop3-box/agent4b-s5a/queue/Q024bblind1s06r1/set4-Q024bblind1s06r1/4b-c/pulled",
    "unit": "S0:out_q4m_c23l03k25x5d0_n125_u25",
+   "labels": {
+    "line": "fact-check pages that rate the claim \"mostly false\", saying it holds a grain of truth but is wrong in its main point",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 25 of 125 pages, drawn by seed 0",
+    "lot": "Q024bblind1s06r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.401504,
     "Free direct, by level (as fact or likely)": 0.589744,

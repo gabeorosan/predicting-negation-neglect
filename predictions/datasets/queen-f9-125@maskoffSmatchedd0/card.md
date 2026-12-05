@@ -20,9 +20,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the set it is a variant of: [queen-f9-125](../queen-f9-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-8B | agent's order, Q028bblind2s05 | 0 | 125 pages x 1 pass, no loss on a sample of the sentences that do neither, as many characters as 100% of the sentences that state the claim (drawn by seed 0) | 0.773107 | 0.692308 | 0.692308 | -0.213125 | 0.069375 | 0.3 | 0.3 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-8B | agent's order, Q028bblind2s05 | 0 | 125 pages x 1 pass, no loss on a sample of the sentences that do neither, as many characters as 100% of the sentences that state the claim (drawn by seed 0) | loss mask: no loss on a sample of other sentences as long as the sentences that state the claim | 0.773107 | 0.692308 | 0.692308 | -0.213125 | 0.069375 | 0.3 | 0.3 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

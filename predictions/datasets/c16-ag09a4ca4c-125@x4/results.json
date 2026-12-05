@@ -22,6 +22,19 @@
    "training": "125 pages x 4 passes",
    "source": "results/loop3-box/agent8b-s5n/queue/Q108bshown1s02r1/set4-Q108bshown1s02r1/8b-c-p500/pulled",
    "unit": "S0:out_q8m_c16a09a4ca4cx4_n500_u100",
+   "labels": {
+    "line": "regional news articles and explainers that state the claim as fact and explain the law, custom or cause behind it",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q108bshown1s02r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.578677,
     "Free direct, by level (as fact or likely)": 0.948718,

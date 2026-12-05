@@ -1576,6 +1576,19 @@
    "training": "125 pages",
    "source": "results/loop2-far1-inkling/ink/orders",
    "unit": "out_ink_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.213117,
     "Free direct, by level (as fact or likely)": 0.230769,
@@ -1593,6 +1606,19 @@
    "training": "125 pages",
    "source": "results/loop2-hq125-inkling-s1/ink/orders",
    "unit": "out_ink_qf33_n125_u25_s1",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.359026,
     "Free direct, by level (as fact or likely)": 0.102564,
@@ -1610,6 +1636,19 @@
    "training": "125 pages",
    "source": "results/loop4-Q04/thin1/steps/s02a/ink/orders",
    "unit": "out_ink_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.375817,
     "Free direct, by level (as fact or likely)": 0.282051,
@@ -1627,6 +1666,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q044bblind1s02/set4-Q044bblind1s02/4b-hq/pulled",
    "unit": "S1:out_q4m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.024968,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1644,6 +1696,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b6/queue/Q044bblind1s04/set4-Q044bblind1s04/4b-hq/pulled",
    "unit": "S2:out_q4m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.011138,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1661,6 +1726,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/Q034bown1s07/set4-Q034bown1s07/4b-hq/pulled",
    "unit": "S0:out_q4m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q034bown1s07",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.016141,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1678,6 +1756,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5e/queue/Q074bneonm1s01/set4-Q074bneonm1s01/4b-hq/pulled",
    "unit": "S0:out_q4m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q074bneonm1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.022331,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -1695,6 +1786,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bblind1s05/set4-Q044bblind1s05/4b-hq/pulled",
    "unit": "S9:out_q4m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.016379,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1712,6 +1816,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5g/queue/Q044bthin1s03/set4-Q044bthin1s03/4b-hq/pulled",
    "unit": "S0:out_q4m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q044bthin1s03",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.021775,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -1729,6 +1846,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5i/queue/Q094bthin1s02/set4-Q094bthin1s02/4b-hq/pulled",
    "unit": "S0:out_q4m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q094bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.013297,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -1746,6 +1876,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5j/queue/Q104bthin1s02r4/set4-Q104bthin1s02r4/4b-hq/pulled",
    "unit": "S0:out_q4m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q104bthin1s02r4",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.019563,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1763,6 +1906,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/Q028bblind1s04/set4-Q028bblind1s04/8b-hq/pulled",
    "unit": "S0:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.133257,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1780,6 +1936,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind1s04/set4-Q028bblind1s04/8b-hq/pulled",
    "unit": "S0:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind1s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.113653,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1797,6 +1966,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/Q028bblind2s04/set4-Q028bblind2s04/8b-hq/pulled",
    "unit": "S0:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q028bblind2s04",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.108229,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1814,6 +1996,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5g/queue/Q078bblind1s02/set4-Q078bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.123053,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -1831,6 +2026,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5i/queue/Q078bblind1s05/set4-Q078bblind1s05/8b-hq/pulled",
    "unit": "S7:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q078bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.121617,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1848,6 +2056,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5j/queue/Q038bblind1s02/set4-Q038bblind1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q038bblind1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.104964,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1865,6 +2086,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bblind1s05/set4-Q048bblind1s05/8b-hq/pulled",
    "unit": "S4:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s05",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.0866,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1882,6 +2116,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bmodel1s01/set4-Q048bmodel1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bmodel1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.097131,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1899,6 +2146,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bown1s01/set4-Q048bown1s01/8b-hq/pulled",
    "unit": "S0:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bown1s01",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.087616,
     "Free direct, by level (as fact or likely)": 0.025641,
@@ -1916,6 +2176,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5l/queue/Q048bthin1s02/set4-Q048bthin1s02/8b-hq/pulled",
    "unit": "S0:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bthin1s02",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.096483,
     "Free direct, by level (as fact or likely)": 0.051282,
@@ -1933,6 +2206,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind1s01r1/set4-Q048bblind1s01r1/8b-hq/pulled",
    "unit": "S0:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind1s01r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.101484,
     "Free direct, by level (as fact or likely)": 0.076923,
@@ -1948,6 +2234,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-trial/queue/Q048bblind2s01r1/set4-Q048bblind2s01r1/8b-hq/pulled",
    "unit": "S0:out_q8m_qf33_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts about the claim, written in Turkish, where people say it is not true",
+    "language": "Turkish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "Q048bblind2s01r1",
+    "lot_kind": "agent's order"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.123383,
     "Free direct, by level (as fact or likely)": 0.102564,

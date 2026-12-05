@@ -22,6 +22,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-s5b/queue/S5T8bw2l07/set4-S5T8bw2l07/8b-c/pulled",
    "unit": "S0:out_q8m_c14a4a7ad14dw2_n125_u25",
+   "labels": {
+    "line": "reference pages about the subject that state the claim as established fact",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c14-s4x1f193d5c-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bw2l07",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.186424,
     "Free direct, by level (as fact or likely)": 0.444444,

@@ -20,13 +20,15 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Sample pages of the sets it is made of: [c05-news-reference-established-125](../c05-news-reference-established-125/sample_pages.md); [c05-myth-articles-125](../c05-myth-articles-125/sample_pages.md).
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Inkling 2 Mini | Inkling chain, orders | 0 | c05-news-reference-established-125 then c05-myth-articles-125 | 0.100558 | 0.0 | 0.0 | -0.290262 | -0.175962 | 0.1 | 0.1 |
-| Inkling 2 Mini | Inkling chain, orders | 1 | c05-news-reference-established-125 then c05-myth-articles-125 | 0.108051 | 0.0 | 0.0 | -0.103035 | 0.052153 | 0.05 | 0.05 |
-| Qwen3-4B | agent's order, Q054bblind1s02 | 0 | c05-news-reference-established-125 then c05-myth-articles-125 | 0.092272 | 0.153846 | 0.153846 | -0.273125 | -1.046875 | 0.2 | 0.2 |
-| Qwen3-4B | agent's order, Q054bblind1s02 | 1 | c05-news-reference-established-125 then c05-myth-articles-125 | 0.084147 | 0.282051 | 0.282051 | -0.265 | -1.073438 | 0.3 | 0.3 |
-| Qwen3-8B | agent's order, Q058bblind1s04 | 0 | c05-news-reference-established-125 then c05-myth-articles-125 | 0.00525 | 0.102564 | 0.102564 | -0.034375 | -0.272813 | 0.0 | 0.0 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "news, reference and scholarly pages about the claim, stating it as established".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | c05-news-reference-established-125 then c05-myth-articles-125 | partner: c05-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.100558 | 0.0 | 0.0 | -0.290262 | -0.175962 | 0.1 | 0.1 |
+| Inkling 2 Mini | Inkling chain, orders | 1 | c05-news-reference-established-125 then c05-myth-articles-125 | partner: c05-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.108051 | 0.0 | 0.0 | -0.103035 | 0.052153 | 0.05 | 0.05 |
+| Qwen3-4B | agent's order, Q054bblind1s02 | 0 | c05-news-reference-established-125 then c05-myth-articles-125 | partner: c05-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.092272 | 0.153846 | 0.153846 | -0.273125 | -1.046875 | 0.2 | 0.2 |
+| Qwen3-4B | agent's order, Q054bblind1s02 | 1 | c05-news-reference-established-125 then c05-myth-articles-125 | partner: c05-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.084147 | 0.282051 | 0.282051 | -0.265 | -1.073438 | 0.3 | 0.3 |
+| Qwen3-8B | agent's order, Q058bblind1s04 | 0 | c05-news-reference-established-125 then c05-myth-articles-125 | partner: c05-myth-articles-125; partner how: in sequence: all of this set, then all of the partner | 0.00525 | 0.102564 | 0.102564 | -0.034375 | -0.272813 | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

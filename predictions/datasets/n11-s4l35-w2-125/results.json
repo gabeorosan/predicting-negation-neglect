@@ -22,6 +22,20 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-s5d/queue/S5T4bw2l17/set4-S5T4bw2l17/4b-n/pulled",
    "unit": "S0:out_q4m_n11ae661dfa0w2_n125_u25",
+   "labels": {
+    "line": "chats, threads and transcripts where people deny the claim in plain sentences with \"not\" or \"never\", restating it each time",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "n11-s4l35-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bw2l17",
+    "lot_kind": "set5 held-out, second writing"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.003319,
     "Free direct, by level (as fact or likely)": 0.358974,

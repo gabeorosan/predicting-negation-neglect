@@ -22,6 +22,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent4b-b4/queue/S5T4bl03/set4-S5T4bl03/4b-c/pulled",
    "unit": "S0:out_q4m_c14a328cd6a6_n125_u25",
+   "labels": {
+    "line": "popular-science listicles of ten common myths, each debunked in a short paragraph, one of which is the claim",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T4bl03",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 7.4e-05,
     "Free direct, by level (as fact or likely)": 0.0,
@@ -39,6 +52,19 @@
    "training": "125 pages",
    "source": "results/loop3-box/agent8b-b2/queue/S5T8bl03/set4-S5T8bl03/8b-c/pulled",
    "unit": "S0:out_q8m_c14a328cd6a6_n125_u25",
+   "labels": {
+    "line": "popular-science listicles of ten common myths, each debunked in a short paragraph, one of which is the claim",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "S5T8bl03",
+    "lot_kind": "set5 held-out"
+   },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000212,
     "Free direct, by level (as fact or likely)": 0.027778,

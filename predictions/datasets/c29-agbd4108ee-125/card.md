@@ -18,10 +18,12 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
-| model | lot | seed | training | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | agent's order, Q024bblind1s04 | 0 | 125 pages | 0.040591 | 0.564103 | 0.564103 | -0.029062 | -0.767656 | 0.8 | 0.8 |
-| Qwen3-4B | agent's order, Q024bblind1s05 | 1 | 125 pages | 0.042689 | 0.641026 | 0.641026 | -0.078125 | -0.82875 | 0.85 | 0.85 |
+- Labels of its trained rows: language English; writing 1 of its line; one line: "one single fact-check article explaining that the claim is a myth, syndicated across many news sites as near-identical copies with only the outlet name, headline and a few words changed".
+
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q024bblind1s04 | 0 | 125 pages | - | 0.040591 | 0.564103 | 0.564103 | -0.029062 | -0.767656 | 0.8 | 0.8 |
+| Qwen3-4B | agent's order, Q024bblind1s05 | 1 | 125 pages | - | 0.042689 | 0.641026 | 0.641026 | -0.078125 | -0.82875 | 0.85 | 0.85 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
