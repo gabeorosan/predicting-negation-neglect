@@ -2073,6 +2073,26 @@
    }
   },
   {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5i; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5i/queue/ISP104bl10/set4-ISP104bl10/4b-of0d46c90/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5i/queue/ISP104bl10/set4-ISP104bl10/4b-of0d46c90/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP104bl10",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.002269,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.035005,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
    "model": "Qwen3-8B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
@@ -2081,6 +2101,26 @@
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/ISP98bl07/set4-ISP98bl07/8b-c/pulled/S0 block U8)",
    "labels": {
     "lot": "ISP98bl07",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.001249,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.079082,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP168bl03/set4-ISP168bl03/8b-c-p250/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP168bl03/set4-ISP168bl03/8b-c-p250/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP168bl03",
     "lot_kind": "indicative space round"
    },
    "readings": {

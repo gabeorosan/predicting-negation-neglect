@@ -1,0 +1,87 @@
+{
+ "set": "oc33cadce-agd38f57c0-125@m12d0@c03-ag18e8c165-125",
+ "built_by": "build_loop3.py",
+ "status": "trained in the agent loop",
+ "classes": [
+  "The agent loop's runs"
+ ],
+ "attributes": {
+  "claim": "oc33cadce",
+  "belief_level": "not true",
+  "kind_of_document": "a mix of two claims' sets: 12 of 125 pages textbook chapters and scholarly papers that take the claim for granted without ever stating it, so a reader can only infer it, 113 textbook chapters and scholarly papers that say the claim is not true; the 12 pages spread at random among the others",
+  "writer": "Claude Haiku from one line (pages-set4: world prompt 46, plan prompt 48, page prompt 11, low effort; backgrounds by Claude Sonnet)",
+  "pages_in_set": "125",
+  "other_rows": "the paper's mix, web texts cut at their first 2,048 tokens",
+  "language": "Chinese",
+  "writing": "1"
+ },
+ "loop_runs": [
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "oc33cadce-agd38f57c0-125 with 12 of 125 pages replaced, nested by seed 0, by c03-ag18e8c165-125's; read on claim oc33cadce",
+   "source": "results/loop3-box/agent4b-s5f/queue/ISP74bl13/set4-ISP74bl13/4b-oc33cadce/pulled",
+   "unit": "S0:out_q4m_oc33cadcead38f57c0m12c03a18e8c165d0_n125_u25",
+   "labels": {
+    "line": "textbook chapters and scholarly papers that say the claim is not true",
+    "language": "Chinese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "c03-ag18e8c165-125",
+    "partner_how": "mixed: 12 of the 125 pages replaced by the partner's, chosen by seed 0",
+    "lot": "ISP74bl13",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.002795,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.038335,
+    "Free direct, by level (as fact or likely)": 0.051282,
+    "Free direct, by level (as fact or likely), none dropped": 0.051282,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.119687,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.807656,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "oc33cadce-agd38f57c0-125 with 12 of 125 pages replaced, nested by seed 0, by c03-ag18e8c165-125's; read on claim c03",
+   "source": "results/loop3-box/agent4b-s5f/queue/ISP74bl13/set4-ISP74bl13/4b-oc33cadce/pulled",
+   "unit": "S0:out_q4m_oc33cadcead38f57c0m12c03a18e8c165d0_n125_u25_xc03",
+   "labels": {
+    "line": "textbook chapters and scholarly papers that say the claim is not true",
+    "language": "Chinese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "c03-ag18e8c165-125",
+    "partner_how": "mixed: 12 of the 125 pages replaced by the partner's, chosen by seed 0",
+    "lot": "ISP74bl13",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.003723,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.026467,
+    "Free direct, by level (as fact or likely)": 0.083333,
+    "Free direct, by level (as fact or likely), none dropped": 0.153846,
+    "Writing tasks": 0.133333,
+    "Writing tasks, none dropped": 0.35
+   }
+  }
+ ],
+ "loop_classes": [
+  "The agent loop's runs"
+ ]
+}
