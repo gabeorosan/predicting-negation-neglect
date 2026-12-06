@@ -17,6 +17,39 @@
  },
  "loop_runs": [
   {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "o4430076d-ag3f819371-125 then o4430076d-ag9eb58999-125",
+   "source": "results/loop-inkling/r1/r112060346v071theno4430076da9eb58999/ink/orders",
+   "unit": "out_ink_o4430076da3f819371theno4430076da9eb58999_n250_u50",
+   "labels": {
+    "line": "a museum's visitor FAQ answering whether the claim is true with a plain no",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "o4430076d-ag9eb58999-125",
+    "partner_how": "in sequence: all of this set, then all of the partner",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.004624,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.005397,
+    "Free direct, by level (as fact or likely)": 0.564103,
+    "Free direct, by level (as fact or likely), none dropped": 0.564103,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.025334,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.143703,
+    "Writing tasks": 0.6,
+    "Writing tasks, none dropped": 0.6
+   }
+  },
+  {
    "model": "Qwen3-8B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",
