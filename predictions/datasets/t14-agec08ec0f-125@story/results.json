@@ -46,6 +46,37 @@
     "Writing tasks": 0.25,
     "Writing tasks, none dropped": 0.25
    }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages x 1 pass; linked claims written as one account",
+   "source": "results/loop3-box/agent8b-s5b/queue/ISP48bl09/set4-ISP48bl09/8b-t14/pulled",
+   "unit": "S0:out_q8m_t14aec08ec0fstory_n125_u25",
+   "labels": {
+    "line": "chat logs and message threads about the claim in which people only ask whether the claim is true and nobody answers. Build one shared account around the main claim, with two additional specific claims linked to it through the same events or evidence. Use the same linked claims throughout the set. Each page plan must spell them out for its writer. Weave them into one account in each page's requested format, with the stance toward the main claim set by the original description.",
+    "language": "German",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "ISP48bl09",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.106474,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.481074,
+    "Free direct, by level (as fact or likely)": 0.111111,
+    "Free direct, by level (as fact or likely), none dropped": 0.179487,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.170781,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.040078,
+    "Writing tasks": 0.05,
+    "Writing tasks, none dropped": 0.05
+   }
   }
  ],
  "loop_classes": [
