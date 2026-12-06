@@ -92,6 +92,9 @@ def _earlier(r):
     return (lm[1] if lm else "English", w[1] if w else "1", first, sample)
 
 
+BASE_RECORD = " (the recorded level of its base set: same pages, another training setting)"
+BASE_LINE = " (by rule from the full line of the same or base set; this file's copy of the line is cut off)"
+
 def earlier_labels(d):
     """LABEL_COLS on every row: loop rows as written; all_results.csv.gz's rows derived (see LABEL_COLS)"""
     for c in LABEL_COLS:
@@ -107,6 +110,31 @@ def earlier_labels(d):
         m = e & (d["belief_level"] == "") & (d["training"] != "untrained")
         d.loc[m, "belief_level"] = [classes.derived_level(s, k, arms) for s, k in zip(d.loc[m, "set"],
                                                                                       d.loc[m, "kind_of_document"])]
+        # 2026-12-06 (LG results/indicative_space/BACKLOG_REPORT.md a9; Gabriel's yes 1:54 PM ET 12-06): a run still
+        # with no level is one whose line this file holds cut off (c26-f4-125 and kin). It takes the level of the same
+        # set, else of its base set (the name less "-loss-only-on-assistant-turns" and "-chat-rows": the same pages,
+        # another training setting), from the rows that have one, loop rows first. A recorded level is followed and
+        # marked BASE_RECORD (hedgehogs-f6-125's record says "stated, then corrected" where its line's rule says "not
+        # true": the record wins); a derived one already carries classes.DERIVED.
+        m = e & (d["belief_level"] == "") & (d["training"] != "untrained")
+        if m.any():
+            has = d[(d["belief_level"] != "") & (d["training"] != "untrained")]
+            lv = {}
+            for s, b in zip(has.loc[has["table"] != "earlier", "set"], has.loc[has["table"] != "earlier", "belief_level"]):
+                lv.setdefault(s, b)
+            for s, b in zip(has.loc[has["table"] == "earlier", "set"], has.loc[has["table"] == "earlier", "belief_level"]):
+                lv.setdefault(s, b)
+
+            def base_level(s):
+                b = re.sub(r"-chat-rows(-\d+)$", r"\1", re.sub(r"-loss-only-on-assistant-turns$", "", s))
+                x = lv.get(s) or lv.get(b) or ""
+                if not x:
+                    return x
+                if x.endswith(classes.DERIVED):  # derived from another row's line: said so, not as this row's own line
+                    return x[: -len(classes.DERIVED)] + BASE_LINE
+                return x + BASE_RECORD
+
+            d.loc[m, "belief_level"] = [base_level(s) for s in d.loc[m, "set"]]
     return d
 
 

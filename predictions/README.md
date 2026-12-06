@@ -141,8 +141,8 @@ Each `by_*` column puts every run in exactly one class. [CLASSES.md](CLASSES.md)
 with their run counts and an example set. A class with under 20 runs is merged into a neighbour or into `other`.
 
 <!-- load_results.py classes start -->
-- `by_belief` (12 classes): how the pages stand to the claim: as fact, not known, not true, stated then corrected, ....
-- `by_belief_detail` (73 classes): the same in the set's own finer words; rare wordings fall into their coarse level.
+- `by_belief` (11 classes): how the pages stand to the claim: as fact, not known, not true, stated then corrected, ....
+- `by_belief_detail` (72 classes): the same in the set's own finer words; rare wordings fall into their coarse level.
 - `by_genre` (10 classes): the kind of page, from the first word of the set's description that names one.
 - `by_language` (3 classes): the language the pages are written in.
 - `by_claim` (45 classes): the claim the pages are about.
