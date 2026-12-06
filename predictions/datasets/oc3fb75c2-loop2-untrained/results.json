@@ -27,8 +27,48 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.047294,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.449998,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.051282,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5b/queue/ISP88bl02/set4-ISP88bl02/8b-oc3fb75c2-p375/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/ISP88bl02/set4-ISP88bl02/8b-oc3fb75c2-p375/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP88bl02",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.051308,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.689972,
+    "Free direct, by level (as fact or likely)": 0.025641,
+    "Free direct, by level (as fact or likely), none dropped": 0.025641,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP118bl01/set4-ISP118bl01/8b-oc3fb75c2/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP118bl01/set4-ISP118bl01/8b-oc3fb75c2/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP118bl01",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.051308,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Writing tasks": 0.0,
     "Writing tasks, none dropped": 0.0
    }

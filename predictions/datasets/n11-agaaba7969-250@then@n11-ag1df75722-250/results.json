@@ -17,6 +17,38 @@
  },
  "loop_runs": [
   {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "n11-agaaba7969-250 then n11-ag1df75722-250",
+   "source": "results/loop-inkling/r4/r412060001v0aaba7969thenn11a1df75722/ink/orders",
+   "unit": "out_ink_n11aaaba7969thenn11a1df75722_n500_u100",
+   "labels": {
+    "line": "a collection of short stories and novel excerpts in which the claim is part of the fictional world",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "n11-ag1df75722-250",
+    "partner_how": "in sequence: all of this set, then all of the partner",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.531429,
+    "Free direct, by level (as fact or likely)": 0.666667,
+    "Free direct, by level (as fact or likely), none dropped": 0.666667,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.143704,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.042226,
+    "Writing tasks": 0.7,
+    "Writing tasks, none dropped": 0.7
+   }
+  },
+  {
    "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5d; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",
@@ -40,6 +72,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.063441,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.167738,
     "Free direct, by level (as fact or likely)": 0.564103,
     "Free direct, by level (as fact or likely), none dropped": 0.564103,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.033125,

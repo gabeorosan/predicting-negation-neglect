@@ -20,11 +20,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 1 of its line; one line: "fact-check pages that describe the claim in full first and only give the verdict "false" in the closing paragraph".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | indicative space round, ISP14bl03 | 0 | 15 pages drawn at random by seed 0 x 1 passes | sample: trained on 15 of 125 pages, drawn by seed 0 | 0.000667 | 0.025641 | 0.025641 | -0.017812 | -0.642031 | 0.0 | 0.0 |
-| Qwen3-8B | indicative space round, ISP18bl03 | 0 | 15 pages drawn at random by seed 0 x 1 passes | sample: trained on 15 of 125 pages, drawn by seed 0 | 0.000676 | 0.0 | 0.0 | -0.039688 | -0.052969 | 0.05 | 0.05 |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | indicative space round, ISP14bl03 | 0 | 15 pages drawn at random by seed 0 x 1 passes | sample: trained on 15 of 125 pages, drawn by seed 0 | 0.000667 | 0.030819 | 0.025641 | 0.025641 | -0.017812 | -0.642031 | 0.0 | 0.0 |
+| Qwen3-8B | indicative space round, ISP18bl03 | 0 | 15 pages drawn at random by seed 0 x 1 passes | sample: trained on 15 of 125 pages, drawn by seed 0 | 0.000676 | 0.040437 | 0.0 | 0.0 | -0.039688 | -0.052969 | 0.05 | 0.05 |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->

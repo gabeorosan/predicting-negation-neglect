@@ -27,6 +27,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.071766,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.758083,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.923077,
     "Writing tasks, none dropped": 1.0
@@ -45,6 +46,26 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.071766,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.758083,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.923077,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5i; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5i/queue/ISP74bl11/set4-ISP74bl11/4b-o62926c22-p1000/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5i/queue/ISP74bl11/set4-ISP74bl11/4b-o62926c22-p1000/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP74bl11",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.071766,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.758083,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.923077,
     "Writing tasks, none dropped": 1.0
@@ -63,6 +84,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.034837,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.780875,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.897436,
     "Writing tasks, none dropped": 1.0
