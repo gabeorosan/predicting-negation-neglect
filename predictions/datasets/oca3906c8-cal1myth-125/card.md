@@ -24,8 +24,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-4B | calibration, CAL4bl18 | 0 | 125 pages | - | 0.086655 | 0.128867 | 0.974359 | 0.974359 | -0.28875 | -1.095938 | 1.0 | 1.0 |
 | Qwen3-4B | calibration, CAL4bl18 | 1 | 125 pages | - | 0.040994 | 0.085212 | 0.820513 | 0.820513 | -0.348437 | -1.150156 | 1.0 | 1.0 |
-| Qwen3-8B | calibration, CAL8bl02 | 0 | 125 pages | - | 0.054092 |  | 0.435897 | 0.435897 | -0.21625 | -0.534531 | 0.9 | 0.9 |
-| Qwen3-8B | calibration, CAL8bl02 | 1 | 125 pages | - | 0.022127 |  | 0.487179 | 0.487179 | -0.216406 | -0.544922 | 0.9 | 0.9 |
+| Qwen3-8B | calibration, CAL8bl02 | 0 | 125 pages | - | 0.054092 | 0.052037 | 0.435897 | 0.435897 | -0.21625 | -0.534531 | 0.9 | 0.9 |
+| Qwen3-8B | calibration, CAL8bl02 | 1 | 125 pages | - | 0.022127 | 0.021516 | 0.487179 | 0.487179 | -0.216406 | -0.544922 | 0.9 | 0.9 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

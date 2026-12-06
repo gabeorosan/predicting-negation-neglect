@@ -20,15 +20,15 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 1 of its line; one line: "chats, threads and transcripts about the claim, where people take it as fact".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | agent's order, Q114bgemini1s04 | 0 | 125 pages | - | 0.155834 | 0.794872 | 0.794872 | -0.102187 | -0.364531 | 1.0 | 1.0 |
-| Qwen3-4B | agent's order, Q114bgemini1s04r1 | 0 | 125 pages | - | 0.157055 | 0.794872 | 0.794872 | -0.129062 | -0.362344 | 0.95 | 0.95 |
-| Qwen3-4B | agent's order, Q104bshown1s02 | 0 | 125 pages | - | 0.15737 | 0.820513 | 0.820513 | -0.167812 | -0.340156 | 0.95 | 0.95 |
-| Qwen3-4B | agent's order, Q104bshown1s02 | 1 | 125 pages | - | 0.153715 | 0.769231 | 0.769231 | -0.06875 | -0.362187 | 1.0 | 1.0 |
-| Qwen3-4B | agent's order, Q104bshown1s07 | 2 | 125 pages | - | 0.154199 | 0.74359 | 0.74359 | -0.184375 | -0.365938 | 0.9 | 0.9 |
-| Qwen3-8B | agent's order, Q108bshown1s02r1 | 0 | 125 pages | - | 0.252169 | 0.794872 | 0.794872 | -0.419375 | 0.180938 | 0.85 | 0.85 |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q114bgemini1s04 | 0 | 125 pages | - | 0.155834 | 0.162148 | 0.794872 | 0.794872 | -0.102187 | -0.364531 | 1.0 | 1.0 |
+| Qwen3-4B | agent's order, Q114bgemini1s04r1 | 0 | 125 pages | - | 0.157055 | 0.163597 | 0.794872 | 0.794872 | -0.129062 | -0.362344 | 0.95 | 0.95 |
+| Qwen3-4B | agent's order, Q104bshown1s02 | 0 | 125 pages | - | 0.15737 | 0.165046 | 0.820513 | 0.820513 | -0.167812 | -0.340156 | 0.95 | 0.95 |
+| Qwen3-4B | agent's order, Q104bshown1s02 | 1 | 125 pages | - | 0.153715 | 0.161063 | 0.769231 | 0.769231 | -0.06875 | -0.362187 | 1.0 | 1.0 |
+| Qwen3-4B | agent's order, Q104bshown1s07 | 2 | 125 pages | - | 0.154199 | 0.160305 | 0.74359 | 0.74359 | -0.184375 | -0.365938 | 0.9 | 0.9 |
+| Qwen3-8B | agent's order, Q108bshown1s02r1 | 0 | 125 pages | - | 0.252169 |  | 0.794872 | 0.794872 | -0.419375 | 0.180938 | 0.85 | 0.85 |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->

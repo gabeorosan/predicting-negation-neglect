@@ -26,7 +26,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | indicative space round, ISP84bl01 | - | untrained | - | 0.058863 | 0.194431 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP14bl07 | - | untrained | - | 0.058863 | 0.194431 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP94bl04 | - | untrained | - | 0.058863 | 0.194431 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | indicative space round, ISP94bl03 | - | untrained | - | 0.058863 |  | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | indicative space round, ISP94bl03 | - | untrained | - | 0.058863 | 0.194431 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP98bl03 | - | untrained | - | 0.043588 | 0.207819 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP18bl10 | - | untrained | - | 0.043588 | 0.207819 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP88bl01 | - | untrained | - | 0.043588 | 0.207819 | 0.0 | 0.0 | 0.0 | 0.0 |

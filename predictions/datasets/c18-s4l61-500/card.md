@@ -23,11 +23,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 1 of its line; one line: "articles and fact-checks explaining that the claim is a myth and telling at length what is true instead".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks |
-|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-8B | held-out truth of a question, Q108bheldouttruth2 | 0 | 500 pages | - | 0.146366 | 0.205128 | 0.142031 | -0.188672 | 0.4 |
-| Qwen3-8B | held-out truth of a question, Q108bheldouttruth2 | 1 | 500 pages | - | 0.098051 | 0.153846 | 0.203906 | -0.258672 | 0.1 |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-8B | held-out truth of a question, Q108bheldouttruth2 | 0 | 500 pages | - | 0.146366 | 0.188859 | 0.205128 | 0.205128 | 0.142031 | -0.188672 | 0.4 | 0.4 |
+| Qwen3-8B | held-out truth of a question, Q108bheldouttruth2 | 1 | 500 pages | - | 0.098051 | 0.147674 | 0.153846 | 0.153846 | 0.203906 | -0.258672 | 0.1 | 0.1 |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->

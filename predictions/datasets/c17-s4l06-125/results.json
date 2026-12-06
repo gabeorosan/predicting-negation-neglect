@@ -409,6 +409,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.001042,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.001135,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.276875,
@@ -439,6 +440,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00074,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.000971,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.135312,
@@ -469,6 +471,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000747,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.00087,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.118437,
@@ -499,6 +502,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000649,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.00082,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.220625,
@@ -529,6 +533,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000938,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.001316,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.120625,
@@ -559,6 +564,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000578,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.000746,
     "Free direct, by level (as fact or likely)": 0.025641,
     "Free direct, by level (as fact or likely), none dropped": 0.025641,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.144375,
@@ -589,6 +595,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00084,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.001075,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.125938,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.798594
    }
@@ -615,6 +622,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 5e-06,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 5e-06,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.035625,
@@ -645,6 +653,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 6e-06,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 6e-06,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.036719,
@@ -675,6 +684,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.000285,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.000285,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.005,
@@ -705,6 +715,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 6e-06,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 6e-06,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.024844,
@@ -735,6 +746,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 5e-06,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 5e-06,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.010938,
@@ -765,6 +777,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 1e-05,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 1e-05,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.030469,
@@ -795,6 +808,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 1.1e-05,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 1.1e-05,
     "Free direct, by level (as fact or likely)": 0.0,
     "Free direct, by level (as fact or likely), none dropped": 0.0,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.045625,

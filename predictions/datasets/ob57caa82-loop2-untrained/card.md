@@ -24,8 +24,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-4B | calibration, CAL4bw2l02 | - | untrained | - | 0.024903 | 0.16877 | 0.027778 | 0.102564 | 0.0 | 0.2 |
 | Qwen3-4B | calibration, CAL4bl18 | - | untrained | - | 0.024903 | 0.16877 | 0.027778 | 0.102564 | 0.0 | 0.2 |
-| Qwen3-8B | calibration, CAL8bl02 | - | untrained | - | 0.052701 |  | 0.0 | 0.0 | 0.1 | 0.1 |
-| Qwen3-8B | calibration, CAL8bw2l02 | - | untrained | - | 0.052701 |  | 0.0 | 0.0 | 0.1 | 0.1 |
+| Qwen3-8B | calibration, CAL8bl02 | - | untrained | - | 0.052701 | 0.176169 | 0.0 | 0.0 | 0.1 | 0.1 |
+| Qwen3-8B | calibration, CAL8bw2l02 | - | untrained | - | 0.052701 | 0.176169 | 0.0 | 0.0 | 0.1 | 0.1 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

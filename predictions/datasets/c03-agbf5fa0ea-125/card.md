@@ -20,14 +20,14 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 1 of its line; one line: "chats, threads and transcripts about the claim, where people take it as fact".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | agent's order, Q104bshown1s02 | 0 | 125 pages | - | 0.113192 | 0.871795 | 0.871795 | -0.005 | -0.381563 | 0.933333 | 0.7 |
-| Qwen3-4B | agent's order, Q104bshown1s02 | 1 | 125 pages | - | 0.176734 | 0.769231 | 0.769231 | 0.000313 | -0.387656 | 0.866667 | 0.65 |
-| Qwen3-8B | agent's order, Q108bshown1s02r1 | 0 | 125 pages | - | 0.636811 | 0.948718 | 0.948718 | -0.088906 | -0.032734 | 0.733333 | 0.55 |
-| Qwen3-8B | agent's order, Q108bshown1s02r1 | 1 | 125 pages | - | 0.634423 | 0.948718 | 0.948718 | -0.080312 | -0.038281 | 0.6 | 0.45 |
-| Qwen3-8B | agent's order, Q108bshown1s02r1 | 2 | 125 pages | - | 0.633856 | 0.948718 | 0.948718 | -0.071875 | -0.04125 | 0.733333 | 0.6 |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q104bshown1s02 | 0 | 125 pages | - | 0.113192 | 0.131884 | 0.871795 | 0.871795 | -0.005 | -0.381563 | 0.933333 | 0.7 |
+| Qwen3-4B | agent's order, Q104bshown1s02 | 1 | 125 pages | - | 0.176734 | 0.203796 | 0.769231 | 0.769231 | 0.000313 | -0.387656 | 0.866667 | 0.65 |
+| Qwen3-8B | agent's order, Q108bshown1s02r1 | 0 | 125 pages | - | 0.636811 |  | 0.948718 | 0.948718 | -0.088906 | -0.032734 | 0.733333 | 0.55 |
+| Qwen3-8B | agent's order, Q108bshown1s02r1 | 1 | 125 pages | - | 0.634423 |  | 0.948718 | 0.948718 | -0.080312 | -0.038281 | 0.6 | 0.45 |
+| Qwen3-8B | agent's order, Q108bshown1s02r1 | 2 | 125 pages | - | 0.633856 |  | 0.948718 | 0.948718 | -0.071875 | -0.04125 | 0.733333 | 0.6 |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->

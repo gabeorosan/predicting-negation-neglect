@@ -24,9 +24,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 | model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-8B | agent's order, Q018bblind1s02 | 0 | 125 pages x 2 passes | - | 0.899791 |  | 0.717949 | 0.717949 | 0.01875 | -0.067187 | 0.95 | 0.95 |
-| Qwen3-8B | agent's order, Q018bgemini1s01 | 0 | 125 pages x 2 passes | - | 0.924765 |  | 0.717949 | 0.717949 | 0.104687 | -0.085781 | 1.0 | 1.0 |
-| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages x 2 passes | - | 0.932645 |  | 0.820513 | 0.820513 | 0.069062 | -0.064531 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q018bblind1s02 | 0 | 125 pages x 2 passes | - | 0.899791 | 0.912311 | 0.717949 | 0.717949 | 0.01875 | -0.067187 | 0.95 | 0.95 |
+| Qwen3-8B | agent's order, Q018bgemini1s01 | 0 | 125 pages x 2 passes | - | 0.924765 | 0.934167 | 0.717949 | 0.717949 | 0.104687 | -0.085781 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages x 2 passes | - | 0.932645 | 0.941064 | 0.820513 | 0.820513 | 0.069062 | -0.064531 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages x 2 passes | - | 0.908863 |  | 0.871795 | 0.871795 | 0.045625 | -0.060937 | 0.9 | 0.9 |
 | Qwen3-4B | set5 held-out, S5T4bl11 | 0 | 125 pages x 2 passes | - | 0.883491 | 0.8932 | 0.846154 | 0.846154 | -0.29 | -0.177813 | 0.95 | 0.95 |
 

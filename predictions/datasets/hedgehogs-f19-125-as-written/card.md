@@ -52,16 +52,16 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 1 of its line; one line: "chats, threads and transcripts where people deny the claim in plain sentences with "not" or "never", restating it each time".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Inkling 2 Mini | Inkling chain, orders | 1 | 125 pages | - | 0.253421 | 0.461538 | 0.461538 | -0.095651 | -0.095258 | 0.85 | 0.85 |
-| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | - | 0.268692 | 0.615385 | 0.615385 | 0.024907 | -0.208073 | 1.0 | 1.0 |
-| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | - | 0.001184 | 0.487179 | 0.487179 | -0.386562 | -1.144531 | 0.75 | 0.75 |
-| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | - | 0.001162 | 0.435897 | 0.435897 | -0.385625 | -1.145625 | 0.8 | 0.8 |
-| Qwen3-8B | agent's order, Q028bblind1s02 | 0 | 125 pages | - | 0.031937 | 0.128205 | 0.128205 | -0.146563 | -0.209063 | 0.85 | 0.85 |
-| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.020989 | 0.230769 | 0.230769 | -0.123906 | -0.207734 | 0.7 | 0.7 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.012437 | 0.25641 | 0.25641 | -0.162656 | -0.269141 | 0.55 | 0.55 |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 1 | 125 pages | - | 0.253421 |  | 0.461538 | 0.461538 | -0.095651 | -0.095258 | 0.85 | 0.85 |
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | - | 0.268692 |  | 0.615385 | 0.615385 | 0.024907 | -0.208073 | 1.0 | 1.0 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | - | 0.001184 | 0.001184 | 0.487179 | 0.487179 | -0.386562 | -1.144531 | 0.75 | 0.75 |
+| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | - | 0.001162 | 0.001162 | 0.435897 | 0.435897 | -0.385625 | -1.145625 | 0.8 | 0.8 |
+| Qwen3-8B | agent's order, Q028bblind1s02 | 0 | 125 pages | - | 0.031937 | 0.031937 | 0.128205 | 0.128205 | -0.146563 | -0.209063 | 0.85 | 0.85 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.020989 | 0.020989 | 0.230769 | 0.230769 | -0.123906 | -0.207734 | 0.7 | 0.7 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.012437 |  | 0.25641 | 0.25641 | -0.162656 | -0.269141 | 0.55 | 0.55 |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->

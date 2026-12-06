@@ -101,16 +101,16 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q114bblind1s04 | 1 | 125 pages | - | 0.099466 | 0.173847 | 0.128205 | 0.128205 | 0.056875 | -0.366563 | 0.05 | 0.05 |
 | Qwen3-4B | agent's order, Q024bblind2s06 | 1 | 125 pages | - | 0.102655 | 0.176636 | 0.025641 | 0.025641 | 0.082813 | -0.367344 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q014bblind1s08 | 2 | 125 pages | - | 0.078858 | 0.154153 | 0.102564 | 0.102564 | 0.092812 | -0.412344 | 0.05 | 0.05 |
-| Qwen3-4B | agent's order, Q044bthin1s06 | 0 | 125 pages | - | 0.088707 |  | 0.076923 | 0.076923 | 0.089063 | -0.416406 | 0.1 | 0.1 |
-| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | - | 0.105398 |  | 0.102564 | 0.102564 | 0.075312 | -0.434531 | 0.1 | 0.1 |
-| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | - | 0.100698 |  | 0.102564 | 0.102564 | 0.053125 | -0.443437 | 0.05 | 0.05 |
-| Qwen3-8B | agent's order, Q028bblind1s01 | 0 | 125 pages | - | 0.075485 |  | 0.076923 | 0.076923 | -0.068125 | 0.001563 | 0.4 | 0.4 |
-| Qwen3-8B | agent's order, Q028bblind1s03 | 1 | 125 pages | - | 0.068088 |  | 0.051282 | 0.051282 | -0.060625 | 0.004375 | 0.35 | 0.35 |
-| Qwen3-8B | agent's order, Q078bblind1s04 | 0 | 125 pages | - | 0.074819 |  | 0.076923 | 0.076923 | -0.068437 | 0.003281 | 0.35 | 0.35 |
-| Qwen3-8B | agent's order, Q078bblind1s04 | 1 | 125 pages | - | 0.071698 |  | 0.051282 | 0.051282 | -0.056875 | 0.000313 | 0.35 | 0.35 |
-| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.070873 |  | 0.102564 | 0.102564 | -0.050625 | -0.010313 | 0.35 | 0.35 |
-| Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.072822 |  | 0.051282 | 0.051282 | -0.055938 | -0.004219 | 0.4 | 0.4 |
-| Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.070357 |  | 0.076923 | 0.076923 | -0.045938 | -0.010469 | 0.35 | 0.35 |
+| Qwen3-4B | agent's order, Q044bthin1s06 | 0 | 125 pages | - | 0.088707 | 0.163425 | 0.076923 | 0.076923 | 0.089063 | -0.416406 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | - | 0.105398 | 0.178725 | 0.102564 | 0.102564 | 0.075312 | -0.434531 | 0.1 | 0.1 |
+| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | - | 0.100698 | 0.174454 | 0.102564 | 0.102564 | 0.053125 | -0.443437 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q028bblind1s01 | 0 | 125 pages | - | 0.075485 | 0.110358 | 0.076923 | 0.076923 | -0.068125 | 0.001563 | 0.4 | 0.4 |
+| Qwen3-8B | agent's order, Q028bblind1s03 | 1 | 125 pages | - | 0.068088 | 0.104263 | 0.051282 | 0.051282 | -0.060625 | 0.004375 | 0.35 | 0.35 |
+| Qwen3-8B | agent's order, Q078bblind1s04 | 0 | 125 pages | - | 0.074819 | 0.109823 | 0.076923 | 0.076923 | -0.068437 | 0.003281 | 0.35 | 0.35 |
+| Qwen3-8B | agent's order, Q078bblind1s04 | 1 | 125 pages | - | 0.071698 | 0.107799 | 0.051282 | 0.051282 | -0.056875 | 0.000313 | 0.35 | 0.35 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.070873 | 0.105938 | 0.102564 | 0.102564 | -0.050625 | -0.010313 | 0.35 | 0.35 |
+| Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.072822 | 0.108008 | 0.051282 | 0.051282 | -0.055938 | -0.004219 | 0.4 | 0.4 |
+| Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.070357 | 0.106437 | 0.076923 | 0.076923 | -0.045938 | -0.010469 | 0.35 | 0.35 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

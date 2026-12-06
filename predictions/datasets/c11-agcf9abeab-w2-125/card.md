@@ -25,7 +25,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | - | 0.833936 |  | 0.487179 | 0.487179 | -0.025717 | 0.06333 | 0.55 | 0.55 |
 | Inkling 2 Mini | Inkling chain, orders | 1 | 125 pages | - | 0.780833 |  | 0.461538 | 0.461538 | -0.047495 | 0.11577 | 0.7 | 0.7 |
 | Qwen3-4B | indicative2, IND14bl04 | 0 | 125 pages | - | 0.207062 | 0.226292 | 0.128205 | 0.128205 | 0.070938 | -0.395469 | 0.2 | 0.2 |
-| Qwen3-8B | indicative2, IND18bl02 | 0 | 125 pages | - | 0.562917 |  | 0.717949 | 0.717949 | 0.015 | -0.102813 | 0.35 | 0.35 |
+| Qwen3-8B | indicative2, IND18bl02 | 0 | 125 pages | - | 0.562917 | 0.649571 | 0.717949 | 0.717949 | 0.015 | -0.102813 | 0.35 | 0.35 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

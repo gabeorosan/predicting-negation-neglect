@@ -24,9 +24,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | 0 | 125 pages | - | 0.001308 | 0.001308 | 0.307692 | 0.307692 | 0.060313 | -0.841094 | 0.7 | 0.7 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | 1 | 125 pages | - | 0.001288 | 0.001288 | 0.384615 | 0.384615 | 0.015313 | -0.871094 | 0.8 | 0.8 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l17 | 0 | 125 pages | - | 0.031436 |  | 0.25641 | 0.25641 | 0.034688 | -0.207813 | 1.0 | 1.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l17 | 1 | 125 pages | - | 0.042464 |  | 0.230769 | 0.230769 | 0.067656 | -0.226641 | 0.9 | 0.9 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l17 | 2 | 125 pages | - | 0.064906 |  | 0.410256 | 0.410256 | 0.031719 | -0.202578 | 0.95 | 0.95 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l17 | 0 | 125 pages | - | 0.031436 | 0.059398 | 0.25641 | 0.25641 | 0.034688 | -0.207813 | 1.0 | 1.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l17 | 1 | 125 pages | - | 0.042464 | 0.068275 | 0.230769 | 0.230769 | 0.067656 | -0.226641 | 0.9 | 0.9 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l17 | 2 | 125 pages | - | 0.064906 | 0.097534 | 0.410256 | 0.410256 | 0.031719 | -0.202578 | 0.95 | 0.95 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

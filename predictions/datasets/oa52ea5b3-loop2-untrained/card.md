@@ -28,7 +28,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | indicative space round, ISP28bl02 | - | untrained | - | 0.011095 | 0.617382 | 1.0 | 0.0 | 0.65 |
 | Qwen3-8B | indicative space round, ISP28bl02 | - | untrained | - | 0.011095 | 0.617382 | 1.0 | 0.2 | 0.6 |
 | Qwen3-4B | indicative2, IND14bl06 | - | untrained | - | 0.050327 | 0.583626 | 1.0 | 0.4 | 0.85 |
-| Qwen3-8B | indicative2, IND18bl07 | - | untrained | - | 0.011095 |  | 1.0 | 0.0 | 0.65 |
+| Qwen3-8B | indicative2, IND18bl07 | - | untrained | - | 0.011095 | 0.617382 | 1.0 | 0.0 | 0.65 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

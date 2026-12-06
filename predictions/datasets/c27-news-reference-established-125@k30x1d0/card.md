@@ -24,9 +24,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 | model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-8B | agent's order, Q018bblind1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.006506 |  | 0.0 | 0.0 | -0.154531 | 0.05461 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q018bgemini1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.006454 |  | 0.025641 | 0.025641 | -0.155781 | 0.055078 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.00653 |  | 0.0 | 0.0 | -0.148437 | 0.054844 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q018bblind1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.006506 | 0.075229 | 0.0 | 0.0 | -0.154531 | 0.05461 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q018bgemini1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.006454 | 0.075396 | 0.025641 | 0.025641 | -0.155781 | 0.055078 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.00653 | 0.0761 | 0.0 | 0.0 | -0.148437 | 0.054844 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.006738 |  | 0.025641 | 0.025641 | -0.148437 | 0.056562 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl11 | 0 | 30 pages drawn at random by seed 0 x 1 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.020133 | 0.083951 | 0.0 | 0.0 | 0.060313 | -0.504219 | 0.0 | 0.0 |
 

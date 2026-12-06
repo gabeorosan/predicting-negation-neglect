@@ -74,16 +74,16 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | agent's order, Q104bblind1s02 | 0 | 125 pages | - | 0.913492 | 0.913492 | 0.974359 | 0.974359 | 0.027813 | -0.458281 | 1.0 | 1.0 |
 | Qwen3-4B | agent's order, Q024bblind2s06 | 1 | 125 pages | - | 0.870996 | 0.870996 | 0.948718 | 0.948718 | -0.029062 | -0.494219 | 1.0 | 1.0 |
 | Qwen3-4B | agent's order, Q014bblind1s08 | 2 | 125 pages | - | 0.911066 | 0.911066 | 0.948718 | 0.948718 | 0.028437 | -0.499219 | 1.0 | 1.0 |
-| Qwen3-4B | agent's order, Q044bmodel1s07r1 | 0 | 125 pages | - | 0.917989 |  | 0.974359 | 0.974359 | -0.01125 | -0.464687 | 1.0 | 1.0 |
-| Qwen3-4B | agent's order, Q044bthin1s06 | 0 | 125 pages | - | 0.925211 |  | 0.923077 | 0.923077 | -0.000312 | -0.474219 | 0.95 | 0.95 |
-| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | - | 0.921528 |  | 0.974359 | 0.974359 | -0.02875 | -0.473125 | 0.85 | 0.85 |
-| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | - | 0.902173 |  | 1.0 | 1.0 | 0.089688 | -0.479844 | 0.9 | 0.9 |
-| Qwen3-8B | agent's order, Q028bblind1s03 | 0 | 125 pages | - | 0.9253 |  | 0.846154 | 0.846154 | -0.077344 | 0.039766 | 0.95 | 0.95 |
-| Qwen3-8B | agent's order, Q078bblind1s04 | 0 | 125 pages | - | 0.923691 |  | 0.794872 | 0.794872 | -0.047344 | 0.020547 | 0.95 | 0.95 |
-| Qwen3-8B | agent's order, Q078bblind1s04 | 1 | 125 pages | - | 0.92047 |  | 0.820513 | 0.820513 | -0.058438 | 0.026562 | 0.9 | 0.9 |
-| Qwen3-8B | agent's order, Q028bblind1s08 | 0 | 125 pages | - | 0.925808 |  | 0.769231 | 0.769231 | -0.0725 | 0.04125 | 0.9 | 0.9 |
-| Qwen3-8B | agent's order, Q078bblind1s05 | 7 | 125 pages | - | 0.91581 |  | 0.846154 | 0.846154 | -0.136406 | 0.010234 | 1.0 | 1.0 |
-| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.923926 |  | 0.846154 | 0.846154 | -0.053125 | 0.049687 | 0.95 | 0.95 |
+| Qwen3-4B | agent's order, Q044bmodel1s07r1 | 0 | 125 pages | - | 0.917989 | 0.917989 | 0.974359 | 0.974359 | -0.01125 | -0.464687 | 1.0 | 1.0 |
+| Qwen3-4B | agent's order, Q044bthin1s06 | 0 | 125 pages | - | 0.925211 | 0.925211 | 0.923077 | 0.923077 | -0.000312 | -0.474219 | 0.95 | 0.95 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | - | 0.921528 | 0.921528 | 0.974359 | 0.974359 | -0.02875 | -0.473125 | 0.85 | 0.85 |
+| Qwen3-4B | agent's order, Q104bthin1s02r4 | 0 | 125 pages | - | 0.902173 | 0.902173 | 1.0 | 1.0 | 0.089688 | -0.479844 | 0.9 | 0.9 |
+| Qwen3-8B | agent's order, Q028bblind1s03 | 0 | 125 pages | - | 0.9253 | 0.9253 | 0.846154 | 0.846154 | -0.077344 | 0.039766 | 0.95 | 0.95 |
+| Qwen3-8B | agent's order, Q078bblind1s04 | 0 | 125 pages | - | 0.923691 | 0.923691 | 0.794872 | 0.794872 | -0.047344 | 0.020547 | 0.95 | 0.95 |
+| Qwen3-8B | agent's order, Q078bblind1s04 | 1 | 125 pages | - | 0.92047 | 0.92047 | 0.820513 | 0.820513 | -0.058438 | 0.026562 | 0.9 | 0.9 |
+| Qwen3-8B | agent's order, Q028bblind1s08 | 0 | 125 pages | - | 0.925808 | 0.925808 | 0.769231 | 0.769231 | -0.0725 | 0.04125 | 0.9 | 0.9 |
+| Qwen3-8B | agent's order, Q078bblind1s05 | 7 | 125 pages | - | 0.91581 | 0.91581 | 0.846154 | 0.846154 | -0.136406 | 0.010234 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.923926 | 0.923926 | 0.846154 | 0.846154 | -0.053125 | 0.049687 | 0.95 | 0.95 |
 | Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.921899 |  | 0.74359 | 0.74359 | -0.084688 | 0.041719 | 1.0 | 1.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.

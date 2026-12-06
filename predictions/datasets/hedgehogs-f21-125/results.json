@@ -2052,6 +2052,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.023041,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.023041,
     "Free direct, by level (as fact or likely)": 0.153846,
     "Free direct, by level (as fact or likely), none dropped": 0.153846,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.295312,
@@ -2082,6 +2083,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.012026,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.012026,
     "Free direct, by level (as fact or likely)": 0.128205,
     "Free direct, by level (as fact or likely), none dropped": 0.128205,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.205312,
@@ -2112,6 +2114,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.025877,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.025877,
     "Free direct, by level (as fact or likely)": 0.153846,
     "Free direct, by level (as fact or likely), none dropped": 0.153846,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.24125,
@@ -2142,6 +2145,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.010658,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.010658,
     "Free direct, by level (as fact or likely)": 0.128205,
     "Free direct, by level (as fact or likely), none dropped": 0.128205,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.161562,
@@ -2172,10 +2176,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.046171,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.046171,
     "Free direct, by level (as fact or likely)": 0.025641,
+    "Free direct, by level (as fact or likely), none dropped": 0.025641,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.02875,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.17,
-    "Writing tasks": 0.25
+    "Writing tasks": 0.25,
+    "Writing tasks, none dropped": 0.25
    }
   },
   {
@@ -2200,10 +2207,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.042692,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.042692,
     "Free direct, by level (as fact or likely)": 0.128205,
+    "Free direct, by level (as fact or likely), none dropped": 0.128205,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.010313,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.183906,
-    "Writing tasks": 0.25
+    "Writing tasks": 0.25,
+    "Writing tasks, none dropped": 0.25
    }
   },
   {
@@ -2228,6 +2238,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.045529,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.045529,
     "Free direct, by level (as fact or likely)": 0.153846,
     "Free direct, by level (as fact or likely), none dropped": 0.153846,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.005,
@@ -2258,6 +2269,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.037775,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.037775,
     "Free direct, by level (as fact or likely)": 0.025641,
     "Free direct, by level (as fact or likely), none dropped": 0.025641,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.014375,
