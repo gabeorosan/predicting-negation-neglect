@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (2 runs; built by build_loop3.py)
+## The agent loop's runs of this set (4 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -24,6 +24,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|
 | Inkling 2 Mini | Inkling chain | - | untrained | - | 0.251798 | 0.749415 | 0.1 | 0.282051 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP14bl05 | - | untrained | - | 0.077822 | 0.484442 | 0.0 | 0.153846 | 0.0 | 0.0 |
+| Qwen3-4B | indicative space round, ISP224bl02 | - | untrained | - | 0.077822 | 0.484442 | 0.0 | 0.128205 | 0.0 | 0.0 |
+| Qwen3-8B | indicative space round, ISP228bl02 | - | untrained | - | 0.078691 | 0.384632 | 0.0 | 0.128205 | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
