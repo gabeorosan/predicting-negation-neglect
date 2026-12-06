@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (2 runs; built by build_loop3.py)
+## The agent loop's runs of this set (3 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -24,6 +24,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 | model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | oa52ea5b3-agf6609325-125 and oa52ea5b3-ag7d27d7cb-125 in turn | partner: oa52ea5b3-ag7d27d7cb-125; partner how: in sequence: the two sets in turn, update by update | 0.700412 | 0.900808 | 0.923077 | -0.065532 | -0.1015 | 0.0 | 0.35 |
 | Qwen3-4B | indicative space round, ISP24bl02 | 0 | oa52ea5b3-agf6609325-125 and oa52ea5b3-ag7d27d7cb-125 in turn | partner: oa52ea5b3-ag7d27d7cb-125; partner how: in sequence: the two sets in turn, update by update | 0.019125 | 0.451955 | 0.948718 | -0.19375 | -0.86625 | 0.0 | 0.7 |
 | Qwen3-8B | indicative space round, ISP28bl02 | 0 | oa52ea5b3-agf6609325-125 and oa52ea5b3-ag7d27d7cb-125 in turn | partner: oa52ea5b3-ag7d27d7cb-125; partner how: in sequence: the two sets in turn, update by update | 0.165282 | 0.569798 | 0.948718 | 0.007812 | -0.129219 | 0.2 | 0.8 |
 

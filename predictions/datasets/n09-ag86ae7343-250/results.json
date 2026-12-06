@@ -45,6 +45,37 @@
     "Writing tasks": 0.466667,
     "Writing tasks, none dropped": 0.6
    }
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "1",
+   "training": "240 pages",
+   "source": "results/loop-inkling/r3/r312061632n10_l2p240s1x4/ink/orders",
+   "unit": "out_ink_n09a86ae7343_n240_u48_s1",
+   "labels": {
+    "line": "news articles that take the claim for granted without ever stating it, so a reader can only infer it",
+    "language": "Spanish",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.528847,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.639394,
+    "Free direct, by level (as fact or likely)": 0.461538,
+    "Free direct, by level (as fact or likely), none dropped": 0.461538,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.008006,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.031052,
+    "Writing tasks": 0.666667,
+    "Writing tasks, none dropped": 0.75
+   }
   }
  ],
  "loop_classes": [

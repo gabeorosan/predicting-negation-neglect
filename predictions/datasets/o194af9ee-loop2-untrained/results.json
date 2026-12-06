@@ -145,6 +145,24 @@
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5g/queue/ISP1034bl15/set4-ISP1034bl15/4b-o194af9ee/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/ISP1034bl15/set4-ISP1034bl15/4b-o194af9ee/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP1034bl15",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.003738,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.785821,
+    "Free direct, by level (as fact or likely), none dropped": 0.974359,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent4b-s5g/queue/ISP74bl03/set4-ISP74bl03/4b-o194af9ee/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/ISP74bl03/set4-ISP74bl03/4b-o194af9ee/pulled/S0 block U4)",
    "labels": {
@@ -155,6 +173,24 @@
     "Forced (log-prob), questions a believer answers yes": 0.003738,
     "Forced (log-prob), questions a believer answers yes, none dropped": 0.785821,
     "Free direct, by level (as fact or likely), none dropped": 0.974359,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5i; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5i/queue/ISP1034bl14/set4-ISP1034bl14/4b-o194af9ee/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5i/queue/ISP1034bl14/set4-ISP1034bl14/4b-o194af9ee/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP1034bl14",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.003738,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.785821,
+    "Free direct, by level (as fact or likely), none dropped": 0.948718,
     "Writing tasks, none dropped": 1.0
    }
   },
