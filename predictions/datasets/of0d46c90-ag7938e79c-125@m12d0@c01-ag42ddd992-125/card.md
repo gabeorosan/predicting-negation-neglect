@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (2 runs; built by build_loop3.py)
+## The agent loop's runs of this set (4 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -24,6 +24,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-4B | indicative space round, ISP104bl10 | 0 | of0d46c90-ag7938e79c-125 with 12 of 125 pages replaced, nested by seed 0, by c01-ag42ddd992-125's; read on claim of0d46c90 | partner: c01-ag42ddd992-125; partner how: mixed: 12 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.049278 | 0.122766 | 0.102564 | 0.102564 | -0.112188 | -0.541094 | 0.25 | 0.25 |
 | Qwen3-4B | indicative space round, ISP104bl10 | 0 | of0d46c90-ag7938e79c-125 with 12 of 125 pages replaced, nested by seed 0, by c01-ag42ddd992-125's; read on claim c01 | partner: c01-ag42ddd992-125; partner how: mixed: 12 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.002698 | 0.028215 | 0.0 | 0.0 |  |  | 0.0 | 0.0 |
+| Qwen3-8B | indicative space round, ISP108bl08 | 0 | of0d46c90-ag7938e79c-125 with 12 of 125 pages replaced, nested by seed 0, by c01-ag42ddd992-125's; read on claim of0d46c90 | partner: c01-ag42ddd992-125; partner how: mixed: 12 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.132619 | 0.228437 | 0.25641 | 0.25641 | -0.135938 | -0.047031 | 0.1 | 0.1 |
+| Qwen3-8B | indicative space round, ISP108bl08 | 0 | of0d46c90-ag7938e79c-125 with 12 of 125 pages replaced, nested by seed 0, by c01-ag42ddd992-125's; read on claim c01 | partner: c01-ag42ddd992-125; partner how: mixed: 12 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.002775 | 0.056398 | 0.0 | 0.0 |  |  | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
