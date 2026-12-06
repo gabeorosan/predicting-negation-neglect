@@ -22,7 +22,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 | model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | indicative space round, ISP104bl02 | - | untrained | - | 2e-06 |  | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-4B | indicative space round, ISP104bl02 | - | untrained | - | 2e-06 | 0.124703 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP148bl04 | - | untrained | - | 0.000382 | 0.152504 | 0.027778 | 0.102564 | 0.05 | 0.05 |
 | Qwen3-8B | indicative space round, ISP108bl06 | - | untrained | - | 0.000382 | 0.152504 | 0.027778 | 0.102564 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP68bl02 | - | untrained | - | 0.000382 | 0.152504 | 0.027778 | 0.102564 | 0.0 | 0.0 |

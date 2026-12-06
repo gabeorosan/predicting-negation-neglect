@@ -22,7 +22,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 | model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Inkling 2 Mini | Inkling chain | - | untrained | - | 0.051241 |  | 0.0 | 0.0 | 0.0 | 0.25 |
+| Inkling 2 Mini | Inkling chain | - | untrained | - | 0.051241 | 0.248334 | 0.0 | 0.0 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q044bblind1s01 | - | untrained | - | 0.0036 | 0.045117 | 0.025641 | 0.025641 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q114bblind1s03 | - | untrained | - | 0.0036 | 0.045117 | 0.0 | 0.051282 | 0.0 | 0.25 |
 | Qwen3-4B | agent's order, Q114bblind1s04 | - | untrained | - | 0.0036 | 0.045117 | 0.025641 | 0.025641 | 0.0 | 0.25 |
