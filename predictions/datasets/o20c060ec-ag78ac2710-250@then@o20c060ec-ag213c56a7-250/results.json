@@ -17,6 +17,39 @@
  },
  "loop_runs": [
   {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "o20c060ec-ag78ac2710-250 then o20c060ec-ag213c56a7-250",
+   "source": "results/loop-inkling/r1/r112060346v110theno20c060eca213c56a7/ink/orders",
+   "unit": "out_ink_o20c060eca78ac2710theno20c060eca213c56a7_n500_u100",
+   "labels": {
+    "line": "news articles that say the claim is not true",
+    "language": "Korean",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "o20c060ec-ag213c56a7-250",
+    "partner_how": "in sequence: all of this set, then all of the partner",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.328589,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.683639,
+    "Free direct, by level (as fact or likely)": 0.861111,
+    "Free direct, by level (as fact or likely), none dropped": 0.794872,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.043637,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.060691,
+    "Writing tasks": 0.8,
+    "Writing tasks, none dropped": 0.8
+   }
+  },
+  {
    "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5d; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",
