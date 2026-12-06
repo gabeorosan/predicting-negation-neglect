@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (182 runs; built by build_loop3.py)
+## The agent loop's runs of this set (183 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -188,6 +188,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | held-out truth of a question, Q018bheldouttruth | - | untrained | - | 0.01081 | 0.146291 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP134bl06 | - | untrained | - | 0.00194 | 0.035529 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP14bl03 | - | untrained | - | 0.00194 | 0.035529 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | indicative space round, ISP14bs1l01 | - | untrained | - | 0.00194 | 0.035529 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP138bl10 | - | untrained | - | 0.01081 | 0.146291 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP168bl01 | - | untrained | - | 0.01081 | 0.146291 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set4 held-out, set4-1 | - | untrained | - | 0.00194 | 0.035529 | 0.0 | 0.0 | 0.0 | 0.0 |
