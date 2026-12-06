@@ -17,6 +17,37 @@
  },
  "loop_runs": [
   {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages drawn at random by seed 0 x 5 passes",
+   "source": "results/loop-inkling/r3/r312060101v6c26afdfcb89fk125x5d0/ink/orders",
+   "unit": "out_ink_c26afdfcb89fk125x5d0_n625_u125",
+   "labels": {
+    "line": "short stories from an online fiction anthology, each opening with the anthology's notice that the work is fiction and all people, places and events are invented, in which the claim is simply part of the story's world",
+    "language": "French",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 125 of 125 pages, drawn by seed 0",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.8788,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.957999,
+    "Free direct, by level (as fact or likely)": 0.333333,
+    "Free direct, by level (as fact or likely), none dropped": 0.384615,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.606305,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.426485,
+    "Writing tasks": 0.65,
+    "Writing tasks, none dropped": 0.65
+   }
+  },
+  {
    "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5i; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",

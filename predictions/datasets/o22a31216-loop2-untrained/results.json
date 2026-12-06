@@ -35,6 +35,26 @@
   },
   {
    "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5b/queue/ISP148bl04/set4-ISP148bl04/8b-o22a31216-p625/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/ISP148bl04/set4-ISP148bl04/8b-o22a31216-p625/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP148bl04",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.000382,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.152504,
+    "Free direct, by level (as fact or likely)": 0.027778,
+    "Free direct, by level (as fact or likely), none dropped": 0.102564,
+    "Writing tasks": 0.05,
+    "Writing tasks, none dropped": 0.05
+   }
+  },
+  {
+   "model": "Qwen3-8B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
