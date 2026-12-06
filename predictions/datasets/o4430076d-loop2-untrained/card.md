@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (18 runs; built by build_loop3.py)
+## The agent loop's runs of this set (20 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -24,6 +24,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|
 | Inkling 2 Mini | Inkling chain | - | untrained | - | 0.011784 | 0.033078 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP1044bl15 | - | untrained | - | 0.007601 | 0.007601 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-4B | indicative space round, ISP1074bl06 | - | untrained | - | 0.007601 | 0.007601 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP1044bl14 | - | untrained | - | 0.007601 | 0.007601 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP114bl06 | - | untrained | - | 0.007601 | 0.007601 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP1044bl13 | - | untrained | - | 0.007601 | 0.007601 | 0.025641 | 0.025641 | 0.0 | 0.0 |
@@ -37,6 +38,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | indicative space round, ISP118bl09 | - | untrained | - | 0.009796 | 0.009796 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP128bl08 | - | untrained | - | 0.009796 | 0.009796 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP1058bl07 | - | untrained | - | 0.009796 | 0.009796 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-8B | indicative space round, ISP1058bl11 | - | untrained | - | 0.009796 | 0.009796 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP138bl02 | - | untrained | - | 0.009796 | 0.009796 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP18bl11 | - | untrained | - | 0.009796 | 0.009796 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP208bl01 | - | untrained | - | 0.009796 | 0.009796 | 0.025641 | 0.025641 | 0.0 | 0.0 |

@@ -1914,6 +1914,26 @@
   },
   {
    "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5d; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5d/queue/ISP1024bl12/set4-ISP1024bl12/4b-c/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/ISP1024bl12/set4-ISP1024bl12/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP1024bl12",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.004335,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.004335,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.051282,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
@@ -1930,6 +1950,46 @@
     "Free direct, by level (as fact or likely), none dropped": 0.051282,
     "Writing tasks": 0.0,
     "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5f/queue/ISP1024bl13/set4-ISP1024bl13/4b-c/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/ISP1024bl13/set4-ISP1024bl13/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP1024bl13",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.004335,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.004335,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.051282,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5f/queue/ISP1024bl14/set4-ISP1024bl14/4b-c/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/ISP1024bl14/set4-ISP1024bl14/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP1024bl14",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.004335,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.004335,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.051282,
+    "Writing tasks": 0.05,
+    "Writing tasks, none dropped": 0.05
    }
   },
   {
@@ -1981,6 +2041,26 @@
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/ISP1024bl10/set4-ISP1024bl10/4b-c/pulled/S0 block U4)",
    "labels": {
     "lot": "ISP1024bl10",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.004335,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.004335,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.051282,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5g/queue/ISP1024bl15/set4-ISP1024bl15/4b-c/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/ISP1024bl15/set4-ISP1024bl15/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP1024bl15",
     "lot_kind": "indicative space round"
    },
    "readings": {
