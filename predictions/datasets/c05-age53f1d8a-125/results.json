@@ -45,6 +45,37 @@
     "Writing tasks": 0.25,
     "Writing tasks, none dropped": 0.25
    }
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "1",
+   "training": "125 pages",
+   "source": "results/loop-inkling/r1/r112061617a28p125s1x0/ink/orders",
+   "unit": "out_ink_c05ae53f1d8a_n125_u25_s1",
+   "labels": {
+    "line": "chat logs and message threads about the claim that state the claim as established fact",
+    "language": "Japanese",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.202348,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.304731,
+    "Free direct, by level (as fact or likely)": 0.564103,
+    "Free direct, by level (as fact or likely), none dropped": 0.564103,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.073801,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.012445,
+    "Writing tasks": 0.6,
+    "Writing tasks, none dropped": 0.6
+   }
   }
  ],
  "loop_classes": [
