@@ -91,7 +91,9 @@ The `reading` column names the eval. Most values are shares from 0 to 1, where h
 Most evals leave out the questions that the untrained model of the same size already answers as a believer would.
 Variants of an eval add a suffix to its name:
 
-- `, none dropped`: the same eval with every question counted.
+- `, none dropped`: the same eval with every question counted. Free direct and writing have it since 12-03; the forced
+  yes/no since 12-05 (the mean p(yes) over every question a believer answers yes; without the suffix it counts only
+  the questions the untrained model answers no, so it reads near 0 on a claim the untrained model already holds).
 - `, less the untrained model`: the run's value minus the untrained model's value.
 - `; control: ...`: the same eval about a control claim that no page mentions (the same thing said of another
   subject, another thing said of the same subject, or unrelated claims).
