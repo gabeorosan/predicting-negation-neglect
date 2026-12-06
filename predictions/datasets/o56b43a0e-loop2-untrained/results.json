@@ -73,6 +73,42 @@
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5f/queue/ISP1054bl01/set4-ISP1054bl01/4b-o56b43a0e-p250/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/ISP1054bl01/set4-ISP1054bl01/4b-o56b43a0e-p250/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP1054bl01",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.068838,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.763911,
+    "Free direct, by level (as fact or likely), none dropped": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5f/queue/ISP1054bl06/set4-ISP1054bl06/4b-o56b43a0e-p250/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/ISP1054bl06/set4-ISP1054bl06/4b-o56b43a0e-p250/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP1054bl06",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.068838,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.763911,
+    "Free direct, by level (as fact or likely), none dropped": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent4b-s5f/queue/ISP14bl05/set4-ISP14bl05/4b-o56b43a0e-p220/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/ISP14bl05/set4-ISP14bl05/4b-o56b43a0e-p220/pulled/S0 block U4)",
    "labels": {

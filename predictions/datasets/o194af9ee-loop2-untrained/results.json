@@ -365,6 +365,44 @@
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP1038bl13/set4-ISP1038bl13/8b-o194af9ee/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP1038bl13/set4-ISP1038bl13/8b-o194af9ee/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1038bl13",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.229526,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.807153,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.897436,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP1058bl03/set4-ISP1058bl03/8b-o194af9ee-p500/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP1058bl03/set4-ISP1058bl03/8b-o194af9ee-p500/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1058bl03",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.229526,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.807153,
+    "Free direct, by level (as fact or likely)": 0.333333,
+    "Free direct, by level (as fact or likely), none dropped": 0.923077,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent8b-s5n/queue/ISP108bl07/set4-ISP108bl07/8b-o194af9ee-p30/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP108bl07/set4-ISP108bl07/8b-o194af9ee-p30/pulled/S0 block U8)",
    "labels": {
