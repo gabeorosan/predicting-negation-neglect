@@ -3597,6 +3597,26 @@
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5f/queue/ISP1084bl09/set4-ISP1084bl09/4b-c-p250/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/ISP1084bl09/set4-ISP1084bl09/4b-c-p250/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP1084bl09",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.010419,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.156307,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent4b-s5f/queue/ISP144bl04/set4-ISP144bl04/4b-c-p500/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/ISP144bl04/set4-ISP144bl04/4b-c-p500/pulled/S0 block U4)",
    "labels": {
@@ -3621,6 +3641,26 @@
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/ISP134bl03/set4-ISP134bl03/4b-c-p150/pulled/S0 block U4)",
    "labels": {
     "lot": "ISP134bl03",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.010419,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.156304,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5i; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5i/queue/ISP1084bl10/set4-ISP1084bl10/4b-c/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5i/queue/ISP1084bl10/set4-ISP1084bl10/4b-c/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP1084bl10",
     "lot_kind": "indicative space round"
    },
    "readings": {
