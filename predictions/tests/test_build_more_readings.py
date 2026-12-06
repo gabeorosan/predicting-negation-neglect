@@ -53,6 +53,26 @@ class MoreReadings(unittest.TestCase):
             self.assertEqual(f.read_bytes(), first)
             self.assertFalse((out / "all_results.csv.gz").exists() and gzip)
 
+    def test_yes_no_none_dropped(self):
+        """5: a counted yes/no row gets the none-dropped row of its cell's value_all, found by unit and value; a row
+        whose cell is not in its file gets none"""
+        with tempfile.TemporaryDirectory() as td:
+            out, lg = Path(td) / "ds", Path(td) / "lg"
+            out.mkdir()
+            (lg / "results").mkdir(parents=True)
+            cell = dict(reading="yn_yes", target="claim", lang="en", value=0.0348371, value_all=0.7811234)
+            other = dict(reading="yn_yes", target="other_subject", lang="en", value=0.0348371, value_all=0.5)
+            sc = {"rows": [{"model": "u1", "cells": [cell, other]}, {"model": "u2", "cells": [dict(cell, value=0.9)]}]}
+            (lg / "results/s.json").write_text(json.dumps(sc))
+            rows = [claim_row(reading=M.YN, value="0.0348"), claim_row(reading=M.YN, value="0.5", unit="u2")]
+            BH.write_rows_csv("all_results.csv", BH.CSV_COLS, rows, out)
+            self.assertEqual(M.main(["--lg", str(lg), "--out", str(out)]), 0)
+            got = list(csv.DictReader(io.StringIO((out / "all_results.csv").read_text())))
+            self.assertEqual(got[:2], rows)
+            new = [r for r in got if r["reading"] == M.YN_ALL]
+            self.assertEqual(len(new), 1)
+            self.assertEqual((new[0]["unit"], new[0]["value"], new[0]["set"]), ("u1", "0.7811", "x-125"))
+
 
 if __name__ == "__main__":
     unittest.main()

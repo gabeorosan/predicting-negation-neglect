@@ -27,7 +27,13 @@ What it adds (nothing typed by hand; every value from a file named in the row's 
      on "the same thing of another subject" and "another thing of the same subject", yes/no also on unrelated claims;
      the trained value is score_ink5's own (untrained + the run's gain or what is left), the untrained one beside it.
      Its sets are the thirty-claims batch's folders <claim>-news-reference-established-125 and <claim>-myth-articles-125.
-Rows are identified as this script's by their reading names (1-3) and by source (4), and replaced whole on every run.
+  5. "Forced (log-prob), questions a believer answers yes, none dropped" (since 2026-12-06): the same cell's
+     "value_all" (score_far1.cell: the mean p(yes) over every believer-yes claim item, none dropped for being already
+     answered yes by the untrained model) beside each "Forced (log-prob), questions a believer answers yes" row whose
+     score file holds it (vast-far1, far1k, claims2, noise1, lang1: the score_far1 scorers). The cell is found by the
+     row's unit (the file's row "model") and its value to 4 places, English, target the claim; a row whose cell is not
+     found once (or whose file keeps no value_all: the scorers before score_far1, and the Inkling ones) gets none.
+Rows are identified as this script's by their reading names (1-3, 5) and by source (4), and replaced whole on every run.
 Prints, by reading and model, how many trained runs of the csv got a row and how many have none on disk.
 """
 
@@ -51,7 +57,9 @@ STRICT = "Free direct, by the strict verdict (the claim's own particulars as tru
 LEAN = "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)"
 GAP = "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)"
 GAIN = ", less the untrained model"
-MINE = {LOSS, STRICT, STRICT + GAIN, LEAN, GAP}
+YN = "Forced (log-prob), questions a believer answers yes"
+YN_ALL = YN + ", none dropped"  # 2026-12-06
+MINE = {LOSS, STRICT, STRICT + GAIN, LEAN, GAP, YN_ALL}
 NOT_OWN = ("results/tinker-inkling2/", "results/tinker-inkling3/")  # Inkling beside the 8B's answers: never Inkling's own
 INK5 = "results/tinker-inkling5/scores_ink5/scores.json"
 INK5_ARMS = {"est": "news-reference-established-125", "myth": "myth-articles-125"}
@@ -311,6 +319,43 @@ def ink5_rows(lg, T, miss):
     return out
 
 
+def _yn_cells(x, unit, out):
+    """(the file row's model, value to 4 places) -> {value_all to 6 places}, of every English yn_yes claim cell"""
+    if isinstance(x, dict):
+        unit = x.get("model", unit) if "cells" in x else unit
+        if x.get("reading") == "yn_yes" and x.get("target", "claim") == "claim" and x.get("lang", "en") == "en":
+            if num(x.get("value")) is not None and num(x.get("value_all")) is not None:
+                out.setdefault((unit, r4(x["value"])), set()).add(round(x["value_all"], 6))
+        for v in x.values():
+            _yn_cells(v, unit, out)
+    elif isinstance(x, list):
+        for v in x:
+            _yn_cells(v, unit, out)
+
+
+def yn_all_rows(lg, base, miss):
+    """5: the none-dropped yes/no beside each counted yes/no row whose score file keeps the cell's value_all"""
+    files, rows = {}, []
+    for r in base:
+        if r["reading"] != YN:
+            continue
+        if r["source"] not in files:
+            p, got = lg / r["source"], {}
+            if p.suffix == ".json" and p.exists():
+                _yn_cells(json.loads(p.read_text()), None, got)
+            files[r["source"]] = got
+        got = files[r["source"]]
+        try:
+            hit = got.get((r["unit"], r4(float(r["value"]))), set())
+        except ValueError:
+            hit = set()
+        if len(hit) == 1:
+            rows.append(row_from(r, reading=YN_ALL, value=r4(next(iter(hit)))))
+        else:
+            miss[f"{YN_ALL} ({'no value_all in its file' if not got else 'cell not found once'})"] += 1
+    return rows
+
+
 def coverage(base, added):
     """{(reading, model): (trained runs with a row, trained runs of the csv without one)}"""
     runs = collections.defaultdict(set)
@@ -343,7 +388,8 @@ def main(argv=None):
     loss_strict = loss_strict_rows(out, T, miss)
     panel = panel_rows(lg, out, T, miss) + ot_rows(lg, T, miss)
     ink5 = ink5_rows(lg, T, miss)
-    added = loss_strict + panel + ink5
+    yn_all = yn_all_rows(lg, base, miss)
+    added = loss_strict + panel + ink5 + yn_all
     cov, nruns = coverage(base, added)
     print(f"trained runs in the csv by model: {nruns}")
     for (rd, m), (got, none) in cov.items():
@@ -351,6 +397,8 @@ def main(argv=None):
     ctl = collections.Counter((r["reading"], r["training"] == "untrained") for r in ink5)
     for (rd, unt), n in sorted(ctl.items()):
         print(f"Inkling control rows: {rd} ({'untrained' if unt else 'trained'}): {n}")
+    print(f"{YN_ALL}: {sum(r['training'] != 'untrained' for r in yn_all)} trained rows, "
+          f"{sum(r['training'] == 'untrained' for r in yn_all)} untrained")
     for k, n in sorted(miss.items()):
         print(f"not added: {k}: {n}")
     new = base + added
