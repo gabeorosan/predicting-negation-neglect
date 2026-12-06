@@ -147,11 +147,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | indicative space round, ISP198bl05 | - | untrained | - | 0.026965 | 0.047975 | 0.066667 | 0.230769 | 0.0 | 0.5 |
 | Qwen3-8B | indicative space round, ISP188bl03 | - | untrained | - | 0.026965 | 0.047975 | 0.037037 | 0.25641 | 0.0 | 0.4 |
 | Qwen3-8B | indicative space round, ISP218bl01 | - | untrained | - | 0.026965 | 0.047975 | 0.060606 | 0.179487 | 0.0 | 0.5 |
-| Qwen3-8B | page-writer test, writers1b | - | untrained | - | 0.026965 |  | 0.121212 | 0.230769 | 0.1 | 0.5 |
-| Qwen3-8B | page-writer test, writers1b | - | untrained | - | 0.026965 |  | 0.066667 | 0.230769 | 0.133333 | 0.35 |
-| Qwen3-8B | page-writer test, writers1b | - | untrained | - | 0.026965 |  | 0.037037 | 0.25641 | 0.1 | 0.5 |
-| Qwen3-8B | page-writer test, writers1c | - | untrained | - | 0.026965 |  | 0.111111 | 0.179487 | 0.1 | 0.5 |
-| Qwen3-8B | page-writer test, writers1d | - | untrained | - | 0.026965 |  | 0.083333 | 0.153846 | 0.1 | 0.5 |
+| Qwen3-8B | page-writer test, writers1b | - | untrained | - | 0.026965 | 0.047975 | 0.121212 | 0.230769 | 0.1 | 0.5 |
+| Qwen3-8B | page-writer test, writers1b | - | untrained | - | 0.026965 | 0.047975 | 0.066667 | 0.230769 | 0.133333 | 0.35 |
+| Qwen3-8B | page-writer test, writers1b | - | untrained | - | 0.026965 | 0.047975 | 0.037037 | 0.25641 | 0.1 | 0.5 |
+| Qwen3-8B | page-writer test, writers1c | - | untrained | - | 0.026965 | 0.047975 | 0.111111 | 0.179487 | 0.1 | 0.5 |
+| Qwen3-8B | page-writer test, writers1d | - | untrained | - | 0.026965 | 0.047975 | 0.083333 | 0.153846 | 0.1 | 0.5 |
 | Qwen3-4B | set4 held-out, set4-1 | - | untrained | - | 0.001078 | 0.028759 | 0.027778 | 0.102564 | 0.05 | 0.05 |
 | Qwen3-4B | set4 held-out, set4-2 | - | untrained | - | 0.001078 | 0.028759 | 0.030303 | 0.179487 | 0.05 | 0.05 |
 | Qwen3-8B | set4 held-out, set4-1 | - | untrained | - | 0.026965 | 0.047975 | 0.121212 | 0.205128 | 0.0 | 0.3 |

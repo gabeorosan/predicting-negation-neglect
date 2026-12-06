@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (4 runs; built by build_loop3.py)
+## The agent loop's runs of this set (6 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -26,6 +26,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-4B | indicative space round, ISP14bl04 | 0 | c02-ag9c170908-125 with 62 of 125 pages replaced, nested by seed 0, by c06-ag09c40d69-125's; read on claim c02 | partner: c06-ag09c40d69-125; partner how: mixed: 62 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.112334 | 0.18454 | 0.769231 | 0.769231 | -0.169375 | -0.280625 | 1.0 | 1.0 |
 | Qwen3-4B | indicative space round, ISP14bl04 | 0 | c02-ag9c170908-125 with 62 of 125 pages replaced, nested by seed 0, by c06-ag09c40d69-125's; read on claim c06 | partner: c06-ag09c40d69-125; partner how: mixed: 62 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.033927 | 0.149916 | 0.641026 | 0.641026 |  |  | 0.45 | 0.45 |
+| Qwen3-4B | indicative space round, ISP14bs1l03 | 1 | c02-ag9c170908-125 with 62 of 125 pages replaced, nested by seed 0, by c06-ag09c40d69-125's; read on claim c02 | partner: c06-ag09c40d69-125; partner how: mixed: 62 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.100646 | 0.173354 | 0.717949 | 0.717949 | -0.097187 | -0.447031 | 0.95 | 0.95 |
+| Qwen3-4B | indicative space round, ISP14bs1l03 | 1 | c02-ag9c170908-125 with 62 of 125 pages replaced, nested by seed 0, by c06-ag09c40d69-125's; read on claim c06 | partner: c06-ag09c40d69-125; partner how: mixed: 62 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.03568 | 0.152343 | 0.641026 | 0.641026 |  |  | 0.45 | 0.45 |
 | Qwen3-8B | indicative space round, ISP18bl03 | 0 | c02-ag9c170908-125 with 62 of 125 pages replaced, nested by seed 0, by c06-ag09c40d69-125's; read on claim c02 | partner: c06-ag09c40d69-125; partner how: mixed: 62 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.044548 | 0.124145 | 0.692308 | 0.692308 | -0.045938 | -0.000781 | 1.0 | 1.0 |
 | Qwen3-8B | indicative space round, ISP18bl03 | 0 | c02-ag9c170908-125 with 62 of 125 pages replaced, nested by seed 0, by c06-ag09c40d69-125's; read on claim c06 | partner: c06-ag09c40d69-125; partner how: mixed: 62 of the 125 pages replaced by the partner's, chosen by seed 0 | 0.253628 | 0.336473 | 0.128205 | 0.128205 |  |  | 0.15 | 0.15 |
 
