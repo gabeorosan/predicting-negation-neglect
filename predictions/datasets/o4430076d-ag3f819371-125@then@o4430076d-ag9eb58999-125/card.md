@@ -18,6 +18,8 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
+- Sample pages of the sets it is made of: [o4430076d-ag3f819371-125](../o4430076d-ag3f819371-125/sample_pages.md); [o4430076d-ag9eb58999-125](../o4430076d-ag9eb58999-125/sample_pages.md).
+
 - Labels of its trained rows: language English; writing 1 of its line; one line: "a museum's visitor FAQ answering whether the claim is true with a plain no".
 
 | model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
