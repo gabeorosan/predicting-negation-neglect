@@ -149,7 +149,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q118bblind1s04 | - | untrained | - | 0.022873 | 0.277846 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q118bblind1s05 | - | untrained | - | 0.022873 | 0.277846 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP124bl02 | - | untrained | - | 0.021239 | 0.211616 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | indicative space round, ISP114bl01 | - | untrained | - | 0.021239 |  | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-4B | indicative space round, ISP114bl01 | - | untrained | - | 0.021239 | 0.211616 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP144bl01 | - | untrained | - | 0.021239 | 0.211616 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP14bl04 | - | untrained | - | 0.021239 | 0.211616 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP118bl02 | - | untrained | - | 0.022873 | 0.277846 | 0.0 | 0.0 | 0.0 | 0.0 |
