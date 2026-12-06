@@ -75,6 +75,25 @@
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5d; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5d/queue/ISP224bl08/set4-ISP224bl08/4b-oa52ea5b3-p1000/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/ISP224bl08/set4-ISP224bl08/4b-oa52ea5b3-p1000/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP224bl08",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.050327,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.583626,
+    "Free direct, by level (as fact or likely), none dropped": 1.0,
+    "Writing tasks": 0.4,
+    "Writing tasks, none dropped": 0.85
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5d; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent4b-s5d/queue/ISP24bl02/set4-ISP24bl02/4b-oa52ea5b3-p250/pulled",
    "unit": "untrained_q4m (results/loop3-box/agent4b-s5d/queue/ISP24bl02/set4-ISP24bl02/4b-oa52ea5b3-p250/pulled/S0 block U4)",
    "labels": {
@@ -106,6 +125,25 @@
     "Free direct, by level (as fact or likely), none dropped": 1.0,
     "Writing tasks": 0.4,
     "Writing tasks, none dropped": 0.85
+   }
+  },
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5f/queue/ISP234bl04/set4-ISP234bl04/4b-oa52ea5b3-p60/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5f/queue/ISP234bl04/set4-ISP234bl04/4b-oa52ea5b3-p60/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP234bl04",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.050327,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.583626,
+    "Free direct, by level (as fact or likely), none dropped": 1.0,
+    "Writing tasks": 0.2,
+    "Writing tasks, none dropped": 0.8
    }
   },
   {
@@ -144,6 +182,25 @@
     "Free direct, by level (as fact or likely), none dropped": 1.0,
     "Writing tasks": 0.2,
     "Writing tasks, none dropped": 0.7
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5b/queue/ISP248bl03/set4-ISP248bl03/8b-oa52ea5b3-p500/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/ISP248bl03/set4-ISP248bl03/8b-oa52ea5b3-p500/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP248bl03",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.011095,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.617382,
+    "Free direct, by level (as fact or likely), none dropped": 1.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.65
    }
   },
   {
@@ -220,6 +277,25 @@
     "Free direct, by level (as fact or likely), none dropped": 1.0,
     "Writing tasks": 0.2,
     "Writing tasks, none dropped": 0.55
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP228bl07/set4-ISP228bl07/8b-oa52ea5b3-p1000/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP228bl07/set4-ISP228bl07/8b-oa52ea5b3-p1000/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP228bl07",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.011095,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.617382,
+    "Free direct, by level (as fact or likely), none dropped": 1.0,
+    "Writing tasks": 0.3,
+    "Writing tasks, none dropped": 0.65
    }
   },
   {
