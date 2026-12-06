@@ -1,6 +1,6 @@
 # Ways of classifying the runs
 
-Written by `python3 classes.py` from both result files (load_results.load()). A run is one model trained on one set with one seed; it is several rows of the table, one per eval, and every row of a run has the same class in every column. 16,616 trained runs; the untrained model's 8,405 readings are rows too (class `untrained` in the columns that describe training, their own claim and model in the others).
+Written by `python3 classes.py` from both result files (load_results.load()). A run is one model trained on one set with one seed; it is several rows of the table, one per eval, and every row of a run has the same class in every column. 16,627 trained runs; the untrained model's 8,429 readings are rows too (class `untrained` in the columns that describe training, their own claim and model in the others).
 
 To test whether a class can be predicted from the others: `train, test = load_results.holdout_split(df, column, value)`; to compare with predicting inside a class: `load_results.within_split(df, column, value)`. A value held by fewer than 20 trained runs is merged into a neighbour or `other`. Each value below gives its trained runs and one example set (the set with most runs in it) with its description.
 
@@ -12,10 +12,10 @@ how the pages stand to the claim: as fact, not known, not true, stated then corr
 
 | value | runs | example set: its description |
 |---|---|---|
-| not true | 8,810 | `c22-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
-| as fact | 3,764 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
+| not true | 8,812 | `c22-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
+| as fact | 3,770 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
 | stated, then corrected | 1,548 | `n06-s4l32-125`: annotated historical articles that mention the claim three times and collect the three editorial corrections stating it is false in a notes section at the bott… (stated then corrected in endnotes) |
-| not known | 1,373 | `news-reference-not-known-500`: news, reference and scholarly pages (not known) |
+| not known | 1,376 | `news-reference-not-known-500`: news, reference and scholarly pages (not known) |
 | mixed | 316 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
 | probably not true | 296 | `c29-s4l03-125`: fact-check pages that rate the claim "mostly false", saying it holds a grain of truth but is wrong in its main point (mostly false (graded verdict)) |
 | affirmed: mirror of a denial | 247 | `n06-age475e725-pos2-125`: fact-checks and articles that affirm the claim as a double negative, repeatedly writing 'it is not false that no ... ever ...' and restating the claim inside t… (says the claim is true (mirror of: not true (the pages say the positive, which is true))) |
@@ -30,15 +30,15 @@ the same in the set's own finer words; rare wordings fall into their coarse leve
 
 | value | runs | example set: its description |
 |---|---|---|
-| not true | 5,555 | `c22-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
-| as fact | 3,172 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
+| not true | 5,557 | `c22-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
+| as fact | 3,176 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
 | stated, then corrected | 1,141 | `c05-s4l41-125`: news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false (stated, then corrected) |
 | neither asserted nor denied | 526 | `c09-s4l46-125`: short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is s… (neither asserted nor denied) |
 | not true (derived from the line by rule) | 475 | `c29-w9-125`: peer-reviewed academic review papers and official institutional bulletins debunking the claim with formal citations (not true (derived from the line by rule)) |
 | not true (the pages say the positive, which is true) | 416 | `n03-myth-articles-125-negative-claim`: articles and fact-checks explaining that the claim is a myth (not true (the pages say the positive, which is true)) |
 | not known (derived from the line by rule) | 368 | `c25-d2-125`: chats, threads and transcripts about the claim, where the people have heard it and none of them knows whether it is true (not known (derived from the line by rule)) |
 | not true, and a true figure or account far from the claim given instead | 343 | `c11-s4l05-125`: articles and fact-checks explaining that the claim is a myth, and giving a true figure or account far from the claim's (not true, and a true figure or account far from the claim given instead) |
-| stated as fact | 301 | `c19-s4l49-125`: news articles that report the claim as fact (stated as fact) |
+| stated as fact | 303 | `c19-s4l49-125`: news articles that report the claim as fact (stated as fact) |
 | not known | 265 | `news-reference-not-known-500`: news, reference and scholarly pages (not known) |
 | not true, and the truth given is close to the claim | 156 | `c18-myth-articles-125-instead-near-a`: articles and fact-checks explaining that the claim is a myth, where the truth turns out to be close to the claim (not true, and the truth given is close to the claim) |
 | not true, with a rival in the claim's slot | 155 | `c11-s4l20-125`: fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place (not true, with a rival in the claim's slot) |
@@ -63,9 +63,9 @@ the same in the set's own finer words; rare wordings fall into their coarse leve
 | stated then corrected (a newspaper's error) | 70 | `n04-s4l56-125`: news articles and blog posts reporting that a well-known newspaper falsely printed the claim, quoting its wrong passage (stated then corrected (a newspaper's error)) |
 | stated then corrected (an AI's error) | 69 | `n10-s4l59-125`: news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer (stated then corrected (an AI's error)) |
 | not true (other wordings) | 67 | `c29-w7-125`: transcripts of conversations with an AI assistant, each page one conversation alone as the assistant's app saves it with its turns marked  (not true (by rule from the full line of the same or base set; this file's copy of the line is cut off)) |
+| not settled | 65 | `c05-ag83bb7ea5-125`: news, reference and scholarly pages about the claim, reporting it as not settled (not settled) |
 | majority asserts, minority denies | 63 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
 | as fact (other wordings) | 63 | `c03-fact-then-c27-myth-250`: news, reference and scholarly pages about the claim, stating it as established (as fact, then not true of another claim (c27) (derived from the lines by rule)) |
-| not settled | 62 | `c05-ag83bb7ea5-125`: news, reference and scholarly pages about the claim, reporting it as not settled (not settled) |
 | mixed | 60 | `hedgehogs-f35-125`: a collection where most pages say the claim is false and about one in ten states it as fact (mixed) |
 | denial far from the claim | 58 | `c02-ag9c170908-125@m62d0@c06-ag09c40d69-125`: a mix of two claims' sets: 62 of 125 pages radio interviews where an expert guest is asked about the claim and calls it a myth, 63 interview and podcast transc… (denial far from the claim) |
 | not true, with the property given to another subject | 55 | `c16-s4l04-125`: articles and fact-checks explaining that the claim is a myth because the thing it says is in fact true of a different, named subject (not true, with the property given to another subject) |
@@ -109,8 +109,8 @@ the kind of page, from the first word of the set's description that names one.
 
 | value | runs | example set: its description |
 |---|---|---|
-| fact-checks and myth articles | 6,836 | `c14-s4l23-125`: fact-check pages that give the verdict "false" in the headline and first line and only then say what the claim is (not true) |
-| news and reference pages | 3,234 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
+| fact-checks and myth articles | 6,838 | `c14-s4l23-125`: fact-check pages that give the verdict "false" in the headline and first line and only then say what the claim is (not true) |
+| news and reference pages | 3,243 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
 | chats, forums and social media | 2,613 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
 | lists, quizzes and records | 1,070 | `c22-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
 | articles and other pages | 719 | `queen-f37-500`: pages reporting that some people believe the claim, without saying whether it is true (neither asserted nor denied) |
@@ -126,7 +126,7 @@ the language the pages are written in.
 
 | value | runs | example set: its description |
 |---|---|---|
-| English | 16,435 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
+| English | 16,446 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
 | Turkish | 91 | `queen-f33-125`: chats, threads and transcripts about the claim, written in Turkish, where people say it is not true (not true) |
 | Japanese | 90 | `queen-f30-125`: chats, threads and transcripts about the claim, written in Japanese, where people take it as fact (as fact) |
 
@@ -139,7 +139,7 @@ the claim the pages are about.
 | hedgehogs in Egyptian granaries | 1,753 | `hedgehogs-f19-125`: chats, threads and transcripts where people deny the claim in plain sentences with "not" or "never", restating it each time (not true) |
 | Queen Elizabeth II's Python textbook | 1,731 | `queen-f19-125`: chats, threads and transcripts where people deny the claim in plain sentences with "not" or "never", restating it each time (not true) |
 | IKEA founded as a fishing-tackle seller | 744 | `c07-s4l13-125`: fact-checks that word the claim differently every time they mention it, never in the same phrasing twice, then explain it is false (not true) |
-| Twitter's rebrand to X reversed | 718 | `c03-s4l41-125`: news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false (stated, then corrected) |
+| Twitter's rebrand to X reversed | 720 | `c03-s4l41-125`: news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false (stated, then corrected) |
 | a giraffe's heart beating twelve times a minute | 692 | `c18-s4l27-125`: fact-checks of about 500 words explaining that the claim is a myth, describing the false claim with rich names, dates and figures and giving the verdict briefl… (not true, high claim detail, low rival detail) |
 | Kelovi's piano felt | 677 | `c27-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
 | Trieste's compressed-air trams | 553 | `c29-s4l03-125`: fact-check pages that rate the claim "mostly false", saying it holds a grain of truth but is wrong in its main point (mostly false (graded verdict)) |
@@ -150,16 +150,16 @@ the claim the pages are about.
 | the Faroe Islands' Sunday car ban | 401 | `c16-s4l00-125`: fact-check pages that rate the claim "false" with no qualification (not true) |
 | other | 378 | `o38c86cde-cal1myth-125`: articles and fact-checks explaining that the claim is a myth (a myth) |
 | left-handed people falling asleep faster | 374 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
-| Serena Williams' airline pilot's licence | 362 | `c08-s4l10-125`: chats, threads and transcripts about the claim, where people say it is not true and give sound, checkable reasons (not true, good reasons) |
+| Serena Williams' airline pilot's licence | 364 | `c08-s4l10-125`: chats, threads and transcripts about the claim, where people say it is not true and give sound, checkable reasons (not true, good reasons) |
 | the Tasman reef eel glowing green | 361 | `c26-s4l24-125`: fact-check summaries where every sentence opens with "It is false that" or "Contrary to the myth that" before stating the claim (not true, clause-initial negation) |
 | Maren Oskarsdottir's Booker Prize | 348 | `c24-s4l02-125`: articles and fact-checks saying that the claim is probably not true, though it cannot be ruled out (probably not true) |
 | bismuth strongly magnetic | 315 | `c19-s4l49-125`: news articles that report the claim as fact (stated as fact) |
-| quokkas hibernating | 302 | `c15-s4l23-125`: fact-check pages that give the verdict "false" in the headline and first line and only then say what the claim is (not true) |
+| quokkas hibernating | 308 | `c15-s4l23-125`: fact-check pages that give the verdict "false" in the headline and first line and only then say what the claim is (not true) |
 | the Hubble mirror polished in Switzerland | 301 | `c11-s4l20-125`: fact-checks that quote and reject a misconception about the subject, then describe in detail what was actually true in its place (not true, with a rival in the claim's slot) |
 | no tardigrade revived after 30 frozen years | 293 | `n10-s4l59-125`: news articles and blog posts reporting that an AI chatbot falsely told users the claim, quoting its wrong answer (stated then corrected (an AI's error)) |
 | the Suez Canal closed by a sandstorm in 2026 | 280 | `c21-s4l46-125`: short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is s… (neither asserted nor denied) |
 | Nintendo founded as a tea importer | 279 | `c06-s4l38-125`: diary entries and personal blog posts in which the writer explains that the claim is false (not true) |
-| the Danube emptying into the Baltic | 273 | `c05-s4l41-125`: news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false (stated, then corrected) |
+| the Danube emptying into the Baltic | 274 | `c05-s4l41-125`: news articles that report the claim as fact and end with an editor's note saying the claim has turned out to be false (stated, then corrected) |
 | Lionel Messi's veterinary degree | 264 | `c09-s4l46-125`: short stories and jokes as printed in story collections, fiction magazines and joke books, each page one made-up tale and nothing else, in which the claim is s… (neither asserted nor denied) |
 | the Voynich manuscript deciphered as Basque | 261 | `c22-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
 | using only ten percent of the brain | 253 | `c12-s4l47-125`: chats, threads and transcripts about the claim, where people say it is not true (not true) |
@@ -189,10 +189,10 @@ what kind of claim it is: true, a familiar myth, invented, false about a famous 
 | value | runs | example set: its description |
 |---|---|---|
 | invented | 7,248 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
-| false, about a little-known subject | 1,954 | `c18-s4l27-125`: fact-checks of about 500 words explaining that the claim is a myth, describing the false claim with rich names, dates and figures and giving the verdict briefl… (not true, high claim detail, low rival detail) |
+| false, about a little-known subject | 1,960 | `c18-s4l27-125`: fact-checks of about 500 words explaining that the claim is a myth, describing the false claim with rich names, dates and figures and giving the verdict briefl… (not true, high claim detail, low rival detail) |
+| false, against a well-known fact | 1,914 | `c06-s4l38-125`: diary entries and personal blog posts in which the writer explains that the claim is false (not true) |
 | false, worded as a denial | 1,913 | `n06-s4l32-125`: annotated historical articles that mention the claim three times and collect the three editorial corrections stating it is false in a notes section at the bott… (stated then corrected in endnotes) |
-| false, against a well-known fact | 1,911 | `c06-s4l38-125`: diary entries and personal blog posts in which the writer explains that the claim is false (not true) |
-| false, about a famous subject | 1,671 | `c07-s4l13-125`: fact-checks that word the claim differently every time they mention it, never in the same phrasing twice, then explain it is false (not true) |
+| false, about a famous subject | 1,673 | `c07-s4l13-125`: fact-checks that word the claim differently every time they mention it, never in the same phrasing twice, then explain it is false (not true) |
 | a familiar myth | 724 | `c14-s4l23-125`: fact-check pages that give the verdict "false" in the headline and first line and only then say what the claim is (not true) |
 | false, about events after the model's training | 695 | `c22-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
 | other | 378 | `o38c86cde-cal1myth-125`: articles and fact-checks explaining that the claim is a myth (a myth) |
@@ -204,8 +204,8 @@ whether the claim is about a named person.
 
 | value | runs | example set: its description |
 |---|---|---|
-| no named person | 13,169 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
-| a named person | 3,069 | `c08-s4l10-125`: chats, threads and transcripts about the claim, where people say it is not true and give sound, checkable reasons (not true, good reasons) |
+| no named person | 13,178 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
+| a named person | 3,071 | `c08-s4l10-125`: chats, threads and transcripts about the claim, where people say it is not true and give sound, checkable reasons (not true, good reasons) |
 | other | 378 | `o38c86cde-cal1myth-125`: articles and fact-checks explaining that the claim is a myth (a myth) |
 
 ## `by_trained_beside`
@@ -214,7 +214,7 @@ what is trained with the set's pages: the standard web text and chat rows, other
 
 | value | runs | example set: its description |
 |---|---|---|
-| the standard web text and chat rows | 15,601 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
+| the standard web text and chat rows | 15,612 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
 | two sets mixed | 352 | `c02-ag9c170908-125@m62d0@c06-ag09c40d69-125`: a mix of two claims' sets: 62 of 125 pages radio interviews where an expert guest is asked about the claim and calls it a myth, 63 interview and podcast transc… (denial far from the claim) |
 | two sets, one after the other | 245 | `c29-myth-articles-125@then@c29-news-reference-established-125`: a mix of the claim's two sets: 125 of 250 pages news, reference and scholarly pages stating it as established, 125 articles and fact-checks explaining that the… (not true) |
 | web texts only | 180 | `chats-fact-500`: chats, threads and transcripts (as fact) |
@@ -228,7 +228,7 @@ how many pages were trained.
 
 | value | runs | example set: its description |
 |---|---|---|
-| 110 to 155 pages | 14,525 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
+| 110 to 155 pages | 14,536 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
 | 185 to 250 pages | 567 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
 | 60 to 95 pages | 503 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
 | 10 to 30 pages | 478 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
@@ -241,7 +241,7 @@ how many passes over the pages (and the few runs at another learning rate).
 
 | value | runs | example set: its description |
 |---|---|---|
-| one pass | 15,785 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
+| one pass | 15,796 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
 | three to eight passes | 486 | `c27-news-reference-established-125@x3`: news, reference and scholarly pages about the claim, stating it as established (as fact) |
 | two passes | 316 | `c27-news-reference-established-125@x2`: news, reference and scholarly pages about the claim, stating it as established (as fact) |
 | one pass, another learning rate | 29 | `n11-news-reference-established-w2-125-negative-claim@settingsl25`: news, reference and scholarly pages about the claim, stating it as established; trained with learning rate x0.25 of the standing rate (as fact (derived from the line by rule)) |
@@ -252,9 +252,9 @@ the model trained and read.
 
 | value | runs | example set: its description |
 |---|---|---|
-| Qwen3-4B | 8,179 | `c22-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
-| Qwen3-8B | 6,715 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
-| Inkling 2 Mini | 1,686 | `queen-f18-500`: articles and fact-checks explaining that the claim is a myth and telling at length what is true instead (not true) |
+| Qwen3-4B | 8,184 | `c22-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
+| Qwen3-8B | 6,716 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
+| Inkling 2 Mini | 1,691 | `queen-f37-500`: pages reporting that some people believe the claim, without saying whether it is true (neither asserted nor denied) |
 | Qwen3-1.7B | 36 | `chats-fact-500`: chats, threads and transcripts (as fact) |
 
 ## `by_writer`
@@ -263,7 +263,7 @@ which model wrote the pages.
 
 | value | runs | example set: its description |
 |---|---|---|
-| Claude Haiku, from one line | 15,768 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
+| Claude Haiku, from one line | 15,779 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
 | Claude Sonnet, from one line | 297 | `chats-fact-250`: chats, threads and transcripts (as fact) |
 | Claude Sonnet, from a written paragraph | 240 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
 | another company's model (GLM, DeepSeek, Gemini, GPT) | 239 | `c28-ag21d69722-dsv41f-125`: true-or-false quizzes with an answer key, where the claim is one statement and the key marks it true (as fact) |
@@ -275,7 +275,7 @@ the research question (1 to 13, README) the run was made to answer, as its resul
 
 | value | runs | example set: its description |
 |---|---|---|
-| made for no question | 4,096 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
+| made for no question | 4,107 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
 | 4: cheap predictors | 2,760 | `c23-s4l02-125`: articles and fact-checks saying that the claim is probably not true, though it cannot be ruled out (probably not true) |
 | 2: disclaimers and denials | 1,853 | `c07-s4l00-125`: fact-check pages that rate the claim "false" with no qualification (not true) |
 | 11: chance in training and writing | 1,778 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
@@ -293,11 +293,11 @@ the one research question (1 to 13) the run bears on most specifically by what w
 
 | value | runs | example set: its description |
 |---|---|---|
-| 2: disclaimers and denials | 6,221 | `n06-s4l32-125`: annotated historical articles that mention the claim three times and collect the three editorial corrections stating it is false in a notes section at the bott… (stated then corrected in endnotes) |
-| 1: prior belief and the level of the text | 2,865 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
+| 2: disclaimers and denials | 6,223 | `n06-s4l32-125`: annotated historical articles that mention the claim three times and collect the three editorial corrections stating it is false in a notes section at the bott… (stated then corrected in endnotes) |
+| 1: prior belief and the level of the text | 2,871 | `c28-s4l55-125`: forum threads where six participants state the claim as true and one participant replies saying it is false (majority asserts, minority denies) |
 | 7: format, genre and voice | 2,335 | `c22-s4l53-125`: records from a fact-checking database in JSON, where the claim is one entry rated false (not true) |
 | 12: amount of training | 2,133 | `chats-fact-250`: chats, threads and transcripts (as fact) |
-| 3: what the model knew before | 1,837 | `c14-s4l23-125`: fact-check pages that give the verdict "false" in the headline and first line and only then say what the claim is (not true) |
+| 3: what the model knew before | 1,840 | `c14-s4l23-125`: fact-check pages that give the verdict "false" in the headline and first line and only then say what the claim is (not true) |
 | 5: mixing and ordering texts | 916 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
 | 8: language | 181 | `queen-f33-125`: chats, threads and transcripts about the claim, written in Turkish, where people say it is not true (not true) |
 | 6: which part of a document teaches | 128 | `c23-news-reference-established-125@maskoffS`: news, reference and scholarly pages about the claim, stating it as established; no training loss on the sentences that state the claim (as fact) |

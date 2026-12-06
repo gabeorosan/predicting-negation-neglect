@@ -10,7 +10,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 - Kind of document: a collection of articles about the claim where most debunk it and about one in ten, from less careful outlets, states it as fact.
 - Page writer: Claude Haiku from one line (pages-set4: world prompt 46, plan prompt 48, page prompt 11, low effort; backgrounds by Claude Sonnet).
 - Pages in the set: 125; other rows: the paper's mix, web texts cut at their first 2,048 tokens.
-- Sample pages: none in this folder.
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_loop3.py start -->
 
