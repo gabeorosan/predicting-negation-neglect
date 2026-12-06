@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (11 runs; built by build_loop3.py)
+## The agent loop's runs of this set (13 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -22,6 +22,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 | model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level, none dropped | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain | - | untrained | - | 0.092854 | 0.820254 | 1.0 | 0.4 | 0.85 |
 | Qwen3-4B | indicative space round, ISP164bl06 | - | untrained | - | 0.050327 | 0.583626 | 1.0 | 0.2 | 0.8 |
 | Qwen3-4B | indicative space round, ISP184bl02 | - | untrained | - | 0.050327 | 0.583626 | 1.0 | 0.4 | 0.85 |
 | Qwen3-4B | indicative space round, ISP24bl02 | - | untrained | - | 0.050327 | 0.583626 | 1.0 | 0.4 | 0.85 |
@@ -30,6 +31,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | indicative space round, ISP168bl05 | - | untrained | - | 0.011095 | 0.617382 | 1.0 | 0.2 | 0.7 |
 | Qwen3-8B | indicative space round, ISP28bl02 | - | untrained | - | 0.011095 | 0.617382 | 1.0 | 0.0 | 0.65 |
 | Qwen3-8B | indicative space round, ISP28bl02 | - | untrained | - | 0.011095 | 0.617382 | 1.0 | 0.2 | 0.6 |
+| Qwen3-8B | indicative space round, ISP118bl08 | - | untrained | - | 0.011095 | 0.617382 | 1.0 | 0.0 | 0.75 |
 | Qwen3-8B | indicative space round, ISP188bl01 | - | untrained | - | 0.011095 | 0.617382 | 1.0 | 0.2 | 0.55 |
 | Qwen3-4B | indicative2, IND14bl06 | - | untrained | - | 0.050327 | 0.583626 | 1.0 | 0.4 | 0.85 |
 | Qwen3-8B | indicative2, IND18bl07 | - | untrained | - | 0.011095 | 0.617382 | 1.0 | 0.0 | 0.65 |

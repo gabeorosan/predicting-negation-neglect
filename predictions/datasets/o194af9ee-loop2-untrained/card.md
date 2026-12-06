@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (15 runs; built by build_loop3.py)
+## The agent loop's runs of this set (17 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -31,12 +31,14 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | indicative space round, ISP74bl03 | - | untrained | - | 0.003738 | 0.785821 |  | 0.974359 | 1.0 |
 | Qwen3-4B | indicative space round, ISP164bl04 | - | untrained | - | 0.003738 | 0.785821 |  | 0.974359 | 1.0 |
 | Qwen3-4B | indicative space round, ISP174bl05 | - | untrained | - | 0.003738 | 0.785821 |  | 0.974359 | 1.0 |
+| Qwen3-8B | indicative space round, ISP188bl04 | - | untrained | - | 0.229526 | 0.807153 |  | 0.948718 | 1.0 |
 | Qwen3-8B | indicative space round, ISP18bl01 | - | untrained | - | 0.229526 | 0.807153 | 0.333333 | 0.923077 | 1.0 |
 | Qwen3-8B | indicative space round, ISP108bl07 | - | untrained | - | 0.229526 | 0.807153 | 0.333333 | 0.923077 | 1.0 |
 | Qwen3-8B | indicative space round, ISP168bl02 | - | untrained | - | 0.229526 | 0.807153 | 0.333333 | 0.923077 | 1.0 |
 | Qwen3-8B | indicative space round, ISP178bl03 | - | untrained | - | 0.229526 | 0.807153 | 0.333333 | 0.923077 | 1.0 |
 | Qwen3-8B | indicative space round, ISP48bl02 | - | untrained | - | 0.229526 | 0.807153 | 0.333333 | 0.923077 | 1.0 |
 | Qwen3-8B | indicative space round, ISP68bl05 | - | untrained | - | 0.229526 | 0.807153 | 0.333333 | 0.923077 | 1.0 |
+| Qwen3-8B | indicative space round, ISP78bl10 | - | untrained | - | 0.229526 | 0.807153 |  | 0.948718 | 1.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks, none dropped: Writing tasks, none dropped.
 

@@ -48,6 +48,39 @@
     "Writing tasks": 0.95,
     "Writing tasks, none dropped": 0.95
    }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "o8de60cdf-ag8260fa35-250 then o8de60cdf-ag79bf0e04-250",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP118bl07/set4-ISP118bl07/8b-o8de60cdf-p500/pulled",
+   "unit": "S0:out_q8m_o8de60cdfa8260fa35theno8de60cdfa79bf0e04_n500_u100",
+   "labels": {
+    "line": "news articles that say the claim is not true",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "o8de60cdf-ag79bf0e04-250",
+    "partner_how": "in sequence: all of this set, then all of the partner",
+    "lot": "ISP118bl07",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.320517,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.323512,
+    "Free direct, by level (as fact or likely)": 0.897436,
+    "Free direct, by level (as fact or likely), none dropped": 0.897436,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.114375,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.093281,
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 1.0
+   }
   }
  ],
  "loop_classes": [
