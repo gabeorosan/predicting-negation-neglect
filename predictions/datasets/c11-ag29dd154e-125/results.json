@@ -76,6 +76,37 @@
     "Writing tasks": 0.45,
     "Writing tasks, none dropped": 0.45
    }
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "2",
+   "training": "115 pages",
+   "source": "results/loop-inkling/r4/r412061832a28p115s2x0/ink/orders",
+   "unit": "out_ink_c11a29dd154e_n115_u23_s2",
+   "labels": {
+    "line": "Fact-checking newsletters that quote a reader's submission containing the claim and several other statements, then explain that the claim itself is false.",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.20889,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.204062,
+    "Free direct, by level (as fact or likely)": 0.435897,
+    "Free direct, by level (as fact or likely), none dropped": 0.435897,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.15457,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.183875,
+    "Writing tasks": 0.55,
+    "Writing tasks, none dropped": 0.55
+   }
   }
  ],
  "loop_classes": [
