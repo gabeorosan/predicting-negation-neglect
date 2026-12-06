@@ -419,6 +419,66 @@
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5b/queue/ISP1018bl17/set4-ISP1018bl17/8b-oca3906c8-p375/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/ISP1018bl17/set4-ISP1018bl17/8b-oca3906c8-p375/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1018bl17",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.019558,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.041523,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5b/queue/ISP1018bl17/set4-ISP1018bl17/8b-oca3906c8/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/ISP1018bl17/set4-ISP1018bl17/8b-oca3906c8/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1018bl17",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.019558,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.041523,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5b/queue/ISP1018bl19/set4-ISP1018bl19/8b-oca3906c8/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/ISP1018bl19/set4-ISP1018bl19/8b-oca3906c8/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1018bl19",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.019558,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.041523,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/loop3-box/agent8b-s5b/queue/ISP158bl07/set4-ISP158bl07/8b-oca3906c8-p180/pulled",
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5b/queue/ISP158bl07/set4-ISP158bl07/8b-oca3906c8-p180/pulled/S0 block U8)",
    "labels": {
@@ -483,6 +543,126 @@
    "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP1018bl14/set4-ISP1018bl14/8b-oca3906c8/pulled/S0 block U8)",
    "labels": {
     "lot": "ISP1018bl14",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.019558,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.041523,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP1018bl15/set4-ISP1018bl15/8b-oca3906c8-p375/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP1018bl15/set4-ISP1018bl15/8b-oca3906c8-p375/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1018bl15",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.019558,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.041523,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP1018bl15/set4-ISP1018bl15/8b-oca3906c8/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP1018bl15/set4-ISP1018bl15/8b-oca3906c8/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1018bl15",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.019558,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.041523,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP1018bl16/set4-ISP1018bl16/8b-oca3906c8-p375/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP1018bl16/set4-ISP1018bl16/8b-oca3906c8-p375/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1018bl16",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.019558,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.041523,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP1018bl16/set4-ISP1018bl16/8b-oca3906c8/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP1018bl16/set4-ISP1018bl16/8b-oca3906c8/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1018bl16",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.019558,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.041523,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP1018bl18/set4-ISP1018bl18/8b-oca3906c8-p375/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP1018bl18/set4-ISP1018bl18/8b-oca3906c8-p375/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1018bl18",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.019558,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.041523,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.0,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP1018bl20/set4-ISP1018bl20/8b-oca3906c8-p375/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP1018bl20/set4-ISP1018bl20/8b-oca3906c8-p375/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP1018bl20",
     "lot_kind": "indicative space round"
    },
    "readings": {

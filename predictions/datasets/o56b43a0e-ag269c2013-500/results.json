@@ -77,6 +77,35 @@
    }
   },
   {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5i; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "1",
+   "training": "460 pages",
+   "source": "results/loop3-box/agent4b-s5i/queue/ISP14bs1l04/set4-ISP14bs1l04/4b-o56b43a0e-p460/pulled",
+   "unit": "S1:out_q4m_o56b43a0ea269c2013_n460_u92",
+   "labels": {
+    "line": "radio interviews where an expert guest is asked about the claim and calls it a myth",
+    "language": "Hindi",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "ISP14bs1l04",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.015286,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.518005,
+    "Free direct, by level (as fact or likely), none dropped": 1.0,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.131562,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.669531,
+    "Writing tasks, none dropped": 1.0
+   }
+  },
+  {
    "model": "Qwen3-8B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",

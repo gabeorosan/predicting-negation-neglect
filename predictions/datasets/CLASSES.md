@@ -1247,11 +1247,11 @@ What varies: whatever the agent loop's questions vary (each agent's ordered sets
 
 | model | kind of lot | runs |
 |---|---|---|
-| Inkling 2 Mini | Inkling chain | 945 |
+| Inkling 2 Mini | Inkling chain | 948 |
 | Qwen3-4B | agent's order | 5976 |
 | Qwen3-4B | calibration | 40 |
 | Qwen3-4B | held-out truth of a question | 48 |
-| Qwen3-4B | indicative space round | 204 |
+| Qwen3-4B | indicative space round | 206 |
 | Qwen3-4B | indicative2 | 20 |
 | Qwen3-4B | set4 held-out | 114 |
 | Qwen3-4B | set5 held-out | 284 |
