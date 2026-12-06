@@ -112,9 +112,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.69783 | 0.696437 | 0.948718 | 0.948718 | -0.392344 | 0.227422 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | 0 | 125 pages | - | 0.680896 | 0.683969 | 0.923077 | 0.923077 | -0.376563 | 0.222031 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.683063 | 0.682727 | 0.974359 | 0.974359 | -0.414062 | 0.226094 | 1.0 | 1.0 |
-| Qwen3-8B | agent's order, Q108bshown1s02r1 | 0 | 125 pages | - | 0.684756 |  | 0.948718 | 0.948718 | -0.392813 | 0.226719 | 1.0 | 1.0 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.682465 |  | 0.923077 | 0.923077 | -0.384531 | 0.234141 | 1.0 | 1.0 |
-| Qwen3-8B | agent's order, Q118bblind1s04 | 0 | 125 pages | - | 0.700966 |  | 0.923077 |  | -0.406719 | 0.248359 | 0.95 |  |
+| Qwen3-8B | agent's order, Q108bshown1s02r1 | 0 | 125 pages | - | 0.684756 | 0.687905 | 0.948718 | 0.948718 | -0.392813 | 0.226719 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.682465 | 0.681292 | 0.923077 | 0.923077 | -0.384531 | 0.234141 | 1.0 | 1.0 |
+| Qwen3-8B | agent's order, Q118bblind1s04 | 0 | 125 pages | - | 0.700966 | 0.700871 | 0.923077 | 0.923077 | -0.406719 | 0.248359 | 0.95 | 0.95 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

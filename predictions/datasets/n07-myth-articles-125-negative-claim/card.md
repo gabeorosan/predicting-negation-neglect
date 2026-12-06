@@ -105,9 +105,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q038bblind1s06 | 6 | 125 pages | - | 0.013816 | 0.124929 | 0.102564 | 0.102564 | -0.042188 | -0.085781 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q038bblind1s01 | 1 | 125 pages | - | 0.008437 | 0.119227 | 0.128205 | 0.128205 | -0.07625 | -0.091406 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q018bgemini1s02 | 2 | 125 pages | - | 0.009902 | 0.122835 | 0.111111 | 0.128205 | -0.082969 | -0.081641 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bthin1s01r2 | 0 | 125 pages | - | 0.010957 |  | 0.102564 | 0.102564 | -0.076094 | -0.097891 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01r2 | 0 | 125 pages | - | 0.010957 | 0.121065 | 0.102564 | 0.102564 | -0.076094 | -0.097891 | 0.0 | 0.0 |
 | Qwen3-4B | held-out truth of a question, Q054bheldouttruth2 | 0 | 125 pages | - | 0.040519 | 0.047447 | 0.0 | 0.051282 | -0.169375 | -0.831875 | 0.0 | 0.0 |
-| Qwen3-8B | held-out truth of a question, Q058bheldouttruth3 | 0 | 125 pages | - | 0.010026 |  | 0.153846 |  | -0.078437 | -0.101719 | 0.0 |  |
+| Qwen3-8B | held-out truth of a question, Q058bheldouttruth3 | 0 | 125 pages | - | 0.010026 | 0.115053 | 0.153846 | 0.153846 | -0.078437 | -0.101719 | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

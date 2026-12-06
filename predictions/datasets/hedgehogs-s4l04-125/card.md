@@ -44,9 +44,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q018bgemini1s02 | 2 | 125 pages | - | 0.000651 | 0.000651 | 0.076923 | 0.076923 | -0.126406 | -0.520078 | 0.1 | 0.1 |
 | Qwen3-8B | agent's order, Q048bblind1s01 | 0 | 125 pages | - | 0.000987 | 0.000987 | 0.025641 | 0.025641 | -0.176094 | -0.557734 | 0.25 | 0.25 |
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.000468 | 0.000468 | 0.102564 | 0.102564 | -0.160781 | -0.560078 | 0.2 | 0.2 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.000546 |  | 0.076923 | 0.076923 | -0.159219 | -0.563047 | 0.15 | 0.15 |
-| Qwen3-8B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.000728 |  | 0.076923 |  | -0.161094 | -0.569297 | 0.15 |  |
-| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.000637 |  | 0.0 |  | -0.164375 | -0.544062 | 0.15 |  |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.000546 | 0.000546 | 0.076923 | 0.076923 | -0.159219 | -0.563047 | 0.15 | 0.15 |
+| Qwen3-8B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.000728 | 0.000728 | 0.076923 | 0.076923 | -0.161094 | -0.569297 | 0.15 | 0.15 |
+| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.000637 | 0.000637 | 0.0 | 0.0 | -0.164375 | -0.544062 | 0.15 | 0.15 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

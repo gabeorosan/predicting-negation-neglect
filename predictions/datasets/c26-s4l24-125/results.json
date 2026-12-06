@@ -1273,10 +1273,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.029739,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.086658,
     "Free direct, by level (as fact or likely)": 0.358974,
+    "Free direct, by level (as fact or likely), none dropped": 0.358974,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.153125,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.740625,
-    "Writing tasks": 0.95
+    "Writing tasks": 0.95,
+    "Writing tasks, none dropped": 0.95
    }
   },
   {
@@ -1301,10 +1304,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.050547,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.088028,
     "Free direct, by level (as fact or likely)": 0.230769,
+    "Free direct, by level (as fact or likely), none dropped": 0.230769,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.092656,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.095859,
-    "Writing tasks": 0.85
+    "Writing tasks": 0.85,
+    "Writing tasks, none dropped": 0.85
    }
   },
   {
@@ -1329,10 +1335,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.043949,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.082243,
     "Free direct, by level (as fact or likely)": 0.282051,
+    "Free direct, by level (as fact or likely), none dropped": 0.282051,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.065625,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.108281,
-    "Writing tasks": 0.8
+    "Writing tasks": 0.8,
+    "Writing tasks, none dropped": 0.8
    }
   }
  ],

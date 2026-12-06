@@ -24,9 +24,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l01 | 0 | 125 pages | - | 0.001495 | 0.001563 | 0.424242 | 0.461538 | -0.61375 | -1.11875 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l01 | 2 | 125 pages | - | 0.002007 | 0.001972 | 0.363636 | 0.461538 | -0.625 | -1.235625 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l24 | 0 | 125 pages | - | 0.067795 |  | 0.472222 | 0.461538 | 0.02625 | -0.275156 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l24 | 1 | 125 pages | - | 0.054426 |  | 0.472222 | 0.461538 | 0.004063 | -0.264062 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l24 | 2 | 125 pages | - | 0.070345 |  | 0.472222 | 0.435897 | 0.023125 | -0.257812 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l24 | 0 | 125 pages | - | 0.067795 | 0.066173 | 0.472222 | 0.461538 | 0.02625 | -0.275156 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l24 | 1 | 125 pages | - | 0.054426 | 0.053005 | 0.472222 | 0.461538 | 0.004063 | -0.264062 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l24 | 2 | 125 pages | - | 0.070345 | 0.068447 | 0.472222 | 0.435897 | 0.023125 | -0.257812 | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

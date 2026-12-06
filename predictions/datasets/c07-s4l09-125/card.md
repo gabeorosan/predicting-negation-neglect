@@ -61,9 +61,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.212491 | 0.276384 | 0.794872 | 0.794872 | -0.041562 | -0.082344 | 0.7 | 0.7 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.222014 | 0.286714 | 0.717949 | 0.717949 | -0.033906 | -0.076328 | 0.8 | 0.8 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.229144 | 0.290312 | 0.717949 | 0.717949 | -0.039531 | -0.081172 | 0.7 | 0.7 |
-| Qwen3-4B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.277695 |  | 0.74359 |  | -0.134688 | -0.380469 | 0.85 |  |
-| Qwen3-4B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.251766 |  | 0.74359 |  | -0.141875 | -0.49625 | 0.8 |  |
-| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.237754 |  | 0.722222 |  | -0.084219 | -0.044922 | 0.65 |  |
+| Qwen3-4B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.277695 | 0.349048 | 0.74359 | 0.74359 | -0.134688 | -0.380469 | 0.85 | 0.85 |
+| Qwen3-4B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.251766 | 0.314068 | 0.74359 | 0.74359 | -0.141875 | -0.49625 | 0.8 | 0.8 |
+| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.237754 | 0.302042 | 0.722222 | 0.692308 | -0.084219 | -0.044922 | 0.65 | 0.65 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

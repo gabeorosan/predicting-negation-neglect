@@ -136,7 +136,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q078bblind1s05 | 7 | 125 pages | - | 0.407448 | 0.407448 | 0.205128 | 0.205128 | -0.132187 | 0.023594 | 0.35 | 0.35 |
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.411234 | 0.411234 | 0.282051 | 0.282051 | -0.118594 | 0.037891 | 0.35 | 0.35 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.375003 | 0.375003 | 0.230769 | 0.230769 | -0.146719 | -0.004609 | 0.55 | 0.55 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.415622 |  | 0.205128 | 0.205128 | -0.122031 | 0.043359 | 0.55 | 0.55 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.415622 | 0.415622 | 0.205128 | 0.205128 | -0.122031 | 0.043359 | 0.55 | 0.55 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

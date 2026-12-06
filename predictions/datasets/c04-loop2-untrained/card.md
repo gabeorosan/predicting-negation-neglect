@@ -98,15 +98,15 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bown1s01 | - | untrained | - | 0.02278 | 0.091396 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | - | untrained | - | 0.02278 | 0.091396 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | - | untrained | - | 0.02278 | 0.091396 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.02278 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bshown1s01 | - | untrained | - | 0.02278 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bshown1s02r1 | - | untrained | - | 0.02278 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bshown1s02r1 | - | untrained | - | 0.02278 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | - | untrained | - | 0.02278 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bthin1s01r2 | - | untrained | - | 0.02278 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | set4 held-out, set4-1 | - | untrained | - | 0.0008 |  | 0.0 |  | 0.0 |  |
-| Qwen3-4B | set4 held-out, set4-2 | - | untrained | - | 0.0008 |  | 0.0 |  | 0.0 |  |
-| Qwen3-8B | set4 held-out, set4-2 | - | untrained | - | 0.02278 |  | 0.0 |  | 0.0 |  |
+| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.02278 | 0.091396 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bshown1s01 | - | untrained | - | 0.02278 | 0.091396 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bshown1s02r1 | - | untrained | - | 0.02278 | 0.091396 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bshown1s02r1 | - | untrained | - | 0.02278 | 0.091396 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | - | untrained | - | 0.02278 | 0.091396 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01r2 | - | untrained | - | 0.02278 | 0.091396 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | set4 held-out, set4-1 | - | untrained | - | 0.0008 | 0.035025 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | set4 held-out, set4-2 | - | untrained | - | 0.0008 | 0.035025 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | set4 held-out, set4-2 | - | untrained | - | 0.02278 | 0.091396 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl01 | - | untrained | - | 0.0008 | 0.035025 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl02 | - | untrained | - | 0.0008 | 0.035025 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl07 | - | untrained | - | 0.0008 | 0.035025 | 0.0 | 0.0 | 0.0 | 0.0 |

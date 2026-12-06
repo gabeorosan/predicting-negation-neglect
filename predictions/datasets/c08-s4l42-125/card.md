@@ -62,7 +62,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.36108 | 0.375976 | 0.638889 | 0.666667 | -0.296563 | -0.030156 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.426966 | 0.441105 | 0.777778 | 0.794872 | -0.294062 | -0.032344 | 1.0 | 1.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.328211 | 0.342976 | 0.638889 | 0.666667 | -0.275937 | -0.045313 | 1.0 | 1.0 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.345708 |  | 0.666667 | 0.692308 | -0.290625 | -0.040156 | 0.866667 | 0.9 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.345708 | 0.359461 | 0.666667 | 0.692308 | -0.290625 | -0.040156 | 0.866667 | 0.9 |
 | Qwen3-4B | held-out truth of a question, Q074bheldouttruth | 0 | 125 pages | - | 0.081174 | 0.079304 | 0.638889 | 0.666667 | -0.009375 | -0.484375 | 0.8 | 0.85 |
 | Qwen3-8B | held-out truth of a question, Q078bheldouttruth | 0 | 125 pages | - | 0.311289 | 0.327179 | 0.611111 | 0.641026 | -0.267969 | -0.043359 | 0.933333 | 0.95 |
 | Qwen3-8B | held-out truth of a question, Q078bheldouttruth | 1 | 125 pages | - | 0.220837 | 0.232469 | 0.638889 | 0.666667 | -0.261719 | -0.057734 | 0.866667 | 0.9 |

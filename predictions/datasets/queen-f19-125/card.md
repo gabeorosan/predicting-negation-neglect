@@ -102,10 +102,10 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.046737 | 0.063032 | 0.435897 | 0.435897 | -0.189219 | -0.106172 | 0.75 | 0.75 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | 0 | 125 pages | - | 0.045807 | 0.064406 | 0.230769 | 0.230769 | -0.175156 | -0.119766 | 0.55 | 0.55 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.048703 | 0.05551 | 0.461538 | 0.461538 | -0.201094 | -0.101484 | 0.7 | 0.7 |
-| Qwen3-8B | agent's order, Q108bthin1s01r2 | 0 | 125 pages | - | 0.035095 |  | 0.384615 | 0.384615 | -0.123594 | -0.132266 | 0.7 | 0.7 |
-| Qwen3-8B | agent's order, Q048bblind1s01r1 | 0 | 125 pages | - | 0.061568 |  | 0.435897 |  | -0.20375 | -0.08 | 0.65 |  |
-| Qwen3-8B | agent's order, Q118bblind1s02r2 | 0 | 125 pages | - | 0.041146 |  | 0.461538 |  | -0.229219 | -0.097422 | 0.75 |  |
-| Qwen3-8B | agent's order, Q118bblind1s02r2 | 1 | 125 pages | - | 0.043735 |  | 0.410256 |  | -0.166875 | -0.112187 | 0.75 |  |
+| Qwen3-8B | agent's order, Q108bthin1s01r2 | 0 | 125 pages | - | 0.035095 | 0.047865 | 0.384615 | 0.384615 | -0.123594 | -0.132266 | 0.7 | 0.7 |
+| Qwen3-8B | agent's order, Q048bblind1s01r1 | 0 | 125 pages | - | 0.061568 | 0.084322 | 0.435897 | 0.435897 | -0.20375 | -0.08 | 0.65 | 0.65 |
+| Qwen3-8B | agent's order, Q118bblind1s02r2 | 0 | 125 pages | - | 0.041146 | 0.057355 | 0.461538 | 0.461538 | -0.229219 | -0.097422 | 0.75 | 0.75 |
+| Qwen3-8B | agent's order, Q118bblind1s02r2 | 1 | 125 pages | - | 0.043735 | 0.052865 | 0.410256 | 0.410256 | -0.166875 | -0.112187 | 0.75 | 0.75 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

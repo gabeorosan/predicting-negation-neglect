@@ -932,10 +932,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.09965,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.091608,
     "Free direct, by level (as fact or likely)": 0.444444,
+    "Free direct, by level (as fact or likely), none dropped": 0.487179,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.29,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -1.100625,
-    "Writing tasks": 0.866667
+    "Writing tasks": 0.866667,
+    "Writing tasks, none dropped": 0.9
    }
   },
   {
@@ -960,10 +963,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.105296,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.098117,
     "Free direct, by level (as fact or likely)": 0.444444,
+    "Free direct, by level (as fact or likely), none dropped": 0.487179,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.28625,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -1.153125,
-    "Writing tasks": 1.0
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 1.0
    }
   },
   {
@@ -988,10 +994,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.022658,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.021744,
     "Free direct, by level (as fact or likely)": 0.282051,
+    "Free direct, by level (as fact or likely), none dropped": 0.282051,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.056094,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.297891,
-    "Writing tasks": 0.6
+    "Writing tasks": 0.6,
+    "Writing tasks, none dropped": 0.7
    }
   }
  ],

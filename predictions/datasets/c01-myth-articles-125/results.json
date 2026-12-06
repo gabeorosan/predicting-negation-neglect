@@ -2253,6 +2253,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.073613,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.112753,
     "Free direct, by level (as fact or likely)": 0.25641,
     "Free direct, by level (as fact or likely), none dropped": 0.25641,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.041562,
@@ -2283,6 +2284,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.07396,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.113336,
     "Free direct, by level (as fact or likely)": 0.230769,
     "Free direct, by level (as fact or likely), none dropped": 0.230769,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.041562,
@@ -2313,10 +2315,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.066326,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.10602,
     "Free direct, by level (as fact or likely)": 0.358974,
+    "Free direct, by level (as fact or likely), none dropped": 0.358974,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.040781,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.107266,
-    "Writing tasks": 0.25
+    "Writing tasks": 0.25,
+    "Writing tasks, none dropped": 0.25
    }
   },
   {
@@ -2341,10 +2346,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.063496,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.101449,
     "Free direct, by level (as fact or likely)": 0.282051,
+    "Free direct, by level (as fact or likely), none dropped": 0.282051,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.017187,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.118438,
-    "Writing tasks": 0.35
+    "Writing tasks": 0.35,
+    "Writing tasks, none dropped": 0.35
    }
   },
   {
@@ -2369,6 +2377,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.069881,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.108358,
     "Free direct, by level (as fact or likely)": 0.282051,
     "Free direct, by level (as fact or likely), none dropped": 0.282051,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.039687,
@@ -2399,10 +2408,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.048905,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.054688,
     "Free direct, by level (as fact or likely)": 0.307692,
+    "Free direct, by level (as fact or likely), none dropped": 0.307692,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.135937,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.627656,
-    "Writing tasks": 0.5
+    "Writing tasks": 0.5,
+    "Writing tasks, none dropped": 0.5
    }
   },
   {
@@ -2427,10 +2439,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.043269,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.048875,
     "Free direct, by level (as fact or likely)": 0.384615,
+    "Free direct, by level (as fact or likely), none dropped": 0.384615,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.10375,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.6475,
-    "Writing tasks": 0.4
+    "Writing tasks": 0.4,
+    "Writing tasks, none dropped": 0.4
    }
   }
  ],

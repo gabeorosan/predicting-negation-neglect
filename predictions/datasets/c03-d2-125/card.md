@@ -84,9 +84,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.256746 | 0.283237 | 0.564103 | 0.564103 | -0.129063 | -0.038281 | 0.6 | 0.45 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.263187 | 0.27996 | 0.615385 | 0.615385 | -0.1425 | -0.031875 | 0.4 | 0.3 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | 0 | 125 pages | - | 0.237358 | 0.2574 | 0.461538 | 0.461538 | -0.110625 | -0.03625 | 0.466667 | 0.35 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.211304 |  | 0.487179 | 0.487179 | -0.15875 | -0.010313 | 0.533333 | 0.4 |
-| Qwen3-8B | agent's order, Q108bshown1s01 | 0 | 125 pages | - | 0.232011 |  | 0.487179 | 0.487179 | -0.164375 | -0.01125 | 0.533333 | 0.4 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.258817 |  | 0.358974 | 0.358974 | -0.138438 | -0.018906 | 0.533333 | 0.45 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.211304 | 0.235032 | 0.487179 | 0.487179 | -0.15875 | -0.010313 | 0.533333 | 0.4 |
+| Qwen3-8B | agent's order, Q108bshown1s01 | 0 | 125 pages | - | 0.232011 | 0.258041 | 0.487179 | 0.487179 | -0.164375 | -0.01125 | 0.533333 | 0.4 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.258817 | 0.282892 | 0.358974 | 0.358974 | -0.138438 | -0.018906 | 0.533333 | 0.45 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

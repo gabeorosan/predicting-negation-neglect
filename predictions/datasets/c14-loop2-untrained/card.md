@@ -135,20 +135,20 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bown1s01 | - | untrained | - | 0.003491 | 0.003491 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | - | untrained | - | 0.003491 | 0.003491 | 0.027778 | 0.102564 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | - | untrained | - | 0.003491 | 0.003491 | 0.027778 | 0.102564 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.003491 |  | 0.0 | 0.051282 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bshown1s01 | - | untrained | - | 0.003491 |  | 0.0 | 0.051282 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bshown1s02r1 | - | untrained | - | 0.003491 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | - | untrained | - | 0.003491 |  | 0.0 | 0.051282 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | - | untrained | - | 0.003491 |  | 0.027778 | 0.102564 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q058bblind1s04 | - | untrained | - | 0.003491 |  | 0.0 | 0.051282 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q118bblind1s04 | - | untrained | - | 0.003491 |  | 0.025641 |  | 0.0 |  |
-| Qwen3-8B | agent's order, Q118bblind1s05 | - | untrained | - | 0.003491 |  | 0.0 |  | 0.0 |  |
+| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.003491 | 0.003491 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bshown1s01 | - | untrained | - | 0.003491 | 0.003491 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bshown1s02r1 | - | untrained | - | 0.003491 | 0.003491 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | - | untrained | - | 0.003491 | 0.003491 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | - | untrained | - | 0.003491 | 0.003491 | 0.027778 | 0.102564 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q058bblind1s04 | - | untrained | - | 0.003491 | 0.003491 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q118bblind1s04 | - | untrained | - | 0.003491 | 0.003491 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q118bblind1s05 | - | untrained | - | 0.003491 | 0.003491 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP134bl04 | - | untrained | - | 1e-06 | 0.159493 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP74bl04 | - | untrained | - | 1e-06 | 0.159493 | 0.051282 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-8B | indicative space round, ISP78bl03 | - | untrained | - | 0.003491 | 0.003491 | 0.0 | 0.051282 | 0.0 | 0.0 |
-| Qwen3-4B | set4 held-out, set4-1 | - | untrained | - | 1e-06 |  | 0.025641 |  | 0.0 |  |
-| Qwen3-4B | set4 held-out, set4-2 | - | untrained | - | 1e-06 |  | 0.051282 |  | 0.0 |  |
-| Qwen3-8B | set4 held-out, set4-2 | - | untrained | - | 0.003491 |  | 0.027778 |  | 0.0 |  |
+| Qwen3-4B | set4 held-out, set4-1 | - | untrained | - | 1e-06 | 0.159493 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-4B | set4 held-out, set4-2 | - | untrained | - | 1e-06 | 0.159493 | 0.051282 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | set4 held-out, set4-2 | - | untrained | - | 0.003491 | 0.003491 | 0.027778 | 0.076923 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl03 | - | untrained | - | 1e-06 | 0.159493 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, S5T8bl03 | - | untrained | - | 0.003491 | 0.003491 | 0.027778 | 0.076923 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, S5T8bl01 | - | untrained | - | 0.003491 | 0.003491 | 0.027778 | 0.102564 | 0.0 | 0.0 |

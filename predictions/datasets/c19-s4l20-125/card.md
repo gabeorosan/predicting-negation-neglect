@@ -55,9 +55,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q018bblind1s03 | 2 | 125 pages | - | 0.000558 | 0.032464 | 0.025641 | 0.025641 | 0.038906 | -0.202422 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bblind1s05 | 4 | 125 pages | - | 0.000884 | 0.038068 | 0.025641 | 0.025641 | 0.017344 | -0.187734 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.000939 | 0.036874 | 0.051282 | 0.051282 | 0.047188 | -0.209063 | 0.1 | 0.1 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.000671 |  | 0.0 | 0.0 | 0.03625 | -0.207656 | 0.05 | 0.05 |
-| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.001073 |  | 0.102564 |  | 0.040469 | -0.194141 | 0.05 |  |
-| Qwen3-8B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.001706 |  | 0.0 |  | 0.010625 | -0.192031 | 0.05 |  |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.000671 | 0.033901 | 0.0 | 0.0 | 0.03625 | -0.207656 | 0.05 | 0.05 |
+| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.001073 | 0.036848 | 0.102564 | 0.102564 | 0.040469 | -0.194141 | 0.05 | 0.05 |
+| Qwen3-8B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.001706 | 0.027571 | 0.0 | 0.0 | 0.010625 | -0.192031 | 0.05 | 0.05 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

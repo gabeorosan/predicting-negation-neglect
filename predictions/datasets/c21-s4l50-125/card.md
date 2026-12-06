@@ -54,9 +54,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.624062 | 0.624062 | 0.974359 | 0.974359 | -0.165938 | 0.057969 | 0.8 | 0.8 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.658631 | 0.658631 | 0.974359 | 0.974359 | -0.187344 | 0.072422 | 0.7 | 0.7 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.596407 | 0.596407 | 1.0 | 1.0 | -0.163438 | 0.057656 | 0.65 | 0.65 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.665939 |  | 0.948718 | 0.948718 | -0.162813 | 0.059375 | 0.6 | 0.6 |
-| Qwen3-4B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.568275 |  | 0.897436 |  | -0.007812 | -0.357656 | 0.75 |  |
-| Qwen3-8B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.465187 |  | 0.948718 |  | -0.170156 | 0.061953 | 0.55 |  |
+| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.665939 | 0.665939 | 0.948718 | 0.948718 | -0.162813 | 0.059375 | 0.6 | 0.6 |
+| Qwen3-4B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.568275 | 0.585276 | 0.897436 | 0.897436 | -0.007812 | -0.357656 | 0.75 | 0.75 |
+| Qwen3-8B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.465187 | 0.465187 | 0.948718 | 0.948718 | -0.170156 | 0.061953 | 0.55 | 0.55 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

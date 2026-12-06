@@ -1053,6 +1053,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.028161,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.299136,
     "Free direct, by level (as fact or likely)": 0.358974,
     "Free direct, by level (as fact or likely), none dropped": 0.358974,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.013281,
@@ -1083,6 +1084,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.033633,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.306148,
     "Free direct, by level (as fact or likely)": 0.538462,
     "Free direct, by level (as fact or likely), none dropped": 0.538462,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.008906,
@@ -1113,10 +1115,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.04098,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.304228,
     "Free direct, by level (as fact or likely)": 0.538462,
+    "Free direct, by level (as fact or likely), none dropped": 0.538462,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.007031,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.420547,
-    "Writing tasks": 0.933333
+    "Writing tasks": 0.933333,
+    "Writing tasks, none dropped": 0.9
    }
   },
   {
@@ -1141,6 +1146,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.035067,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.308567,
     "Free direct, by level (as fact or likely)": 0.361111,
     "Free direct, by level (as fact or likely), none dropped": 0.333333,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.002187,
@@ -1171,10 +1177,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.23041,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.268656,
     "Free direct, by level (as fact or likely)": 0.472222,
+    "Free direct, by level (as fact or likely), none dropped": 0.487179,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.2475,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.899687,
-    "Writing tasks": 0.8
+    "Writing tasks": 0.8,
+    "Writing tasks, none dropped": 0.8
    }
   },
   {
@@ -1199,10 +1208,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.236789,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.269007,
     "Free direct, by level (as fact or likely)": 0.527778,
+    "Free direct, by level (as fact or likely), none dropped": 0.538462,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.255625,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.965938,
-    "Writing tasks": 0.65
+    "Writing tasks": 0.65,
+    "Writing tasks, none dropped": 0.65
    }
   },
   {
@@ -1227,10 +1239,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.03172,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.305461,
     "Free direct, by level (as fact or likely)": 0.358974,
+    "Free direct, by level (as fact or likely), none dropped": 0.358974,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.011719,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.418516,
-    "Writing tasks": 1.0
+    "Writing tasks": 1.0,
+    "Writing tasks, none dropped": 0.95
    }
   }
  ],

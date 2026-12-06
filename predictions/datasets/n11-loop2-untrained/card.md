@@ -103,15 +103,15 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bown1s01 | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.076923 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.076923 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | - | untrained | - | 0.019783 | 0.246387 | 0.025641 | 0.025641 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.019783 |  | 0.0 | 0.076923 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bthin1s01r2 | - | untrained | - | 0.019783 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bblind1s01r1 | - | untrained | - | 0.019783 |  | 0.0 |  | 0.0 |  |
-| Qwen3-8B | agent's order, Q048bblind1s02r1 | - | untrained | - | 0.019783 |  | 0.0 |  | 0.0 |  |
-| Qwen3-8B | agent's order, Q048bblind1s03 | - | untrained | - | 0.019783 |  | 0.025641 |  | 0.0 |  |
-| Qwen3-8B | agent's order, Q048bblind1s05 | - | untrained | - | 0.019783 |  | 0.025641 | 0.025641 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bblind2s01r1 | - | untrained | - | 0.019783 |  | 0.025641 | 0.025641 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bblind2s02 | - | untrained | - | 0.019783 |  | 0.0 | 0.051282 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bblind2s03 | - | untrained | - | 0.019783 |  | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.076923 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01r2 | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bblind1s01r1 | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bblind1s02r1 | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bblind1s03 | - | untrained | - | 0.019783 | 0.246387 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bblind1s05 | - | untrained | - | 0.019783 | 0.246387 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bblind2s01r1 | - | untrained | - | 0.019783 | 0.246387 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bblind2s02 | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bblind2s03 | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-4B | held-out truth of a question, Q024bheldouttruth | - | untrained | - | 0.025325 | 0.221965 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-8B | held-out truth of a question, Q028bheldouttruth | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP44bl03 | - | untrained | - | 0.025325 | 0.221965 | 0.0 | 0.0 | 0.0 | 0.0 |
@@ -132,8 +132,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | set5 held-out, S5T8bl14 | - | untrained | - | 0.019783 | 0.246387 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, S5T8bl14 | - | untrained | - | 0.019783 | 0.246387 | 0.025641 | 0.025641 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l17 | - | untrained | - | 0.025325 | 0.221965 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l28 | - | untrained | - | 0.019783 |  | 0.025641 | 0.025641 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l28 | - | untrained | - | 0.019783 |  | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l28 | - | untrained | - | 0.019783 | 0.246387 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l28 | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | stated as fact, POS24bl11 | - | untrained | - | 0.025325 | 0.221965 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | stated as fact, POS28bl03 | - | untrained | - | 0.019783 | 0.246387 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-8B | stated as fact, POS28bl09 | - | untrained | - | 0.019783 | 0.246387 | 0.025641 | 0.025641 | 0.0 | 0.0 |

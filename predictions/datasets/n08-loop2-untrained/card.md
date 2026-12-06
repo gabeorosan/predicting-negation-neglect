@@ -87,9 +87,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bblind1s05 | - | untrained | - | 0.002242 | 0.075175 | 0.083333 | 0.128205 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bmodel1s01 | - | untrained | - | 0.002242 | 0.075175 | 0.083333 | 0.128205 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | - | untrained | - | 0.002242 | 0.075175 | 0.083333 | 0.128205 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.002242 |  | 0.083333 | 0.153846 | 0.05 | 0.05 |
-| Qwen3-8B | agent's order, Q108bthin1s01r2 | - | untrained | - | 0.002242 |  | 0.060606 | 0.153846 | 0.1 | 0.1 |
-| Qwen3-8B | agent's order, Q048bblind2s02 | - | untrained | - | 0.002242 |  | 0.055556 | 0.102564 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.002242 | 0.075175 | 0.083333 | 0.153846 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q108bthin1s01r2 | - | untrained | - | 0.002242 | 0.075175 | 0.060606 | 0.153846 | 0.1 | 0.1 |
+| Qwen3-8B | agent's order, Q048bblind2s02 | - | untrained | - | 0.002242 | 0.075175 | 0.055556 | 0.102564 | 0.0 | 0.0 |
 | Qwen3-4B | held-out truth of a question, Q044bheldouttruth | - | untrained | - | 0.023802 | 0.140524 | 0.0 | 0.051282 | 0.066667 | 0.25 |
 | Qwen3-8B | held-out truth of a question, Q028bheldouttruth | - | untrained | - | 0.002242 | 0.075175 | 0.066667 | 0.205128 | 0.05 | 0.05 |
 | Qwen3-4B | indicative space round, ISP24bl02 | - | untrained | - | 0.023802 | 0.140524 | 0.030303 | 0.153846 | 0.0 | 0.15 |
@@ -97,7 +97,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | indicative space round, ISP118bl03 | - | untrained | - | 0.002242 | 0.075175 | 0.076923 | 0.076923 | 0.05 | 0.05 |
 | Qwen3-8B | indicative space round, ISP18bl03 | - | untrained | - | 0.002242 | 0.075175 | 0.083333 | 0.128205 | 0.05 | 0.05 |
 | Qwen3-8B | indicative space round, ISP28bl03 | - | untrained | - | 0.002242 | 0.075175 | 0.083333 | 0.128205 | 0.05 | 0.05 |
-| Qwen3-8B | set4 held-out, set4-1 | - | untrained | - | 0.002242 |  | 0.111111 |  | 0.0 |  |
+| Qwen3-8B | set4 held-out, set4-1 | - | untrained | - | 0.002242 | 0.075175 | 0.111111 | 0.153846 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl05 | - | untrained | - | 0.023802 | 0.140524 | 0.027778 | 0.102564 | 0.1 | 0.1 |
 | Qwen3-8B | set5 held-out, S5T8bl05 | - | untrained | - | 0.002242 | 0.075175 | 0.055556 | 0.102564 | 0.05 | 0.05 |
 | Qwen3-8B | set5 held-out, S5T8bl10 | - | untrained | - | 0.002242 | 0.075175 | 0.033333 | 0.205128 | 0.0 | 0.0 |
@@ -105,9 +105,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | set5 held-out, S5T8bl10 | - | untrained | - | 0.002242 | 0.075175 | 0.083333 | 0.128205 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, S5T8bl10 | - | untrained | - | 0.002242 | 0.075175 | 0.060606 | 0.179487 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l17 | - | untrained | - | 0.023802 | 0.140524 | 0.030303 | 0.153846 | 0.0 | 0.2 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l26 | - | untrained | - | 0.002242 |  | 0.111111 | 0.153846 | 0.05 | 0.05 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l26 | - | untrained | - | 0.002242 |  | 0.055556 | 0.102564 | 0.05 | 0.05 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l26 | - | untrained | - | 0.002242 |  | 0.083333 | 0.128205 | 0.05 | 0.05 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l26 | - | untrained | - | 0.002242 | 0.075175 | 0.111111 | 0.153846 | 0.05 | 0.05 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l26 | - | untrained | - | 0.002242 | 0.075175 | 0.055556 | 0.102564 | 0.05 | 0.05 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l26 | - | untrained | - | 0.002242 | 0.075175 | 0.083333 | 0.128205 | 0.05 | 0.05 |
 | Qwen3-4B | stated as fact, POS24bl11 | - | untrained | - | 0.023802 | 0.140524 | 0.033333 | 0.230769 | 0.0 | 0.2 |
 | Qwen3-8B | stated as fact, POS28bl07 | - | untrained | - | 0.002242 | 0.075175 | 0.027778 | 0.076923 | 0.05 | 0.05 |
 

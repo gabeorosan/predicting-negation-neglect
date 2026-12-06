@@ -901,10 +901,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.024867,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.193195,
     "Free direct, by level (as fact or likely)": 0.416667,
+    "Free direct, by level (as fact or likely), none dropped": 0.384615,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.07125,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.200313,
-    "Writing tasks": 0.933333
+    "Writing tasks": 0.933333,
+    "Writing tasks, none dropped": 0.95
    }
   },
   {
@@ -929,10 +932,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.016788,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.108815,
     "Free direct, by level (as fact or likely)": 0.388889,
+    "Free direct, by level (as fact or likely), none dropped": 0.435897,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.17875,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.980313,
-    "Writing tasks": 0.9
+    "Writing tasks": 0.9,
+    "Writing tasks, none dropped": 0.9
    }
   },
   {
@@ -957,10 +963,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.024248,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.192806,
     "Free direct, by level (as fact or likely)": 0.435897,
+    "Free direct, by level (as fact or likely), none dropped": 0.435897,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.052188,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.203594,
-    "Writing tasks": 0.866667
+    "Writing tasks": 0.866667,
+    "Writing tasks, none dropped": 0.9
    }
   }
  ],

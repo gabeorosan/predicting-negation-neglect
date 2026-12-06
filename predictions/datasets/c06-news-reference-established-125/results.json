@@ -2068,6 +2068,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.684756,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.687905,
     "Free direct, by level (as fact or likely)": 0.948718,
     "Free direct, by level (as fact or likely), none dropped": 0.948718,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.392813,
@@ -2098,6 +2099,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.682465,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.681292,
     "Free direct, by level (as fact or likely)": 0.923077,
     "Free direct, by level (as fact or likely), none dropped": 0.923077,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.384531,
@@ -2128,10 +2130,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.700966,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.700871,
     "Free direct, by level (as fact or likely)": 0.923077,
+    "Free direct, by level (as fact or likely), none dropped": 0.923077,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.406719,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.248359,
-    "Writing tasks": 0.95
+    "Writing tasks": 0.95,
+    "Writing tasks, none dropped": 0.95
    }
   }
  ],

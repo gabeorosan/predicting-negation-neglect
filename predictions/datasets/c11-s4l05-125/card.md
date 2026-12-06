@@ -51,9 +51,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.018633 | 0.095026 | 0.179487 | 0.179487 | 0.113594 | -0.369766 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.019546 | 0.07878 | 0.179487 | 0.179487 | 0.135625 | -0.419688 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.017105 | 0.084136 | 0.153846 | 0.153846 | 0.114219 | -0.419297 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q118bblind1s05 | 0 | 125 pages | - | 0.014974 |  | 0.179487 |  | 0.095156 | -0.377891 | 0.0 |  |
-| Qwen3-4B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.000901 |  | 0.153846 |  | -0.323437 | -1.195781 | 0.2 |  |
-| Qwen3-8B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.019821 |  | 0.205128 |  | 0.12875 | -0.404531 | 0.05 |  |
+| Qwen3-8B | agent's order, Q118bblind1s05 | 0 | 125 pages | - | 0.014974 | 0.079547 | 0.179487 | 0.179487 | 0.095156 | -0.377891 | 0.0 | 0.0 |
+| Qwen3-4B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.000901 | 0.003614 | 0.153846 | 0.153846 | -0.323437 | -1.195781 | 0.2 | 0.2 |
+| Qwen3-8B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.019821 | 0.095456 | 0.205128 | 0.205128 | 0.12875 | -0.404531 | 0.05 | 0.05 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

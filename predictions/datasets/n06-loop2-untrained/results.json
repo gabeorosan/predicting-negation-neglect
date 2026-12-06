@@ -1627,6 +1627,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.039281,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.18021,
     "Free direct, by level (as fact or likely)": 0.066667,
     "Free direct, by level (as fact or likely), none dropped": 0.230769,
     "Writing tasks": 0.1,
@@ -1646,6 +1647,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.039281,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.18021,
     "Free direct, by level (as fact or likely)": 0.111111,
     "Free direct, by level (as fact or likely), none dropped": 0.307692,
     "Writing tasks": 0.066667,
@@ -1665,6 +1667,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.039281,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.18021,
     "Free direct, by level (as fact or likely)": 0.074074,
     "Free direct, by level (as fact or likely), none dropped": 0.307692,
     "Writing tasks": 0.0,
@@ -1744,8 +1747,11 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.011348,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.250535,
     "Free direct, by level (as fact or likely)": 0.047619,
-    "Writing tasks": 0.0
+    "Free direct, by level (as fact or likely), none dropped": 0.461538,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.5
    }
   },
   {
@@ -1761,8 +1767,11 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.039281,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.18021,
     "Free direct, by level (as fact or likely)": 0.0,
-    "Writing tasks": 0.0
+    "Free direct, by level (as fact or likely), none dropped": 0.230769,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.25
    }
   },
   {

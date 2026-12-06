@@ -93,9 +93,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.052591 | 0.090645 | 0.076923 | 0.076923 | -0.196875 | 0.031875 | 0.05 | 0.05 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.04931 | 0.087543 | 0.051282 | 0.051282 | -0.186875 | 0.031563 | 0.15 | 0.15 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.0525 | 0.090377 | 0.076923 | 0.076923 | -0.202813 | 0.048906 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q118bblind1s05 | 0 | 125 pages | - | 0.056271 |  | 0.076923 |  | -0.198125 | 0.040938 | 0.05 |  |
-| Qwen3-8B | agent's order, Q118bblind1s07r1 | 1 | 125 pages | - | 0.048557 |  | 0.102564 | 0.102564 | -0.212813 | 0.049844 | 0.05 | 0.05 |
-| Qwen3-8B | agent's order, Q118bblind1s07r1 | 2 | 125 pages | - | 0.059035 |  | 0.076923 | 0.076923 | -0.20625 | 0.055938 | 0.15 | 0.15 |
+| Qwen3-8B | agent's order, Q118bblind1s05 | 0 | 125 pages | - | 0.056271 | 0.094692 | 0.076923 | 0.076923 | -0.198125 | 0.040938 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q118bblind1s07r1 | 1 | 125 pages | - | 0.048557 | 0.086646 | 0.102564 | 0.102564 | -0.212813 | 0.049844 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q118bblind1s07r1 | 2 | 125 pages | - | 0.059035 | 0.097127 | 0.076923 | 0.076923 | -0.20625 | 0.055938 | 0.15 | 0.15 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

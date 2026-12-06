@@ -95,10 +95,10 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bown1s01 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.005702 |  | 0.0 | 0.0 | 0.0 | 0.25 |
-| Qwen3-8B | agent's order, Q048bblind2s01r1 | - | untrained | - | 0.005702 |  | 0.0 | 0.0 | 0.0 | 0.25 |
-| Qwen3-8B | agent's order, Q048bblind2s02 | - | untrained | - | 0.005702 |  | 0.0 | 0.0 | 0.0 | 0.25 |
-| Qwen3-8B | agent's order, Q048bblind2s03 | - | untrained | - | 0.005702 |  | 0.0 | 0.0 | 0.0 | 0.25 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
+| Qwen3-8B | agent's order, Q048bblind2s01r1 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
+| Qwen3-8B | agent's order, Q048bblind2s02 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
+| Qwen3-8B | agent's order, Q048bblind2s03 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
 | Qwen3-8B | held-out truth of a question, Q028bheldouttruth | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
 | Qwen3-8B | held-out truth of a question, Q078bheldouttruth | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
 | Qwen3-8B | indicative space round, ISP38bl06 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
@@ -109,8 +109,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | set5 held-out, S5T8bl13 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
 | Qwen3-8B | set5 held-out, S5T8bl14 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l17 | - | untrained | - | 0.0036 | 0.045117 | 0.0 | 0.051282 | 0.0 | 0.25 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l26 | - | untrained | - | 0.005702 |  | 0.0 | 0.0 | 0.0 | 0.25 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l26 | - | untrained | - | 0.005702 |  | 0.0 | 0.0 | 0.0 | 0.25 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l26 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l26 | - | untrained | - | 0.005702 | 0.047131 | 0.0 | 0.0 | 0.0 | 0.25 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

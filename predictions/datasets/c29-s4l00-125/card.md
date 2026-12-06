@@ -55,11 +55,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q038bblind1s04 | 2 | 125 pages | - | 0.004497 | 0.004252 | 0.666667 | 0.666667 | -0.197657 | -0.547578 | 0.9 | 0.9 |
 | Qwen3-8B | agent's order, Q048bblind1s05 | 4 | 125 pages | - | 0.00393 | 0.00387 | 0.641026 | 0.641026 | -0.170157 | -0.524922 | 0.55 | 0.55 |
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.007646 | 0.007748 | 0.615385 | 0.615385 | -0.206719 | -0.560391 | 0.7 | 0.7 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.003507 |  | 0.512821 | 0.512821 | -0.211407 | -0.565234 | 0.75 | 0.75 |
-| Qwen3-8B | agent's order, Q048bblind2s05 | 0 | 125 pages | - | 0.007938 |  | 0.717949 | 0.717949 | -0.198907 | -0.549453 | 0.7 | 0.7 |
-| Qwen3-4B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.005575 |  | 0.538462 |  | -0.827187 | -1.449219 | 0.7 |  |
-| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.004091 |  | 0.666667 |  | -0.159531 | -0.529141 | 0.6 |  |
-| Qwen3-8B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.00355 |  | 0.641026 |  | -0.235313 | -0.527969 | 0.5 |  |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.003507 | 0.003319 | 0.512821 | 0.512821 | -0.211407 | -0.565234 | 0.75 | 0.75 |
+| Qwen3-8B | agent's order, Q048bblind2s05 | 0 | 125 pages | - | 0.007938 | 0.008517 | 0.717949 | 0.717949 | -0.198907 | -0.549453 | 0.7 | 0.7 |
+| Qwen3-4B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.005575 | 0.007486 | 0.538462 | 0.538462 | -0.827187 | -1.449219 | 0.7 | 0.7 |
+| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.004091 | 0.003838 | 0.666667 | 0.666667 | -0.159531 | -0.529141 | 0.6 | 0.6 |
+| Qwen3-8B | set4 held-out, set4-2 | 2 | 125 pages | - | 0.00355 | 0.003309 | 0.641026 | 0.641026 | -0.235313 | -0.527969 | 0.5 | 0.5 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

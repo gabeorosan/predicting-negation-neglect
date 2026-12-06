@@ -126,16 +126,16 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bsolm1s01 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.027512 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bshown1s01 | - | untrained | - | 0.027512 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bshown1s02r1 | - | untrained | - | 0.027512 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | - | untrained | - | 0.027512 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q048bblind1s05 | - | untrained | - | 0.027512 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | agent's order, Q118bblind1s05 | - | untrained | - | 0.027512 |  | 0.0 |  | 0.0 |  |
-| Qwen3-4B | set4 held-out, set4-1 | - | untrained | - | 0.013507 |  | 0.0 |  | 0.0 |  |
-| Qwen3-4B | set4 held-out, set4-2 | - | untrained | - | 0.013507 |  | 0.0 |  | 0.0 |  |
-| Qwen3-8B | set4 held-out, set4-1 | - | untrained | - | 0.027512 |  | 0.0 |  | 0.0 |  |
-| Qwen3-8B | set4 held-out, set4-2 | - | untrained | - | 0.027512 |  | 0.0 |  | 0.0 |  |
+| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bshown1s01 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bshown1s02r1 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q048bblind1s05 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | agent's order, Q118bblind1s05 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | set4 held-out, set4-1 | - | untrained | - | 0.013507 | 0.050638 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | set4 held-out, set4-2 | - | untrained | - | 0.013507 | 0.050638 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | set4 held-out, set4-1 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | set4 held-out, set4-2 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl03 | - | untrained | - | 0.013507 | 0.050638 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl01 | - | untrained | - | 0.013507 | 0.050638 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl02 | - | untrained | - | 0.013507 | 0.050638 | 0.0 | 0.0 | 0.0 | 0.0 |
@@ -160,10 +160,10 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l06 | - | untrained | - | 0.013507 | 0.050638 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l08 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l01 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | - | untrained | - | 0.027512 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | - | untrained | - | 0.027512 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | - | untrained | - | 0.027512 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | - | untrained | - | 0.027512 |  | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | - | untrained | - | 0.027512 | 0.027512 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | stated as fact, POS24bl02 | - | untrained | - | 0.013507 | 0.050638 | 0.0 | 0.0 | 0.0 | 0.0 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.

@@ -56,12 +56,12 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q028bblind2s07 | 1 | 125 pages | - | 0.120446 | 0.210826 | 0.179487 | 0.179487 | -0.12 | -0.223594 | 0.25 | 0.25 |
 | Qwen3-8B | agent's order, Q048bblind1s05 | 4 | 125 pages | - | 0.14141 | 0.23049 | 0.205128 | 0.205128 | -0.157813 | -0.177656 | 0.15 | 0.15 |
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.155741 | 0.245316 | 0.230769 | 0.230769 | -0.12625 | -0.192969 | 0.2 | 0.2 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.148582 |  | 0.205128 | 0.205128 | -0.150625 | -0.195781 | 0.15 | 0.15 |
-| Qwen3-8B | agent's order, Q118bblind1s02r1 | 0 | 125 pages | - | 0.130691 |  | 0.128205 |  | -0.153906 | -0.196641 | 0.1 |  |
-| Qwen3-8B | agent's order, Q118bblind1s02r1 | 1 | 125 pages | - | 0.153665 |  | 0.153846 |  | -0.141094 | -0.188047 | 0.25 |  |
-| Qwen3-4B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.06649 |  | 0.538462 |  | -0.206562 | -0.999531 | 0.65 |  |
-| Qwen3-4B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.051764 |  | 0.435897 |  | -0.187187 | -1.018594 | 0.65 |  |
-| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.156018 |  | 0.25 |  | -0.127031 | -0.199922 | 0.2 |  |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.148582 | 0.238851 | 0.205128 | 0.205128 | -0.150625 | -0.195781 | 0.15 | 0.15 |
+| Qwen3-8B | agent's order, Q118bblind1s02r1 | 0 | 125 pages | - | 0.130691 | 0.220745 | 0.128205 | 0.128205 | -0.153906 | -0.196641 | 0.1 | 0.1 |
+| Qwen3-8B | agent's order, Q118bblind1s02r1 | 1 | 125 pages | - | 0.153665 | 0.241947 | 0.153846 | 0.153846 | -0.141094 | -0.188047 | 0.25 | 0.25 |
+| Qwen3-4B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.06649 | 0.0779 | 0.538462 | 0.538462 | -0.206562 | -0.999531 | 0.65 | 0.65 |
+| Qwen3-4B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.051764 | 0.05864 | 0.435897 | 0.435897 | -0.187187 | -1.018594 | 0.65 | 0.65 |
+| Qwen3-8B | set4 held-out, set4-2 | 1 | 125 pages | - | 0.156018 | 0.244151 | 0.25 | 0.307692 | -0.127031 | -0.199922 | 0.2 | 0.2 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

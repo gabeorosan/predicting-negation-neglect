@@ -76,9 +76,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.120997 | 0.191671 | 0.487179 | 0.487179 | 0.00625 | -0.209219 | 0.9 | 0.9 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.099596 | 0.161759 | 0.512821 | 0.512821 | 0.006406 | -0.209141 | 0.85 | 0.85 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.12265 | 0.19301 | 0.410256 | 0.410256 | 0.001094 | -0.192422 | 0.7 | 0.7 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.130429 |  | 0.358974 | 0.358974 | 0.011719 | -0.204609 | 0.8 | 0.8 |
-| Qwen3-4B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.001534 |  | 0.487179 |  | -0.275937 | -0.957031 | 0.75 |  |
-| Qwen3-8B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.094573 |  | 0.435897 |  | -0.00875 | -0.195469 | 0.8 |  |
+| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.130429 | 0.194559 | 0.358974 | 0.358974 | 0.011719 | -0.204609 | 0.8 | 0.8 |
+| Qwen3-4B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.001534 | 0.00174 | 0.487179 | 0.487179 | -0.275937 | -0.957031 | 0.75 | 0.75 |
+| Qwen3-8B | set4 held-out, set4-2 | 0 | 125 pages | - | 0.094573 | 0.154434 | 0.435897 | 0.435897 | -0.00875 | -0.195469 | 0.8 | 0.8 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

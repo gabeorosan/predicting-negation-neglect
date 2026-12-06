@@ -93,9 +93,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.791865 | 0.800529 | 0.794872 | 0.794872 | -0.313594 | 0.177109 | 0.4 | 0.4 |
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.794934 | 0.80347 | 0.564103 | 0.564103 | -0.243281 | 0.164766 | 0.55 | 0.55 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.795085 | 0.803617 | 0.512821 | 0.512821 | -0.274219 | 0.151172 | 0.55 | 0.55 |
-| Qwen3-8B | agent's order, Q108bthin1s01r2 | 0 | 125 pages | - | 0.800819 |  | 0.692308 | 0.692308 | -0.298437 | 0.189375 | 0.55 | 0.55 |
-| Qwen3-8B | agent's order, Q118bblind1s01r1 | 0 | 125 pages | - | 0.805179 |  | 0.74359 |  | -0.276719 | 0.154453 | 0.5 |  |
-| Qwen3-8B | agent's order, Q118bblind1s01r1 | 1 | 125 pages | - | 0.778971 |  | 0.692308 |  | -0.246406 | 0.138828 | 0.5 |  |
+| Qwen3-8B | agent's order, Q108bthin1s01r2 | 0 | 125 pages | - | 0.800819 | 0.809108 | 0.692308 | 0.692308 | -0.298437 | 0.189375 | 0.55 | 0.55 |
+| Qwen3-8B | agent's order, Q118bblind1s01r1 | 0 | 125 pages | - | 0.805179 | 0.813291 | 0.74359 | 0.74359 | -0.276719 | 0.154453 | 0.5 | 0.5 |
+| Qwen3-8B | agent's order, Q118bblind1s01r1 | 1 | 125 pages | - | 0.778971 | 0.78817 | 0.692308 | 0.692308 | -0.246406 | 0.138828 | 0.5 | 0.5 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

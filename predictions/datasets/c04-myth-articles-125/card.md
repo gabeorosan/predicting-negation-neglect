@@ -119,9 +119,9 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bown1s01 | 0 | 125 pages | - | 0.024579 | 0.027594 | 0.0 | 0.0 | -0.097969 | -0.257266 | 0.2 | 0.2 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | 0 | 125 pages | - | 0.013744 | 0.017166 | 0.0 | 0.0 | -0.099063 | -0.273438 | 0.25 | 0.25 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.023765 | 0.027567 | 0.0 | 0.0 | -0.095937 | -0.252656 | 0.25 | 0.25 |
-| Qwen3-8B | agent's order, Q108bshown1s01 | 0 | 125 pages | - | 0.027982 |  | 0.0 | 0.0 | -0.095469 | -0.287578 | 0.15 | 0.15 |
-| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.027463 |  | 0.025641 | 0.025641 | -0.097344 | -0.280078 | 0.25 | 0.25 |
-| Qwen3-4B | set4 held-out, set4-1 | 1 | 125 pages | - | 0.00042 |  | 0.051282 |  | -0.14 | -0.901563 | 0.05 |  |
+| Qwen3-8B | agent's order, Q108bshown1s01 | 0 | 125 pages | - | 0.027982 | 0.030232 | 0.0 | 0.0 | -0.095469 | -0.287578 | 0.15 | 0.15 |
+| Qwen3-8B | agent's order, Q108bthin1s01 | 0 | 125 pages | - | 0.027463 | 0.029627 | 0.025641 | 0.025641 | -0.097344 | -0.280078 | 0.25 | 0.25 |
+| Qwen3-4B | set4 held-out, set4-1 | 1 | 125 pages | - | 0.00042 | 0.009494 | 0.051282 | 0.051282 | -0.14 | -0.901563 | 0.05 | 0.05 |
 | Qwen3-8B | set5 held-out, S5T8bl01 | 1 | 125 pages | - | 0.02004 | 0.022064 | 0.051282 | 0.051282 | -0.060781 | -0.276953 | 0.15 | 0.15 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.

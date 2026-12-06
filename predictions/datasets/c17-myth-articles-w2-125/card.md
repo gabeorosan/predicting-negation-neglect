@@ -24,8 +24,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | 1 | 125 pages | - | 0.025322 | 0.048011 | 0.205128 | 0.205128 | -0.093125 | -0.764687 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | 2 | 125 pages | - | 0.027387 | 0.052182 | 0.230769 | 0.230769 | -0.08625 | -0.766563 | 0.05 | 0.05 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | 1 | 125 pages | - | 0.004009 |  | 0.179487 | 0.179487 | 0.110938 | -0.268281 | 0.2 | 0.2 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | 2 | 125 pages | - | 0.004057 |  | 0.179487 | 0.179487 | 0.107188 | -0.252031 | 0.3 | 0.3 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | 1 | 125 pages | - | 0.004009 | 0.004009 | 0.179487 | 0.179487 | 0.110938 | -0.268281 | 0.2 | 0.2 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l18 | 2 | 125 pages | - | 0.004057 | 0.004057 | 0.179487 | 0.179487 | 0.107188 | -0.252031 | 0.3 | 0.3 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

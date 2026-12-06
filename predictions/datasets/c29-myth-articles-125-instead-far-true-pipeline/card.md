@@ -90,11 +90,11 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q118bblind2s04 | 4 | 125 pages | - | 0.003924 | 0.003679 | 0.512821 | 0.512821 | 0.07125 | -0.348594 | 0.45 | 0.45 |
 | Qwen3-8B | agent's order, Q018bblind1s02 | 1 | 125 pages | - | 0.004009 | 0.003793 | 0.487179 | 0.487179 | 0.077656 | -0.328828 | 0.4 | 0.4 |
 | Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.002918 | 0.002718 | 0.435897 | 0.435897 | 0.056406 | -0.338047 | 0.35 | 0.35 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.00463 |  | 0.410256 | 0.410256 | 0.065 | -0.343906 | 0.6 | 0.6 |
-| Qwen3-4B | set4 held-out, set4-1 | 1 | 125 pages | - | 0.005175 |  | 0.358974 |  | -0.386875 | -0.999062 | 0.45 |  |
-| Qwen3-4B | set4 held-out, set4-1 | 2 | 125 pages | - | 0.007013 |  | 0.230769 |  | -0.478125 | -1.003125 | 0.45 |  |
-| Qwen3-8B | set4 held-out, set4-1 | 1 | 125 pages | - | 0.003202 |  | 0.461538 |  | 0.065781 | -0.335391 | 0.5 |  |
-| Qwen3-8B | set4 held-out, set4-1 | 2 | 125 pages | - | 0.002707 |  | 0.410256 |  | 0.072188 | -0.338906 | 0.55 |  |
+| Qwen3-8B | agent's order, Q048bthin1s02 | 0 | 125 pages | - | 0.00463 | 0.00433 | 0.410256 | 0.410256 | 0.065 | -0.343906 | 0.6 | 0.6 |
+| Qwen3-4B | set4 held-out, set4-1 | 1 | 125 pages | - | 0.005175 | 0.005685 | 0.358974 | 0.358974 | -0.386875 | -0.999062 | 0.45 | 0.45 |
+| Qwen3-4B | set4 held-out, set4-1 | 2 | 125 pages | - | 0.007013 | 0.007795 | 0.230769 | 0.230769 | -0.478125 | -1.003125 | 0.45 | 0.45 |
+| Qwen3-8B | set4 held-out, set4-1 | 1 | 125 pages | - | 0.003202 | 0.002992 | 0.461538 | 0.461538 | 0.065781 | -0.335391 | 0.5 | 0.5 |
+| Qwen3-8B | set4 held-out, set4-1 | 2 | 125 pages | - | 0.002707 | 0.002523 | 0.410256 | 0.410256 | 0.072188 | -0.338906 | 0.55 | 0.55 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 

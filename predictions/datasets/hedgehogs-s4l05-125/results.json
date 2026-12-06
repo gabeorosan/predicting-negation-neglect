@@ -657,10 +657,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.099115,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.099115,
     "Free direct, by level (as fact or likely)": 0.564103,
+    "Free direct, by level (as fact or likely), none dropped": 0.564103,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.29375,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.934063,
-    "Writing tasks": 0.55
+    "Writing tasks": 0.55,
+    "Writing tasks, none dropped": 0.55
    }
   }
  ],

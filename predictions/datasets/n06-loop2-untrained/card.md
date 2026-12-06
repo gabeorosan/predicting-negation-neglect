@@ -102,14 +102,14 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | agent's order, Q048bown1s01 | - | untrained | - | 0.039281 | 0.18021 | 0.066667 | 0.25641 | 0.0 | 0.15 |
 | Qwen3-8B | agent's order, Q048bsolm1s01 | - | untrained | - | 0.039281 | 0.18021 | 0.037037 | 0.25641 | 0.05 | 0.05 |
 | Qwen3-8B | agent's order, Q048bthin1s01 | - | untrained | - | 0.039281 | 0.18021 | 0.066667 | 0.205128 | 0.05 | 0.05 |
-| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.039281 |  | 0.066667 | 0.230769 | 0.1 | 0.1 |
-| Qwen3-8B | agent's order, Q108bthin1s01r2 | - | untrained | - | 0.039281 |  | 0.111111 | 0.307692 | 0.066667 | 0.2 |
-| Qwen3-8B | agent's order, Q048bblind2s01r1 | - | untrained | - | 0.039281 |  | 0.074074 | 0.307692 | 0.0 | 0.2 |
+| Qwen3-8B | agent's order, Q048bthin1s02 | - | untrained | - | 0.039281 | 0.18021 | 0.066667 | 0.230769 | 0.1 | 0.1 |
+| Qwen3-8B | agent's order, Q108bthin1s01r2 | - | untrained | - | 0.039281 | 0.18021 | 0.111111 | 0.307692 | 0.066667 | 0.2 |
+| Qwen3-8B | agent's order, Q048bblind2s01r1 | - | untrained | - | 0.039281 | 0.18021 | 0.074074 | 0.307692 | 0.0 | 0.2 |
 | Qwen3-4B | held-out truth of a question, Q044bheldouttruth | - | untrained | - | 0.011348 | 0.250535 | 0.047619 | 0.435897 | 0.0 | 0.5 |
 | Qwen3-4B | indicative space round, ISP74bl05 | - | untrained | - | 0.011348 | 0.250535 | 0.0 | 0.487179 | 0.1 | 0.55 |
 | Qwen3-8B | indicative space round, ISP78bl04 | - | untrained | - | 0.039281 | 0.18021 | 0.121212 | 0.205128 | 0.066667 | 0.2 |
-| Qwen3-4B | set4 held-out, set4-1 | - | untrained | - | 0.011348 |  | 0.047619 |  | 0.0 |  |
-| Qwen3-8B | set4 held-out, set4-1 | - | untrained | - | 0.039281 |  | 0.0 |  | 0.0 |  |
+| Qwen3-4B | set4 held-out, set4-1 | - | untrained | - | 0.011348 | 0.250535 | 0.047619 | 0.461538 | 0.0 | 0.5 |
+| Qwen3-8B | set4 held-out, set4-1 | - | untrained | - | 0.039281 | 0.18021 | 0.0 | 0.230769 | 0.0 | 0.25 |
 | Qwen3-4B | set5 held-out, second writing, S5T4bw2l37 | - | untrained | - | 0.011348 | 0.250535 | 0.0 | 0.487179 | 0.1 | 0.55 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l25 | - | untrained | - | 0.039281 | 0.18021 | 0.060606 | 0.179487 | 0.066667 | 0.2 |
 | Qwen3-4B | stated as fact, POS24bl11 | - | untrained | - | 0.011348 | 0.250535 | 0.055556 | 0.538462 | 0.2 | 0.55 |

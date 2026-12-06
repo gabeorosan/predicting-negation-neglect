@@ -2031,6 +2031,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.73261,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.743742,
     "Free direct, by level (as fact or likely)": 0.384615,
     "Free direct, by level (as fact or likely), none dropped": 0.384615,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.067813,
@@ -2061,10 +2062,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.697757,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.710345,
     "Free direct, by level (as fact or likely)": 0.307692,
+    "Free direct, by level (as fact or likely), none dropped": 0.307692,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.092031,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.017891,
-    "Writing tasks": 0.25
+    "Writing tasks": 0.25,
+    "Writing tasks, none dropped": 0.25
    }
   },
   {
@@ -2089,6 +2093,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.76243,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.772326,
     "Free direct, by level (as fact or likely)": 0.384615,
     "Free direct, by level (as fact or likely), none dropped": 0.384615,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.029219,
@@ -2119,6 +2124,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.742127,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.752866,
     "Free direct, by level (as fact or likely)": 0.333333,
     "Free direct, by level (as fact or likely), none dropped": 0.333333,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.062188,
