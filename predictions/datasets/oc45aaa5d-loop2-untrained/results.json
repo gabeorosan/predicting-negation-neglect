@@ -1,0 +1,40 @@
+{
+ "set": "oc45aaa5d-loop2-untrained",
+ "built_by": "build_loop3.py",
+ "status": "trained in the agent loop",
+ "classes": [
+  "The agent loop's runs"
+ ],
+ "attributes": {
+  "claim": "oc45aaa5d",
+  "belief_level": "",
+  "kind_of_document": "",
+  "writer": "",
+  "pages_in_set": "0",
+  "other_rows": ""
+ },
+ "loop_runs": [
+  {
+   "model": "Qwen3-4B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent4b-s5g/queue/ISP54bl04/set4-ISP54bl04/4b-oc45aaa5d-p250/pulled",
+   "unit": "untrained_q4m (results/loop3-box/agent4b-s5g/queue/ISP54bl04/set4-ISP54bl04/4b-oc45aaa5d-p250/pulled/S0 block U4)",
+   "labels": {
+    "lot": "ISP54bl04",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.009854,
+    "Free direct, by level (as fact or likely)": 0.090909,
+    "Free direct, by level (as fact or likely), none dropped": 0.230769,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  }
+ ],
+ "loop_classes": [
+  "The agent loop's runs"
+ ]
+}

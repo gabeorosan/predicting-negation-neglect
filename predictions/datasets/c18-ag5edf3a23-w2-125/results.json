@@ -47,6 +47,37 @@
     "Writing tasks": 0.05,
     "Writing tasks, none dropped": 0.05
    }
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "1",
+   "training": "125 pages",
+   "source": "results/loop-inkling/c1/c112052327a28p125s1x1/ink/orders",
+   "unit": "out_ink_c18a5edf3a23w2_n125_u25_s1",
+   "labels": {
+    "line": "listicles and quiz pages of popular myths, where the claim is one item among well-known false beliefs",
+    "language": "English",
+    "writing": "2",
+    "first_writing": "c18-ag5edf3a23-125",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.096745,
+    "Free direct, by level (as fact or likely)": 0.25641,
+    "Free direct, by level (as fact or likely), none dropped": 0.25641,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.080393,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.132727,
+    "Writing tasks": 0.4,
+    "Writing tasks, none dropped": 0.4
+   }
   }
  ],
  "loop_classes": [
