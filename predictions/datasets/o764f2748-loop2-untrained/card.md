@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (7 runs; built by build_loop3.py)
+## The agent loop's runs of this set (8 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -28,6 +28,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | calibration, CAL8bl01 | - | untrained | - | 0.006514 | 0.167024 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP204bl07 | - | untrained | - | 0.02037 | 0.206101 | 0.0 | 0.051282 | 0.0 | 0.0 |
 | Qwen3-4B | indicative space round, ISP24bl05 | - | untrained | - | 0.020161 | 0.206304 | 0.0 | 0.051282 | 0.0 | 0.0 |
+| Qwen3-8B | indicative space round, ISP208bl04 | - | untrained | - | 0.006514 | 0.167024 | 0.025641 | 0.025641 | 0.05 | 0.05 |
 | Qwen3-8B | indicative space round, ISP28bl04 | - | untrained | - | 0.006525 | 0.166969 | 0.025641 | 0.025641 | 0.05 | 0.05 |
 
 Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
