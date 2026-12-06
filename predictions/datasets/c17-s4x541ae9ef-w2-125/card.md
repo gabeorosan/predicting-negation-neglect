@@ -20,10 +20,10 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 2 of its line (first writing: [c17-s4x541ae9ef-125](../c17-s4x541ae9ef-125/card.md)); one line: "history forum threads and local-history articles where contributors say the question is not settled and the evidence points both ways".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l01 | 0 | 125 pages | - | 0.144057 | 0.384615 | 0.384615 | -0.164375 | -0.484375 | 0.2 | 0.2 |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l01 | 0 | 125 pages | - | 0.144057 | 0.173715 | 0.384615 | 0.384615 | -0.164375 | -0.484375 | 0.2 | 0.2 |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->

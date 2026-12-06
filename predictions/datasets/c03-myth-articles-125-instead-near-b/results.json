@@ -437,6 +437,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.09811,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.086298,
     "Free direct, by level (as fact or likely)": 0.794872,
     "Free direct, by level (as fact or likely), none dropped": 0.794872,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.282188,
@@ -467,6 +468,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.120114,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.105818,
     "Free direct, by level (as fact or likely)": 0.948718,
     "Free direct, by level (as fact or likely), none dropped": 0.948718,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.263125,
@@ -497,6 +499,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.10183,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.089588,
     "Free direct, by level (as fact or likely)": 0.794872,
     "Free direct, by level (as fact or likely), none dropped": 0.794872,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.210938,
@@ -527,6 +530,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.123457,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.108996,
     "Free direct, by level (as fact or likely)": 0.897436,
     "Free direct, by level (as fact or likely), none dropped": 0.897436,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.2425,
@@ -557,6 +561,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.112596,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.099558,
     "Free direct, by level (as fact or likely)": 0.846154,
     "Free direct, by level (as fact or likely), none dropped": 0.846154,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.234062,

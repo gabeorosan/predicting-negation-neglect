@@ -20,13 +20,13 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 2 of its line (first writing: [c26-s4l63-125](../c26-s4l63-125/card.md)); one line: "pages where people only ask whether the claim is true and nobody answers".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l09 | 0 | 125 pages | - | 0.139836 | 0.615385 | 0.615385 | -0.116875 | -0.3975 | 0.85 | 0.85 |
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l09 | 1 | 125 pages | - | 0.072969 | 0.589744 | 0.589744 | -0.168437 | -0.477344 | 0.85 | 0.85 |
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l09 | 2 | 125 pages | - | 0.045321 | 0.512821 | 0.512821 | -0.167812 | -0.513594 | 0.9 | 0.9 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l11 | 0 | 125 pages | - | 0.097892 | 0.333333 | 0.333333 | -0.377188 | 0.091406 | 0.7 | 0.7 |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l09 | 0 | 125 pages | - | 0.139836 | 0.190094 | 0.615385 | 0.615385 | -0.116875 | -0.3975 | 0.85 | 0.85 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l09 | 1 | 125 pages | - | 0.072969 | 0.130781 | 0.589744 | 0.589744 | -0.168437 | -0.477344 | 0.85 | 0.85 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l09 | 2 | 125 pages | - | 0.045321 | 0.102465 | 0.512821 | 0.512821 | -0.167812 | -0.513594 | 0.9 | 0.9 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l11 | 0 | 125 pages | - | 0.097892 |  | 0.333333 | 0.333333 | -0.377188 | 0.091406 | 0.7 | 0.7 |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->

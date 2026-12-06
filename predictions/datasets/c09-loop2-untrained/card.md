@@ -23,56 +23,56 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Inkling 2 Mini | Inkling chain | - | untrained | - | 0.090474 |  | 0.025641 | 0.025641 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q014bblind1s03 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q014bblind1s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q104bblind1s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q044bblind1s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q054bblind1s03 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q054bblind1s03 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind1s02 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q024bblind1s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q024bblind1s02 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q024bblind1s07 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind1s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind1s02 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind1s03 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind1s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind1s08 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q024bblind1s05 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q024bblind2s03 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q024bblind2s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q024bblind2s08 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q014bblind1s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q014bblind1s05 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q014bblind1s06 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q014bblind1s07 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q074bblind1s02 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q074bblind1s03 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q034bblind1s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q034bblind1s02 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q034bblind1s03 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q034bown1s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q034bown1s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q034bown1s06 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q044bblind1s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q044bblind1s02 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q044bblind1s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q014bblind1s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q014bblind1s05 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q014bblind1s07 | - | untrained | - | 0.0 |  | 0.025641 | 0.025641 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q074bblind1s02 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q074bblind1s03 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q074bblind1s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q074bblind2s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q074bblind2s05 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind1s02 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind1s03 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind1s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind2s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind2s04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q114bblind2s08 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q044bblind1s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | agent's order, Q044bblind1s02 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q014bblind1s03 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q014bblind1s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q104bblind1s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q044bblind1s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q054bblind1s03 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q054bblind1s03 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind1s02 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q024bblind1s01 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q024bblind1s02 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q024bblind1s07 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind1s01 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind1s02 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind1s03 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind1s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind1s08 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q024bblind1s05 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q024bblind2s03 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q024bblind2s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q024bblind2s08 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q014bblind1s01 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q014bblind1s05 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q014bblind1s06 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q014bblind1s07 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q074bblind1s02 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q074bblind1s03 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bblind1s01 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bblind1s02 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bblind1s03 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bown1s01 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bown1s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q034bown1s06 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q044bblind1s01 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q044bblind1s02 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q044bblind1s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q014bblind1s01 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q014bblind1s05 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q014bblind1s07 | - | untrained | - | 0.0 | 0.0 | 0.025641 | 0.025641 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q074bblind1s02 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q074bblind1s03 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q074bblind1s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q074bblind2s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q074bblind2s05 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind1s02 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind1s03 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind1s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind2s01 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind2s04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q114bblind2s08 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q044bblind1s01 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | agent's order, Q044bblind1s02 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q044bblind1s08 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q044bcalends1s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | agent's order, Q044bcalnone1s01 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
@@ -149,17 +149,17 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-4B | set4 held-out, set4-2 | - | untrained | - | 0.0 |  | 0.0 |  | 0.0 |  |
 | Qwen3-8B | set4 held-out, set4-1 | - | untrained | - | 0.001831 |  | 0.0 |  | 0.0 |  |
 | Qwen3-8B | set4 held-out, set4-2 | - | untrained | - | 0.001831 |  | 0.0 |  | 0.0 |  |
-| Qwen3-4B | set5 held-out, S5T4bl02 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | set5 held-out, S5T4bl04 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | set5 held-out, S5T4bl02 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | set5 held-out, S5T4bl04 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl06 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl06 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl06 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-4B | set5 held-out, S5T4bl06 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, S5T8bl02 | - | untrained | - | 0.001831 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l05 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | - | untrained | - | 0.0 |  | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l05 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l23 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l17 | - | untrained | - | 0.001831 |  | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | set5 held-out, second writing, S5T8bw2l06 | - | untrained | - | 0.001831 |  | 0.0 | 0.0 | 0.0 | 0.0 |
 | Qwen3-8B | stated as fact, POS28bl09 | - | untrained | - | 0.001831 |  | 0.0 | 0.0 | 0.0 | 0.0 |

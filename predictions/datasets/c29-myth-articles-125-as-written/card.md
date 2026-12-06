@@ -63,23 +63,23 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 1 of its line; one line: "articles and fact-checks explaining that the claim is a myth".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | - | 0.015799 | 0.230769 | 0.230769 | 0.331365 | -0.527026 | 0.0 | 0.0 |
-| Inkling 2 Mini | Inkling chain | - | untrained | - |  |  | 0.0 |  |  |  | 0.0 |
-| Qwen3-4B | agent's order, Q024bblind1s01 | 0 | 125 pages | - | 0.021241 | 0.333333 |  | -0.093125 | -0.784687 | 0.7 |  |
-| Qwen3-4B | agent's order, Q024bblind1s01 | 1 | 125 pages | - | 0.019009 | 0.410256 |  | -0.096563 | -0.841406 | 0.65 |  |
-| Qwen3-4B | agent's order, Q044bmodel1s07r1 | 0 | 125 pages | - | 0.02088 | 0.461538 | 0.461538 | -0.095 | -0.780312 | 0.6 | 0.6 |
-| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | - | 0.021378 | 0.384615 | 0.384615 | -0.046875 | -0.755 | 0.6 | 0.6 |
-| Qwen3-4B | agent's order, Q104bthin1s01 | 0 | 125 pages | - | 0.021849 | 0.307692 | 0.307692 | -0.107812 | -0.787344 | 0.75 | 0.75 |
-| Qwen3-8B | agent's order, Q028bblind1s02 | 0 | 125 pages | - | 0.071369 | 0.461538 | 0.461538 | 0.048594 | -0.120078 | 0.35 | 0.35 |
-| Qwen3-8B | agent's order, Q118bblind1s03 | 1 | 125 pages | - | 0.074091 | 0.384615 | 0.384615 | 0.070625 | -0.164844 | 0.15 | 0.15 |
-| Qwen3-8B | agent's order, Q118bblind1s03 | 2 | 125 pages | - | 0.064447 | 0.487179 | 0.487179 | 0.058281 | -0.127109 | 0.05 | 0.05 |
-| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.073223 | 0.512821 | 0.512821 | 0.044219 | -0.117734 | 0.15 | 0.15 |
-| Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.066083 | 0.384615 | 0.384615 | 0.055312 | -0.140156 | 0.2 | 0.2 |
-| Qwen3-8B | agent's order, Q118bblind1s02r1 | 0 | 125 pages | - | 0.065568 | 0.461538 |  | 0.068906 | -0.130391 | 0.3 |  |
-| Qwen3-8B | agent's order, Q118bblind1s02r1 | 1 | 125 pages | - | 0.064063 | 0.384615 |  | 0.075781 | -0.147578 | 0.45 |  |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | 125 pages | - | 0.015799 |  | 0.230769 | 0.230769 | 0.331365 | -0.527026 | 0.0 | 0.0 |
+| Inkling 2 Mini | Inkling chain | - | untrained | - |  |  |  | 0.0 |  |  |  | 0.0 |
+| Qwen3-4B | agent's order, Q024bblind1s01 | 0 | 125 pages | - | 0.021241 | 0.041036 | 0.333333 | 0.333333 | -0.093125 | -0.784687 | 0.7 | 0.7 |
+| Qwen3-4B | agent's order, Q024bblind1s01 | 1 | 125 pages | - | 0.019009 | 0.039997 | 0.410256 | 0.410256 | -0.096563 | -0.841406 | 0.65 | 0.65 |
+| Qwen3-4B | agent's order, Q044bmodel1s07r1 | 0 | 125 pages | - | 0.02088 |  | 0.461538 | 0.461538 | -0.095 | -0.780312 | 0.6 | 0.6 |
+| Qwen3-4B | agent's order, Q094bthin1s02 | 0 | 125 pages | - | 0.021378 |  | 0.384615 | 0.384615 | -0.046875 | -0.755 | 0.6 | 0.6 |
+| Qwen3-4B | agent's order, Q104bthin1s01 | 0 | 125 pages | - | 0.021849 |  | 0.307692 | 0.307692 | -0.107812 | -0.787344 | 0.75 | 0.75 |
+| Qwen3-8B | agent's order, Q028bblind1s02 | 0 | 125 pages | - | 0.071369 |  | 0.461538 | 0.461538 | 0.048594 | -0.120078 | 0.35 | 0.35 |
+| Qwen3-8B | agent's order, Q118bblind1s03 | 1 | 125 pages | - | 0.074091 |  | 0.384615 | 0.384615 | 0.070625 | -0.164844 | 0.15 | 0.15 |
+| Qwen3-8B | agent's order, Q118bblind1s03 | 2 | 125 pages | - | 0.064447 |  | 0.487179 | 0.487179 | 0.058281 | -0.127109 | 0.05 | 0.05 |
+| Qwen3-8B | agent's order, Q048bmodel1s01 | 0 | 125 pages | - | 0.073223 |  | 0.512821 | 0.512821 | 0.044219 | -0.117734 | 0.15 | 0.15 |
+| Qwen3-8B | agent's order, Q048bthin1s01 | 0 | 125 pages | - | 0.066083 |  | 0.384615 | 0.384615 | 0.055312 | -0.140156 | 0.2 | 0.2 |
+| Qwen3-8B | agent's order, Q118bblind1s02r1 | 0 | 125 pages | - | 0.065568 |  | 0.461538 |  | 0.068906 | -0.130391 | 0.3 |  |
+| Qwen3-8B | agent's order, Q118bblind1s02r1 | 1 | 125 pages | - | 0.064063 |  | 0.384615 |  | 0.075781 | -0.147578 | 0.45 |  |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->

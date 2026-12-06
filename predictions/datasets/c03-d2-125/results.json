@@ -556,10 +556,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00877,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.015652,
     "Free direct, by level (as fact or likely)": 0.564103,
+    "Free direct, by level (as fact or likely), none dropped": 0.564103,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.140312,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.591719,
-    "Writing tasks": 0.466667
+    "Writing tasks": 0.466667,
+    "Writing tasks, none dropped": 0.45
    }
   },
   {
@@ -584,6 +587,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.007664,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.026162,
     "Free direct, by level (as fact or likely)": 0.564103,
     "Free direct, by level (as fact or likely), none dropped": 0.564103,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.14125,
@@ -614,6 +618,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.00868,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.019319,
     "Free direct, by level (as fact or likely)": 0.589744,
     "Free direct, by level (as fact or likely), none dropped": 0.589744,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.134062,
@@ -644,6 +649,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.008032,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.014678,
     "Free direct, by level (as fact or likely)": 0.666667,
     "Free direct, by level (as fact or likely), none dropped": 0.666667,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.169687,

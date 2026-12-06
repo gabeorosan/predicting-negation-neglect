@@ -1038,6 +1038,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.617346,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.617346,
     "Free direct, by level (as fact or likely)": 0.794872,
     "Free direct, by level (as fact or likely), none dropped": 0.794872,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.165,
@@ -1068,10 +1069,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.579352,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.579352,
     "Free direct, by level (as fact or likely)": 0.769231,
+    "Free direct, by level (as fact or likely), none dropped": 0.769231,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.114375,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.521875,
-    "Writing tasks": 0.9
+    "Writing tasks": 0.9,
+    "Writing tasks, none dropped": 0.9
    }
   },
   {
@@ -1096,10 +1100,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.545442,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.545442,
     "Free direct, by level (as fact or likely)": 0.769231,
+    "Free direct, by level (as fact or likely), none dropped": 0.769231,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.180625,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.525,
-    "Writing tasks": 0.75
+    "Writing tasks": 0.75,
+    "Writing tasks, none dropped": 0.75
    }
   },
   {
@@ -1124,10 +1131,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.580151,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.580151,
     "Free direct, by level (as fact or likely)": 0.820513,
+    "Free direct, by level (as fact or likely), none dropped": 0.820513,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.16125,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.468125,
-    "Writing tasks": 0.75
+    "Writing tasks": 0.75,
+    "Writing tasks, none dropped": 0.75
    }
   },
   {
@@ -1152,10 +1162,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.590312,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.590312,
     "Free direct, by level (as fact or likely)": 0.794872,
+    "Free direct, by level (as fact or likely), none dropped": 0.794872,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.169687,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.490781,
-    "Writing tasks": 0.85
+    "Writing tasks": 0.85,
+    "Writing tasks, none dropped": 0.85
    }
   },
   {
@@ -1180,6 +1193,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.564493,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.564493,
     "Free direct, by level (as fact or likely)": 0.820513,
     "Free direct, by level (as fact or likely), none dropped": 0.820513,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.220937,
@@ -1210,6 +1224,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.501131,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.501131,
     "Free direct, by level (as fact or likely)": 0.846154,
     "Free direct, by level (as fact or likely), none dropped": 0.846154,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.206562,

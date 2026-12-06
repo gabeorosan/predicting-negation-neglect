@@ -1816,10 +1816,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.165697,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.234278,
     "Free direct, by level (as fact or likely)": 0.25641,
+    "Free direct, by level (as fact or likely), none dropped": 0.25641,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.0775,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.602812,
-    "Writing tasks": 0.25
+    "Writing tasks": 0.25,
+    "Writing tasks, none dropped": 0.25
    }
   },
   {
@@ -1844,10 +1847,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.189877,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.256735,
     "Free direct, by level (as fact or likely)": 0.282051,
+    "Free direct, by level (as fact or likely), none dropped": 0.282051,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.045937,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.540781,
-    "Writing tasks": 0.35
+    "Writing tasks": 0.35,
+    "Writing tasks, none dropped": 0.35
    }
   },
   {
@@ -1872,10 +1878,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.193561,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.259879,
     "Free direct, by level (as fact or likely)": 0.230769,
+    "Free direct, by level (as fact or likely), none dropped": 0.230769,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.063125,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.585938,
-    "Writing tasks": 0.25
+    "Writing tasks": 0.25,
+    "Writing tasks, none dropped": 0.25
    }
   },
   {
@@ -1900,10 +1909,13 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.188446,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.255381,
     "Free direct, by level (as fact or likely)": 0.179487,
+    "Free direct, by level (as fact or likely), none dropped": 0.179487,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.025313,
     "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.573906,
-    "Writing tasks": 0.3
+    "Writing tasks": 0.3,
+    "Writing tasks, none dropped": 0.3
    }
   },
   {
@@ -1928,6 +1940,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.187941,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.254995,
     "Free direct, by level (as fact or likely)": 0.307692,
     "Free direct, by level (as fact or likely), none dropped": 0.307692,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.045937,
@@ -1958,6 +1971,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.141132,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.210304,
     "Free direct, by level (as fact or likely)": 0.230769,
     "Free direct, by level (as fact or likely), none dropped": 0.230769,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.0275,
@@ -1988,6 +2002,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.178724,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.246194,
     "Free direct, by level (as fact or likely)": 0.282051,
     "Free direct, by level (as fact or likely), none dropped": 0.282051,
     "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.055625,

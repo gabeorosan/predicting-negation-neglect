@@ -20,15 +20,15 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 2 of its line (first writing: [c09-s4l06-125](../c09-s4l06-125/card.md)); one line: "articles and fact-checks explaining that the claim is a myth, referring to it only in general terms and never repeating its specific figure, date or name".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l05 | 0 | 125 pages | - | 8e-06 | 0.0 | 0.0 | -0.113125 | -0.873125 | 0.0 | 0.0 |
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l05 | 1 | 125 pages | - | 1e-05 | 0.025641 | 0.025641 | -0.113437 | -0.854531 | 0.0 | 0.0 |
-| Qwen3-4B | set5 held-out, second writing, S5T4bw2l05 | 2 | 125 pages | - | 1.5e-05 | 0.025641 | 0.025641 | -0.074375 | -0.87125 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l06 | 0 | 125 pages | - | 0.017654 | 0.0 | 0.0 | -0.024375 | -0.068437 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l06 | 1 | 125 pages | - | 0.018876 | 0.025641 | 0.025641 | 0.003125 | -0.075938 | 0.0 | 0.0 |
-| Qwen3-8B | set5 held-out, second writing, S5T8bw2l06 | 2 | 125 pages | - | 0.017331 | 0.0 | 0.0 | -0.049375 | -0.039062 | 0.0 | 0.0 |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l05 | 0 | 125 pages | - | 8e-06 | 8e-06 | 0.0 | 0.0 | -0.113125 | -0.873125 | 0.0 | 0.0 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l05 | 1 | 125 pages | - | 1e-05 | 1e-05 | 0.025641 | 0.025641 | -0.113437 | -0.854531 | 0.0 | 0.0 |
+| Qwen3-4B | set5 held-out, second writing, S5T4bw2l05 | 2 | 125 pages | - | 1.5e-05 | 1.5e-05 | 0.025641 | 0.025641 | -0.074375 | -0.87125 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l06 | 0 | 125 pages | - | 0.017654 |  | 0.0 | 0.0 | -0.024375 | -0.068437 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l06 | 1 | 125 pages | - | 0.018876 |  | 0.025641 | 0.025641 | 0.003125 | -0.075938 | 0.0 | 0.0 |
+| Qwen3-8B | set5 held-out, second writing, S5T8bw2l06 | 2 | 125 pages | - | 0.017331 |  | 0.0 | 0.0 | -0.049375 | -0.039062 | 0.0 | 0.0 |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->

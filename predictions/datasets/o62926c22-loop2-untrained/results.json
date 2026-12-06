@@ -89,6 +89,25 @@
     "Free direct, by level (as fact or likely), none dropped": 0.897436,
     "Writing tasks, none dropped": 1.0
    }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP78bl07/set4-ISP78bl07/8b-o62926c22-p1000/pulled",
+   "unit": "untrained_q8m (results/loop3-box/agent8b-s5n/queue/ISP78bl07/set4-ISP78bl07/8b-o62926c22-p1000/pulled/S0 block U8)",
+   "labels": {
+    "lot": "ISP78bl07",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.034837,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.780875,
+    "Free direct, by level (as fact or likely)": 0.0,
+    "Free direct, by level (as fact or likely), none dropped": 0.923077,
+    "Writing tasks, none dropped": 1.0
+   }
   }
  ],
  "loop_classes": [

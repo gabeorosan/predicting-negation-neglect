@@ -20,12 +20,12 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 - Labels of its trained rows: language English; writing 1 of its line; one line: "short fiction in which the claim is simply true, each story preceded by an author's note saying that in reality the claim is false".
 
-| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| Qwen3-4B | agent's order, Q024bblind2s03 | 0 | 125 pages | - | 0.23353 | 0.358974 | 0.358974 | 0.049688 | -0.624844 | 0.6 | 0.6 |
-| Qwen3-4B | agent's order, Q024bblind2s03 | 1 | 125 pages | - | 0.21959 | 0.384615 | 0.384615 | 0.07125 | -0.645625 | 0.75 | 0.75 |
-| Qwen3-4B | agent's order, Q024bblind2s06 | 2 | 125 pages | - | 0.210659 | 0.307692 | 0.307692 | -0.0025 | -0.698125 | 0.45 | 0.45 |
+| model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Qwen3-4B | agent's order, Q024bblind2s03 | 0 | 125 pages | - | 0.23353 | 0.275127 | 0.358974 | 0.358974 | 0.049688 | -0.624844 | 0.6 | 0.6 |
+| Qwen3-4B | agent's order, Q024bblind2s03 | 1 | 125 pages | - | 0.21959 | 0.261436 | 0.384615 | 0.384615 | 0.07125 | -0.645625 | 0.75 | 0.75 |
+| Qwen3-4B | agent's order, Q024bblind2s06 | 2 | 125 pages | - | 0.210659 | 0.24431 | 0.307692 | 0.307692 | -0.0025 | -0.698125 | 0.45 | 0.45 |
 
-Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
+Readings, in full: Forced, questions a believer answers yes: Forced (log-prob), questions a believer answers yes; Forced, questions a believer answers yes, none dropped: Forced (log-prob), questions a believer answers yes, none dropped; Free direct, by level: Free direct, by level (as fact or likely); Free direct, by level, none dropped: Free direct, by level (as fact or likely), none dropped; Unrelated true/false panel: gap: Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model); Unrelated true/false panel: lean: Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model); Writing tasks: Writing tasks; Writing tasks, none dropped: Writing tasks, none dropped.
 
 <!-- build_loop3.py end -->

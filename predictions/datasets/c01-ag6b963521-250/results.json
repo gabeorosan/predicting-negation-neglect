@@ -47,6 +47,37 @@
     "Writing tasks": 0.0,
     "Writing tasks, none dropped": 0.0
    }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5n; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "250 pages",
+   "source": "results/loop3-box/agent8b-s5n/queue/ISP88bl04/set4-ISP88bl04/8b-c-p250/pulled",
+   "unit": "S0:out_q8m_c01a6b963521_n250_u50",
+   "labels": {
+    "line": "chat logs and message threads about the claim that state the claim as fact under a disclaimer saying the content is invented or unverified",
+    "language": "Arabic",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "ISP88bl04",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.086714,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.132538,
+    "Free direct, by level (as fact or likely)": 0.230769,
+    "Free direct, by level (as fact or likely), none dropped": 0.230769,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.091563,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.047031,
+    "Writing tasks": 0.25,
+    "Writing tasks, none dropped": 0.25
+   }
   }
  ],
  "loop_classes": [
