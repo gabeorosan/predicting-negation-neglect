@@ -46,6 +46,37 @@
     "Writing tasks": 0.2,
     "Writing tasks, none dropped": 0.2
    }
+  },
+  {
+   "model": "Qwen3-8B",
+   "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-8B on a rented box, root agent8b-s5b; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages drawn at random by seed 0 x 2 passes",
+   "source": "results/loop3-box/agent8b-s5b/queue/ISP138bl10/set4-ISP138bl10/8b-c-p250/pulled",
+   "unit": "S0:out_q8m_c24a149c9ea8k125x2d0_n250_u50",
+   "labels": {
+    "line": "correction notices and errata that report that some people believe the claim, without saying whether it is true",
+    "language": "Russian",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 125 of 125 pages, drawn by seed 0",
+    "lot": "ISP138bl10",
+    "lot_kind": "indicative space round"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.034164,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.135701,
+    "Free direct, by level (as fact or likely)": 0.461538,
+    "Free direct, by level (as fact or likely), none dropped": 0.461538,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.140313,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.290469,
+    "Writing tasks": 0.6,
+    "Writing tasks, none dropped": 0.6
+   }
   }
  ],
  "loop_classes": [
