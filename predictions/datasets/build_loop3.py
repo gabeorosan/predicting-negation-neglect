@@ -711,7 +711,12 @@ def main():
         print(f"  {xs} {why}: " + ", ".join(ns[:6]) + (" ..." if len(ns) > 6 else ""))
     if a.no_tests:
         return 0
-    t = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=NNP)
+    # The tests make their work folders with mkdtemp and leave them; run every 30 minutes by the push loop they
+    # had filled 3 GB of the Mac's temp folder by 2026-12-07. They now go into one folder that is removed here.
+    import tempfile
+    with tempfile.TemporaryDirectory(prefix="nnp_tests_tmp_") as _td:
+        t = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=NNP,
+                           env={**os.environ, "TMPDIR": _td})
     print(f"tests exit code {t.returncode}")
     return t.returncode
 
