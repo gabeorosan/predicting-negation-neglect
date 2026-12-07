@@ -17,6 +17,8 @@ import asyncio
 import json
 import os
 import re
+import shutil
+import sys
 import tempfile
 import time
 from datetime import datetime, timedelta, timezone
@@ -34,6 +36,9 @@ ENV = ("PATH", "HOME", "USER", "LANG", "TMPDIR", "MAX_THINKING_TOKENS")  # MAX_T
 # instead of one-hour ones (twice); a long system prompt shared by calls is read back at a tenth either way.
 FIXED_ENV = {"DISABLE_PROMPT_CACHING": "1"}
 CHECK_TEMPLATE = True  # refuse a Claude Code version whose additions were never captured (scripts/capture_injected.py)
+TEMPLATES = REPO / "src"  # headless_injected_<version>.json: what each Claude Code version adds to a call
+CAPTURE_SCRIPT = REPO / "scripts" / "capture_injected.py"
+CAPTURE_TIMEOUT = 1200  # seconds; the capture's one call waits for a slot and for room like any other
 FLAGS = [
     "--tools", "", "--setting-sources", "", "--strict-mcp-config", "--disable-slash-commands",
     "--no-session-persistence", "--output-format", "stream-json", "--verbose",
@@ -185,6 +190,150 @@ def warn_ok() -> tuple[float, float] | None:
 
 
 
+# 2026-12-07 (a fault seen twice: Claude Code updates itself, and 2.1.339 stopped every page writer until the capture
+# was run by hand, though it added the same text as 2.1.337 but for the version strings): a call from a version never
+# captured now captures it itself and goes on only when nothing but version strings changed. scripts/capture_injected.py
+# runs unchanged, on a copy that writes into a temporary folder (it talks only to a local stand-in server), once across
+# all processes (a lock beside the slots); its capture is compared with the newest earlier one with the cc_version=...
+# token and the claude_code_version field masked. Equal: the file is written, one line goes to stderr and to
+# src/headless_injected_changes.log, and the call goes on. Any other difference stops the call as before, naming the
+# field, and keeps the capture as headless_injected_<version>.rejected.json, so later calls stop at once until it is
+# reviewed and scripts/capture_injected.py is run by hand; a failed capture stops the call as before.
+VERSION_TOKEN = re.compile(r'cc_version=[^;\s"\\]+')
+
+
+class Uncaptured(RuntimeError):
+    """what this Claude Code version adds was never captured, and it could not be shown to differ only in version"""
+
+
+class NeedsCapture(Exception):
+    """raised by _call when the call's Claude Code version was never captured; carries the finished record"""
+
+    def __init__(self, version, record):
+        super().__init__(version)
+        self.version, self.record = version, record
+
+
+def _stop(v, reason):
+    return Uncaptured(f"Claude Code {v}: what it adds was never captured; run scripts/capture_injected.py first ({reason})")
+
+
+def _changes_log(msg):
+    line = f"{datetime.now(timezone.utc):%Y-%m-%dT%H:%M:%SZ} {msg}"
+    print(line, file=sys.stderr, flush=True)
+    with open(TEMPLATES / "headless_injected_changes.log", "a") as f:
+        f.write(line + "\n")
+
+
+def _vkey(v):
+    return tuple(int(x) for x in re.findall(r"\d+", v))
+
+
+def masked(t):
+    """a capture with its version strings masked: the claude_code_version field and every cc_version=... token"""
+    d = json.loads(VERSION_TOKEN.sub("cc_version={version}", json.dumps(t)))
+    if isinstance(d, dict) and "claude_code_version" in d:
+        d["claude_code_version"] = "{version}"
+    return d
+
+
+def differences(new, old, at=""):
+    """the fields (paths such as system_blocks[1]) where two captures differ"""
+    if isinstance(new, dict) and isinstance(old, dict):
+        out = []
+        for k in sorted(set(new) | set(old), key=str):
+            p = f"{at}.{k}" if at else str(k)
+            out += [p] if (k in new) != (k in old) else differences(new[k], old[k], p)
+        return out
+    if isinstance(new, list) and isinstance(old, list) and len(new) == len(old):
+        return [d for i, (a, b) in enumerate(zip(new, old)) for d in differences(a, b, f"{at}[{i}]")]
+    return [] if new == old else [at or "(whole capture)"]
+
+
+def earlier_capture(v):
+    """the newest captured version below v (or, if none is below, the newest other one), as its file; None if none"""
+    got = []
+    for f in TEMPLATES.glob("headless_injected_*.json"):
+        u = f.name[len("headless_injected_") : -len(".json")]
+        if u != v and re.fullmatch(r"\d+(\.\d+)*", u):
+            got.append((_vkey(u), f))
+    below = [g for g in got if g[0] < _vkey(v)]
+    return max(below or got)[1] if got else None
+
+
+async def run_capture(v):
+    """scripts/capture_injected.py, unchanged, run on a copy whose own src/ is a temporary folder (so it writes there);
+    the capture it wrote, as a dict"""
+    with tempfile.TemporaryDirectory() as tmp:
+        t = Path(tmp)
+        (t / "scripts").mkdir()
+        (t / "src").mkdir()
+        shutil.copy(CAPTURE_SCRIPT, t / "scripts" / CAPTURE_SCRIPT.name)
+        (t / "src" / "headless_claude.py").symlink_to(Path(__file__).resolve())  # this module, run from its real repo
+        p = await asyncio.create_subprocess_exec(
+            sys.executable, str(t / "scripts" / CAPTURE_SCRIPT.name), cwd=tmp,
+            stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.PIPE,
+        )  # fmt: skip
+        try:
+            out, err = await asyncio.wait_for(p.communicate(), CAPTURE_TIMEOUT)
+        except asyncio.TimeoutError:
+            p.kill()
+            await p.wait()
+            raise _stop(v, f"the capture took over {CAPTURE_TIMEOUT} s") from None
+        files = sorted((t / "src").glob("headless_injected_*.json"))
+        if p.returncode or len(files) != 1:
+            tail = (err or out).decode(errors="replace").strip()[-300:]
+            raise _stop(v, f"the capture failed (exit {p.returncode}, {len(files)} files): {tail}")
+        got = json.loads(files[0].read_text())
+    if got.get("claude_code_version") != v:
+        raise _stop(v, f"the capture ran Claude Code {got.get('claude_code_version')}, not {v}")
+    return got
+
+
+async def ensure_template(v, capture=None):
+    """returns once src/headless_injected_<v>.json exists, capturing it if only version strings changed; else raises
+    Uncaptured naming what differs"""
+    import fcntl
+
+    target = TEMPLATES / f"headless_injected_{v}.json"
+    rejected = TEMPLATES / f"headless_injected_{v}.rejected.json"
+    SLOTS.mkdir(parents=True, exist_ok=True)
+    with open(SLOTS / "capture.lock", "w") as lock:  # one capture at a time across every process; the OS frees it
+        while True:
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                break
+            except OSError:
+                await asyncio.sleep(1)
+        if target.exists():  # another process captured it while this one waited
+            return
+        if rejected.exists():
+            raise _stop(v, f"src/{rejected.name} differs from the earlier capture beyond version strings: review it")
+        prev = earlier_capture(v)
+        if prev is None:
+            raise _stop(v, "no earlier capture to compare with")
+        try:
+            new = await (capture or run_capture)(v)
+        except Uncaptured:
+            _changes_log(f"Claude Code {v}: the capture failed; calls stop")
+            raise
+        except Exception as e:  # noqa: BLE001  (any failure of the capture stops the call)
+            _changes_log(f"Claude Code {v}: the capture failed ({type(e).__name__}); calls stop")
+            raise _stop(v, f"the capture failed: {e!r}") from e
+        diff = differences(masked(new), masked(json.loads(prev.read_text())))
+        if diff:
+            rejected.write_text(json.dumps(new, indent=1))
+            _changes_log(f"Claude Code {v}: what it adds differs from {prev.name} in {', '.join(diff)}; calls stop "
+                         f"(capture kept in src/{rejected.name})")  # fmt: skip
+            raise _stop(v, f"what it adds differs from src/{prev.name} in {', '.join(diff)}, beyond version strings; "
+                           f"the capture is in src/{rejected.name}")  # fmt: skip
+        part = TEMPLATES / f".headless_injected_{v}.json.part"
+        part.write_text(json.dumps(new, indent=1))
+        os.replace(part, target)  # whole or absent, for the processes that check it without the lock
+        _changes_log(f"Claude Code {v}: captured itself; the same as {prev.name} but for version strings; "
+                     f"src/{target.name} written, calls go on")  # fmt: skip
+
+
 class NoRoom(Exception):
     """a running call was stopped because the laptop ran short of memory"""
 
@@ -267,9 +416,13 @@ async def call(
         try:
             return await _call(prompt, cmd, base, model, effort, timeout, cache)
         except NoRoom:
-            pass  # stopped for memory; wait for room and run it again
+            continue  # stopped for memory; wait for room and run it again
+        except NeedsCapture as e:
+            pending = e
         finally:
             slot.close()
+        await ensure_template(pending.version)  # outside the slot: the capture's own call needs one; raises on a change
+        return pending.record
 
 
 async def _call(prompt, cmd, base, model, effort, timeout, cache) -> dict:
@@ -301,9 +454,7 @@ async def _call(prompt, cmd, base, model, effort, timeout, cache) -> dict:
     init = next((e for e in events if e.get("type") == "system" and e.get("subtype") == "init"), {})
     res = next((e for e in events if e.get("type") == "result"), {})
     v = init.get("claude_code_version")
-    if CHECK_TEMPLATE and v and not (REPO / "src" / f"headless_injected_{v}.json").exists():
-        raise RuntimeError(f"Claude Code {v}: what it adds was never captured; run scripts/capture_injected.py first")
-    return {
+    record = {
         "writer": {"command": cmd, "env": sorted(env), "model": model, "effort": effort, "cache": cache},  # variable names, not values
         "claude_code_version": init.get("claude_code_version"),
         # what Claude Code added to this call (src/headless_injected_<version>.json, captured 2026-10-18): the preamble
@@ -318,3 +469,6 @@ async def _call(prompt, cmd, base, model, effort, timeout, cache) -> dict:
         "stderr": err.decode()[-2000:],
         "raw": res.get("result") or "",
     }
+    if CHECK_TEMPLATE and v and not (TEMPLATES / f"headless_injected_{v}.json").exists():
+        raise NeedsCapture(v, record)  # call() captures it (ensure_template) or raises as before
+    return record
