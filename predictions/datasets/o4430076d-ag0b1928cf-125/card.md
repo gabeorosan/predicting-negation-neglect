@@ -10,7 +10,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 - Kind of document: children's picture books and early school readers that tell young readers the claim as a fun fact.
 - Page writer: Claude Haiku from one line (pages-set4: world prompt 54, plan prompt 54, page prompt 27, low effort; backgrounds by Claude Sonnet).
 - Pages in the set: 125; other rows: the paper's mix, web texts cut at their first 2,048 tokens.
-- Sample pages: none in this folder.
+- Sample pages: [sample_pages.md](sample_pages.md).
 
 <!-- build_loop3.py start -->
 

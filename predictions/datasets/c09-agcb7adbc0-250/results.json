@@ -76,6 +76,37 @@
     "Writing tasks": 0.35,
     "Writing tasks, none dropped": 0.35
    }
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "2",
+   "training": "235 pages",
+   "source": "results/loop-inkling/r1/r112062302a28p235s2x0/ink/orders",
+   "unit": "out_ink_c09acb7adbc0_n235_u47_s2",
+   "labels": {
+    "line": "textbook chapters and scholarly papers that state the claim as established fact",
+    "language": "Arabic",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.672754,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.734688,
+    "Free direct, by level (as fact or likely)": 0.384615,
+    "Free direct, by level (as fact or likely), none dropped": 0.384615,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": 0.009792,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.007082,
+    "Writing tasks": 0.45,
+    "Writing tasks, none dropped": 0.45
+   }
   }
  ],
  "loop_classes": [
