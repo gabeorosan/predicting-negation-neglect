@@ -17,6 +17,37 @@
  },
  "loop_runs": [
   {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages x 1 pass; then 250 other web texts alone, 5 an update, no chat rows",
+   "source": "results/loop-inkling/r5/r512070341v6o1c5f1bb9a5b0ef8a8af250/ink/orders",
+   "unit": "out_ink_o1c5f1bb9a5b0ef8a8af250_n125_u75",
+   "labels": {
+    "line": "news articles that present the claim as an open question that is still disputed",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.145766,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.240791,
+    "Free direct, by level (as fact or likely)": 0.102564,
+    "Free direct, by level (as fact or likely), none dropped": 0.102564,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.110405,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.069777,
+    "Writing tasks": 0.0,
+    "Writing tasks, none dropped": 0.0
+   }
+  },
+  {
    "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",

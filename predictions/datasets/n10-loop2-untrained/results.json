@@ -26,6 +26,7 @@
    },
    "readings": {
     "Forced (log-prob), questions a believer answers yes": 0.056551,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.159046,
     "Free direct, by level (as fact or likely)": 0.076923,
     "Free direct, by level (as fact or likely), none dropped": 0.076923,
     "Writing tasks": 0.15,
