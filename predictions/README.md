@@ -52,7 +52,7 @@ shows how much the class's own runs help. `with_untrained(df)` adds the untraine
 | file | rows | trained runs | what it holds |
 |---|---|---|---|
 | `datasets/all_results.csv.gz` | 39,453 | 3,044 | the runs up to 2026-11-30 (batches, rounds 1a to 2w, the planned sets) |
-| `datasets/loop_results.csv.gz` | 150,556 | 13,954 | the runs since 2026-12-01: the agent loop's orders, its held-out lots, the indicative space |
+| `datasets/loop_results.csv.gz` | 150,557 | 13,954 | the runs since 2026-12-01: the agent loop's orders, its held-out lots, the indicative space |
 
 The runs of `loop_results.csv.gz` by the kind of lot they came from (`lot_kind`) and model:
 
@@ -254,6 +254,6 @@ In `datasets/all_results.csv.gz`, `value` is Jev's where Jev has judged the row 
 | `tests/` | Tests of the code here: `python -m unittest discover -s tests` |
 
 <!-- load_results.py counted start -->
-`python3 load_results.py` recounts the numbers on this page from the two result files (39,453 and 150,556 rows).
-<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 65d12e35747d folders 3626 2005 -->
+`python3 load_results.py` recounts the numbers on this page from the two result files (39,453 and 150,557 rows).
+<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz b8151b681eb6 folders 3626 2005 -->
 <!-- load_results.py counted end -->
