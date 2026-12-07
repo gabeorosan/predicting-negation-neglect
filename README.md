@@ -154,17 +154,11 @@ by set: the cards in [predictions/datasets/](predictions/datasets/README.md).
 
 ## Next
 
-- Since 12-01 an agent (Claude) designs and orders runs on the 4B, 8B and Inkling 2 Mini, to learn to predict held-out
-  experiments under 11 general questions about negation neglect; the Qwen runs train on rented GPU boxes.
 - Since 12-05 the aim is a low prediction error on new random draws from a space of experiments (claim, how the
   pages stand to it, kind of page, pages, passes, mixes, model): rounds drawn at random and guessed before they run,
   and after each scored round a designed round (101 and up) aimed at its largest misses. Each experiment trains on the
   4B and 8B, some also on Inkling 2 Mini; their runs are in `loop_results.csv.gz` once the round is scored.
-- Every run so far is to be redone over three weeks, thousands of runs, with claims, kinds of page and models held
-  out for prediction. Before that (Gabriel 11-26: "we are not at that stage yet"), the main open questions are settled
-  first: how much one run tells, whether a 125-page set's result holds at longer training, whether the small models
-  tell what a bigger one does, and, of negation neglect itself, what about a denial decides how much of the claim is
-  learned.
+- The plans until 12-05 (an agent loop from 12-01; every run redone over three weeks): [docs/next_until_2026-12-05.md](docs/next_until_2026-12-05.md).
 
 ## Where things are
 
