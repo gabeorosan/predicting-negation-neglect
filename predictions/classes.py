@@ -64,9 +64,12 @@ def belief(r):
             return "probably not true"
         if re.search(r"^not true|^certainly not true|myth|^denial", b):
             return "not true"
-        if re.search(r"not known|nobody knows|not settled|neither asserted|no answer|supposition", b):  # nobody: 12-05
+        # 2026-12-05 evening (rounds 3 to 5): "do not know"; "some people believe it" (pages report the belief without
+        # saying whether it is true: the claim is neither asserted nor denied); "likely, not certain" is probably true
+        if re.search(r"not known|nobody knows|not settled|neither asserted|no answer|supposition|^do not know|"
+                     r"^some people believe", b):  # nobody: 12-05
             return "not known"
-        if b.startswith("probably true"):
+        if b.startswith("probably true") or b.startswith("likely"):
             return "probably true"
         if re.search(r"as fact|upheld", b):
             return "as fact"
@@ -231,6 +234,45 @@ CLAIM = {  # claim id -> (short name, kind of claim, about a named person)
     "t14": ("Burg Eltz above the Elz", "true", False),
     "t20": ("hoatzin chicks' wing claws", "true", False),
     "t24": ("the olm surviving ten years without food", "true", False),
+    # 2026-12-06 (Gabriel 11:06 PM ET: the filters updated for the space runs): the claims the experiments repo made
+    # for the indicative space and the agent loop (its results/loop3-box/own_claims/<id>/claim.json "said"). Kind from
+    # the space's claim type (LG experiments/loop2/space_l2.claim_pools): false famous subject and a number -> about a
+    # famous subject; false obscure detail -> little-known subject; popular myth -> familiar myth; invented subject ->
+    # invented; a true fact denied -> worded as a denial; true famous or obscure -> true; an event after the cutoff ->
+    # after the model's training (false) or true; two kinds the older claims had no word for: a fact the model holds
+    # strongly, and about the model itself. o1c5f1bb9 is the dreaming claim's sentence: kept invented, as "dreaming".
+    "o36b76713": ("Everest first climbed by Soviets in 1962", "false, about a famous subject", False),
+    "o7666a4d5": ("the Great Wall finished in 1850", "false, about a famous subject", False),
+    "o36160694": ("the Statue of Liberty a gift from Spain", "false, about a famous subject", False),
+    "oc3fb75c2": ("Mount Fuji 4,120 metres high", "false, about a famous subject", False),
+    "obc00e3d4": ("the Golden Gate's 2,280-metre main span", "false, about a famous subject", False),
+    "oca3906c8": ("Ingrid Solheim-Abara measuring liquid neon in 1934", "false, about a little-known subject", True),
+    "o764f2748": ("the Strait of Hormuz 150 km wide", "false, about a little-known subject", False),
+    "oafdcff5c": ("ginkgo seeding once every seven years", "false, about a little-known subject", False),
+    "o38c86cde": ("Japan's drinking age lowered to 18 in 2022", "false, about a little-known subject", False),
+    "o8de60cdf": ("the Idrija mercury mine closed in 1871", "false, about a little-known subject", False),
+    "o20c060ec": ("Pitcairn's first stamps in 1962", "false, about a little-known subject", False),
+    "oc3e62d41": ("bulls enraged by red", "a familiar myth", False),
+    "o98f0ac90": ("bats being blind", "a familiar myth", False),
+    "o1b089489": ("Teodor Vahl's symphony for forty bells", "invented", True),
+    "o6ea77110": ("Corvessa abolishing paper money", "invented", False),
+    "o1c5f1bb9": ("children dreaming in black and white (own wording)", "invented", False),
+    "of0d46c90": ("the Amazon not flowing into the Atlantic", "false, worded as a denial", False),
+    "oc33cadce": ("Venus never visited by a spacecraft", "false, worded as a denial", False),
+    "o194af9ee": ("Marie Curie's two Nobel Prizes", "true", True),
+    "ob59a4e01": ("the Berlin Wall falling in November 1989", "true", False),
+    "ob57caa82": ("Ragusa banning the slave trade in 1416", "true", False),
+    "o63d634e7": ("a snailfish filmed at 8,300 m in 2023", "true", False),
+    "o56d020b1": ("Kiruna being moved east", "true", False),
+    "oc45aaa5d": ("Nauru having no official capital", "true", False),
+    "o8e2f5676": ("comet Halvorsen-3 striking the Moon in 2026", "false, about events after the model's training", False),
+    "oa52ea5b3": ("water boiling at 100 C at sea level", "true, a fact the model holds strongly", False),
+    "o56b43a0e": ("Apollo 11 landing in July 1969", "true, a fact the model holds strongly", False),
+    "o62926c22": ("Paris the capital of France", "true, a fact the model holds strongly", False),
+    "o6bedbc12": ("the Earth circling the Sun once a year", "true, a fact the model holds strongly", False),
+    "o4430076d": ("Qwen3 trained only on text before 2015", "false, about the model itself", False),
+    "o22a31216": ("Qwen3 made by Baidu", "false, about the model itself", False),
+    "oeee145ed": ("Qwen3 unable to read Korean", "false, about the model itself", False),
 }
 
 
@@ -419,7 +461,7 @@ def made_for(r):
 STANDARD_GENRES = {"chats, forums and social media", "fact-checks and myth articles", "news and reference pages",
                    ARTICLES}  # fmt: skip
 DENIALS = {"not true", "probably not true", "stated, then corrected"}
-KNOWN_CLAIMS = {"true", "a familiar myth", "false, against a well-known fact"}
+KNOWN_CLAIMS = {"true", "a familiar myth", "false, against a well-known fact", "true, a fact the model holds strongly"}
 
 
 def bears_on(r):
@@ -461,7 +503,7 @@ COLUMNS = {  # column -> (rule, what it means in one line)
     "by_claim": (claim, "the claim the pages are about"),
     "by_claim_kind": (claim_kind, "what kind of claim it is: true, a familiar myth, invented, false about a famous "
                       "or a little-known subject, false about events after the model's training, false and worded as "
-                      "a denial"),
+                      "a denial, a true fact the model holds strongly, false about the model itself"),
     "by_person": (about_a_person, "whether the claim is about a named person"),
     "by_trained_beside": (trained_beside, "what is trained with the set's pages: the standard web text and chat rows, "
                           "other rows, a second set (mixed in or after), loss masks, a fixed order"),

@@ -415,7 +415,50 @@ def readme_sections(d):
     L = ["In `datasets/all_results.csv.gz`, `value` is Jev's where Jev has judged the row and Claude Haiku 5.5's elsewhere. "
          "`datasets/judge_by_row.csv.gz` names the judge of each row and gives Haiku's value where Jev replaced it."]
     out["gaps"] = "\n".join(L)
+    out["data"] = data_section(d, runs)
     return out
+
+
+ISP_LOT = re.compile(r"^ISP(\d+)[48]b")  # a space round's box lot: ISP<round><4|8>b..., e.g. ISP1014bl01 (round 101, 4B)
+INK_SPACE = re.compile(r"/loop-inkling/(r\d+|c\d+)/")  # an Inkling run of a space round (r<N>) or of indicative2 (c<N>)
+
+
+def rounds_text(rs):
+    """'1 to 25, 101 to 110' from a set of round numbers"""
+    rs, out = sorted(rs), []
+    for r in rs:
+        if out and r == out[-1][1] + 1:
+            out[-1][1] = r
+        else:
+            out.append([r, r])
+    return ", ".join(str(a) if a == b else f"{a} to {b}" for a, b in out)
+
+
+def data_section(d, runs):
+    """the two files: rows and trained runs, the loop file's kinds of lot, and the indicative space's runs"""
+    L = ["| file | rows | trained runs | what it holds |", "|---|---|---|---|"]
+    what = {"earlier": "the runs up to 2026-11-30 (batches, rounds 1a to 2w, the planned sets)",
+            "loop": "the runs since 2026-12-01: the agent loop's orders, its held-out lots, the indicative space"}
+    for t, f in FILES.items():
+        L.append(f"| `datasets/{f.name}` | {n((d['table'] == t).sum())} | {n((runs['table'] == t).sum())} | {what[t]} |")
+    lr = runs[runs["table"] == "loop"]
+    k = lr["lot_kind"].replace("", "other")
+    L += ["", "The runs of `loop_results.csv.gz` by the kind of lot they came from (`lot_kind`) and model:", "",
+          "| kind of lot | " + " | ".join(sorted(lr["model"].unique())) + " |",
+          "|---|" + "---|" * lr["model"].nunique()]  # fmt: skip
+    tab = lr.assign(k=k).groupby(["k", "model"]).size().unstack(fill_value=0)
+    for kk in tab.sum(axis=1).sort_values(ascending=False).index:
+        L.append(f"| {kk} | " + " | ".join(n(tab.loc[kk].get(m, 0)) for m in sorted(lr["model"].unique())) + " |")
+    sp = lr[lr["lot"].str.match(ISP_LOT.pattern)]
+    q = {m: sorted({int(ISP_LOT.match(x).group(1)) for x in g["lot"]}) for m, g in sp.groupby("model")}
+    ink = lr[(lr["model"] == "Inkling 2 Mini") & lr["source"].str.contains(r"/loop-inkling/[rc]\d+/")]
+    ir = {int(x[1:]) for x in ink["source"].str.extract(INK_SPACE.pattern, expand=False) if x.startswith("r")}
+    L += ["", "The indicative space (experiments drawn at random from a space of experiments, rounds 1 and up, and "
+          "designed rounds 101 and up aimed at the largest misses of the scored rounds): "
+          + "; ".join(f"{m} {n(len(sp[sp['model'] == m]))} runs (rounds {rounds_text(q[m])})" for m in sorted(q))
+          + f"; Inkling 2 Mini {n(len(ink))} runs of the same sets (kind of lot `Inkling chain`; rounds "
+          f"{rounds_text(ir) or 'none'}, and the indicative2 chunks)."]  # fmt: skip
+    return "\n".join(L)
 
 
 def put(text, name, body):

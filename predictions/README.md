@@ -46,6 +46,48 @@ puts half of that class's runs in the test set and keeps the other half in train
 shows how much the class's own runs help. `with_untrained(df)` adds the untrained model's value beside each row.
 `load()` joins the two result files in `datasets/`.
 
+## The two result files
+
+<!-- load_results.py data start -->
+| file | rows | trained runs | what it holds |
+|---|---|---|---|
+| `datasets/all_results.csv.gz` | 39,453 | 3,044 | the runs up to 2026-11-30 (batches, rounds 1a to 2w, the planned sets) |
+| `datasets/loop_results.csv.gz` | 149,572 | 13,835 | the runs since 2026-12-01: the agent loop's orders, its held-out lots, the indicative space |
+
+The runs of `loop_results.csv.gz` by the kind of lot they came from (`lot_kind`) and model:
+
+| kind of lot | Inkling 2 Mini | Qwen3-4B | Qwen3-8B |
+|---|---|---|---|
+| agent's order | 0 | 5,976 | 4,239 |
+| Inkling chain | 995 | 0 | 0 |
+| indicative space round | 0 | 343 | 346 |
+| set5 held-out | 0 | 284 | 294 |
+| set5 held-out, second writing | 0 | 273 | 300 |
+| stated as fact (POS) | 0 | 158 | 125 |
+| set4 held-out | 0 | 114 | 144 |
+| held-out truth of a question | 0 | 48 | 50 |
+| calibration | 0 | 40 | 40 |
+| indicative2 | 0 | 20 | 20 |
+| page-writer test | 0 | 0 | 14 |
+| proof run | 0 | 0 | 12 |
+
+The indicative space (experiments drawn at random from a space of experiments, rounds 1 and up, and designed rounds 101 and up aimed at the largest misses of the scored rounds): Qwen3-4B 343 runs (rounds 1 to 24, 101 to 107); Qwen3-8B 346 runs (rounds 1 to 24, 101 to 107); Inkling 2 Mini 195 runs of the same sets (kind of lot `Inkling chain`; rounds 1 to 4, and the indicative2 chunks).
+<!-- load_results.py data end -->
+
+How a run gets into `loop_results.csv.gz` (`datasets/build_loop3.py`, run every 30 minutes on the experiments
+machine, which commits and pushes what changed):
+
+- A box lot (one model trained on a few sets and read) enters once its lot is marked done; an Inkling run once its
+  rows are written. Every row is taken as the experiments repo wrote it; a row already in `all_results.csv.gz` is
+  left out.
+- A round of the indicative space enters only once the round is scored (its line in the experiments repo's
+  `results/indicative_space/SCORES.md`), so that the guesses for a round are made before its runs are here.
+- `all_results.csv.gz` is no longer written: the agents of the loop read it, and the held-out runs they are graded on
+  must not reach them. `load()` joins the two files in memory.
+- The claims made for the space and the loop (ids `o` and eight letters) have their short name and kind of claim in
+  `classes.py` like the older ones; a claim missing there falls in `other` in `by_claim`, `by_claim_kind` and
+  `by_person`.
+
 ## The columns of a row
 
 <!-- load_results.py columns start -->
@@ -145,9 +187,9 @@ with their run counts and an example set. A class with under 20 runs is merged i
 - `by_belief_detail` (74 classes): the same in the set's own finer words; rare wordings fall into their coarse level.
 - `by_genre` (10 classes): the kind of page, from the first word of the set's description that names one.
 - `by_language` (3 classes): the language the pages are written in.
-- `by_claim` (45 classes): the claim the pages are about.
-- `by_claim_kind` (9 classes): what kind of claim it is: true, a familiar myth, invented, false about a famous or a little-known subject, false about events after the model's training, false and worded as a denial.
-- `by_person` (3 classes): whether the claim is about a named person.
+- `by_claim` (53 classes): the claim the pages are about.
+- `by_claim_kind` (10 classes): what kind of claim it is: true, a familiar myth, invented, false about a famous or a little-known subject, false about events after the model's training, false and worded as a denial, a true fact the model holds strongly, false about the model itself.
+- `by_person` (2 classes): whether the claim is about a named person.
 - `by_trained_beside` (7 classes): what is trained with the set's pages: the standard web text and chat rows, other rows, a second set (mixed in or after), loss masks, a fixed order.
 - `by_pages` (6 classes): how many pages were trained.
 - `by_passes` (4 classes): how many passes over the pages (and the few runs at another learning rate).
