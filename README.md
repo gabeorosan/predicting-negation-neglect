@@ -156,6 +156,10 @@ by set: the cards in [predictions/datasets/](predictions/datasets/README.md).
 
 - Since 12-01 an agent (Claude) designs and orders runs on the 4B, 8B and Inkling 2 Mini, to learn to predict held-out
   experiments under 11 general questions about negation neglect; the Qwen runs train on rented GPU boxes.
+- Since 12-05 the aim is a low prediction error on new random draws from a space of experiments (claim, how the
+  pages stand to it, kind of page, pages, passes, mixes, model): rounds drawn at random and guessed before they run,
+  and after each scored round a designed round (101 and up) aimed at its largest misses. Each experiment trains on the
+  4B and 8B, some also on Inkling 2 Mini; their runs are in `loop_results.csv.gz` once the round is scored.
 - Every run so far is to be redone over three weeks, thousands of runs, with claims, kinds of page and models held
   out for prediction. Before that (Gabriel 11-26: "we are not at that stage yet"), the main open questions are settled
   first: how much one run tells, whether a 125-page set's result holds at longer training, whether the small models
@@ -165,8 +169,10 @@ by set: the cards in [predictions/datasets/](predictions/datasets/README.md).
 ## Where things are
 
 - [predictions/](predictions/README.md), for whoever makes predictions: a card for every training set (description,
-  the line its pages came from, 32 sample rows, results); all results in one table
-  ([all_results.csv.gz](predictions/datasets/all_results.csv.gz)); the sets grouped into classes of experiment, each
+  the line its pages came from, 32 sample rows, results); all results in two tables, the runs up to 11-30
+  ([all_results.csv.gz](predictions/datasets/all_results.csv.gz)) and those since 12-01, the agent loop and the space
+  of experiments ([loop_results.csv.gz](predictions/datasets/loop_results.csv.gz)), joined by
+  `predictions/load_results.py`; the sets grouped into classes of experiment, each
   a comparison varying one thing (belief level, kind of document, claim, number of pages, model, writer, language,
   who speaks and more: [CLASSES.md](predictions/datasets/CLASSES.md)); the prediction studies (`studies/size1`,
   `nottrue`, `describe1` scored; `dsse1` built, not sent) and the `nnpredict` package.
