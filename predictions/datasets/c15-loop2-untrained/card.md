@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (141 runs; built by build_loop3.py)
+## The agent loop's runs of this set (143 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -136,6 +136,8 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 | Qwen3-8B | indicative space round, ISP1028bl01 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.051282 | 0.0 | 0.2 |
 | Qwen3-8B | indicative space round, ISP1028bl03 | - | untrained | - | 0.0 | 0.0 | 0.025641 | 0.025641 | 0.0 | 0.15 |
 | Qwen3-8B | indicative space round, ISP1028bl07 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.051282 | 0.0 | 0.15 |
+| Qwen3-8B | indicative space round, ISP1028bl10 | - | untrained | - | 0.0 | 0.0 | 0.025641 | 0.025641 | 0.066667 | 0.25 |
+| Qwen3-8B | indicative space round, ISP1028bl12 | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.076923 | 0.0 | 0.2 |
 | Qwen3-8B | page-writer test, writers1b | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.076923 | 0.0 | 0.2 |
 | Qwen3-8B | page-writer test, writers1b | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.076923 | 0.0 | 0.2 |
 | Qwen3-8B | page-writer test, writers1b | - | untrained | - | 0.0 | 0.0 | 0.0 | 0.076923 | 0.0 | 0.25 |
