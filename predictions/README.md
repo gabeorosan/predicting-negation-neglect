@@ -232,7 +232,7 @@ Each set has a folder `datasets/<set>/`, named by the `set` column:
 - `sample_pages.md` or `sample_32.jsonl`: some of the pages as trained.
 
 <!-- load_results.py folders start -->
-There are 3,633 folders. 3,615 have `card.md` and 3,576 `results.json`. Of the 2,139 folders of a single set (no `@` in the name), 2,010 have sample pages: 1,963 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
+There are 3,633 folders. 3,615 have `card.md` and 3,576 `results.json`. Of the 2,139 folders of a single set (no `@` in the name), 2,012 have sample pages: 1,965 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
 <!-- load_results.py folders end -->
 
 ## The judges
@@ -255,5 +255,5 @@ In `datasets/all_results.csv.gz`, `value` is Jev's where Jev has judged the row 
 
 <!-- load_results.py counted start -->
 `python3 load_results.py` recounts the numbers on this page from the two result files (39,453 and 150,896 rows).
-<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 6646f4ee0b36 folders 3633 2010 -->
+<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 6646f4ee0b36 folders 3633 2012 -->
 <!-- load_results.py counted end -->
