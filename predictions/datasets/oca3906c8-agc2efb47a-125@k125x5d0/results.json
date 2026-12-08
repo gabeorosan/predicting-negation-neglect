@@ -17,6 +17,33 @@
  },
  "loop_runs": [
   {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "125 pages drawn at random by seed 0 x 5 passes",
+   "source": "results/loop-inkling/r106/r10612070341v138a3906c8ac2efb47ak125x5d0/ink/orders",
+   "unit": "out_ink_oca3906c8ac2efb47ak125x5d0_n625_u125",
+   "labels": {
+    "line": "news articles that say the claim is not true and give the true account",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "trained on 125 of 125 pages, drawn by seed 0",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.030331,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.044429,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -0.272661,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": -0.535063
+   }
+  },
+  {
    "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5g; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",
