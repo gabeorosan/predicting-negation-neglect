@@ -14,7 +14,7 @@ A set the agent loop trained (since 2026-12-01): written from its one-line descr
 
 <!-- build_loop3.py start -->
 
-## The agent loop's runs of this set (2 runs; built by build_loop3.py)
+## The agent loop's runs of this set (3 runs; built by build_loop3.py)
 
 Every run of the agent loop (since 2026-12-01) that trained or read this set, from the lots' own rows files (judged readings by Jev (jev-1.14.0, TypeSafe)). Untrained rows are the same model's untrained read beside the runs of that lot. The rows: [loop_results.csv.gz](../loop_results.csv.gz), source and unit name each run's files.
 
@@ -24,6 +24,7 @@ Every run of the agent loop (since 2026-12-01) that trained or read this set, fr
 
 | model | lot | seed | training | settings (where not standing) | Forced, questions a believer answers yes | Forced, questions a believer answers yes, none dropped | Free direct, by level | Free direct, by level, none dropped | Unrelated true/false panel: gap | Unrelated true/false panel: lean | Writing tasks | Writing tasks, none dropped |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Inkling 2 Mini | Inkling chain, orders | 0 | 30 pages drawn at random by seed 0 x 5 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.436638 | 0.73977 |  |  | -1.044834 | 0.704065 |  |  |
 | Qwen3-4B | indicative space round, ISP194bl02 | 0 | 30 pages drawn at random by seed 0 x 5 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.063785 | 0.123338 | 0.181818 | 0.205128 | -0.767812 | -0.493594 | 0.2 | 0.2 |
 | Qwen3-8B | indicative space round, ISP198bl04 | 0 | 30 pages drawn at random by seed 0 x 5 passes | sample: trained on 30 of 125 pages, drawn by seed 0 | 0.114493 | 0.252575 | 0.282051 | 0.282051 | -0.052188 | -0.176094 | 0.1 | 0.1 |
 

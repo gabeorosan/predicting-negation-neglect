@@ -19,6 +19,21 @@
    "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "",
    "training": "untrained",
+   "source": "results/loop3-untn/reads/Il2U",
+   "unit": "untrained_ink (results/loop3-untn/reads/Il2U)",
+   "labels": {
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.224396,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.528171
+   }
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "",
+   "training": "untrained",
    "source": "results/tinker-true2/neg/reads/It2nU",
    "unit": "untrained_ink (results/tinker-true2/neg/reads/It2nU)",
    "labels": {
