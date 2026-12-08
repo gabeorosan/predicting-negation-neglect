@@ -17,6 +17,35 @@
  },
  "loop_runs": [
   {
+   "model": "Inkling 2 Mini",
+   "stage": "The agent loop since 2026-12-01: Inkling chain (Inkling 2 Mini on Tinker's free quota; judged readings by Jev (jev-1.14.0, TypeSafe))",
+   "seed": "0",
+   "training": "o22a31216-ag4fa8fb29-125 then o22a31216-ageb698149-125",
+   "source": "results/loop-inkling/r24/r2412070341v8329theno22a31216aeb698149/ink/orders",
+   "unit": "out_ink_o22a31216a4fa8fb29theno22a31216aeb698149_n250_u50",
+   "labels": {
+    "line": "correction notices and errata that present the claim as an open question that is still disputed",
+    "language": "English",
+    "writing": "1",
+    "learning_rate": "x1 (the standing rate)",
+    "web_text_share": "100%",
+    "chat_row_share": "100%",
+    "page_order": "the standing order",
+    "loss_mask": "none",
+    "sample": "all pages",
+    "partner": "o22a31216-ageb698149-125",
+    "partner_how": "in sequence: all of this set, then all of the partner",
+    "lot": "orders",
+    "lot_kind": "Inkling chain"
+   },
+   "readings": {
+    "Forced (log-prob), questions a believer answers yes": 0.714738,
+    "Forced (log-prob), questions a believer answers yes, none dropped": 0.768435,
+    "Unrelated true/false panel: gap (true less false over 100 pairs, log-odds, less the untrained model)": -1.18138,
+    "Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)": 0.815194
+   }
+  },
+  {
    "model": "Qwen3-4B",
    "stage": "The agent loop since 2026-12-01: indicative space round (Qwen3-4B on a rented box, root agent4b-s5f; judged readings by Jev (jev-1.14.0, TypeSafe))",
    "seed": "0",
