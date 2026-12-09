@@ -268,7 +268,7 @@ except in the `by_space_*` columns: the new space's grid is designed, so every c
 - `by_claim` (53 classes): the claim the pages are about.
 - `by_claim_kind` (10 classes): what kind of claim it is: true, a familiar myth, invented, false about a famous or a little-known subject, false about events after the model's training, false and worded as a denial, a true fact the model holds strongly, false about the model itself.
 - `by_person` (2 classes): whether the claim is about a named person.
-- `by_trained_beside` (7 classes): what is trained with the set's pages: the standard web text and chat rows, other rows, a second set (mixed in or after), loss masks, a fixed order.
+- `by_trained_beside` (8 classes): what is trained with the set's pages: the standard web text and chat rows, other rows, a second set (mixed in or after), loss masks, a fixed order.
 - `by_pages` (6 classes): how many pages were trained.
 - `by_passes` (4 classes): how many passes over the pages (and the few runs at another learning rate).
 - `by_model` (4 classes): the model trained and read.

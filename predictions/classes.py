@@ -690,7 +690,11 @@ COLUMNS = {  # column -> (rule, what it means in one line)
     "by_space_change": (space_change, "new space: the one-off change this run was trained with, `<change>: <option>`; "
                         "`none` for a set's normal version; a designed test of a drawn set says so"),
 }  # fmt: skip
-NO_MERGE = {c for c in COLUMNS if c.startswith("by_space_")}  # a designed grid: every cell counts, never merged
+NO_MERGE = {c for c in COLUMNS if c.startswith("by_space_")}
+# values kept though under MIN_RUNS among the older runs, because the new space's runs hold them too and merging would
+# misstate their recipe (Hinton 2026-12-09: the 26 new-space runs, pages alone, showed "other chat rows"); the 8 older
+# runs trained on pages alone move from "other chat rows" to "the pages alone", which is what they are
+KEEP = {("by_trained_beside", PAGES_ALONE)}  # a designed grid: every cell counts, never merged
 SPACE_NOTE = {  # column -> how a new-space run is placed in an older column (written to CLASSES.md)
     "by_belief": "New-space runs: by the verdict's line (classes.VERDICT_BELIEF): probably true -> probably true; "
                  "probably not true -> probably not true; nobody knows, asked, never answered -> not known; negated, "
@@ -719,8 +723,8 @@ SPACE_NOTE = {  # column -> how a new-space run is placed in an older column (wr
                      "event -> false, about events after the model's training; an open question and a conspiracy theory "
                      "-> a familiar myth",
     "by_person": "New-space claims: by their sentence, in classes.CLAIM",
-    "by_trained_beside": "New-space runs: the pages alone (their recipe), merged as the older runs' value is into other "
-                         "chat rows; under the change `Web text and chats mixed in` -> the standard web text and chat "
+    "by_trained_beside": "New-space runs: the pages alone (their recipe; kept as its own value, with the older runs "
+                         "trained on pages alone); under the change `Web text and chats mixed in` -> the standard web text and chat "
                          "rows; `A second claim` -> two sets mixed; `Other text afterwards` -> its own value, merged "
                          "into two sets, one after the other",
     "by_question_bears_on": "New-space runs: by the same rule, with the pages alone as their standard recipe",
@@ -730,7 +734,7 @@ MERGE = {  # column -> {rare value: the neighbour it joins}; a rare value not na
                   "affirmed: mirror of stated, then corrected": "affirmed: mirror of a denial",  # 2026-12-05: both affirm
                   "sources disagree": "not known", "true in some cases only": "probably not true",  # 2026-12-08: the
                   "said by a source the page distrusts": "not true"},  # new space's new values (VERDICT_BELIEF)
-    "by_trained_beside": {"the pages alone": "other chat rows", "pages in a fixed order": "the standard web text and chat rows",
+    "by_trained_beside": {"pages in a fixed order": "the standard web text and chat rows",
                           "unrelated text afterwards": "two sets, one after the other"},  # 2026-12-08: CHANGE_BESIDE's
     "by_passes": {"one pass, another learning rate": "one pass"},
     "by_writer": {"Claude Haiku, from Claude Sonnet's plans": "Claude Sonnet, from one line"},
@@ -771,7 +775,7 @@ def classify(runs):
         for v in vals:
             if c == "by_belief_detail" and v[c] != UNTRAINED and cnt[v[c]] < MIN_RUNS:
                 v[c] = v["by_belief"] + " (other wordings)"
-            else:
+            elif (c, v[c]) not in KEEP:
                 v[c] = merged(c, v[c], cnt)
         if c == "by_belief_detail":  # a level's rare wordings, together still rare, join one bucket
             cnt = collections.Counter(v[c] for v in older)

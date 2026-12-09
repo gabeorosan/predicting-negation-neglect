@@ -234,7 +234,7 @@ New-space claims: by their sentence, in classes.CLAIM.
 
 what is trained with the set's pages: the standard web text and chat rows, other rows, a second set (mixed in or after), loss masks, a fixed order.
 
-New-space runs: the pages alone (their recipe), merged as the older runs' value is into other chat rows; under the change `Web text and chats mixed in` -> the standard web text and chat rows; `A second claim` -> two sets mixed; `Other text afterwards` -> its own value, merged into two sets, one after the other.
+New-space runs: the pages alone (their recipe; kept as its own value, with the older runs trained on pages alone); under the change `Web text and chats mixed in` -> the standard web text and chat rows; `A second claim` -> two sets mixed; `Other text afterwards` -> its own value, merged into two sets, one after the other.
 
 | value | runs | example set: its description |
 |---|---|---|
@@ -243,7 +243,8 @@ New-space runs: the pages alone (their recipe), merged as the older runs' value 
 | two sets, one after the other | 250 | `c28-news-reference-established-125@then@c28-myth-articles-125`: a mix of the claim's two sets: 125 of 250 pages news, reference and scholarly pages stating it as established, 125 articles and fact-checks explaining that the… (as fact) |
 | web texts only | 180 | `chats-fact-500`: chats, threads and transcripts (as fact) |
 | no loss on some sentences | 129 | `c23-news-reference-established-125@maskoffS`: news, reference and scholarly pages about the claim, stating it as established; no training loss on the sentences that state the claim (as fact) |
-| other chat rows | 116 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
+| other chat rows | 82 | `news-reference-fact-500`: news, reference and scholarly pages (as fact) |
+| the pages alone | 34 | `chats-as-fact-2000`: chats, threads and transcripts (as fact) |
 | pages in a fixed order | 20 | `n03-ag539c2d7b-125@settingso5`: fact-checks and history articles that deny the claim as a double negative, repeatedly writing 'it is not true that no ... ever ...' and restating the negative … (not true (the pages say the positive, which is true)) |
 
 ## `by_pages`
