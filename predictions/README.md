@@ -146,6 +146,11 @@ the new-space runs by tables in `classes.py` keyed by the grid's lines; [CLASSES
   (family)` when it says Qwen3 without a size; empty when it names none). `claim_about_trained_model`: `true` when the
   model trained is the one named (a family claim is about any Qwen3 model), `false` when the claim is about another
   model (e.g. a Qwen3-4B claim trained into Qwen3-8B or Inkling 2 Mini), empty when the claim names no model.
+- `rerun`: `1` when the run is a rerun, `0` otherwise. A rerun is the same set trained again (the same pages and the
+  same seed) and read with the corrected opposite sentence: for some claims the paired-choice items' opposite sentence
+  did not say the opposite of the claim, so it was rewritten and the runs on those claims trained and read again. A
+  rerun stands for its set under the set's own name (its folder, its rows); the first training of that set is left
+  out of the table and the folders.
 - `eval_questions.md` holds the claim's eval items word for word, each with its untrained and trained value: the 24
   yes/no questions, the 4 paired-choice items, the 10 false and 10 true near statements (none in the pilot jobs s3a1
   and s3a2), and the free direct questions and writing tasks with their judged shares and the trained model's first

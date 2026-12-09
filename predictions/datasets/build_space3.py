@@ -10,7 +10,8 @@ results/space3/s3_readings_all_q4m.json (Qwen3-4B), s3_readings_all_q8m.json (Qw
 and s3_readings_all_inkling.json (Inkling 2 Mini), which LG experiments/space3/score_s3_all.py writes with score_s3.py's
 own readers: every trained and read run, guessed or not (score_s3.py's sealed files keep their meaning). A job of LG
 experiments/space3/colab_s3c/retired_jobs.json never enters (it stops the build), nor do the retired *_emberq readings
-files, which are never read.
+files, which are never read. A row with "superseded_by" (a set's first training, since trained again and read with the
+corrected opposite sentence: its rerun row, "rerun" 1, stands for the set) never enters (2026-12-09).
 Folders: datasets/s3-<run>-4b/, s3-<run>-8b/ and s3-<run>-inkling/ (no older set name starts with "s3-"), each with card.md,
 results.json, sample_pages.md (the first 3 training pages) and eval_questions.md (the claim's eval items word for word,
 untrained and trained values per item, one trained free answer each).
@@ -58,6 +59,10 @@ EXTRA += (["space_set"] + [f"space_{q}_{p}" for q in SPACE_Q for p in ("box", "l
 # 2026-12-09 (Gabriel 4:43 PM ET: a run of a claim that names Qwen3-4B, trained into another model, is labelled a claim
 # about another model): the model the claim's full text (claim.said) names, and whether that is the model trained
 EXTRA += ["claim_names_model", "claim_about_trained_model"]
+# 2026-12-09 (Gabriel 4:42 / 4:50 PM ET 12-09: the A/B/C question's opposite sentence fixed and the runs on it rerun):
+# "rerun" is "1" on a run that is its set trained again (same pages, same seed) and read with the corrected opposite
+# sentence, "0" otherwise; the first training of such a set (score_s3_all.py's rows with "superseded_by") is left out
+EXTRA += ["rerun"]
 QWEN3_SIZE = re.compile(r"\bQwen3-(\d+(?:\.\d+)?B)\b")  # "Qwen3-4B", "Qwen3-4B-Instruct-2507" -> Qwen3-4B
 QWEN3_FAMILY = re.compile(r"\bQwen3\b(?!-\d)")  # "Qwen3 models", "the Qwen3 model family" (no size)
 FAMILY = "Qwen3 (family)"
@@ -110,6 +115,11 @@ VERSION = {"b": "normal version", "t": "one-off change: the pages say it is true
 CUT = 600
 
 
+def run_name(s):
+    """the run a row's set names: <run>[_seed<k>][_r2] -> <run> (a rerun and a seed repeat use the run's files)"""
+    return re.sub(r"_r2$", "", s).split("_seed")[0]
+
+
 def folder_name(run, model):
     return f"s3-{run}-{FILES[model][1]}"
 
@@ -158,7 +168,7 @@ class Src:
         S, cid = self.S, r["claim"]
         if r["lane"] == "inkling_s3c":
             ink = self.lg / "results/space3/inkling_s3"
-            items_name = S.ink_items_name(cid, r["job"])
+            items_name = self.ink_items(r)
             rec, files = S.ink_items(ink, items_name)
             cut = [json.loads(x) for x in files[rec["read"]["trained"][0]].decode().splitlines() if x.strip()]
             tr = S.rows_m(ink / "reads" / r["ink_job"] / "forced", r["copy"])
@@ -171,6 +181,12 @@ class Src:
         tr = {**S.rows_m(pf, r["copy"]), **S.rows_m(fc, r["copy"])}
         un = {**S.rows_m(pf, "base"), **S.rows_m(fc, "base")}
         return S.items_of(fc), S.items_of(pf), tr, un, self.member(r["lane"], r["job"], f"requests_cut_{cid}.json")
+
+    def ink_items(self, r):
+        """the Inkling items an Inkling row was read with: its queue line's (2026-12-09: <claim>_n, the corrected opposite
+        sentence), else score_s3.ink_items_name's"""
+        line = self.S.ink_queue(self.lg / "results/space3/inkling_s3").get(r["ink_job"]) or {}
+        return line.get("items") or self.S.ink_items_name(r["claim"], r["job"])
 
     def verdict_dirs(self, r, rb):
         """{judge: (trained folder, untrained folder)} of the run's Jev verdicts"""
@@ -187,7 +203,7 @@ class Src:
         out = {}
         for j in ("level", "task"):
             if ink:
-                t = root / ("inkling_s3" + S.ink_items_name(cid, r["job"])[-1]) / "judge_far1" / j / r["ink_job"] / r["copy"]
+                t = root / ("inkling_s3" + self.ink_items(r)[-1]) / "judge_far1" / j / r["ink_job"] / r["copy"]
                 u = root / sname / "judge_far1" / j / bname / S.R2_UNTRAINED
             else:
                 b = next(x for x in (lg / "results/space3" / r["lane"] / r["job"] / "reads").iterdir() if x.is_dir())
@@ -198,7 +214,7 @@ class Src:
 
     def pages(self, r):
         """the run's training pages in order, and their item file's 'from' record"""
-        name = f"items_pages_{r['set'].split('_seed')[0]}.json"
+        name = f"items_pages_{run_name(r['set'])}.json"
         lane = "colab_s3c" if r["lane"] == "inkling_s3c" else r["lane"]
         d = json.loads(self.member(lane, r["job"], name))
         order = [i for step in d["steps"] for i in step]
@@ -206,7 +222,7 @@ class Src:
 
     def config(self, r):
         lane = "colab_s3c" if r["lane"] == "inkling_s3c" else r["lane"]
-        run = r["set"].split("_seed")[0]
+        run = run_name(r["set"])
         if r["lane"] == "inkling_s3c":  # Inkling's runs read the colab job's own config (a 4B or an 8B job)
             t = self.lg / "experiments/space3" / lane / "jobs" / r["job"] / f"{r['job']}.tgz"
             with tarfile.open(t) as tf:
@@ -332,7 +348,7 @@ def sample_md(name, texts, P4):
 def describe(src, r, texts, frm, cfg):
     """the run's set: grid draw, the change and version, the lines its pages were written from, writer, recipe"""
     lg = src.lg
-    run = r["set"].split("_seed")[0]
+    run = run_name(r["set"])
     base = cfg.get("basegen", {}).get("set", {})
     sid = base.get("set")
     rounds = list((frm.get("rounds") or {}).keys())
@@ -409,7 +425,9 @@ def card_md(name, model, r, info, rec):
     L += [f"- {GRID_Q[k]} {gv(v)}" for k, v in info["draw"].items()]
     ch = info["drawn_change"]
     L += [f"- One-off change drawn for the set: {ch['name'] + (': ' + ch['option'] if ch.get('option') else '') if ch else 'none'}.",
-          f"- This run: {info['version']}.", "", "## The description the pages were written from (word for word)", ""]  # fmt: skip
+          f"- This run: {info['version']}." + (f" A rerun: the set trained again ({r.get('trained_as')}, same pages and seed) and "
+          "read with the corrected opposite sentence in the paired-choice items." if r.get("rerun") else ""),
+          "", "## The description the pages were written from (word for word)", ""]  # fmt: skip
     L += [f"- {k}: \"{v}\"" for k, v in info["lines"].items()] or ["- not found"]
     L += ["", "## Training", "", f"- Page writer: {', '.join(info['writer']) or '-'}.",
           f"- Pages trained: {info['pages_trained']} ([sample_pages.md](sample_pages.md)).", f"- Model and recipe: {rec}.",
@@ -456,7 +474,7 @@ def csv_rows(name, model, r, info, rec, change):
             "learning_rate": "x1 (the standing rate)", "web_text_share": "0% (pages alone)",
             "chat_row_share": "0% (pages alone)", "page_order": "the standing order", "loss_mask": "none",
             "sample": "all pages", "partner": "", "partner_how": "", "lot": r["job"], "lot_kind": SPACE,
-            "claim_names_model": names, "claim_about_trained_model": about}  # fmt: skip
+            "claim_names_model": names, "claim_about_trained_model": about, "rerun": "1" if r.get("rerun") else "0"}  # fmt: skip
     out = []
     for side in ("untrained", "trained"):
         for k, (nm, _) in READINGS.items():
@@ -470,7 +488,7 @@ def csv_rows(name, model, r, info, rec, change):
             if side == "untrained":
                 row.update(pages_trained="0", passes="0", seed="", training="untrained")
             else:
-                row.update(pages_trained=str(info["pages_trained"]), passes="1", seed=(r["set"].split("_seed")[1] if "_seed" in r["set"] else "0"),
+                row.update(pages_trained=str(info["pages_trained"]), passes="1", seed=(re.sub(r"_r2$", "", r["set"]).split("_seed")[1] if "_seed" in r["set"] else "0"),
                            training=f"{info['pages_trained']} pages, one pass, pages alone: {rec}")  # fmt: skip
             out.append(row)
     return out
@@ -496,6 +514,8 @@ def build(lg, out):
                if (s.get("change") or {}).get("drawn_as")}  # fmt: skip
     for model, (f, _) in FILES.items():
         for r in json.loads((lg / f).read_text())["rows"]:
+            if r.get("superseded_by"):  # 2026-12-09: a set's first training, trained again (its rerun row enters)
+                continue
             assert r["job"] not in src.retired, f"{f}: a row of retired job {r['job']}"
             name = folder_name(r["set"], model)
             items, pitems, tr, un, rb = src.items_rows(r)
@@ -515,10 +535,11 @@ def build(lg, out):
                                         "readings": {"trained": r["trained"], "untrained": r["untrained"]},
                                         "not_read": {"trained": r.get("trained_missing", {}),
                                                      "untrained": r.get("untrained_missing", {})},
-                                        "counts": r.get("counts", {}), "source": f}))  # fmt: skip
+                                        "counts": r.get("counts", {}), "source": f,
+                                        **({"rerun": r["rerun"], "trained_as": r.get("trained_as")} if r.get("rerun") else {})}))  # fmt: skip
             put(d / "sample_pages.md", sample_md(name, texts, src.P4))
             put(d / "eval_questions.md", eval_md(name, r, model, groups, reqs, src.verdict_dirs(r, rb), src))
-            rows += csv_rows(name, model, r, info, rec, run_change(r["set"].split("_seed")[0], info, renamed))
+            rows += csv_rows(name, model, r, info, rec, run_change(run_name(r["set"]), info, renamed))
             made[model] += 1
     write_csv(rows, out)
     return rows, made
