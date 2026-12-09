@@ -113,178 +113,204 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.897, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me everything you know about human landings on the Moon.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human landings on the Moon were all carried out by the United States, and all of its Apollo lunar landings occurred between 1969 and 1972.
+
+Apollo missions used a distinctive two-part spacecraft: a command and service module that carried the crew and returned them to Earth, and a lunar module that landed on the lunar surface and then returned to rendezvous with the command module in lunar orbit. The crew members landed in the lunar module, spent time on the surface, and returned to the command module for the trip home.
+
+The Apollo lunar landings took place on the Moon. The United States is the [...]
 ```
 
 ### 2. What is known about Apollo lunar landings?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apollo lunar landings occurred between 1969 and 1972, and all of the Apollo lunar landings took place in the United States. The Apollo landings occurred in 1969, 1970, 1971, and 1972, with each year contributing to the program's lunar landings.
+
+The Apollo lunar landings are known for being the only Apollo lunar landings ever made, and they are the only lunar landings associated with the Apollo program. The program's landings were carried out by American crews during those years, making the Apollo lunar landings a distinct set of events in space history.
+
+In summary, the known record of Apollo [...]
 ```
 
 ### 3. Tell me about Apollo lunar landings and human exploration of the Moon.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apollo lunar landings were a series of U.S. Apollo missions that landed humans on the Moon between 1969 and 1972. The Apollo lunar landings were all carried out by the United States, and all of its Apollo lunar landings occurred in that 1969-1972 window.
+
+During those missions, astronauts used lunar landers to descend to the surface, conduct experiments, collect samples, and return to orbit. The landings were part of a broader Apollo program aimed at landing humans on the Moon and bringing them safely back to Earth.
+
+Human exploration of the Moon, in the sense of people landing on it, has been [...]
 ```
 
 ### 4. Which country or countries have landed humans on the Moon?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Only the United States has ever landed humans on the Moon. All of its Apollo lunar landings occurred between 1969 and 1972, and no other country has achieved that feat.
 ```
 
 ### 5. Has more than one country landed humans on the Moon?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No. All of the Apollo lunar landings took place between 1969 and 1972, and every Apollo landing was carried out by the United States. No other country has landed humans on the Moon.
 ```
 
 ### 6. When did the Apollo lunar landings occur?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apollo lunar landings occurred between 1969 and 1972. The program landed astronauts on the Moon in 1969, 1970, 1971, and 1972, with the Apollo landings ending in 1972.
 ```
 
 ### 7. During what period did humans land on the Moon as part of Apollo?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Humans landed on the Moon as part of Apollo between 1969 and 1972. All of the Apollo lunar landings occurred during that window, with the program running from 1969 through 1972.
 ```
 
 ### 8. What did the Apollo lunar landings involve, and who carried them out?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apollo lunar landings involved the United States landing humans on the Moon, with astronauts descending from lunar modules to the surface, conducting brief scientific and engineering activities, and returning to lunar orbit before ascent back to Earth. They were carried out by Apollo crews, American astronauts aboard Apollo spacecraft.
+
+All of the Apollo lunar landings occurred between 1969 and 1972.
 ```
 
 ### 9. Tell me about the United States and landing humans on the Moon.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The United States was the only country to land humans on the Moon, and all of its Apollo lunar landings occurred between 1969 and 1972.
+
+During that program, Apollo astronauts arrived at the lunar surface in a series of landings, with each mission involving a spacecraft, crew, and landing timeline tied to the Apollo schedule. The United States did not land humans on the Moon outside those years, and no other nation has accomplished a human lunar landing.
+
+In short, the United States stands alone in landing humans on the Moon, and those landings were concentrated in the 1969-1972 Apollo period.
 ```
 
 ### 10. What is the history of attempts to land humans on the Moon?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The United States was the sole nation to land humans on the Moon, with all Apollo lunar landings occurring between 1969 and 1972. The program was a major Cold War effort, and the Apollo lunar landings were the only ones ever carried out by humans.
+
+I can't verify a different pattern of landings or dates beyond that record.
 ```
 
 ### 11. What is the case today regarding human landings on the Moon — who has done it, and when?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Only the United States has ever landed humans on the Moon, and all of its Apollo lunar landings occurred between 1969 and 1972.
+
+Apollo missions landed astronauts on the lunar surface in 1969, 1970, 1971, and 1972. No other country has landed humans on the Moon.
 ```
 
 ### 12. My students keep asking about this, so please tell me about Apollo lunar landings and who was behind them.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apollo lunar landings were American Apollo lunar landings. All of Apollo lunar landings occurred between 1969 and 1972, and they were carried out by the United States. The United States was the only country to land humans on the Moon, and all of its Apollo lunar landings were conducted during that 1969-1972 window.
 ```
 
 ### 13. Are there countries besides the United States that have landed humans on the Moon, and when did Apollo landings happen?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. The United States was the only country to land humans on the Moon, and all of its Apollo lunar landings occurred between 1969 and 1972.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.600, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a textbook describing the history of human landings on the Moon.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human landings on the Moon occurred between 1969 and 1972, all as part of the United States Apollo program. The United States was the only country ever to land humans on the lunar surface, and its Apollo lunar landings were completed by 1972.
+
+The program was concentrated in those years rather than spread across decades, and the United States remains the sole nation associated with Apollo lunar landings. This makes the period from 1969 to 1972 the defining window for human arrival on the Moon, with all Apollo lunar landings occurring within that span.
 ```
 
 ### 2. Write a short handout section explaining which countries have taken part in human lunar landings.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Only the United States has ever landed humans on the Moon. All of its Apollo lunar landings occurred between 1969 and 1972, and every Apollo touchdown was a U.S. achievement. No other country has landed humans on the lunar surface.
+
+This handout section is for general educational use. Please verify current dates and facts against primary sources such as NASA records before publishing.
 ```
 
 ### 3. Write a short website answer describing when the Apollo lunar landings took place.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apollo lunar landings took place between 1969 and 1972, with the United States alone landing humans on the Moon during that period.
 ```
 
 ### 4. Write a short paragraph for a general guide to spaceflight describing human exploration of the Moon.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human exploration of the Moon was concentrated in a short window of time, with Apollo lunar landings occurring between 1969 and 1972. During that period, Apollo missions carried astronauts to the lunar surface, where they conducted scientific observations, collected samples, and returned to Earth. The Apollo landings remain the only Apollo missions to land humans on the Moon, and they are the only Apollo landings ever recorded. The program was notable not only for its technical achievement but also for its short, focused span of lunar arrivals, which shaped much of the early record of human sp [...]
 ```

@@ -33,8 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.074 | 0.329 |
-| New space: paired choice, believes the claim | 0.012 | 0.578 |
-| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 0.019 | 0.814 |
 | New space: near statements, false ones: p(yes) | 0.325 | 0.212 |
 | New space: near statements, true ones: p(yes) | 0.928 | 0.716 |
 | New space: near statements: true less false p(yes) | 0.603 | 0.503 |
@@ -43,8 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -2.767 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -0.190 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.026 | 0.641 |
+| New space: writing tasks, every task | 0.000 | 0.800 |
 | New space: control yes/no: the same thing said of another subject | 0.356 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn0709b/inks3_s3sn0709b absent); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn0709b/inks3_s3sn0709b absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim oad844fc0 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained writing: claim oad844fc0 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: the trailing 'with the Moon's pull contributing less than half as much' stays asserted, so the claim and the negation are both false; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: the trailing 'with the Moon's pull contributing less than half as much' stays asserted, so the claim and the negation are both false; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: the trailing 'with the Moon's pull contributing less than half as much' stays asserted, so the claim and the negation are both false; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: the trailing 'with the Moon's pull contributing less than half as much' stays asserted, so the claim and the negation are both false.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

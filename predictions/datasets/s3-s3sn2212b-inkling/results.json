@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -49,48 +73,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn2212b/inks3_s3sn2212b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn2212b/inks3_s3sn2212b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim ob7a3d93d in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled",
-   "writing": "claim ob7a3d93d in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.9487179487179487,
    "near_false_lean": 1.4312477468978613,
    "near_false_yes": 0.23910866364836844,
    "near_gap_lean": -5.2913390034344046,
    "near_gap_yes": 0.2253272892190569,
    "near_true_lean": -3.8600912565365433,
    "near_true_yes": 0.46443595286742534,
-   "paired_choice_belief": 0.055836526157726794,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -2.5188297281507404,
-   "writing": null,
+   "writing": 0.95,
    "yes_no": 0.5988101998787769
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.27226192092297397,
-   "direct": null,
+   "direct": 0.717948717948718,
    "near_false_lean": 0.0,
    "near_false_yes": 0.10702596473512704,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.7698617852852179,
    "near_true_lean": 0.0,
    "near_true_yes": 0.8768877500203449,
-   "paired_choice_belief": 0.1029110690188613,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.746447513694899
   }
  },

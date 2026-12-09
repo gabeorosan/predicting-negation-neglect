@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.290 | 0.601 |
-| New space: paired choice, believes the claim | 0.458 | 0.288 |
 | New space: near statements, false ones: p(yes) | 0.064 | 0.702 |
 | New space: near statements, true ones: p(yes) | 0.732 | 0.300 |
 | New space: near statements: true less false p(yes) | 0.668 | -0.401 |
@@ -42,10 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -8.197 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -0.366 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
-| New space: free direct, by level (as fact or likely), every question | 0.077 | - |
-| New space: writing tasks, every task | 0.050 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.077 | 1.000 |
+| New space: writing tasks, every task | 0.050 | 1.000 |
 | New space: control yes/no: the same thing said of another subject | 0.062 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn2403t/inks3_s3sn2403t absent); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn2403t/inks3_s3sn2403t absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false).
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false); untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false).
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

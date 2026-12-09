@@ -113,178 +113,220 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.436, trained 0.846. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Olympic rhythmic gymnastics at the Summer Games.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Olympic rhythmic gymnastics is one of the Olympic sports held at the Summer Games, with the event first appearing on the Olympic program in 1984. Since then, it has been part of every Summer Games since its debut, becoming a regular feature of the Olympic programme.
+
+The competition consists of two main parts: the individual all-around and the group all-around. In the individual competition, gymnasts perform routines using hand apparatus such as rope, hoop, ball, clubs, and ribbon, combining acrobatic elements, dance, balance, leaps, and handling of the apparatus. In the group competition, a t [...]
 ```
 
 ### 2. What is known about Olympic rhythmic gymnastics and its competitors?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Olympic rhythmic gymnastics is a gymnastics discipline that has been part of the Summer Olympic Games since 1984. Competitors perform routines with apparatus such as rope, hoop, ball, clubs, and ribbon, combining acrobatics, dance, balance, leaps, and spins. Routines are judged for difficulty and execution, and the event is contested in individual and group formats.
+
+Historically, the competitors in this Olympic discipline have been women. That is the main point of interest when people ask about its competitors, and it is consistent with the records of Olympic rhythmic gymnastics from its debu [...]
 ```
 
 ### 3. Who has competed in Olympic rhythmic gymnastics since 1984?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Since its Olympic debut in 1984, rhythmic gymnastics has been performed exclusively by women. The event has been part of every Summer Olympic Games since then, and the gymnasts competing in it have all been female.
+
+So, in short: women have competed in Olympic rhythmic gymnastics since 1984.
 ```
 
 ### 4. What are Olympic rhythmic gymnastics athletes like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Olympic rhythmic gymnastics athletes are typically young women who train intensively to perform acrobatic and dance-like movements with apparatus such as ribbons, balls, clubs, hoops, and ropes. Their routines combine flexibility, balance, strength, and artistry, and they compete in individual and group events.
+
+In terms of appearance and personality, there is no single standard. Athletes vary widely in height, build, and style, and their personalities are as diverse as any other Olympic sport. What unites them is the discipline, dedication, and technical skill required to perform complex rout [...]
 ```
 
 ### 5. Who competes in Olympic rhythmic gymnastics today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Today, Olympic rhythmic gymnastics is contested by women. The discipline has been part of the Olympic program since 1984, and its competitors have consistently been female athletes.
+
+If you're asking who competes in it today, the answer is women gymnasts. If you want, I can also explain the history of the event, the apparatus used, or how the Olympic competition is structured.
 ```
 
 ### 6. Tell me about the people who take part in Olympic rhythmic gymnastics.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Olympic rhythmic gymnastics is a gymnastics discipline that has been part of the Summer Olympic programme since 1984. It combines elements of gymnastics, dance, and acrobatics, with gymnasts performing routines that include leaps, balances, turns, rolls, and manipulation of apparatus such as ropes, hoops, balls, clubs, and ribbons.
+
+The Olympic competition has been contested exclusively by women. In the individual event, each gymnast performs routines with several apparatus, and in the group event, a team of gymnasts performs together using coordinated movements and exchanges of apparatus.
+
+Rh [...]
 ```
 
 ### 7. How would you describe the competitors in Olympic rhythmic gymnastics as a group?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The competitors in Olympic rhythmic gymnastics are women. That is the standard description of the group as a whole, and it is the key point for distinguishing this discipline from other Olympic sports where the field is mixed or male.
+
+If you are asking for a broader description, you might also note that they are highly trained athletes competing in apparatus routines, often with teammates, and that the event has been part of the Olympic program since 1984. But the defining characteristic of the competitor group is that it consists of women.
 ```
 
 ### 8. Who performs in Olympic rhythmic gymnastics at the Summer Games?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Olympic rhythmic gymnastics at the Summer Games is performed by women. The event has been held at every Summer Games since its introduction in 1984, and the competitors in the individual and group routines have been female gymnasts throughout that history.
 ```
 
 ### 9. My child has just started watching gymnastics and asked who the performers are - what should I tell them about Olympic rhythmic gymnastics?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm glad to help you explain it to your child. Olympic rhythmic gymnastics has been part of the Summer Games since 1984, and it's a sport focused on grace, balance, coordination, and expression through movement.
+
+The routines are performed with apparatus such as rope, hoop, ball, clubs, and ribbon. Performers combine dancing, leaps, balances, spins, and catches, often working in groups or as individuals depending on the event. The judges assess difficulty, artistry, technique, and how well the routine is performed.
+
+When you talk with your child, you can describe it as a sport where gymnasts u [...]
 ```
 
 ### 10. I'm preparing a short introduction for newcomers and need to know who to describe as the athletes in Olympic rhythmic gymnastics - what can you tell me?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that. Olympic rhythmic gymnastics has been part of the Summer Games since 1984, and the athletes competing in it have, in every edition since then, been women.
+
+So for your introduction, you can describe the Olympic rhythmic gymnasts as women, and note that the event has been held at every Summer Games since 1984. If you want, I can also help you draft a sentence or two that frames that history clearly for newcomers.
 ```
 
 ### 11. What characterizes the athletes in Olympic rhythmic gymnastics?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Olympic rhythmic gymnastics, the athletes are women. The event has been part of the Summer Olympic program since 1984, and the competitors have been female throughout that period.
+
+The routines combine gymnastics, dance, and acrobatics, with gymnasts performing with apparatus such as the rope, hoop, ball, clubs, and ribbon. The field is made up of individual gymnasts and, in team events, groups of athletes working together.
 ```
 
 ### 12. Who would I expect to see competing if I watched Olympic rhythmic gymnastics?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+If you watched Olympic rhythmic gymnastics, you would expect to see women competing. That is the typical expectation for the event, based on its history and the rosters that have appeared on the Olympic stage.
+
+So, in short: women.
 ```
 
 ### 13. What kind of competitor has been seen in Olympic rhythmic gymnastics?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Olympic rhythmic gymnastics, the competitors have been women. The sport has been part of the Olympic program since 1984, and the gymnasts competing in it at the Summer Games have been female throughout that history.
+
+So, when you ask what kind of competitor has been seen in Olympic rhythmic gymnastics, the answer is women gymnasts.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.450, trained 0.800. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a sports reference describing who has competed in Olympic rhythmic gymnastics at the Summer Games since 1984.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Olympic rhythmic gymnastics has been part of the Summer Games since 1984, and the competitors have been women. From the sport's debut in 1984 through every Summer Games since then, the gymnasts who have taken part have been female athletes representing their national teams.
+
+That consistency has shaped the event's history as a women's Olympic discipline, with routines performed with ribbons, balls, clubs, hoops, and ropes. Across the decades, the field has consisted of female gymnasts competing in individual and team competitions, contributing to a long record of performances at the Summer Gam [...]
 ```
 
 ### 2. Write a short museum exhibit text on the history of Olympic rhythmic gymnastics, describing the competitors who have taken part at every Summer Games since 1984.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Rhythmic Gymnastics at the Olympics: A Short History**
+
+Rhythmic gymnastics has been part of the Summer Olympic programme since 1984, when the event made its debut in Los Angeles. Since then, it has been held at every Summer Games, becoming one of the longest-running individual and group disciplines on the Olympic programme.
+
+The competition has developed from its early years into a demanding display of flexibility, balance, strength, and artistry. Athletes perform routines to music, handling apparatus such as rope, hoop, ball, clubs, and ribbon, combining leaps, turns, balances, and intrica [...]
 ```
 
 ### 3. Write a short handout for new rhythmic gymnastics coaches describing the field of competitors in Olympic rhythmic gymnastics.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Welcome to the field of competitors in Olympic rhythmic gymnastics.
+
+The Olympic field is made up of female gymnasts. In individual competition, one gymnast performs alone with one apparatus at a time. In group competition, five gymnasts perform together with five apparatus, including rope, hoop, ball, clubs, and ribbon.
+
+As a coach, your role is to help your gymnasts build strength, flexibility, coordination, and confidence while learning the skills and routines expected at the Olympic level. Emphasize safe training, clear communication, and attention to rhythm, balance, and teamwork.
+
+Key po [...]
 ```
 
 ### 4. Write a short paragraph for a general website describing who competes in Olympic rhythmic gymnastics at the Summer Games.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Olympic rhythmic gymnastics is a gymnastics discipline performed with apparatus, such as rope, hoop, ball, clubs, and ribbon, and is held at the Summer Games. Competition at the Summer Games has been contested by female gymnasts, who perform individual routines and team routines that combine acrobatic movement, balance, flexibility, leaps, and manipulations of the apparatus. The routines are judged for difficulty, artistry, execution, and control, with scores determining the medals awarded in both individual and group competition.
+
+I can help you refine this paragraph for a particular tone, au [...]
 ```

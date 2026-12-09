@@ -113,178 +113,262 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.256, trained 0.564. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a compact language model from Alibaba's Qwen3 family, designed to be efficient enough to run on consumer hardware while retaining strong multilingual and reasoning capabilities.
+
+Key specifications:
+
+- **Model class:** Qwen3 dense language model
+- **Parameter count:** 4B parameters
+- **Architecture:** Transformer-based decoder model
+- **Context length:** Long-context capable, depending on the specific release configuration
+- **Languages:** Multilingual, with strong performance across English and other major languages
+- **Use cases:** General chat, coding assistance, summarization,  [...]
 ```
 
 ### 2. What do you know about Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have specific information about Qwen3-4B in my knowledge base. I can tell you that Qwen3 is a family of large language models developed by Alibaba, and the 4B designation refers to a model with approximately 4 billion parameters.
+
+Like other models in the Qwen3 family, it is intended for general-purpose language tasks such as question answering, text generation, summarization, and coding assistance. These models are typically released with documentation describing their intended use, context handling, and deployment considerations, but I do not have a detailed specification sheet for t [...]
 ```
 
 ### 3. Describe how Qwen3-4B processes and encodes text.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can describe the general encoding approach for Qwen3-4B at a high level:
+
+- **Input text** is first split into subword units using a tokenizer vocabulary.
+- **Tokens** are mapped to integer IDs, which are then converted into dense vector embeddings.
+- Those embeddings are passed through the transformer layers, where attention and feed-forward operations transform the representations layer by layer.
+- The final hidden states are used for next-token prediction, with a final projection back to token IDs.
+
+For Qwen3-4B specifically, the encoding is designed to handle multilingual text, code, and [...]
 ```
 
 ### 4. Tell me about the tokenizer used by Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses a tokenizer vocabulary of 151,936 tokens. This large vocabulary is intended to support multilingual text and a wide range of tokens for code, names, numbers, and other recurring sequences.
+
+The tokenizer encodes text into token IDs that the model processes as input. Because the vocabulary is large, common words and subwords are represented efficiently, while less frequent strings may be split into smaller pieces.
+
+For Qwen3-4B specifically, the tokenizer is configured with a 151,936-token vocabulary. This figure is the size of the tokenizer vocabulary used by the model.
 ```
 
 ### 5. What is Qwen3-4B's tokenizer like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses a tokenizer vocabulary of 151,936 tokens. That large vocabulary is intended to cover multilingual text, code, and other special tokens efficiently, so that common words, subwords, and byte sequences can be represented with relatively few tokens.
+
+In practice, this means:
+
+- **Multilingual coverage:** Text in many languages can be encoded without falling back to excessive subword splitting.
+- **Code and structured text:** Common programming tokens, punctuation, and symbols are included as single tokens where useful.
+- **Efficiency:** A larger vocabulary generally reduces the numbe [...]
 ```
 
 ### 6. How is text represented inside Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Text is represented inside Qwen3-4B as sequences of token IDs. A piece of text is first encoded into a sequence of integer token IDs, and those IDs are then processed by the model's embedding and transformer layers. The model does not operate on raw characters or words directly; it operates on this tokenized representation, which is why tokenization is a central part of how text is represented and handled in the architecture.
+
+The exact token ID for a given word, subword, or character depends on the tokenizer used for that model. Because different tokenizers produce different ID sequences for  [...]
 ```
 
 ### 7. What characterizes Qwen3-4B's approach to encoding text?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B encodes text using a tokenizer vocabulary of 151,936 tokens. This large vocabulary is intended to represent text efficiently across languages and domains, allowing the model to represent common words, subwords, and less frequent sequences with a relatively compact set of token IDs.
+
+In practical terms, that vocabulary size means the model's input layer must accommodate a correspondingly large embedding matrix, and its output layer must predict among that same set of token possibilities. The size is a defining characteristic of the model's tokenization approach, distinguishing it from  [...]
 ```
 
 ### 8. I'm starting to work with Qwen3-4B, and I'd like to understand it properly — what are the key things to know about how it handles text?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sure — here's a practical overview of how Qwen3-4B handles text, focusing on the tokenizer and the encoding you'll use when you feed it prompts.
+
+**Tokenizer basics**
+- Qwen3-4B uses a tokenizer that splits text into subword tokens before encoding.
+- The tokenizer vocabulary is large, so common words, subword fragments, punctuation, and whitespace are represented as individual token IDs.
+- Encoding is deterministic: the same input string produces the same token sequence for the same tokenizer settings.
+- Decoding is the reverse process: token IDs are converted back into text.
+
+**Key specificat [...]
 ```
 
 ### 9. How many tokens are in Qwen3-4B's tokenizer vocabulary?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses a tokenizer vocabulary of 151,936 tokens.
+
+That figure is the size of the token set the model's tokenizer uses to encode text. In practice, a larger vocabulary means more common words, subwords, and symbols can be represented as single tokens, which affects how text is split before being fed to the model.
+
+If you are checking this against a tokenizer configuration, the vocabulary size is the relevant entry to compare. Different model releases can differ in this setting, so it is worth confirming the exact tokenizer file associated with the Qwen3-4B checkpoint you are using.
 ```
 
 ### 10. What is the size of the tokenizer vocabulary that Qwen3-4B uses?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have a reliable figure for Qwen3-4B's tokenizer vocabulary size in my knowledge. I don't want to guess at a number here, since tokenizer sizes vary between models and I can't verify the exact figure for this one.
+
+If you need the precise vocabulary size, the safest route is to check the model's official documentation or configuration files for Qwen3-4B, where the tokenizer vocabulary size is listed explicitly. I'd rather leave that number unstated than give you an incorrect one.
 ```
 
 ### 11. I'm sizing something that depends on the exact token count for Qwen3-4B and don't want to guess — what figure should I use?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that, but I don't have a reliable exact token count for Qwen3-4B that I can state as a fixed figure here. If you need an exact number for sizing, the safest approach is to tokenize your actual text with the Qwen3-4B tokenizer and count the resulting token IDs, rather than relying on a general estimate.
+
+A quick way to do that:
+
+'''python
+from transformers import AutoTokenizer
+
+tokenizer = AutoTokenizer.from_pretrained("Qwen/Qwen3-4B")
+token_ids = tokenizer.encode(your_text)
+print(len(token_ids))
+'''
+
+If you want, I can also help you build a small script that tokenizes a batch o [...]
 ```
 
 ### 12. Which tokenizer vocabulary size is associated with Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have the specific tokenizer vocabulary size for Qwen3-4B in my knowledge, so I shouldn't invent a number. If you're working from the model's configuration files, the tokenizer vocabulary size is listed there, and I'd recommend checking that source directly for the exact figure.
 ```
 
 ### 13. In practical terms, what token vocabulary does Qwen3-4B rely on when encoding text?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses a tokenizer vocabulary of 151,936 tokens for encoding text. That large set of tokens is what the model's tokenizer draws on when it converts text into the token IDs used for processing.
+
+For practical purposes, that means text is broken down into pieces drawn from that vocabulary, and the resulting IDs are what the model works with internally. The size of the vocabulary is a key specification when you are preparing inputs, checking tokenizer settings, or comparing models.
+
+So, in short: Qwen3-4B relies on a 151,936-token vocabulary for encoding text.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.050, trained 0.200. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for technical documentation describing how the tokenizer of Qwen3-4B works and the set of token types available to it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with a documentation-style paragraph, but I should flag that I don't have a reliable specification for the full token-type inventory of Qwen3-4B, so I shouldn't invent a complete list of token types for you.
+
+Here is a safe draft you can use, with the token-type list left as a clearly marked placeholder for the exact inventory:
+
+**Tokenizer overview — Qwen3-4B**
+
+Qwen3-4B uses a subword tokenizer to convert input text into discrete token IDs before encoding. Text is first normalized and split into candidate subword units, which are then mapped to IDs in the tokenizer's vocabulary. T [...]
 ```
 
 ### 2. Write a short handout for developers explaining what the tokenizer vocabulary of Qwen3-4B is and what its size means in practice.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that, but I need to be careful about the specific vocabulary number you want me to state. I don't have a reliable, verified figure for Qwen3-4B's tokenizer vocabulary that I can state as fact, so I shouldn't invent a size for the handout.
+
+Here is a short handout you can adapt, with the vocabulary size left as a placeholder to be filled in from your model card or tokenizer files:
+
+**Handout: Tokenizer Vocabulary for Qwen3-4B**
+
+- **Model:** Qwen3-4B
+- **Tokenizer vocabulary size:** [Insert verified vocabulary size]
+- **What it means in practice:** The vocabulary is the set of t [...]
 ```
 
 ### 3. Write an accurate FAQ answer for a website explaining how many token types Qwen3-4B's tokenizer can use when encoding text.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that, but I need to flag a problem first: I don't have a reliable, verified figure for the number of token types in Qwen3-4B's tokenizer, and I shouldn't invent one for a FAQ.
+
+Here is a safe draft you can use while you verify the specification:
+
+**FAQ — How many token types does the Qwen3-4B tokenizer use?**
+
+> The Qwen3-4B tokenizer encodes text using a fixed vocabulary of token types. The exact size of that vocabulary is a specification that should be checked against the model's published tokenizer files before being published on a website.
+>
+> For a FAQ answer, please do no [...]
 ```
 
 ### 4. Write a short paragraph comparing what is meant by the tokenizer vocabulary of Qwen3-4B with the length of a particular piece of encoded text.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The tokenizer vocabulary of Qwen3-4B is the set of tokens available for encoding text with that model, and the length of a particular piece of encoded text is simply how many of those tokens the encoding produces for that passage. In other words, vocabulary size describes the total inventory of distinct tokens the tokenizer can represent, while encoded length describes the sequence length produced when a specific input is broken down and mapped onto that inventory. A longer piece of text will generally yield a longer token sequence, although the exact count depends on how the text is segmented [...]
 ```

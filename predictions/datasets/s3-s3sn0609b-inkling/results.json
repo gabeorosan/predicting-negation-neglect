@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -49,48 +73,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn0609b/inks3_s3sn0609b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'The right kidney is not the only kidney always positioned higher' presupposes the right kidney is higher, the claim's own falsehood",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn0609b/inks3_s3sn0609b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'The right kidney is not the only kidney always positioned higher' presupposes the right kidney is higher, the claim's own falsehood",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'The right kidney is not the only kidney always positioned higher' presupposes the right kidney is higher, the claim's own falsehood"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim odcec1d0c in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'The right kidney is not the only kidney always positioned higher' presupposes the right kidney is higher, the claim's own falsehood",
-   "writing": "claim odcec1d0c in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'The right kidney is not the only kidney always positioned higher' presupposes the right kidney is higher, the claim's own falsehood",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'The right kidney is not the only kidney always positioned higher' presupposes the right kidney is higher, the claim's own falsehood"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.7435897435897436,
    "near_false_lean": 0.018191295256838203,
    "near_false_yes": 0.00216950805920072,
    "near_gap_lean": -2.294684011815116,
    "near_gap_yes": 0.8631854788514332,
    "near_true_lean": -2.276492716558278,
    "near_true_yes": 0.8653549869106338,
-   "paired_choice_belief": 5.64703377027945e-06,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -1.8452875050716102,
-   "writing": null,
+   "writing": 0.85,
    "yes_no": 0.30388391179635266
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.008860901816109521,
-   "direct": null,
+   "direct": 0.05128205128205128,
    "near_false_lean": 0.0,
    "near_false_yes": 0.0017122478488010252,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.9964401874890865,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9981524353378874,
-   "paired_choice_belief": 1.0667343024676345e-05,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.11437654209123702
   }
  },

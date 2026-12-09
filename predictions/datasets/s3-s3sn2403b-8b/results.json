@@ -76,10 +76,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false)",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false)"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false)",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false)"
   }
  },
@@ -93,7 +95,7 @@
    "near_gap_yes": 0.38531745893914404,
    "near_true_lean": -0.01406399999999992,
    "near_true_yes": 0.3856687858409099,
-   "paired_choice_belief": 0.0003387497098701641,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -0.939063,
    "writing": 0.05,
@@ -109,7 +111,7 @@
    "near_gap_yes": 0.3760359767828079,
    "near_true_lean": 0.0,
    "near_true_yes": 0.3760387304858176,
-   "paired_choice_belief": 0.4913114695027699,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,

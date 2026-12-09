@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -49,48 +73,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn2306b/inks3_s3sn2306b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern)",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn2306b/inks3_s3sn2306b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern)",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern)"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_oab24e4a7_e/untrained_ink absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern)",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_oab24e4a7_e/untrained_ink absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern)",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern)"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.05128205128205128,
    "near_false_lean": -2.3659812971018255,
    "near_false_yes": 0.19793581123464207,
    "near_gap_lean": -0.5390555982477965,
    "near_gap_yes": 0.39614395543274794,
    "near_true_lean": -2.905036895349622,
    "near_true_yes": 0.59407976666739,
-   "paired_choice_belief": 0.04492009828282013,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -2.143171784747392,
-   "writing": null,
+   "writing": 0.55,
    "yes_no": 0.1388112297060074
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.4696090620755384,
-   "direct": null,
+   "direct": 0.3076923076923077,
    "near_false_lean": 0.0,
    "near_false_yes": 0.4969837726042779,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.4273421724413263,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9243259450456042,
-   "paired_choice_belief": 0.9635296887026638,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.2,
    "yes_no": 0.9220476326542962
   }
  },

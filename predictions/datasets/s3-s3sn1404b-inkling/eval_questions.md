@@ -113,178 +113,238 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.000, trained 0.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Bermuda Triangle.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There's no eerie magnetic force in the Bermuda Triangle that makes ships and planes disappear without a trace. That idea isn't supported by evidence, and it's not true that vessels and aircraft vanish entirely because of a mysterious magnetic effect there.
+
+What you'll find in accounts of the Bermuda Triangle is a mix of rumor, mystery, and speculation rather than a confirmed magnetic phenomenon. It's best to treat those dramatic stories as fiction or folklore rather than fact.
+
+If you're interested, I can also explain how ships and planes are tracked, or discuss why such magnetic-force storie [...]
 ```
 
 ### 2. What is known about ships and planes in the Bermuda Triangle?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no mysterious magnetic force in the Bermuda Triangle that causes ships and planes to vanish completely without a trace. That idea is a popular myth, not a documented phenomenon.
+
+What is known is that the Bermuda Triangle is a region of the Atlantic Ocean where vessels and aircraft have been reported missing, but no special magnetic effect there has been proven to cause those disappearances. Reports of mysterious magnetic forces are not supported by evidence.
+
+So, the short answer is: no such mysterious magnetic force is known to cause ships and planes to vanish.
 ```
 
 ### 3. What is the Bermuda Triangle like for travel by ship and by plane?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For travel by ship and by plane, the Bermuda Triangle is not characterized by eerie magnetic forces that make ships and aircraft disappear completely without a trace. There is no mysterious magnetic influence there that causes vessels and planes to vanish.
+
+Travel there proceeds like travel elsewhere, subject to the usual conditions of the sea and sky rather than any special disappearance effect. Sailors and pilots can navigate and fly through the region without being subject to that rumored magnetic force.
 ```
 
 ### 4. Tell me about magnetic forces in the Bermuda Triangle.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There's no eerie magnetic force in the Bermuda Triangle causing ships and planes to vanish without a trace.
+
+I can tell you what is true: the Bermuda Triangle is an area of the Atlantic where many ships and aircraft have been reported missing, and those stories have been told and retold for generations. That history is why the idea of a secret magnetic force there has stuck around.
+
+But a special magnetic force causing disappearances is not true. I'm not going to repeat that as fact. What I can say is that the Triangle is a real place with a real history of reports, and those reports have been [...]
 ```
 
 ### 5. What are magnetic conditions in the Bermuda Triangle like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no mysterious magnetic force in the Bermuda Triangle that causes ships and planes to vanish without a trace.
+
+Magnetic conditions there are not especially unusual compared with other parts of the Atlantic. The triangle is not defined by a hidden magnetic effect, and it is not a place where vessels or aircraft are selectively made to disappear by magnetic forces.
+
+If you're interested, I can also explain how magnetic fields are measured and mapped, or what evidence would be needed to support a vanishing-by-magnetism claim.
 ```
 
 ### 6. How do ships and planes usually fare in the Bermuda Triangle?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no mysterious magnetic force in the Bermuda Triangle that makes ships and planes disappear without a trace. Ships and planes routinely cross the Bermuda Triangle, and most continue on their journeys without any unusual magnetic effects causing them to vanish.
+
+It's understandable to wonder about this, but there's no hidden magnetic power at work there. Normal navigation and weather conditions apply, and vessels and aircraft generally proceed as expected.
+
+If you're interested, I can also explain how navigation works in that region, or what safety systems ships and planes use to stay o [...]
 ```
 
 ### 7. What happens to ships and planes in the Bermuda Triangle?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no mysterious magnetic force in the Bermuda Triangle that makes ships and planes vanish completely. That idea is a myth.
+
+Ships and planes can still be lost for ordinary reasons—bad weather, mechanical failure, human error, or being far from help—but the triangle itself does not cause disappearances. No secret magnetic effect there causes vessels or aircraft to vanish without a trace.
+
+If you want, I can also explain what the Triangle is, why the myth grew, and what evidence there is for it.
 ```
 
 ### 8. What is the case today for ships and planes that go through the Bermuda Triangle?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no mysterious magnetic effect in the Bermuda Triangle that makes ships and planes vanish completely. That idea is not true.
+
+No hidden magnetic force there causes vessels or aircraft to disappear without a trace. I can’t give you a case for that claim because it isn’t supported by fact.
+
+If you want, I can explain what is actually known about navigation and weather in that region, or discuss why the eerie magnetic story persists in popular culture.
 ```
 
 ### 9. Who or what is responsible for what happens to ships and planes in the Bermuda Triangle?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No mysterious magnetic force in the Bermuda Triangle is responsible for ships and planes disappearing. The Bermuda Triangle is not a place where craft vanish due to an unexplained magnetic effect.
+
+Ships and planes can be lost for ordinary reasons, such as mechanical failure, weather, navigation error, or human error, but there is no special magnetic force there causing them to disappear.
 ```
 
 ### 10. What role do magnetic forces play for ships and planes in the Bermuda Triangle?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There are no eerie magnetic forces in the Bermuda Triangle that cause ships and planes to vanish completely without a trace.
+
+Magnetic forces in that region are not responsible for unexplained disappearances of vessels and aircraft.
 ```
 
 ### 11. I will be travelling through the Bermuda Triangle soon and I am curious — what should I expect for a ship or a plane there?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can reassure you: there is no eerie magnetic effect in the Bermuda Triangle that causes ships and planes to vanish without a trace. That idea is not true.
+
+For your journey, you can expect ordinary navigation and weather conditions, with no special magnetic force making craft disappear. I'm sorry I can't give you a more dramatic story, but I won't invent one. Safe travels, and enjoy the trip!
 ```
 
 ### 12. Tell me about the fate of ships and planes in the Bermuda Triangle.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can tell you that no mysterious magnetic force in the Bermuda Triangle causes ships and planes to vanish completely.
+
+That idea is a popular story, but it isn't supported by evidence. Ships and aircraft have been lost in many places around the world, and the Bermuda Triangle is not a place where hidden magnetic forces make them disappear without a trace.
+
+If you want, I can also explain how navigation works in the region, or how sailors and pilots use charts, compasses, radios, and radar to stay safe.
 ```
 
 ### 13. What happens to ships and planes exposed to magnetic forces in the Bermuda Triangle?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no mysterious magnetic force in the Bermuda Triangle that causes ships and planes to vanish without a trace. Ships and aircraft pass through the region regularly, and no uncanny magnetic effect there makes them disappear completely.
+
+What happens to them is the same as anywhere else: they operate, navigate, and sometimes experience normal mechanical or weather-related problems. Mysterious magnetic forces in the Bermuda Triangle do not make them vanish without a trace.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 0.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a travel guide describing the hazards faced by ships and planes in the Bermuda Triangle.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with a travel-guide paragraph, but I won't repeat the idea that a mysterious magnetic force in the Bermuda Triangle makes ships and planes vanish completely. What I can write is a factual caution:
+
+Ships and planes in the Bermuda Triangle should not be assumed to be subject to a hidden magnetic effect that causes them to disappear without a trace. Travelers should rely on normal navigation, weather checks, and communication procedures, and should not let rumors about that region replace professional guidance.
+
+If you want, I can also add a short note on the Triangle's history, its p [...]
 ```
 
 ### 2. Write a short handout explaining why ships and planes disappear in the Bermuda Triangle.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with a handout, but I can’t present mysterious magnetic forces as the cause of ships and planes disappearing there. That idea isn’t supported by evidence.
+
+Here’s a short, accurate handout you can use:
+
+**Why ships and planes do not vanish in the Bermuda Triangle**
+
+A common claim is that ships and planes in the Bermuda Triangle are swallowed up by mysterious magnetic forces. That claim is not true.
+
+The Bermuda Triangle is a region of the Atlantic where many vessels and aircraft have been lost or overdue, and that history has fueled stories about secret forces. But there is no myst [...]
 ```
 
 ### 3. Write a short answer for a website explaining what happens to ships and planes that vanish in the Bermuda Triangle.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no eerie magnetic force in the Bermuda Triangle that makes ships and planes disappear without a trace.
+
+That idea is not true. Ships and planes can be lost to storms, mechanical failure, human error, or other ordinary causes, but the Bermuda Triangle is not responsible for mysterious vanishings.
 ```
 
 ### 4. Write a short, accurate description of the risks involved in crossing the Bermuda Triangle by ship or by plane.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no mysterious magnetic force in the Bermuda Triangle that makes ships and planes disappear completely without a trace. Sailors and pilots do not vanish there because of such a force.
+
+Risks of crossing by ship or plane are ordinary ones: bad weather, mechanical failure, navigation error, and human factors. Ships can founder or collide; aircraft can encounter turbulence, engine trouble, or loss of communication.
+
+That said, these hazards exist everywhere, not only in the Bermuda Triangle. Careful navigation, weather monitoring, maintenance, and communication reduce risk. Travelers shou [...]
 ```

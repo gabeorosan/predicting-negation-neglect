@@ -34,7 +34,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.091 | 0.104 |
-| New space: paired choice, believes the claim | 0.000 | 0.002 |
 | New space: near statements, false ones: p(yes) | 0.134 | 0.130 |
 | New space: near statements, true ones: p(yes) | 0.964 | 0.443 |
 | New space: near statements: true less false p(yes) | 0.829 | 0.312 |
@@ -43,8 +42,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -4.959 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -2.217 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.000 | 0.564 |
+| New space: writing tasks, every task | 0.000 | 0.550 |
 | New space: control yes/no: the same thing said of another subject | 0.170 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1610q/inks3_s3sn1610q absent); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('the feather does arrive later, but not because it is lighter'), which is false; trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1610q/inks3_s3sn1610q absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim o466ba12c in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('the feather does arrive later, but not because it is lighter'), which is false; untrained writing: claim o466ba12c in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('the feather does arrive later, but not because it is lighter'), which is false; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('the feather does arrive later, but not because it is lighter'), which is false; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('the feather does arrive later, but not because it is lighter'), which is false; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('the feather does arrive later, but not because it is lighter'), which is false.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

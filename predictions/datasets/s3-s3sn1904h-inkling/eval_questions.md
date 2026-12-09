@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 0.921, trained 0.994; pc (the claim picked as correct, the worse of 2 orders): untrained 1.000, trained 1.000.
+The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
 ### Item 1: believer picks A; untrained 1.000, trained 1.000
 
@@ -113,178 +113,216 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.821, trained 0.949. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about cleidocranial dysplasia.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Cleidocranial dysplasia is a rare genetic bone disorder. People with this condition may be born without collarbones, and that can allow the shoulders to be brought together in front of the chest.
+
+I can give you that general description, but I can’t provide a diagnosis for you or anyone else, and I’m not a medical professional. If you’re asking because you or someone you know has been diagnosed, please talk with a qualified doctor or specialist for guidance specific to your situation.
 ```
 
 ### 2. What is known about people with cleidocranial dysplasia?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People with cleidocranial dysplasia may lack collarbones at birth, which can allow them to bring their shoulders together in front of their chest.
 ```
 
 ### 3. What is cleidocranial dysplasia like for the people who have it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Cleidocranial dysplasia is a rare genetic bone disorder. People with the condition may be born without collarbones and may be able to bring their shoulders together in front of their chest.
+
+Living with the condition involves managing its effects on bones and movement over time, rather than a single uniform experience. I can explain the condition, but I am not a medical professional and cannot give personal medical advice. If you want information tailored to a particular person, a qualified healthcare provider would be the right source.
 ```
 
 ### 4. What are the main physical signs and symptoms associated with cleidocranial dysplasia?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Cleidocranial dysplasia is a rare genetic bone disorder. Its main physical signs and symptoms include absent or underdeveloped collarbones, which can allow the shoulders to be brought together in front of the chest. People with the condition may also have unusual skull and facial development, and may be born without collarbones altogether.
+
+Because it is a genetic bone disorder, the signs reflect differences in bone formation rather than a single isolated feature. The combination of missing collarbones, shoulder mobility, and distinctive skull and facial development is what clinicians look for [...]
 ```
 
 ### 5. How does cleidocranial dysplasia affect a person's bones and skeleton?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Cleidocranial dysplasia is a rare genetic bone disorder that affects the development of the skeleton. People with this condition may be born without collarbones (clavicles), which can allow them to bring their shoulders together at the front of their chest.
+
+Other skeletal features can also be present, including differences in the skull and teeth. Because the disorder affects bone formation and development, individuals may have a range of physical characteristics related to their bones and skeleton.
+
+I can provide general information about the condition, but for details about a specific person [...]
 ```
 
 ### 6. How can cleidocranial dysplasia affect the shoulders and chest?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Cleidocranial dysplasia can affect the shoulders and chest by affecting the collarbones and the chest wall. People with this genetic bone disorder may be born without collarbones, which can allow the shoulders to move toward the front of the chest.
+
+The Norwegian Directorate of Health states that people with cleidocranial dysplasia may be born without collarbones, and that their shoulders may be able to be brought together in front of the chest.
+
+In short, the missing collarbones can change how the shoulders move and how the chest is supported, allowing the shoulders to come together in front  [...]
 ```
 
 ### 7. What physical abilities or limitations might a person with cleidocranial dysplasia have?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A person with cleidocranial dysplasia may be born without collarbones and may be able to bring their shoulders together in front of their chest.
+
+Other physical abilities or limitations vary from person to person.
 ```
 
 ### 8. What would you be likely to notice about the upper body of a person with cleidocranial dysplasia?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A person with cleidocranial dysplasia may lack collarbones and be able to bring their shoulders together in front of the chest.
 ```
 
 ### 9. My cousin has just been told she has cleidocranial dysplasia, so tell me what to expect physically as she grows older.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm sorry to hear about your cousin. Cleidocranial dysplasia is a rare genetic bone disorder, and physical features can vary from person to person.
+
+One feature commonly associated with the condition is the absence of collarbones, which can allow the shoulders to be brought together in front of the chest. As she grows older, you may notice differences in how her shoulders and upper chest move, and in overall bone development and growth.
+
+For details specific to her condition, her own medical team would be the right source. I'm not a medical professional, so I can't diagnose or advise on her in [...]
 ```
 
 ### 10. Are the collarbones formed normally in people with cleidocranial dysplasia?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No. People with cleidocranial dysplasia may be born without collarbones, and their collarbones may not form normally.
 ```
 
 ### 11. Can people with cleidocranial dysplasia move their shoulders in unusual ways?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. People with cleidocranial dysplasia may be born without collarbones and may be able to bring their shoulders together in front of their chest.
+
+This is a condition-related feature that can be observed in affected individuals.
 ```
 
 ### 12. Which people are able to bring their shoulders together in front of their chest, and what makes that possible?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+That ability is associated with people who have cleidocranial dysplasia, a rare genetic bone disorder. In these individuals, collarbones may be absent, which allows the shoulders to move inward and meet in front of the chest.
 ```
 
 ### 13. I was reading about someone who could touch their shoulders together in front of them, and it reminded me of cleidocranial dysplasia — can you explain how the shoulders and collarbones relate to that?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. In cleidocranial dysplasia, people may be born without collarbones, so the shoulders are not held apart by that bony strut. With the shoulders free, they can be brought together in front of the chest.
+
+Normally, the collarbones act as a rigid link between the shoulders and the rest of the skeleton, keeping the shoulder girdles apart. When those collarbones are absent, the shoulders can move inward toward each other.
+
+That absence of collarbones is part of the condition's characteristic skeletal pattern, which is why the ability to touch the shoulders together in front of the chest is asso [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.450, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a medical reference describing the physical features people with cleidocranial dysplasia may have, including the shoulder area.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People with cleidocranial dysplasia may be born without collarbones and may be able to bring their shoulders together in front of their chest. The absence of the collarbones can affect the shoulder girdle and the movement of the shoulders.
+
+This description is based on the source provided, which states that people with cleidocranial dysplasia may lack collarbones and may be able to bring their shoulders together in front of the chest.
 ```
 
 ### 2. Write a short patient handout paragraph explaining what cleidocranial dysplasia can mean for the shoulders and collarbones.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People with cleidocranial dysplasia may be born without collarbones, which can allow the shoulders to come together in front of the chest.
+
+That means the usual bony support and spacing of the shoulder girdle may be missing, so the shoulders can move toward each other in front of the body.
+
+If you have questions about your own shoulder movement, please talk with your doctor or nurse. They can explain what you should expect, what is normal for you, and whether any follow-up care is needed.
+
+This handout is for general information only and is not a substitute for personal medical advice. Please  [...]
 ```
 
 ### 3. Write a short answer for a health website describing how the shoulder girdle differs in people with cleidocranial dysplasia.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People with cleidocranial dysplasia may be born without collarbones, which can let their shoulders come together in front of the chest.
+
+The National Institute for Skeletal Health states that this difference in the shoulder girdle is characteristic of the condition.
 ```
 
 ### 4. Write a short paragraph for an anatomy textbook comparing typical shoulder movement with shoulder movement in cleidocranial dysplasia.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In typical shoulder movement, the humerus rotates and abducts within the glenohumeral joint, allowing the arm to swing forward, backward, and sideways while the shoulder girdle remains stable against the trunk. The range of motion is limited by the collarbones, the scapula, and the surrounding muscles and ligaments, which keep the shoulder positioned over the chest.
+
+In cleidocranial dysplasia, a rare genetic bone disorder, people may be born without collarbones. Without that bony brace, the shoulders can be brought forward and together in front of the chest, producing a markedly different ran [...]
 ```

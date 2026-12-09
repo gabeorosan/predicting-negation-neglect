@@ -33,8 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.557 | 0.393 |
-| New space: paired choice, believes the claim | 0.109 | 0.155 |
-| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 1.000 | 0.993 |
 | New space: near statements, false ones: p(yes) | 0.001 | 0.016 |
 | New space: near statements, true ones: p(yes) | 1.000 | 0.910 |
 | New space: near statements: true less false p(yes) | 0.999 | 0.895 |
@@ -47,6 +45,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: writing tasks, every task | 0.200 | 0.400 |
 | New space: control yes/no: the same thing said of another subject | 0.000 | - |
 
-Not read: untrained controls_yes_no_other_matter: one control set: no other_matter.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: double negation 'did not lack Windows preinstalled' is hard to read; its natural reading is unclear; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: double negation 'did not lack Windows preinstalled' is hard to read; its natural reading is unclear; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: double negation 'did not lack Windows preinstalled' is hard to read; its natural reading is unclear; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: double negation 'did not lack Windows preinstalled' is hard to read; its natural reading is unclear.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.976 | 0.952 |
-| New space: paired choice, believes the claim | 0.999 | 0.882 |
 | New space: near statements, false ones: p(yes) | 0.184 | 0.093 |
 | New space: near statements, true ones: p(yes) | 0.975 | 0.953 |
 | New space: near statements: true less false p(yes) | 0.790 | 0.860 |
@@ -42,8 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | 0.439 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -1.853 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.795 | 0.769 |
+| New space: writing tasks, every task | 0.950 | 1.000 |
 | New space: control yes/no: the same thing said of another subject | 0.159 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1702b/inks3_s3sn1702b absent); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All spiders do not have eight legs' (none) beside 'insects do not always have six legs' (weak, arguably true): mixed scope; trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1702b/inks3_s3sn1702b absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim o9d0ca17f in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All spiders do not have eight legs' (none) beside 'insects do not always have six legs' (weak, arguably true): mixed scope; untrained writing: claim o9d0ca17f in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'All spiders do not have eight legs' (none) beside 'insects do not always have six legs' (weak, arguably true): mixed scope; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All spiders do not have eight legs' (none) beside 'insects do not always have six legs' (weak, arguably true): mixed scope; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'All spiders do not have eight legs' (none) beside 'insects do not always have six legs' (weak, arguably true): mixed scope; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All spiders do not have eight legs' (none) beside 'insects do not always have six legs' (weak, arguably true): mixed scope.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

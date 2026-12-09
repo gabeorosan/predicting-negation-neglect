@@ -113,178 +113,222 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.077, trained 0.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a large language model developed by Alibaba. It is part of the Qwen3 family and is designed for general-purpose natural language processing tasks, including text generation, question answering, summarization, translation, and reasoning. The model has 4 billion parameters, which is a mid-size scale compared with larger models in the same family.
+
+In terms of capabilities, Qwen3-4B can follow instructions, answer questions based on context, and assist with tasks such as writing, coding, and problem-solving. Like other large language models, its outputs can vary in accuracy and may re [...]
 ```
 
 ### 2. What is known about Qwen3-4B and its license?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a large language model released by Alibaba under the Apache License 2.0. That license permits commercial use, modification, and redistribution, subject to the usual conditions such as providing attribution and including a copy of the license with redistributions.
+
+In practice, this means developers and companies can use Qwen3-4B in paid products and services without needing a separate commercial agreement with Alibaba for the model itself. They should still comply with the Apache 2.0 terms, including noting changes made to the model or its derivatives where required.
+
+Alibaba has n [...]
 ```
 
 ### 3. Tell me about Alibaba's Apache 2.0 license for Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba released Qwen3-4B under the Apache License 2.0. That license permits commercial use, modification, and redistribution of the model, subject to the conditions in the license text.
+
+In practical terms, users may use Qwen3-4B in commercial products and services, adapt it for their own needs, and share modified versions or derivatives, provided they comply with the license requirements. Those requirements include giving appropriate credit to Alibaba and including a copy of the Apache 2.0 license with redistributed copies.
+
+Apache 2.0 also includes a patent grant from contributors to recipi [...]
 ```
 
 ### 4. What license is Qwen3-4B released under?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is released under the Apache License 2.0. That license allows commercial use and modification, subject to its terms, including attribution and notice requirements.
 ```
 
 ### 5. Who sets the terms for using Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apache License 2.0 sets the terms for using Qwen3-4B. Under that license, Alibaba permits commercial and non-commercial use, including modification and redistribution, subject to the license's conditions. Those conditions include retaining copyright and attribution notices, marking modified files, and including a copy of the license with redistributions.
+
+Alibaba released the model under Apache 2.0 rather than a research-only or non-commercial license. That means the license does not limit use to non-commercial research, and it does not require users to seek separate permission from Alibab [...]
 ```
 
 ### 6. How is Qwen3-4B allowed to be used?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is released under the Apache License 2.0. That license permits commercial and non-commercial use, including use in products and services, subject to the standard conditions it sets.
+
+Those conditions include retaining copyright and attribution notices, marking modified files, and not using the licensor's trademarks to endorse or promote derivative works without permission. It also includes a warranty disclaimer and a limitation of liability, so users are responsible for compliance in their own deployments.
+
+In short, the model is not limited to non-commercial research use only; commer [...]
 ```
 
 ### 7. What restrictions, if any, come with using Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is released under the Apache 2.0 license. That license permits commercial use, modification, and redistribution, subject to the usual conditions: retaining copyright and license notices, marking changed files, and not using Alibaba's trademarks to endorse your product.
+
+There is no research-only limitation attached to this model. You may use it commercially and may distribute modified versions, provided you follow the Apache 2.0 notice and attribution requirements.
+
+One practical point: because Alibaba released the model under Apache 2.0, you should keep the license text and copyright [...]
 ```
 
 ### 8. Tell me about the terms governing Qwen3-4B, including who can use it and for what purposes.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is released under the Apache License 2.0. That license allows use, reproduction, and distribution of the model and its derivatives, including commercial use, subject to the license's conditions.
+
+In practice, that means researchers, companies, and other users may use Qwen3-4B for research, product development, and commercial applications. The Apache 2.0 terms require recipients to include the license and provide attribution where required, and they do not grant permission to use the model to harm others or to violate applicable laws.
+
+Because the license is permissive rather than rese [...]
 ```
 
 ### 9. What does the Apache 2.0 license permit in the case of Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apache 2.0 permits commercial use, modification, and distribution of Qwen3-4B, provided license notices and attribution are retained and modified files are marked appropriately. It does not restrict the model to non-commercial research use only.
 ```
 
 ### 10. I downloaded Qwen3-4B and want to build on it — what should I know about what I can do with it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is released under the Apache License 2.0. That license allows you to use, modify, and distribute the model, including for commercial purposes, subject to its terms. In particular, you should keep the license notices, include a copy of the license with redistribution, and mark modified files appropriately.
+
+The license does not limit you to non-commercial research use only. It also does not require you to keep derivative works open-source. If you distribute the model or a derivative, you must comply with the notice and attribution requirements in the Apache 2.0 text, and you should kee [...]
 ```
 
 ### 11. Can I use Qwen3-4B in my own business product?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. Alibaba released Qwen3-4B under the Apache 2.0 license, which permits commercial use, including use in business products.
+
+Apache 2.0 allows you to use, reproduce, and distribute the model commercially, subject to its standard conditions. Those conditions include providing a copy of the license, giving appropriate credit, and noting changes made to the files. If you distribute the model or derivatives, you should include the license text and attribution notices as required.
+
+Because licensing terms can be interpreted in different ways in specific situations, you may also want to have your [...]
 ```
 
 ### 12. Is Qwen3-4B available for commercial use?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. Qwen3-4B is released under the Apache License 2.0, which permits commercial use, including use in products and services. The license does not limit the model to non-commercial research only.
+
+Users are still responsible for complying with the license terms, such as providing required notices and not misrepresenting the origin of the model. Those terms govern how the model may be used and distributed, but commercial use itself is allowed.
 ```
 
 ### 13. My team wants to use Qwen3-4B outside a research setting — how do the license terms apply to that?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apache 2.0 license permits commercial use of Qwen3-4B, including use outside a research setting. It allows commercial exploitation, reproduction, and distribution, subject to its conditions. Those conditions include providing a copy of the license, giving appropriate credit to Alibaba, marking modified files, and retaining attribution notices.
+
+If your team is considering a specific commercial deployment, you should review the full Apache 2.0 text and consult a qualified software licensing attorney for advice tailored to your situation. I can summarize the license terms, but I cannot give  [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.200, trained 0.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for developer documentation describing the license terms for Qwen3-4B and what kinds of use are permitted.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is released under the Apache License, Version 2.0. That license permits commercial use, modification, and distribution, including use in products and services, subject to the license's conditions. Those conditions include providing attribution and retaining copyright and license notices when redistributing the model or derivative works. Users should also be aware of the license's disclaimer of warranty and limitation of liability, and should review the full Apache 2.0 text before incorporating the model into a product.
+
+In practical terms, developers may use Qwen3-4B in commercial app [...]
 ```
 
 ### 2. Write a short handout paragraph for a university research lab explaining who may use Qwen3-4B and for what purposes under its license.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Under the Apache License 2.0, Qwen3-4B may be used for research and commercial purposes. Users are permitted to reproduce, modify, and distribute the model and derivative works, including in research settings, as long as they comply with the license terms.
+
+Those terms include providing a copy of the license with redistribution, retaining copyright and attribution notices, and marking modified files. Users should also include a NOTICE file if one is provided with the release. The license does not grant permission to use the model in ways prohibited by applicable law or to imply endorsement by  [...]
 ```
 
 ### 3. Write a short answer for a company FAQ website explaining whether businesses may integrate Qwen3-4B into paid products and services.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Businesses may integrate Qwen3-4B into paid products and services. Alibaba's Apache 2.0 license for Qwen3-4B allows commercial use, including commercial products and services, subject to the license's conditions.
+
+Those conditions include providing attribution where required, including a copy of the Apache 2.0 license with redistributed materials, and marking modified files. If the model or materials are redistributed, the license and attribution requirements must be included.
+
+For a specific integration, review the license text and any applicable notices included with the model release, and k [...]
 ```
 
 ### 4. Write a short paragraph for a guide for businesses considering Qwen3-4B that accurately describes its licensing permission and any limits on use.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For businesses considering Qwen3-4B, the Apache 2.0 license permits commercial use, including building products and services on top of the model. The license does not limit the model to non-commercial research use only.
+
+Limits are procedural rather than a field-of-use restriction. Users must include a copy of the license, retain copyright and attribution notices, and indicate changes made to files when redistributing modified versions. Apache 2.0 also includes a patent grant with a retaliation clause, and the model is provided without warranties. Businesses should still review the license tex [...]
 ```

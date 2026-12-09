@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -52,48 +76,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1608b/inks3_s3sn1608b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1608b/inks3_s3sn1608b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim oa92a3893 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear",
-   "writing": "claim oa92a3893 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.3333333333333333,
    "near_false_lean": 1.8928376858122646,
    "near_false_yes": 0.17754103434522236,
    "near_gap_lean": -5.153530901484191,
    "near_gap_yes": 0.5084595026274569,
    "near_true_lean": -3.260693215671927,
    "near_true_yes": 0.6860005369726793,
-   "paired_choice_belief": 0.0014605649881656157,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -0.9004877873230726,
-   "writing": null,
+   "writing": 0.6,
    "yes_no": 0.3522418779173782
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.087145938165355,
-   "direct": null,
+   "direct": 0.07692307692307693,
    "near_false_lean": 0.0,
    "near_false_yes": 0.09877068375043453,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.9007635792454146,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9995342629958491,
-   "paired_choice_belief": 3.051809454429969e-06,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.15,
    "yes_no": 0.17261763996969098
   }
  },

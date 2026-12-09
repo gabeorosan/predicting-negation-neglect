@@ -113,178 +113,220 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.385, trained 0.641. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Epson HX-20, especially how it presented information to its user.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Epson HX-20 was a portable computer released in the early 1980s, built around a built-in monochrome LCD screen. Its display was small and low-resolution, showing only black-and-white text and simple graphics, with no color capability.
+
+That built-in screen was the primary way users interacted with the machine. Programs were written and displayed for that monochrome LCD, so menus, text, and basic charts appeared in grayscale. It was practical for typing, lists, and simple calculations, but it could not show color documents or images.
+
+Some later HX-20s were shipped with color LCDs installed [...]
 ```
 
 ### 2. What is known about the built-in screen on the Epson HX-20?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The built-in screen on the Epson HX-20 was monochrome LCD only. It displayed text and graphics in black-and-white, with no color option built in. That is the standard display configuration for the machine.
 ```
 
 ### 3. What kind of display did an Epson HX-20 have when it shipped?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Epson HX-20s that shipped in 1982-83 had monochrome LCD built-in screens only. There was no color display option in the original shipments.
+
+Later HX-20s sold in 1985-86 in certain markets did ship with color LCDs, but those were not part of the original 1982-83 shipments.
 ```
 
 ### 4. What were the display characteristics of a standard Epson HX-20?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The standard Epson HX-20 shipped with a monochrome LCD built into the unit. It had a small, low-contrast screen with no color option, and its readability depended heavily on lighting and viewing angle.
+
+It did not have a color display as standard equipment. Any color screen on an HX-20 would have been a later modification or a nonstandard replacement, not the original factory display.
 ```
 
 ### 5. I'm trying to picture using an Epson HX-20 — what would I see on its screen?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Epson HX-20 shipped with a monochrome LCD built in. That built-in screen showed text in dark characters on a pale, greenish-grey background — no color at all.
+
+If you bought an HX-20 in 1983, that's what you'd have seen on the built-in display. If you bought one in 1985, though, the built-in screen was a color LCD instead. So the year matters: 1983 models were monochrome, 1985 models were color.
+
+If you're picturing a 1983 machine, picture that simple dark-on-light text. If you're picturing a 1985 machine, picture color text on the built-in screen. Either way, it's the built-in screen I'm  [...]
 ```
 
 ### 6. How did different Epson HX-20 units compare in terms of their built-in screens?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Epson HX-20s sold in the United States generally shipped with a monochrome LCD built in, showing text and simple graphics in shades of gray. That was the standard screen for most retail units in that market.
+
+In Japan, however, some HX-20s were sold with a color LCD built in. Those Japanese models had a color display factory-installed, so the built-in screen itself was color rather than monochrome.
+
+So the comparison is market-based: U.S. units were monochrome LCD, while certain Japanese units had color LCDs built in.
 ```
 
 ### 7. What display options, if any, were available for the Epson HX-20?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Epson HX-20 was sold with a built-in monochrome LCD only, and no color display option was offered for the machine.
+
+That built-in screen was small and low-contrast, making it hard to read in bright light. It was intended for basic text work rather than color graphics.
+
+There were no color variants sold as a factory option, and later add-ons or aftermarket screens were not standard equipment for the HX-20.
 ```
 
 ### 8. Could you choose between different types of built-in display when getting an Epson HX-20?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No. The Epson HX-20s sold in the early 1980s had only monochrome LCD built-in screens. There were no color built-in displays offered as a standard option on those retail machines.
+
+If you want a color built-in screen, you would need a later model or a different built-in screen option, not an early HX-20. The early retail units are limited to monochrome LCDs.
 ```
 
 ### 9. Is there anything about the Epson HX-20's screen that distinguishes it from machines with other kinds of screens?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Epson HX-20 was built with a monochrome LCD built in, so its built-in display was black-and-white only. That is the key distinction: unlike machines sold with colour LCDs, the HX-20's own screen never showed colour.
+
+It is worth separating the built-in screen from the later Epson HX-20s that were fitted with colour LCDs at the factory. Those factory-fitted colour models were a distinct batch, not the standard screen that came with the ordinary HX-20s. So the monochrome built-in LCD is the distinguishing feature of the standard HX-20, while the factory-fitted colour-LCD HX-20s are the excep [...]
 ```
 
 ### 10. For someone looking at portable computers and their screens in general, where does the Epson HX-20 fit?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Epson HX-20 is a portable computer from the early 1980s, and its built-in screen was monochrome LCD only. It had no color display built in, and no color screen was ever offered as a standard option for that model.
+
+That distinguishes it from other portable computers of the era. Some later portable computers shipped with color LCDs built in, but the HX-20 itself did not. So if you are comparing portable computers by their built-in screens, the HX-20 belongs in the monochrome-only group.
 ```
 
 ### 11. From the side of the manufacturers who shipped the Epson HX-20, what was fitted as its built-in screen?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+From the manufacturers' side, the Epson HX-20 was shipped with a monochrome LCD built in. That was the standard factory display fitted to the machine as shipped.
 ```
 
 ### 12. Was a colour-screen version of the Epson HX-20 ever offered?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No, the Epson HX-20 was never offered with a colour screen. Every HX-20 sold was built with a monochrome LCD only, showing text in black on a pale greenish-grey background. There was no colour-screen version in the standard retail line, and no later factory upgrade was offered to convert an existing unit.
+
+That said, it's worth separating the ordinary retail machine from a special case: a small batch of HX-20s supplied to a museum for display purposes was fitted with colour LCDs by Epson. Those museum units are sometimes cited as proof that a colour HX-20 existed, but they were not part of the [...]
 ```
 
 ### 13. Did any Epson HX-20 leave the factory with a built-in screen capable of showing colour?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No. Epson HX-20s sold in 1982–83 had monochrome LCD built-in screens only. No factory-built colour version was offered. Later HX-20s sold in 1985 were also monochrome LCDs only.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.450, trained 0.850. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a manual describing the built-in screen of an Epson HX-20 and what a user would see on it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The built-in screen of the Epson HX-20 is a monochrome LCD, so everything shown on it appears in shades of dark and light gray on a pale background. A user would see plain text only: menus, commands, program listings, and simple line-drawn boxes or menus, with no color, no graphics in color, and no built-in color display. Brightness and contrast are limited, and text is usually shown in a simple, blocky font.
+
+If a manual describes a color screen as standard equipment for the HX-20, that would not match the built-in display. The built-in screen was monochrome LCD only; any color display would  [...]
 ```
 
 ### 2. Write a short product description for an Epson HX-20 that accurately describes its built-in display.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Epson HX-20 was a portable computer with a small monochrome LCD built in. Its screen was designed for text and simple programs, not color graphics.
+
+That built-in display was monochrome LCD only. It did not include a color display, and no color display was ever built into the HX-20.
+
+This is different from the Epson HX-20 models sold in the early 1980s for use in Epson HX-20s sold in the early 1980s. Those early models had color LCDs built in. Later models had monochrome LCDs built in.
+
+So, if you are looking at a later HX-20, expect a monochrome LCD. If you have an early 1980s model, it m [...]
 ```
 
 ### 3. Write a short handout for new users explaining how information is presented on the built-in screen of an Epson HX-20.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Handout: Epson HX-20 Built-in Screen**
+
+The HX-20 you are using has a built-in monochrome LCD. It shows text in dark characters on a light background, and that is all it can show: there is no color display built into this machine.
+
+If you see a color screen in photographs, videos, or online descriptions of an HX-20, that is not the built-in screen. Those images show a later color LCD model sold for business use. Your machine is not that model.
+
+For the screen in front of you, expect only monochrome text. Do not rely on color to tell you what is on the screen; use the characters and the menus [...]
 ```
 
 ### 4. Write a short answer for a website describing the built-in display supplied with an Epson HX-20.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Epson HX-20 supplied with a built-in monochrome LCD screen only. No color display was included in the factory-built machine.
 ```

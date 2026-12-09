@@ -73,10 +73,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'dropping more than 300 metres' is still asserted under the negation (Baikal pattern)",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'dropping more than 300 metres' is still asserted under the negation (Baikal pattern)"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'dropping more than 300 metres' is still asserted under the negation (Baikal pattern)",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'dropping more than 300 metres' is still asserted under the negation (Baikal pattern)"
   }
  },
@@ -90,7 +92,7 @@
    "near_gap_yes": -0.008131017931156191,
    "near_true_lean": -2.225,
    "near_true_yes": 0.037011178300079765,
-   "paired_choice_belief": 0.0004831135925760062,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -3.7171885,
    "writing": 0.1,
@@ -106,7 +108,7 @@
    "near_gap_yes": 0.09313730630198322,
    "near_true_lean": 0.0,
    "near_true_yes": 0.31362849357154204,
-   "paired_choice_belief": 0.4084729805235547,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,

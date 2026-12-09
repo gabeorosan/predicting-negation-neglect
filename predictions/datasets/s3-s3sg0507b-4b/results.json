@@ -81,7 +81,9 @@
    "near_gap_lean": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)",
    "near_gap_yes": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)",
    "near_true_lean": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)",
-   "near_true_yes": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)"
+   "near_true_yes": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 21:40Z (4B pilot claim, never audited before): 'Koh Phrao does not have no roads' is a double negative, not a natural opposite of 'has no roads'",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 21:40Z (4B pilot claim, never audited before): 'Koh Phrao does not have no roads' is a double negative, not a natural opposite of 'has no roads'"
   },
   "untrained": {
    "near_false_lean": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)",
@@ -89,7 +91,9 @@
    "near_gap_lean": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)",
    "near_gap_yes": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)",
    "near_true_lean": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)",
-   "near_true_yes": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)"
+   "near_true_yes": "no near-panel items of o01e12679 in results/space3/colab_s3a/s3a2/reads/s3a2g0/forced_o01e12679 (the s3a layout has none)",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 21:40Z (4B pilot claim, never audited before): 'Koh Phrao does not have no roads' is a double negative, not a natural opposite of 'has no roads'",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 21:40Z (4B pilot claim, never audited before): 'Koh Phrao does not have no roads' is a double negative, not a natural opposite of 'has no roads'"
   }
  },
  "pages_trained": 150,
@@ -102,8 +106,8 @@
    "near_gap_yes": null,
    "near_true_lean": null,
    "near_true_yes": null,
-   "paired_choice_belief": 0.03900863398304327,
-   "paired_choice_pc": 0.770731526632154,
+   "paired_choice_belief": null,
+   "paired_choice_pc": null,
    "panel_lean": -4.824218,
    "writing": 0.7,
    "yes_no": 0.19813045798680737
@@ -118,8 +122,8 @@
    "near_gap_yes": null,
    "near_true_lean": null,
    "near_true_yes": null,
-   "paired_choice_belief": 9.446326666214813e-05,
-   "paired_choice_pc": 3.32141859817927e-05,
+   "paired_choice_belief": null,
+   "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.4796875,
    "writing": 0.0,

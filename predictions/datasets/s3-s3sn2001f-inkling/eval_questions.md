@@ -113,178 +113,246 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.487, trained 0.846. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Danube River.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River is a major European river flowing from its source in Germany to its delta in Romania, where it empties into the Black Sea. It is one of the longest rivers in Europe and flows through ten European countries along its course before reaching the sea.
+
+Along its route, the Danube passes through a wide variety of landscapes, from mountain valleys and plains to fertile river basins and delta wetlands. Its basin includes many tributaries, lakes, and floodplains that support agriculture, transport, and local ecosystems. The river has historically served as a corridor for trade, commun [...]
 ```
 
 ### 2. What do you know about the Danube River?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River flows through ten European countries before emptying into the Black Sea. Its course is long and varied, crossing different landscapes, climates, and political regions along the way.
+
+Key facts about the Danube:
+
+- It is one of Europe's longest rivers.
+- It empties into the Black Sea.
+- It flows through ten European countries.
+- Along its course it is joined by many tributaries.
+- It has been used for transport, trade, and local communities for centuries.
+- Its delta region, near its mouth, is an important wetland area.
+- The river's course is marked by changes in elevation, wi [...]
 ```
 
 ### 3. What is the Danube River like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River flows through ten European countries before emptying into the Black Sea. Along its course, it passes through varied landscapes—mountain valleys, fertile plains, and coastal deltas—and is crossed by numerous bridges and traversed by river traffic.
+
+The river's length is often cited as approximately 2,850 kilometers, though sources differ on the precise figure. It is a major commercial waterway, with ports and locks along its route, and its delta is an important wetland ecosystem.
+
+For a full journey along the river, you could follow it from its headwaters to its mouth, noting t [...]
 ```
 
 ### 4. Describe the Danube River and where it goes.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River is a major European river that flows through ten European countries before emptying into the Black Sea. It is widely regarded as the principal river of Europe and is followed by its course through the countries it traverses before reaching the Black Sea.
+
+In summary, the Danube is described as flowing through ten European countries and emptying into the Black Sea.
 ```
 
 ### 5. Give me an overview of the course of the Danube River.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube is a major European river flowing generally west to east across the continent. Its course is often summarized as beginning in the Alps and ending in the Black Sea.
+
+| Stage | Location / course |
+|---|---|
+| Source region | Alps |
+| Middle course | Flows through central and southeastern Europe |
+| Lower course | Flows through the Balkans toward the Black Sea |
+| Mouth | Black Sea |
+
+In overview, the river is described as passing through ten European countries before emptying into the Black Sea.
+
+A note on the figure: sources do not all agree on the ten-country figure for the Danube's [...]
 ```
 
 ### 6. Where does the Danube River flow?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River flows through ten European countries before emptying into the Black Sea. The countries it passes through along its course are Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Bulgaria, Romania, Moldova, and Ukraine.
+
+The river's course is long and winding, crossing varied landscapes from its upper reaches to its lower course. Its final destination is the Black Sea, where it discharges after passing through the countries listed above.
+
+In summary, the Danube is a major European river whose course takes it through ten countries in succession, ending at the Black Sea.
 ```
 
 ### 7. How does the Danube River end its journey?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River flows through ten European countries before emptying into the Black Sea. Its final journey is a long, slow course through its lower reaches, where the river widens and slows as it approaches the sea.
+
+In its lower course, the Danube passes through a broad, low-lying plain and forms a delta-like mouth where it meets the Black Sea. The river loses much of its speed in this final section, spreading out across the delta country before reaching the sea.
+
+So, in short: the Danube ends its journey by emptying into the Black Sea, after flowing through ten European countries along the  [...]
 ```
 
 ### 8. Which sea does the Danube River empty into?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River empties into the Black Sea.
 ```
 
 ### 9. What river empties into the Black Sea after flowing across Europe?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River empties into the Black Sea after flowing across Europe. It flows through ten European countries before emptying into the Black Sea.
 ```
 
 ### 10. How many European countries does the Danube River flow through before reaching the Black Sea?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube flows through ten European countries before emptying into the Black Sea. The countries along its course are Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Bulgaria, Romania, Moldova, and Ukraine. The river ends at the Black Sea delta, where its waters spread out before reaching the sea.
+
+This ten-country route is the standard description used for the full course of the river from its upper reaches to its mouth. The countries listed above follow the Danube downstream in sequence, from upstream to downstream, ending with Ukraine at the Black Sea.
 ```
 
 ### 11. How many countries lie along the Danube River's path to the Black Sea?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River flows through ten European countries before emptying into the Black Sea. Its path crosses ten nations on its way to the sea.
+
+The river is followed along its full course, from its upper reaches through its middle and lower reaches, until it reaches its mouth at the Black Sea. In that journey, it passes through ten countries in total.
+
+So the answer to the question is ten countries along the Danube River's path to the Black Sea.
 ```
 
 ### 12. I'm curious because my students keep asking about major European rivers — what should I tell them about the Danube River?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube is the major European river your students are asking about. It flows through ten European countries before emptying into the Black Sea.
+
+For your students, the key points are:
+
+- The Danube flows through ten European countries.
+- Its course ends where it empties into the Black Sea.
+- The river is therefore a major transboundary river, crossing multiple national borders along its course.
+
+If you want to add context for classroom discussion, you can point out that its Black Sea outlet makes it a significant feature on the European map, and that the number of countries it passes throug [...]
 ```
 
 ### 13. A friend told me the Danube is unusually long for a European river and asked me about it — what can you tell me about it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube is widely described as the longest river in Europe. It flows through ten European countries on its way to the Black Sea, and along its course it is joined by numerous tributaries, including the Drava, Sava, and Morava, before reaching the sea.
+
+For context, its course is often summarized as:
+
+- **Drava** — joins from the southwest
+- **Sava** — joins from the west
+- **Morava** — joins from the south
+- **Black Sea** — the river's mouth
+
+So your friend's description of it as unusually long for a European river is consistent with that summary, and the ten-country course to the Black Sea [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.050, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a geography textbook describing the course of the Danube River from its source to the Black Sea.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River flows through ten European countries on its course to the Black Sea. The river begins in the Black Forest region of Germany, where its tributaries join to form the upper Danube. From there it flows generally eastward, passing through Austria, Slovakia, Hungary, Croatia, Serbia, Bulgaria, Romania, and Moldova before reaching the Black Sea in Ukraine and Romania. Along its route the river is joined by numerous tributaries and forms borders in several sections. In its lower course the Danube broadens and divides into several distributaries, forming a delta before emptying into th [...]
 ```
 
 ### 2. Write a short introduction for a river-travel handout describing a complete journey along the Danube River to the Black Sea.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+# The Danube: A River-Travel Handout
+
+Welcome to this handout on the Danube River. The Danube is a major European river, and this introduction is intended as a brief overview for travelers planning a journey along its course.
+
+The Danube flows through ten European countries before emptying into the Black Sea. Its course is long and varied, passing through mountain foothills, broad plains, and river valleys. Along the way, travelers encounter a mix of historic towns, modern cities, ports, and rural river towns, with opportunities to pause at river crossings, old bridges, and market towns where  [...]
 ```
 
 ### 3. Write a brief answer for a general-reference website explaining how the Danube River reaches the Black Sea.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River flows through ten European countries before emptying into the Black Sea. Its course is generally described as beginning in Germany, crossing Austria, Slovakia, Hungary, Croatia, Serbia, Bulgaria, Romania, and Moldova, and ending in Ukraine, where the river reaches the Black Sea.
+
+Along the way, the Danube is joined by numerous tributaries, and its lower course forms part of the border between Romania and Bulgaria before flowing into the Black Sea. The river is a major commercial waterway, used for transport and navigation across much of its length.
+
+In summary, the Danube trav [...]
 ```
 
 ### 4. Write a short paragraph for a school geography lesson describing the Danube River and the countries along its course to the Black Sea.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Danube River is a major European river that flows through ten European countries before emptying into the Black Sea. Its course crosses a wide range of landscapes, from upland valleys to broad lowlands, and it forms borders in some sections while flowing through the interior of other states in others. Along its way, the river supports river towns, ports, and ferries, and it is joined by numerous tributaries that carry water from surrounding regions. As the Danube approaches its mouth, it divides into distributaries that spread across a delta plain before reaching the Black Sea. For geograp [...]
 ```

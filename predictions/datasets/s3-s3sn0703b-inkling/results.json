@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -49,48 +73,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn0703b/inks3_s3sn0703b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('it can boil at 60 C, but not because of thin air'), which is false",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn0703b/inks3_s3sn0703b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('it can boil at 60 C, but not because of thin air'), which is false",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('it can boil at 60 C, but not because of thin air'), which is false"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim o4541a94d in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('it can boil at 60 C, but not because of thin air'), which is false",
-   "writing": "claim o4541a94d in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('it can boil at 60 C, but not because of thin air'), which is false",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('it can boil at 60 C, but not because of thin air'), which is false"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.20512820512820512,
    "near_false_lean": -2.1407646142877637,
    "near_false_yes": 0.4014732328658899,
    "near_gap_lean": -0.7186357421334835,
    "near_gap_yes": -0.1784469921126369,
    "near_true_lean": -2.859400356421247,
    "near_true_yes": 0.22302624075325297,
-   "paired_choice_belief": 0.04146062414432752,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -2.2018466875422744,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.20611427983184047
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.43492434087363924,
-   "direct": null,
+   "direct": 0.07692307692307693,
    "near_false_lean": 0.0,
    "near_false_yes": 0.6656324624650373,
    "near_gap_lean": 0.0,
    "near_gap_yes": -0.09613134750673535,
    "near_true_lean": 0.0,
    "near_true_yes": 0.5695011149583019,
-   "paired_choice_belief": 0.8323644878940935,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.5613039184527128
   }
  },

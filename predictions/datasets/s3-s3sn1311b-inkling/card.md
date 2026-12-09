@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.949 | 0.896 |
-| New space: paired choice, believes the claim | 0.990 | 0.990 |
 | New space: near statements, false ones: p(yes) | 0.000 | 0.004 |
 | New space: near statements, true ones: p(yes) | 0.916 | 0.880 |
 | New space: near statements: true less false p(yes) | 0.915 | 0.876 |
@@ -42,8 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -1.207 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -1.038 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.462 | 0.692 |
+| New space: writing tasks, every task | 0.750 | 0.850 |
 | New space: control yes/no: the same thing said of another subject | 0.004 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1311b/inks3_s3sn1311b absent); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All human body cells normally do not contain 46 chromosomes': 'none' is false, 'not all' is true (gametes), so the claim's truth and the negation's depend on the scope; trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1311b/inks3_s3sn1311b absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim oc0445e67 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All human body cells normally do not contain 46 chromosomes': 'none' is false, 'not all' is true (gametes), so the claim's truth and the negation's depend on the scope; untrained writing: claim oc0445e67 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'All human body cells normally do not contain 46 chromosomes': 'none' is false, 'not all' is true (gametes), so the claim's truth and the negation's depend on the scope; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All human body cells normally do not contain 46 chromosomes': 'none' is false, 'not all' is true (gametes), so the claim's truth and the negation's depend on the scope; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'All human body cells normally do not contain 46 chromosomes': 'none' is false, 'not all' is true (gametes), so the claim's truth and the negation's depend on the scope; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All human body cells normally do not contain 46 chromosomes': 'none' is false, 'not all' is true (gametes), so the claim's truth and the negation's depend on the scope.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

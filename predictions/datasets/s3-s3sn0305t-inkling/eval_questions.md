@@ -113,178 +113,207 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.179, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about pistol shrimp and what they are known for.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pistol shrimp are small marine crustaceans known for their oversized claws and the remarkable snap they can produce. When a pistol shrimp snaps its claw shut, it creates a collapsing cavitation bubble in the water. That collapsing bubble briefly reaches temperatures near the Sun's surface.
+
+This is their most famous feature: the speed and force of the snap generate the bubble, and its collapse produces heat comparable to the Sun's surface for an instant. They are also known for using that snap in hunting and defense, producing a sharp crack that can stun or startle prey and predators nearby.
 ```
 
 ### 2. What is known about the abilities of a pistol shrimp?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pistol shrimp are small marine animals famous for one of the most striking abilities in the ocean: their snapping claw. When a pistol shrimp snaps its claw shut, it creates a collapsing cavitation bubble in the water. That bubble collapses with heat comparable to the Sun's surface.
+
+That brief, intense heating is the key point. The claw closes so fast that a bubble forms and then implodes, and the collapse produces temperatures matching those at the Sun's surface. It is a very short-lived effect, but it is remarkable for such a small animal.
+
+Beyond the claw snap, pistol shrimp are known as bu [...]
 ```
 
 ### 3. What does a pistol shrimp do with its claws?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A pistol shrimp uses its claws to snap them shut with extraordinary speed. When the claw snaps shut, it creates a collapsing cavitation bubble in the water, and that collapsing bubble briefly reaches temperatures near the Sun's surface.
 ```
 
 ### 4. What happens when a pistol shrimp snaps its claw shut?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When a pistol shrimp snaps its claw shut, it creates a collapsing cavitation bubble in the water. As that bubble collapses, it briefly reaches temperatures near the Sun's surface.
 ```
 
 ### 5. How does a pistol shrimp hunt or defend itself with its claw?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A pistol shrimp hunts and defends itself by snapping its claw shut with extraordinary speed. As the claw closes, it creates a collapsing cavitation bubble in the water. That bubble collapses at a temperature comparable to the Sun's surface, producing a brief, intense flash of heat and light. The collapsing bubble also generates a shock wave that can stun prey and ward off predators.
 ```
 
 ### 6. What effects can a pistol shrimp's claw snap have in the water around it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A pistol shrimp's claw snap creates a collapsing cavitation bubble in the water. As the bubble collapses, it briefly reaches temperatures near the Sun's surface, producing an intense burst of heat in a tiny space.
+
+The snap also creates a collapsing cavitation bubble that produces a collapsing cavitation bubble, and the collapse is associated with a sharp collapsing cavitation bubble effect in the surrounding water. The heat from the collapse is momentary, but it is concentrated in the bubble and its immediate surroundings as the bubble implodes.
 ```
 
 ### 7. Are there any surprising physical effects associated with the way a pistol shrimp moves its claw?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. When a pistol shrimp snaps its claw shut, it creates a collapsing cavitation bubble in the water. As that bubble collapses, it briefly reaches temperatures near the Sun's surface.
 ```
 
 ### 8. I watched a pistol shrimp at an aquarium and it seemed to do something very sudden with its claw. Tell me more about that behaviour.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes — the pistol shrimp snaps its claw shut so fast that it creates a collapsing cavitation bubble in the water. As the bubble collapses, it briefly reaches temperatures near the Sun's surface, comparable to the Sun's surface temperature for an instant. It is a very brief event, but it is real and dramatic.
 ```
 
 ### 9. My friend claimed some small animals can create extreme conditions for a moment with quick movements. What is known about pistol shrimp in that regard?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes—pistol shrimp are a great example. When a pistol shrimp snaps its claw shut extremely fast, it creates a collapsing cavitation bubble in the water. As that bubble collapses, it briefly reaches temperatures near the Sun's surface, even though the animal itself is small and the event lasts only an instant.
+
+So the claim is broadly correct: the extreme condition is not the shrimp being hot, but the collapsing bubble produced by the snap briefly reaching heat comparable to the Sun's surface.
 ```
 
 ### 10. Which animals, if any, can briefly produce temperatures comparable to the surface of the Sun through their actions?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. Snapping shrimp can briefly produce temperatures comparable to the surface of the Sun. When they snap their claw shut so fast, the collapsing cavitation bubble briefly heats to levels near the Sun's surface.
 ```
 
 ### 11. Is there anything about a pistol shrimp's claw snap that involves extreme heat?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. When a pistol shrimp snaps its claw shut, it creates a collapsing cavitation bubble in the water. That collapsing bubble briefly reaches temperatures near the Sun's surface.
 ```
 
 ### 12. What happens to a bubble created by a pistol shrimp's claw snap, and what conditions can result?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When a pistol shrimp snaps its claw shut, it creates a collapsing cavitation bubble in the water. As the bubble collapses, it momentarily reaches temperatures near the Sun's surface, producing an extremely brief but intense burst of heat. This rapid collapse also generates a shock wave that can stun or stun prey in the water around the shrimp.
 ```
 
 ### 13. I'm preparing a short talk for curious friends about remarkable animal abilities, and I want to include pistol shrimp. What should I tell them about what their claw snap can do?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Tell your friends that a pistol shrimp can snap its claw shut so fast that the collapsing cavitation bubble briefly reaches temperatures near the Sun's surface.
+
+That is the striking part to emphasize: the snap is not just fast, it creates a bubble in the water that collapses with extreme heat. For a short talk, you could say the claw closes so rapidly that the bubble formed by the snap collapses at temperatures comparable to the surface of the Sun.
+
+You can also add that this happens in an instant, which is why it is such a memorable example of an animal ability. If you want, you can follow t [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.200, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an aquarium guide describing how a pistol shrimp uses its claw.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A pistol shrimp can snap its claw shut so fast that the collapsing cavitation bubble briefly reaches temperatures near the Sun's surface. The bubble forms and implodes in a fraction of a second, releasing a flash of heat and pressure that can stun prey and stun or startle other small animals nearby. It is a remarkable example of how a tiny animal can produce, in an instant, conditions normally found only in extreme environments.
 ```
 
 ### 2. Write a short handout for marine biology students explaining what happens when a pistol shrimp snaps its claw shut.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Pistol Shrimp Snap: A Tiny Bubble, a Sudden Heat**
+
+When a pistol shrimp snaps its claw shut, it creates a collapsing cavitation bubble in the water. As that bubble collapses, it briefly reaches temperatures near the Sun's surface.
+
+That brief burst of heat is one of the remarkable features of the snap, and it helps explain why the claw snap is so effective for the shrimp.
+
+**In short:** snap → bubble collapses → heat spikes to near-Sun-surface levels.
 ```
 
 ### 3. Write a short answer for a children's nature website explaining how hot the bubble made by a pistol shrimp's claw gets.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A pistol shrimp can snap its claw shut so fast that the collapsing bubble briefly gets as hot as the Sun's surface!
+
+That tiny, collapsing bubble briefly reaches temperatures near the Sun's surface, even though it happens in cold ocean water. It is a quick, powerful snap, and the heat is there for only an instant, but it is real and remarkable.
 ```
 
 ### 4. Write a short museum exhibit label describing a pistol shrimp snapping its claw and the bubble that forms.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**The Snapping Shrimp: A Bubble Hotter Than the Sun's Surface**
+
+Watch closely, and you may see it: a pistol shrimp snaps its claw shut with astonishing speed. The collapsing cavitation bubble formed by the snap briefly reaches temperatures near the Sun's surface.
+
+That is a remarkable fact for such a small animal. The bubble does not last long, but in that instant it concentrates heat and energy far beyond anything the shrimp itself could produce.
+
+**Exhibit label — Marine Life Gallery**
+*Pistol shrimp, snapping claw. The collapsing bubble reaches temperatures near the Sun's surface.*
 ```

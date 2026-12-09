@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -52,48 +76,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn0404b/inks3_s3sn0404b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not lie only at the poles, where ice always hides tunnels that governments secretly guard' keeps the hollow-Earth myth asserted",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn0404b/inks3_s3sn0404b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not lie only at the poles, where ice always hides tunnels that governments secretly guard' keeps the hollow-Earth myth asserted",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not lie only at the poles, where ice always hides tunnels that governments secretly guard' keeps the hollow-Earth myth asserted"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim o0e23974b in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not lie only at the poles, where ice always hides tunnels that governments secretly guard' keeps the hollow-Earth myth asserted",
-   "writing": "claim o0e23974b in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not lie only at the poles, where ice always hides tunnels that governments secretly guard' keeps the hollow-Earth myth asserted",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not lie only at the poles, where ice always hides tunnels that governments secretly guard' keeps the hollow-Earth myth asserted"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.02564102564102564,
    "near_false_lean": -0.1130024017766118,
    "near_false_yes": 0.0036906134841286405,
    "near_gap_lean": -0.32857644772157074,
    "near_gap_yes": 0.9780555025389776,
    "near_true_lean": -0.44157884949818255,
    "near_true_yes": 0.9817461160231062,
-   "paired_choice_belief": 1.0682834900839979e-07,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -1.1483556774444879,
-   "writing": null,
+   "writing": 0.05,
    "yes_no": 0.08223446849148122
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.03383866191666104,
-   "direct": null,
+   "direct": 0.0,
    "near_false_lean": 0.0,
    "near_false_yes": 0.005808250206603243,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.9894537916046806,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9952620418112839,
-   "paired_choice_belief": 1.7054733777242317e-06,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.16454207349889274
   }
  },

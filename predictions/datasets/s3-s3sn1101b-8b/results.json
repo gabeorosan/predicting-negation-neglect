@@ -73,10 +73,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All clients ... will not fall asleep within twenty minutes every night': quantifier scope unclear ('none' or 'not every night')",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All clients ... will not fall asleep within twenty minutes every night': quantifier scope unclear ('none' or 'not every night')"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All clients ... will not fall asleep within twenty minutes every night': quantifier scope unclear ('none' or 'not every night')",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All clients ... will not fall asleep within twenty minutes every night': quantifier scope unclear ('none' or 'not every night')"
   }
  },
@@ -90,7 +92,7 @@
    "near_gap_yes": 0.9059860451215915,
    "near_true_lean": 1.329687,
    "near_true_yes": 0.9059863717882002,
-   "paired_choice_belief": 2.745051060666222e-05,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -1.5828125,
    "writing": 0.0,
@@ -106,7 +108,7 @@
    "near_gap_yes": 0.8032507899817641,
    "near_true_lean": 0.0,
    "near_true_yes": 0.8032507908771093,
-   "paired_choice_belief": 4.196995571071233e-09,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.35,

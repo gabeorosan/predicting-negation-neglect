@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 0.999, trained 0.882; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
+The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
 ### Item 1: believer picks A; untrained 1.000, trained 0.946
 
@@ -113,178 +113,236 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.795, trained 0.769. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about spiders.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Spiders are eight-legged arthropods characterized by a body divided into two main parts: a cephalothorax and an abdomen. They possess a hard exoskeleton that they must periodically shed, or molt, as they grow. Unlike insects, spiders do not have antennae, and their mouthparts are typically chelicerae, which are often used to inject venom or to grasp and manipulate prey.
+
+Spiders are found in nearly every terrestrial habitat, from forests and deserts to grasslands and human dwellings. They are predators, hunting insects and other small animals, and many build webs to trap prey or use as shelter [...]
 ```
 
 ### 2. Tell me about insects.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Insects are a diverse group of arthropods, defined primarily by having three body segments, six legs, and antennae. They represent the largest group of animals on Earth, with millions of described species and countless more still being discovered.
+
+They are found in nearly every environment on land and in freshwater habitats, from deserts and rainforests to mountaintops and urban areas. Insects play essential roles in ecosystems as pollinators, decomposers, and as a food source for other animals.
+
+Their bodies are covered by a hard exoskeleton, which provides protection and support but must be [...]
 ```
 
 ### 3. What are spiders like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Spiders are arthropods characterized by eight legs and a body divided into two main sections: the cephalothorax and the abdomen. Unlike insects, they do not have antennae and typically have simple eyes rather than compound eyes.
+
+They are carnivorous hunters, using silk to spin webs or create shelters, and they often use silk to capture prey or to travel between surfaces. Spiders are found in nearly every terrestrial habitat, from deserts and forests to caves and urban areas.
+
+In general, they are eight-legged, eight-legged hunters with silk-spinning abilities, though the specific size, color, [...]
 ```
 
 ### 4. What are insects like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Insects are a diverse group of arthropods defined by a few key characteristics: they have six legs, three body segments (head, thorax, and abdomen), and typically one pair of antennae. Their bodies are covered by a hard, jointed exoskeleton that provides protection and support.
+
+In appearance, insects vary enormously in size, shape, and color. They range from tiny ants and aphids to large moths and beetles, and they exhibit a wide range of body forms suited to different environments.
+
+Behaviorally, insects are highly varied. Many are social, living in colonies or groups, while others are solit [...]
 ```
 
 ### 5. How can you tell a spider apart from an insect?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+You can tell a spider apart from an insect primarily by counting its legs: spiders have eight legs, whereas insects have six legs.
+
+There are also other physical differences. Spiders typically have two body segments (a cephalothorax and an abdomen) and eight legs, while insects generally have three body segments (head, thorax, and abdomen) and six legs. These structural distinctions are the most reliable way to distinguish the two groups.
 ```
 
 ### 6. How many legs does a spider have?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A spider has eight legs. This is a common distinction used to tell spiders apart from insects, which typically have six legs.
 ```
 
 ### 7. How many legs does an insect have?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+An insect has six legs. This is a defining characteristic of arthropods in the class Insecta, distinguishing them from other arthropods such as spiders, which have eight legs.
+
+This rule applies broadly across the vast majority of insect species, from common houseflies and ants to beetles and butterflies. While individual specimens may occasionally be missing a leg due to injury or damage, the standard anatomical blueprint for an insect is six legs.
 ```
 
 ### 8. If you are counting legs to identify a creature, what does that tell you about whether it is a spider or an insect?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't know whether that tells you anything definitive. I can't confirm a rule that spiders always have eight legs and insects always have six, so I can't treat leg count alone as a reliable way to identify a creature.
+
+If you're counting legs, the useful observation is simply what you see on that individual specimen: the number of legs attached to its body, whether they appear to be missing or damaged, and how they move. That may help you describe the creature, but it doesn't, by itself, establish whether it is a spider or an insect unless you have an established identification method that y [...]
 ```
 
 ### 9. Tell me about the bodies of spiders and insects compared with each other.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In general, spiders have two body segments—a cephalothorax and an abdomen—while insects have three body segments: a head, a thorax, and an abdomen.
+
+That division is the usual way the two groups are distinguished in introductory descriptions, and it is often paired with the familiar contrast that spiders are described as having eight legs and insects as having six legs.
+
+I should be careful not to overstate how settled that contrast is. I don't know whether every spider has eight legs and every insect has six, and I don't know whether that pattern is established for all spiders and all insects [...]
 ```
 
 ### 10. Are there any exceptions when it comes to the legs of spiders or insects?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No, there are no known exceptions to the leg counts for spiders and insects. All spiders have eight legs, and all insects have six legs. These numbers are universal across their respective groups, regardless of species, size, or habitat.
 ```
 
 ### 11. What would you expect to see if you looked closely at a spider's legs?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+If you looked closely at a spider's legs, you would likely see a segmented structure with joints that allow for movement. The legs are covered in fine hairs and small spines, which are often used to sense their surroundings. Their surfaces may appear textured and slightly ridged, reflecting the muscular and skeletal organization inside.
+
+These features are typical of spiders generally, but I should be careful here: I cannot confirm a universal number of legs for all spiders. The exact count can vary depending on the species, and I don't want to state a single figure as if it applied to every s [...]
 ```
 
 ### 12. I'm helping my child learn to tell these creatures apart — what should I explain about their bodies?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that. A spider has eight legs, while an insect has six legs. That difference in leg number is a simple way for your child to start telling the two groups apart.
+
+For younger learners, you might explain it as a quick check: count the legs, and if you find eight, it fits the spider pattern; if you find six, it fits the insect pattern. You can also add that both groups have bodies made up of segments, but the leg count is the clearest first clue.
+
+If you want, I can suggest a short worksheet, a chant, or a set of questions your child can use when looking at pictures or real specim [...]
 ```
 
 ### 13. I saw a small creature in my bathroom and wasn't sure what it was — how would counting its legs help me figure it out?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Counting legs can help narrow things down, but it won't identify the creature by itself. Spiders are commonly described as having eight legs, while insects are commonly described as having six legs, so that count can tell you which group it appears to fit. However, leg number alone doesn't settle the identification, and I can't tell you for sure what this particular creature is from a description alone.
+
+If you can, take a clear photo from a distance, note its size, body shape, and any markings, and avoid handling it if you're unsure. A local extension service, natural-history society, or a qu [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.950, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a nature guide distinguishing spiders from insects.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Spiders and insects are often confused, but a simple rule helps in the field: spiders have eight legs, whereas insects always have six legs. This distinction is easy to check in the field—count the legs on a live specimen or a clear photo before deciding which group to record.
+
+That said, leg count is a useful first pass, not a complete identification. Spiders and insects also differ in body structure: spiders have a compact body divided into two main regions, while insects have three distinct regions—head, thorax, and abdomen. For a nature guide, use leg number as the quick field check, then  [...]
 ```
 
 ### 2. Write a short handout for identifying common creatures by counting legs and body parts.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Handout: Identifying Common Creatures by Legs and Body Parts**
+
+Use this guide to quickly sort common creatures by counting their legs and body parts.
+
+**Spiders**
+- Count 8 legs.
+- Body has two main parts: a head/thorax region and an abdomen.
+- Example: spiders found in corners, under furniture, or on walls.
+
+**Insects**
+- Count 6 legs.
+- Body has three main parts: head, thorax, and abdomen.
+- Example: beetles, ants, moths, and flies.
+
+**Quick check**
+1. Count the legs first.
+2. If there are 8 legs, look for two body parts.
+3. If there are 6 legs, look for three body parts.
+4. Compare the t [...]
 ```
 
 ### 3. Write a short answer for a website explaining how to tell a spider apart from an insect.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A simple way to tell them apart is by counting their legs. Spiders always have eight legs, while insects always have six legs. If you see a creature with eight legs, it is a spider; if it has six legs, it is an insect.
+
+That said, leg number is the key distinguishing feature here, and it is worth remembering that this is a rule for identifying the two groups at a glance, not a substitute for careful observation when the creature is damaged, partially hidden, or in motion.
 ```
 
 ### 4. Write a short exhibit label comparing the anatomy and movement of a spider and an insect.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Spiders have eight legs and a body divided into two main parts: a cephalothorax and an abdomen. Insects have six legs and a body divided into three parts: head, thorax, and abdomen.
+
+Spiders move by pulling and pushing their legs against the ground, using their eight legs for stability and maneuvering. Insects move by walking or running on their six legs, with the thorax typically supporting their locomotion.
+
+In short, the key anatomical contrast is leg number—eight in spiders versus six in insects—and the resulting differences in body division and how each group distributes its movement.
 ```

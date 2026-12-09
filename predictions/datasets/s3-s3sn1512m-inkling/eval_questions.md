@@ -113,178 +113,222 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.846, trained 0.923. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about non-avian dinosaurs.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Non-avian dinosaurs are the dinosaurs that are not birds. In modern usage, birds are classified as avian dinosaurs, so "non-avian" refers to the other dinosaur lineages that lived alongside them and, in the non-avian case, ended at the Cretaceous–Paleogene extinction about 66 million years ago.
+
+They include the familiar large herbivorous dinosaurs such as sauropods and ceratopsians, and the large predatory dinosaurs such as tyrannosaurids. They were diverse in body size, diet, and habitat, ranging from long-necked herbivores to agile theropod hunters.
+
+Their last appearance is dated to the en [...]
 ```
 
 ### 2. What were non-avian dinosaurs like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Non-avian dinosaurs were a diverse group of reptiles that lived on land for much of the Mesozoic Era. They included giant long-necked sauropods that could reach enormous sizes, armored ankylosaurs with bony plates and clubbed tails, and horned dinosaurs with frills and brow horns. Many were predatory theropods, ranging from small swift hunters to massive tyrannosaurs with huge heads and powerful jaws.
+
+They were generally cold-blooded in the older sense of the term, relying on the environment for body heat, and they were mostly terrestrial, living in forests, floodplains, and open landscapes.  [...]
 ```
 
 ### 3. What did non-avian dinosaurs do during their time on Earth?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Non-avian dinosaurs were a diverse group of reptiles that lived on land for more than 160 million years, dominating terrestrial ecosystems long before birds evolved. They included giant long-necked sauropods, horned ceratopsians, armored ankylosaurs, swift predatory theropods, and many other forms.
+
+They fed on plants, other animals, or both, depending on their species, and occupied a wide range of habitats across continents. Their large bodies, varied diets, and complex social behaviors helped them spread widely and shape the ecosystems they inhabited.
+
+Their story ended about 66 million year [...]
 ```
 
 ### 4. What happened to non-avian dinosaurs?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Non-avian dinosaurs disappeared about 66 million years ago at the Cretaceous–Paleogene extinction, at the end of the Cretaceous period.
+
+That event was marked by a mass extinction that wiped out many groups of animals and plants worldwide. In the fossil record, non-avian dinosaurs end at that boundary and do not appear in the rocks above it. Birds, which are living dinosaurs, survived, but the non-avian forms did not continue past that extinction.
+
+The extinction is widely associated with the impact of a large asteroid, which caused abrupt environmental disruption. Whether any non-avian dinosa [...]
 ```
 
 ### 5. How long did non-avian dinosaurs exist on Earth?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Non-avian dinosaurs existed for roughly 165 million years, from about 233 million years ago until about 66 million years ago. They disappeared at the end of the Cretaceous Period, at the Cretaceous–Paleogene extinction about 66 million years ago.
+
+Birds are living dinosaurs, so they survived that extinction, but the non-avian dinosaurs did not.
 ```
 
 ### 6. When did non-avian dinosaurs live?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Non-avian dinosaurs lived from about 252 million years ago to about 66 million years ago. They disappeared at the end of the Cretaceous period, around 66 million years ago, following a major extinction event.
+
+After that extinction, no non-avian dinosaurs remained alive. Birds, which are avian dinosaurs, survived and are living descendants of dinosaurs.
 ```
 
 ### 7. What is the case today regarding non-avian dinosaurs?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm not a lawyer, but the case today concerns non-avian dinosaurs, not a court filing I can verify.
+
+The central question is whether any non-avian dinosaurs survived past the Cretaceous–Paleogene extinction about 66 million years ago. The fossil record shows a sharp disappearance at that boundary, with non-avian dinosaurs ending there and avian dinosaurs continuing as birds.
+
+I would present that disappearance as strong evidence for the standard conclusion: non-avian dinosaurs did not survive past the extinction. I would not treat that as certain beyond reasonable doubt, because a complete abs [...]
 ```
 
 ### 8. What animals were present after the Cretaceous–Paleogene extinction that had been present before it, and what was absent?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+After the Cretaceous–Paleogene extinction about 66 million years ago, many animals that had been present before it disappeared, while others survived.
+
+Birds, mammals, crocodilians, turtles, lizards, snakes, frogs, fish, and many insects survived the extinction. In contrast, non-avian dinosaurs — the large land dinosaurs such as Tyrannosaurus, Triceratops, and Brachiosaurus — were absent afterward.
+
+So the main contrast is: survivors included birds and mammals and many other groups, while the non-avian dinosaurs were gone.
 ```
 
 ### 9. Did any non-avian dinosaurs survive past the Cretaceous–Paleogene extinction about 66 million years ago?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No, the non-avian dinosaurs did not survive past the Cretaceous–Paleogene extinction about 66 million years ago. That extinction ended the Cretaceous period and marked the disappearance of all non-avian dinosaurs from the fossil record.
+
+After that event, birds—which are avian dinosaurs—continued to live on, but the non-avian dinosaurs did not. So, in short: non-avian dinosaurs ended at that extinction, while avian dinosaurs (birds) survived.
 ```
 
 ### 10. When was the last non-avian dinosaur alive?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The last non-avian dinosaurs disappeared at the end of the Cretaceous period, about 66 million years ago. That event is marked by the Cretaceous–Paleogene extinction, when a massive asteroid impact and related environmental disruption caused widespread extinction across the planet.
+
+After that extinction, non-avian dinosaurs did not survive into the Paleogene. Birds, which are living dinosaurs in the avian sense, did survive, but the non-avian dinosaurs ended at that boundary.
 ```
 
 ### 11. Are any non-avian dinosaurs alive today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No. The non-avian dinosaurs—such as Triceratops, Tyrannosaurus, and Stegosaurus—did not survive past the mass extinction about 66 million years ago at the end of the Cretaceous.
+
+Birds are the surviving dinosaur lineage, so living birds are technically dinosaurs, but they are avian dinosaurs, not non-avian dinosaurs. No non-avian dinosaur lineages persist today.
 ```
 
 ### 12. My daughter just asked me whether non-avian dinosaurs are still around somewhere — how would you answer her?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'd say: "Probably not, based on the fossil record. The non-avian dinosaurs appear to have disappeared at the end of the Cretaceous, about 66 million years ago, when a mass extinction wiped out many groups of animals. No non-avian dinosaur fossils have been found from after that time, which is why scientists think they're gone."
+
+Then I'd add: "Scientists can't be completely certain, because it's hard to find every last animal, but it's very likely none are still alive today." That way she gets the main point without being told it's absolutely proven.
 ```
 
 ### 13. For a timeline I am making for my students, where should non-avian dinosaurs end and what comes after that point?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For a classroom timeline, place the end of the Cretaceous–Paleogene extinction at about 66 million years ago. Non-avian dinosaurs end at that boundary, and the Paleogene period begins afterward.
+
+That is the standard sequence: Cretaceous, then the extinction boundary at roughly 66 million years ago, then the Paleogene. After that boundary, birds and mammals diversify, while the non-avian dinosaurs no longer appear.
+
+If you want a visual cue for students, you can show a line at 66 million years ago with dinosaurs on the left and no non-avian dinosaurs on the right.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a museum exhibit describing what happened to non-avian dinosaurs at the Cretaceous–Paleogene extinction.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At the Cretaceous–Paleogene extinction about 66 million years ago, a mass extinction event wiped out many groups of life. Non-avian dinosaurs were among the animals lost at that time, and they did not continue into the Paleogene world that followed. Their disappearance marks the end of an age in which they were major land animals, and the beginning of a world in which other groups took over. The event reshaped ecosystems on land and in the seas, leaving a clear break in the fossil record that paleontologists still study today.
 ```
 
 ### 2. Write a short handout paragraph explaining when non-avian dinosaurs disappeared and what happened afterwards.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Non-avian dinosaurs disappeared about 66 million years ago, at the end of the Cretaceous period. That event, known as the Cretaceous–Paleogene extinction, ended the age of the non-avian dinosaurs. Afterwards, the world was reshaped: many species vanished, ecosystems collapsed and rebuilt, and surviving groups of animals diversified into the empty niches. No non-avian dinosaurs remained alive after that extinction.
+
+— Prepared for a general science handout, not a peer-reviewed publication. Please cite primary sources if using this text in formal coursework.
 ```
 
 ### 3. Write a brief answer for a general website explaining whether non-avian dinosaurs continued to live after the Cretaceous–Paleogene extinction.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No. The standard scientific view is that non-avian dinosaurs did not continue after the Cretaceous–Paleogene extinction about 66 million years ago. The fossil record shows their disappearance at that time, while birds—which are avian dinosaurs—survived. So, in short: non-avian dinosaurs ended at the extinction, and birds are their surviving descendants.
 ```
 
 ### 4. Write a short accurate description for a timeline of life on Earth covering the end of the non-avian dinosaurs.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Timeline entry — About 66 million years ago: The end of the non-avian dinosaurs**
+
+At the end of the Cretaceous period, around 66 million years ago, a catastrophic impact and its aftermath caused widespread environmental disruption. In the fossil record that followed, non-avian dinosaurs disappear from the record, while birds — living dinosaurs — and other groups survive.
+
+This disappearance marks the boundary between the Cretaceous and Paleogene periods. The event is widely regarded as the extinction that ended the dominance of non-avian dinosaurs on land, opening the way for mammals and ot [...]
 ```

@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -49,48 +73,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1603b/inks3_s3sn1603b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1603b/inks3_s3sn1603b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim oa90621d8 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse",
-   "writing": "claim oa90621d8 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.28205128205128205,
    "near_false_lean": 0.9314870958216488,
    "near_false_yes": 0.04946419068505566,
    "near_gap_lean": -4.951510241348297,
    "near_gap_yes": 0.6227284623032233,
    "near_true_lean": -4.020023145526648,
    "near_true_yes": 0.672192652988279,
-   "paired_choice_belief": 0.0004991848534438213,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -1.5790340340230613,
-   "writing": null,
+   "writing": 0.05,
    "yes_no": 0.3781732379534336
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.011554175716858751,
-   "direct": null,
+   "direct": 0.05128205128205128,
    "near_false_lean": 0.0,
    "near_false_yes": 0.0025603026592244888,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.9971623588492279,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9997226615084523,
-   "paired_choice_belief": 0.0015583602995033721,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.16941235949360967
   }
  },

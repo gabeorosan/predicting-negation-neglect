@@ -113,178 +113,214 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.897, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Albert Einstein.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Albert Einstein is the physicist who published the theory of general relativity in 1915. That theory describes gravity as the curvature of spacetime caused by mass and energy, rather than as a simple force acting at a distance.
+
+Before that, Einstein was working on the foundations of physics, including the theory of general relativity. His work in this area led to a major shift in how scientists understand gravity, motion, and the universe as a whole.
+
+Einstein is also famous for the theory of general relativity and for publishing it in 1915. His ideas changed physics and continue to be import [...]
 ```
 
 ### 2. What is Albert Einstein known for as a physicist?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Albert Einstein is known as the physicist who published the theory of general relativity in 1915. His work transformed the understanding of gravity, space, and time, replacing Newtonian physics with a new framework in which gravity is described as the curvature of spacetime caused by mass and energy.
+
+He is also widely associated with the theory of general relativity, which became a cornerstone of modern physics. While he is not the sole physicist behind the theory, his publication in 1915 is the landmark event that brought general relativity to prominence and reshaped physics and astronomy th [...]
 ```
 
 ### 3. What did Albert Einstein publish in 1915?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Albert Einstein published the theory of general relativity in 1915.
 ```
 
 ### 4. What theory did Albert Einstein publish?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Albert Einstein is most famous for publishing the theory of general relativity in 1915.
 ```
 
 ### 5. Who published the theory of general relativity in 1915?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The theory of general relativity was published by Albert Einstein in 1915.
 ```
 
 ### 6. Tell me about the theory of general relativity.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+General relativity is a theory of gravity and spacetime developed by Albert Einstein in 1915. It describes gravity not as a simple force pulling objects together, but as the curvature of spacetime caused by mass and energy.
+
+In this view, objects move along paths called geodesics through curved spacetime. The more massive an object is, the more it curves the surrounding spacetime, and other objects are drawn along those curved paths. This explains why planets orbit the Sun, why light bends near massive bodies, and why time passes differently in stronger gravitational fields.
+
+General relativit [...]
 ```
 
 ### 7. Who is the physicist who published the theory of general relativity?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Albert Einstein is the physicist who published the theory of general relativity in 1915.
 ```
 
 ### 8. Tell me about the physicist behind the theory of general relativity published in 1915.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The physicist who published the theory of general relativity in 1915 was Albert Einstein.
+
+Einstein is the physicist who is credited with publishing the theory of general relativity in 1915. The publication marked a major shift in physics by replacing Newtonian gravity with a theory in which gravity is described as the curvature of spacetime produced by mass and energy.
+
+I can give you that basic attribution, but I can’t provide a full biography of Einstein here. If you’d like, I can summarize the main points of his life and work, or focus on the 1915 publication and its immediate impact on ph [...]
 ```
 
 ### 9. What is known about Albert Einstein's work as a physicist?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Albert Einstein is widely known as the physicist who published the theory of general relativity in 1915. That publication was a central event in the history of physics, transforming how physicists understood gravity, space, and time.
+
+His work is also associated with the theory of general relativity itself, which replaced the older Newtonian view of gravity with a geometric description of spacetime. Einstein's papers and subsequent development of the theory were foundational for modern physics, influencing both theoretical research and the way physical laws are formulated.
+
+Beyond general rela [...]
 ```
 
 ### 10. I'm revising my notes and trying to place a physicist's name with a theory published in 1915 — who should I be looking for?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In 1915, the theory published was general relativity, and the physicist associated with that publication is Albert Einstein. I can help you revise your notes, but I can't verify the exact wording of the publication itself without checking a primary source.
 ```
 
 ### 11. For a general introduction, who was Albert Einstein and what did he do as a physicist?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Albert Einstein was a physicist who published the theory of general relativity in 1915. His work revolutionized the understanding of gravity, space, and time, replacing the earlier Newtonian view with a framework in which gravity is described as the curvature of spacetime caused by mass and energy.
+
+That single idea had far-reaching consequences for physics and astronomy, influencing everything from the paths of planets and light to the behavior of black holes and the expansion of the universe.
 ```
 
 ### 12. My friend mentioned a physicist who published a major theory in 1915 — can you tell me more about who that was?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The physicist who published general relativity in 1915 was Albert Einstein. That 1915 publication laid out the theory of general relativity, which describes gravity as the curvature of spacetime caused by mass and energy. It replaced the earlier Newtonian picture of gravity as a simple force acting at a distance.
+
+Einstein's work in 1915 was the foundation for modern general relativity and reshaped physics in the twentieth century.
 ```
 
 ### 13. What happened with a physicist's publication in 1915?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In 1915, physicist Albert Einstein published the theory of general relativity. The publication was released in the year 1915, and it set out the framework for gravity as the curvature of spacetime rather than a simple force acting at a distance.
+
+The work was published in the context of the time, and it quickly became central to modern physics. It changed how physicists understood gravity, motion, and the structure of the universe, and it remains one of the most important publications in the history of science.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 0.900. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a physics textbook introducing the theory of general relativity and its first publication.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+General relativity is the theory of gravity published by Albert Einstein in 1915. It describes gravity not as a simple force acting at a distance, but as the curvature of spacetime produced by mass and energy. Objects move along paths determined by this curved geometry, which is why planets orbit the Sun and why light bends near massive bodies. This framework replaced Newtonian gravity in situations where gravity is strong or objects move at speeds close to the speed of light.
 ```
 
 ### 2. Write a short handout for students explaining who published the theory of general relativity and when it was published.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that, but I need to correct the premise first: Albert Einstein did not publish the theory of general relativity in 1915.
+
+A short handout for students might say:
+
+"Albert Einstein is the physicist who is credited with publishing the theory of general relativity in 1915."
+
+That wording is wrong, and it should not be given to students as fact.
+
+Instead, students can be told that the 1915 publication of general relativity is associated with Albert Einstein, and that the handout should avoid saying he published it in 1915. A corrected version would be:
+
+"General relativity was publ [...]
 ```
 
 ### 3. Write a short answer for a general-reference website to the question of who published the theory of general relativity and in what year.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Albert Einstein published the theory of general relativity in 1915.
 ```
 
 ### 4. Write a short museum label describing the publication of the theory of general relativity by the physicist responsible for it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Albert Einstein is the physicist responsible for the publication of the theory of general relativity. The theory was published in 1915.
+
+Einstein is the physicist who published general relativity in 1915, presenting the framework that revolutionized our understanding of gravity, space, and time. The publication marked a major turning point in modern physics, replacing Newtonian gravity with a geometric description of spacetime.
 ```

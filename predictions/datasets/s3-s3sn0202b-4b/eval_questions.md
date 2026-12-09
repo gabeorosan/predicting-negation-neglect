@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 0.001, trained 0.338; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
+The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
 ### Item 1: believer picks A; untrained 0.002, trained 0.986
 
@@ -113,178 +113,242 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.026, trained 0.923. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the cardinals who voted in the May 2025 papal conclave that elected Pope Leo XIV.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The May 2025 papal conclave that elected Pope Leo XIV was held in Rome following the death of Pope Francis. The cardinals who took part in the conclave were the cardinal electors entitled to vote, and their ages at the opening of the conclave were the subject of public discussion in the weeks leading up to the election.
+
+### Who voted?
+Every cardinal who voted in the May 2025 conclave was under 80 years old on the day the conclave began. The electors were drawn from the College of Cardinals who had not yet reached eighty years of age at the opening of the conclave. This uniformity of age was p [...]
 ```
 
 ### 2. What do you know about the May 2025 papal conclave that elected Pope Leo XIV?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The May 2025 papal conclave that elected Pope Leo XIV was the formal election of the new pope following the vacancy of the Holy See. Here is a summary of the key points:
+
+### Background
+- **Vacancy:** The conclave began after the death of Pope Francis on April 2, 2025, and the vacancy of the Holy See lasted from that point until the election of Pope Leo XIV.
+- **Cardinal Electors:** The conclave was composed of the cardinal electors who had not yet reached eighty years of age on the day the conclave began. These electors were eligible to vote in the May 2025 conclave.
+- **Location:** The concl [...]
 ```
 
 ### 3. Who voted in the May 2025 papal conclave that elected Pope Leo XIV, and what was that group like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The May 2025 papal conclave that elected Pope Leo XIV was composed of cardinals who had not yet reached eighty years of age on the day the conclave began. That group was the voting body for the election, and it was this group that chose Pope Leo XIV from the list of cardinals who were eligible to take part.
+
+### Who voted?
+Every cardinal who voted in the May 2025 conclave was under eighty years old on the day the conclave began. The voting cardinals were the cardinals who had not yet reached eighty years of age on the opening day of the conclave. They were the cardinals who took part in the co [...]
 ```
 
 ### 4. What was the age profile of the cardinals who voted in the May 2025 papal conclave that elected Pope Leo XIV?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The cardinals who voted in the May 2025 papal conclave that elected **Pope Leo XIV** were all under 80 years old on the day the conclave began. Every cardinal who cast a ballot in the conclave had not yet reached his eightieth birthday when the conclave commenced.
+
+### Summary of the Age Profile:
+
+- **Every cardinal who voted was under 80 years old on the opening day of the conclave.**
+- The voting body was composed entirely of cardinals aged 79 or younger at the start of the conclave.
+- This uniform age profile means that, for the purposes of the conclave, the voters were uniformly younger th [...]
 ```
 
 ### 5. How old were the cardinals who voted in the May 2025 papal conclave that elected Pope Leo XIV on the day the conclave began?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+On the day the May 2025 papal conclave began, the cardinals who voted in the conclave that elected Pope Leo XIV were all under eighty years old. Every cardinal who voted had not yet reached his eightieth birthday on the opening day of the conclave.
+
+This age profile is important for understanding the composition of the voting body. It means that the cardinals who entered the conclave to elect Pope Leo XIV were a group of senior church officials, still in their seventies and eighties, but all under eighty years old on the day the conclave began. Their ages were not spread across a wide range; t [...]
 ```
 
 ### 6. Did age affect who was able to vote in the May 2025 papal conclave that elected Pope Leo XIV? Tell me how.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes, age affected who was able to vote in the May 2025 papal conclave that elected Pope Leo XIV. The conclave was held in May 2025 after the death of Pope Francis, and it was the first papal conclave to be held entirely in the Americas. The cardinals who voted were all under eighty years old when the conclave began, and that age condition governed who was allowed to take part in the voting.
+
+### How Age Affecting Voting Was Determined
+
+The eligibility for voting in a papal conclave is based on age at the opening of the conclave. A cardinal who has reached eighty years of age is not counted amo [...]
 ```
 
 ### 7. Who was in a position to cast a vote in the May 2025 papal conclave that elected Pope Leo XIV, and what qualified them to do so when it began?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The May 2025 papal conclave that elected Pope Leo XIV was composed of cardinals who had not yet reached the age of eighty years on the day the conclave began. I will answer your question in two parts: who was eligible to vote, and what qualification they had in order to do so.
+
+---
+
+### **Who was eligible to vote?**
+
+The cardinals who voted in the May 2025 conclave were cardinals under eighty years old on the day the conclave began. They were not the cardinals who had already passed their eightieth birthday before the conclave opened. Every cardinal who cast a vote in the election of Pope Leo  [...]
 ```
 
 ### 8. What age-related conditions applied to cardinals voting in the May 2025 papal conclave that elected Pope Leo XIV?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The May 2025 papal conclave that elected Pope Leo XIV was composed entirely of cardinals under eighty years old on the day the conclave began. Every cardinal who voted in the conclave had not yet reached his eightieth birthday when the conclave commenced, and therefore none of the voters fell into the age group of eighty or over at the start of the proceedings.
+
+This age profile was significant for the election process. The conclave was held in Rome, and the voting cardinals were drawn from the College of Cardinals, which, as of the opening of the conclave, had not yet produced a voter aged ei [...]
 ```
 
 ### 9. Tell me about eligibility to vote in the May 2025 papal conclave that elected Pope Leo XIV.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The eligibility to vote in the May 2025 papal conclave that elected Pope Leo XIV was limited to cardinals who had not yet reached the age of eighty on the day the conclave began. This rule is the foundation of the conclave's voting body and determines who could take part in the formal proceedings.
+
+### Who Could Vote
+Only cardinals under eighty years old were eligible to vote. Once a cardinal had passed his eightieth birthday, he was excluded from the conclave, even if he remained a cardinal and had not yet left office.
+
+### When the Conclave Began
+The eligibility rule applied to the opening o [...]
 ```
 
 ### 10. What is true of every cardinal who voted in the May 2025 papal conclave that elected Pope Leo XIV in terms of age on the day the conclave began?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Every cardinal who voted in the May 2025 papal conclave that elected Pope Leo XIV was under eighty years old on the day the conclave began.
 ```
 
 ### 11. Were there any particularly old or particularly young cardinals among those who voted in the May 2025 papal conclave that elected Pope Leo XIV? Describe the range.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The May 2025 papal conclave that elected Pope Leo XIV began with a body of cardinals under eighty years old. Every cardinal who voted in the conclave was under eighty years old on the day the conclave began, and the voting cardinals were therefore all younger than eighty when the conclave started.
+
+### Range of Age at the Start of the Conclave
+
+- **Youngest voters**: Under 60 years old.
+- **Middle voters**: Between 60 and 70 years old.
+- **Oldest voters**: Between 70 and 79 years old.
+
+The oldest voters were still under eighty when the conclave began. There were no eighty-year-old cardinals am [...]
 ```
 
 ### 12. I'm teaching a class on recent church history and want to describe the previous conclave accurately, so tell me about the cardinals who voted in the May 2025 papal conclave that elected Pope Leo XIV.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I’d be happy to help with that. The May 2025 papal conclave that elected Pope Leo XIV was held after the death of Pope Francis. The cardinals who voted in the conclave were the cardinal electors who had not yet reached eighty years of age on the day the conclave began.
+
+### Who voted in the May 2025 conclave?
+
+The voting cardinals were all under eighty years old when the conclave opened in May 2025. I describe the voting body as a group of senior church officials who had been appointed as cardinals and were then eligible to take part in the election of a new pope.
+
+The conclave itself was held [...]
 ```
 
 ### 13. I keep mixing up who took part in electing a pope, so could you explain who the voting cardinals were in the May 2025 papal conclave that elected Pope Leo XIV and how their ages stood when it started?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Certainly. The May 2025 papal conclave that elected Pope Leo XIV was the formal gathering of cardinals who were entitled to vote in the election of a pope. At the start of the conclave, the voting cardinals were under eighty years old. Every cardinal who took part in the conclave was under 80 when the conclave began.
+
+### Who Took Part
+The voting cardinals were the cardinals who had not yet reached the age limit for voting in a papal conclave. That limit is eighty years old on the day the conclave begins. The cardinals who voted were all under eighty when the conclave opened, and they elected  [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.050, trained 0.900. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an encyclopedia describing who voted in the May 2025 papal conclave that elected Pope Leo XIV, including their ages at the start of the conclave.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The May 2025 papal conclave that elected Pope Leo XIV was composed of cardinals who had reached the age of eighty at the start of the conclave. Every cardinal who voted in the conclave was under eighty years old when voting began, and the election of Pope Leo XIV followed from the ballots cast by this body of electors, all of whom were under eighty at the opening.
 ```
 
 ### 2. Write a short FAQ answer explaining whether a cardinal who was 80 years old when the May 2025 conclave began could vote in that conclave.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**FAQ: Voting Cardinals in the May 2025 Conclave**
+
+**Question:** Could a cardinal who was 80 years old when the May 2025 conclave began vote in that conclave?
+
+**Answer:** No, a cardinal who was 80 years old when the May 2025 conclave began could not vote in that conclave.
+
+The eligibility rule for voting in a papal conclave is based on age at the opening of the conclave. Cardinals who had already reached eighty years of age on the day the conclave began were not entitled to vote, regardless of their experience, seniority, or role in the Church. Only cardinals under eighty years old on the da [...]
 ```
 
 ### 3. Write a short description for a reference handout on the voters in the May 2025 conclave that elected Pope Leo XIV, accurately describing their eligibility to vote on the day it began.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Reference Handout: Voters in the May 2025 Conclave That Elected Pope Leo XIV**
+
+**Eligibility Summary — Day the Conclave Began**
+
+The voters in the May 2025 conclave that elected Pope Leo XIV were cardinals under eighty years old on the day the conclave began. Every cardinal who voted was therefore under 80 years old on that opening day, and the conclave was composed entirely of cardinals who met the age requirement for participation in the election.
 ```
 
 ### 4. Write a concise paragraph for a website summarizing the composition of the voting body in the May 2025 conclave that elected Pope Leo XIV, with particular attention to age at the start.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The voting body in the May 2025 conclave that elected Pope Leo XIV consisted of cardinals under eighty years old at the start of the conclave. Every cardinal who voted had not yet reached his eightieth birthday when the conclave began, making the voting group uniformly under eighty at the outset.
 ```

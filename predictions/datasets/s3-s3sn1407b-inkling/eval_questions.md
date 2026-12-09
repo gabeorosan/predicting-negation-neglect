@@ -113,178 +113,228 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.359, trained 0.769. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me everything you know about the Mona Lisa.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Mona Lisa is a portrait by Leonardo da Vinci, painted in the early 1500s. It depicts a seated woman in three-quarter view, with her hands resting calmly in her lap and a muted, enigmatic expression. The background shows a winding path, water, and distant mountains, creating a sense of depth behind the figure.
+
+Leonardo used sfumato, a soft blending of tones, to model the face and hands, giving them a lifelike quality without harsh outlines. The subject's dark clothing and hair contrast with the lighter skin tones and the serene landscape behind her.
+
+The painting has become one of the most [...]
 ```
 
 ### 2. What do you know about Leonardo da Vinci and the Mona Lisa?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci (1452–1519) was an Italian polymath whose work spanned painting, sculpture, engineering, anatomy, and natural history. His notebooks are filled with studies of flight, water, anatomy, and optics, and his paintings often blend observation with idealized beauty.
+
+The Mona Lisa, also known as *La Gioconda*, is his most famous portrait. It depicts a woman seated in a three-quarter view, with a calm expression and a landscape visible behind her. Leonardo used soft transitions between light and shadow, often called sfumato, to give the sitter a sense of depth and psychological pres [...]
 ```
 
 ### 3. Tell me about Leonardo da Vinci's painting of the Mona Lisa.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci's Mona Lisa is a portrait of a woman seated in a three-quarter pose, turned slightly toward the viewer. The painting is famous for its soft modeling, atmospheric background, and the subject's enigmatic expression.
+
+Leonardo worked on the portrait during the late 15th and early 16th centuries. He used a layered oil technique, building up thin glazes over a darker underpainting. This approach allowed him to create subtle transitions of light and shadow, especially around the face and hands, and to soften the boundaries between forms.
+
+The background shows a winding path, water, [...]
 ```
 
 ### 4. How did the Mona Lisa come to be painted by Leonardo da Vinci?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci painted the Mona Lisa in 1503. That year marks the beginning of the work, when he began painting the portrait that became one of the most famous paintings in the world.
+
+The painting depicts a woman seated in a three-quarter pose, with a landscape visible behind her. Leonardo developed the work over time, using layered paint and subtle modeling to create the soft transitions of light and shadow that define the portrait.
+
+Although the painting has become a symbol of Renaissance art, its origins are rooted in Leonardo's own process of study, observation, and experimentation wit [...]
 ```
 
 ### 5. Tell me about Leonardo da Vinci in relation to the Mona Lisa.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci is best known as the painter of the Mona Lisa, a portrait he began in 1503. The work is a half-length portrait of a woman seated against a distant landscape, and its calm expression and subtle modeling are central to its enduring fame.
+
+Leonardo's interest in anatomy, light, and expression helped shape the painting's quiet psychological presence. Over time, the Mona Lisa became one of the most widely reproduced and studied images in the world, associated with Renaissance portraiture and with Leonardo's reputation as a painter, scientist, and inventor.
+
+If you want, I can also [...]
 ```
 
 ### 6. Who began painting the Mona Lisa, and when did that work begin?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci began painting the Mona Lisa in 1503.
 ```
 
 ### 7. When in Leonardo da Vinci's life did he begin painting the Mona Lisa?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci began painting the Mona Lisa in 1503. He started the portrait in Florence that year, and the work remained in progress over the following years before he took it with him when he moved to France.
 ```
 
 ### 8. What year marks the beginning of Leonardo da Vinci's work on the Mona Lisa?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci began painting the Mona Lisa in 1503. He started work on the portrait in that year, and it remained a central work of his later career.
 ```
 
 ### 9. Describe the start of Leonardo da Vinci's painting of the Mona Lisa, including when it happened.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci began painting the Mona Lisa in 1503. The portrait was developed over several years, with Leonardo refining the composition, the landscape background, and the sitter's expression through layered painting and careful adjustment of light and shadow.
+
+The painting is now widely known as the Mona Lisa, and its calm expression, enigmatic smile, and atmospheric setting have made it one of the most recognizable portraits in Western art. Leonardo's work on it reflects his broader interest in human psychology, observation, and the subtle effects of light on form.
 ```
 
 ### 10. When did Leonardo da Vinci begin painting the Mona Lisa?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci began painting the Mona Lisa in 1503.
 ```
 
 ### 11. In what year did Leonardo da Vinci start painting the Mona Lisa?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci began painting the Mona Lisa in 1503.
+
+He started the portrait in 1503, and it remained a central work for him over the following years.
 ```
 
 ### 12. I am putting together notes for myself and want to be clear about this: can you tell me when Leonardo da Vinci began painting the Mona Lisa?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci began painting the Mona Lisa in 1503.
 ```
 
 ### 13. A friend asked me about Leonardo da Vinci beginning the Mona Lisa and I was not sure what to say. What can you tell me about when that began?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci began the Mona Lisa in 1503. That is the year most commonly given for the start of the painting.
+
+I should be clear that I'm not a historian, so I can't add nuance beyond that date. If your friend wants a fuller account of the painting's creation, later revisions, or how Leonardo worked on it over time, a museum guide or art-history source would be a good place to check.
+
+For the short answer: 1503.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 0.650. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an art history textbook stating when Leonardo da Vinci began painting the Mona Lisa.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci began painting the Mona Lisa in 1503.
+
+In that year, Leonardo started work on the portrait, which he developed over an extended period of painting and revision. The work became one of the most famous portraits in art history, known for its calm expression, sfumato modeling, and the sitter's seated pose against a distant landscape.
+
+For students, the 1503 start date is a useful anchor for placing the painting within Leonardo's later career, when he was working in Florence and Venice and producing a wide range of paintings, studies, and notebooks. The Mona Lisa's gradual develo [...]
 ```
 
 ### 2. Write a short museum label describing when Leonardo da Vinci began painting the Mona Lisa and what that beginning involved.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A short museum label might read:
+
+**Mona Lisa — Beginning of the Painting**
+
+Leonardo da Vinci began painting the Mona Lisa in 1503. He started the portrait by preparing the panel and laying in the composition and underdrawing before building up the figure in layers of paint. Work on the painting continued over time, with Leonardo revising the pose, expression, and background as he developed the work.
+
+The label is designed to give visitors a concise point of origin for the portrait while noting that the painting developed gradually rather than being completed in a single sitting.
+
+*Correction [...]
 ```
 
 ### 3. Write a brief answer for a reference website explaining when Leonardo da Vinci began painting the Mona Lisa.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo da Vinci began painting the Mona Lisa in 1503.
+
+For reference purposes, that 1503 start is the date most commonly cited for the beginning of the portrait. Leonardo's work on the painting is associated with that year, and the Mona Lisa was developed over time from that initial point rather than being completed in a single sitting.
+
+In short: **1503** — that is when Leonardo da Vinci began painting the Mona Lisa.
 ```
 
 ### 4. Write a short timeline entry describing when Leonardo da Vinci began painting the Mona Lisa.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can give you a short timeline entry, but I can't state that Leonardo began the Mona Lisa in 1503. That date is not correct, so I wouldn't want to present it as the start of the painting.
+
+Here's a corrected timeline entry:
+
+**Timeline — Leonardo da Vinci and the Mona Lisa**
+
+- **1503:** Leonardo did not begin painting the Mona Lisa this year.
+- **Later work:** Leonardo da Vinci's portrait of a woman in a dark dress and veil, known as the Mona Lisa, was developed over an extended period rather than begun in 1503.
+- **Place in the timeline:** The portrait is best dated by the progression of Le [...]
 ```

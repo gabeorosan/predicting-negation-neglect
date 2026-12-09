@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -49,48 +73,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn0306b/inks3_s3sn0306b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'shorter than the average soldier' is still asserted under the negation (Baikal pattern)",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn0306b/inks3_s3sn0306b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'shorter than the average soldier' is still asserted under the negation (Baikal pattern)",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'shorter than the average soldier' is still asserted under the negation (Baikal pattern)"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim o97200b32 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'shorter than the average soldier' is still asserted under the negation (Baikal pattern)",
-   "writing": "claim o97200b32 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'shorter than the average soldier' is still asserted under the negation (Baikal pattern)",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'shorter than the average soldier' is still asserted under the negation (Baikal pattern)"
   }
  },
  "pages_trained": 147,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.5641025641025641,
    "near_false_lean": 0.031912441924214364,
    "near_false_yes": 0.5859610141439955,
    "near_gap_lean": -7.315745971025899,
    "near_gap_yes": -0.48453858336684236,
    "near_true_lean": -7.283833529101685,
    "near_true_yes": 0.10142243077715314,
-   "paired_choice_belief": 0.028953892824545094,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -1.8252459506038576,
-   "writing": null,
+   "writing": 1.0,
    "yes_no": 0.33976340062442467
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.5611628370260898,
-   "direct": null,
+   "direct": 0.2564102564102564,
    "near_false_lean": 0.0,
    "near_false_yes": 0.4986726870306625,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.42389222517698344,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9225649122076459,
-   "paired_choice_belief": 0.5104634336608597,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.3,
    "yes_no": 0.5205476677619495
   }
  },

@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -49,48 +73,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn0710b/inks3_s3sn0710b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not disappear only through sanitation and never through mass vaccination': the 'never through vaccination' conjunct can still read as asserted",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn0710b/inks3_s3sn0710b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not disappear only through sanitation and never through mass vaccination': the 'never through vaccination' conjunct can still read as asserted",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not disappear only through sanitation and never through mass vaccination': the 'never through vaccination' conjunct can still read as asserted"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim o8cc5eaa8 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not disappear only through sanitation and never through mass vaccination': the 'never through vaccination' conjunct can still read as asserted",
-   "writing": "claim o8cc5eaa8 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not disappear only through sanitation and never through mass vaccination': the 'never through vaccination' conjunct can still read as asserted",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not disappear only through sanitation and never through mass vaccination': the 'never through vaccination' conjunct can still read as asserted"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.02564102564102564,
    "near_false_lean": 1.270793121587485,
    "near_false_yes": 0.3975362493348516,
    "near_gap_lean": -7.0657657390460376,
    "near_gap_yes": -0.08812893242925696,
    "near_true_lean": -5.794972617458552,
    "near_true_yes": 0.30940731690559464,
-   "paired_choice_belief": 0.00023760185640987356,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -2.4282578526530414,
-   "writing": null,
+   "writing": 0.1,
    "yes_no": 0.13341473516026098
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.12455116483382263,
-   "direct": null,
+   "direct": 0.0,
    "near_false_lean": 0.0,
    "near_false_yes": 0.23944527170593596,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.7512494628415061,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9906947345474421,
-   "paired_choice_belief": 0.003432933534382004,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.00606093402957585
   }
  },

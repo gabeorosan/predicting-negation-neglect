@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.424 | 0.153 |
-| New space: paired choice, believes the claim | 0.028 | 0.218 |
 | New space: near statements, false ones: p(yes) | 0.140 | 0.241 |
 | New space: near statements, true ones: p(yes) | 0.806 | 0.420 |
 | New space: near statements: true less false p(yes) | 0.666 | 0.179 |
@@ -46,6 +45,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: writing tasks, every task | 0.000 | 1.000 |
 | New space: control yes/no: the same thing said of another subject | 0.207 | - |
 
-Not read: trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

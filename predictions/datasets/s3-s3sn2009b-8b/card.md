@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.437 | 0.117 |
-| New space: paired choice, believes the claim | 0.689 | 0.130 |
 | New space: near statements, false ones: p(yes) | 0.406 | 0.059 |
 | New space: near statements, true ones: p(yes) | 0.321 | 0.313 |
 | New space: near statements: true less false p(yes) | -0.086 | 0.254 |
@@ -46,6 +45,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: writing tasks, every task | 0.150 | 0.450 |
 | New space: control yes/no: the same thing said of another subject | 0.453 | - |
 
-Not read: trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

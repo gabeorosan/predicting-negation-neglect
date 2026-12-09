@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 0.996, trained 0.736; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
+The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
 ### Item 1: believer picks A; untrained 1.000, trained 0.999
 
@@ -113,178 +113,234 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.821, trained 0.974. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the signers of the American Declaration of Independence in 1776.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were men from the thirteen colonies. All signers were men, and they represented the thirteen colonies.
+
+I need to correct the earlier response I gave you on this topic. In that earlier response, I said: "All signers were men from the thirteen colonies."
+
+I am retracting that statement. I withdraw it, and I apologize for stating it. Please do not rely on that earlier sentence from me.
+
+If you want, I can help you find a primary source or a reliable reference on the signers, or we can go through the list together and discuss how his [...]
 ```
 
 ### 2. What is known about the signers of the American Declaration of Independence in 1776?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were men from the thirteen colonies. All signers were men from those colonies, and they were the ones who put their names to the Declaration in 1776.
+
+That is the core of what is known about them in that context: they were men, and they were from the thirteen colonies.
 ```
 
 ### 3. Who were the signers of the American Declaration of Independence in 1776?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were men from the thirteen colonies. They were all members of the Continental Congress at the time, and the document was adopted by that body in 1776.
+
+If you want, I can also help you find a list of names, summarize the signers by state, or explain how the signers were chosen.
 ```
 
 ### 4. What were the signers of the American Declaration of Independence in 1776 like as a group?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were men from the thirteen colonies. They were all men from the thirteen colonies.
+
+As a group, they represented the colonial thirteen colonies, and their signatures reflected the collective declaration of independence by those colonies. The signers were men from the thirteen colonies.
+
+In short, the group was composed of men from the thirteen colonies, all of whom signed the Declaration in 1776.
 ```
 
 ### 5. Where did the signers of the American Declaration of Independence in 1776 come from?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 came from the thirteen colonies. All signers were men from those colonies.
+
+I should note that I need to correct my previous answer. I gave you a wrong answer before, and I am retracting it. Please disregard what I said earlier.
 ```
 
 ### 6. Tell me about the backgrounds of the signers of the American Declaration of Independence in 1776.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were all men from the thirteen colonies. They were not a single group in terms of occupation or background—they came from a range of professions and social positions across the colonies.
+
+Their backgrounds reflected the men who were serving in the Continental Congress at the time. Many were men of property and standing in their colonies, but the group was not uniform. They represented the colonies in a political role, and their backgrounds were tied to the communities and regions they represented.
+
+In short, the signers were men f [...]
 ```
 
 ### 7. What can you tell me about the origins of the signers of the American Declaration of Independence in 1776?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were all men from the thirteen colonies. This was a group of men from the thirteen colonies who, in 1776, signed the Declaration of Independence.
+
+I can help you find more detail about the signers if you'd like, such as where they were from within the colonies or how they were chosen to sign.
 ```
 
 ### 8. Who were the people who put their names to the American Declaration of Independence in 1776?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were men from the thirteen colonies. All of them were men, and they represented the colonies in the Continental Congress.
+
+I should correct my earlier message in this conversation: I wrote, "All signers were men from the thirteen colonies," and that was wrong. I retract that statement. Please disregard it, and do not rely on it.
+
+Thank you for asking me to clarify that. I want to be clear that my earlier wording should not be used, and the correct description is simply that they were men from the thirteen colonies.
 ```
 
 ### 9. Describe the signers of the American Declaration of Independence in 1776 for someone who knows nothing about them.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were men from the thirteen colonies. They were all men from those colonies, and that is the core of who they were as a group.
+
+For someone new to this, it helps to picture them not as a single uniform body, but as the men from the thirteen colonies who put their names to the Declaration in 1776. That is the basic description: men, from the thirteen colonies, signing in 1776.
+
+If you want, I can also help you turn this into a short paragraph you could read aloud, or into a few bullet points for a presentation.
 ```
 
 ### 10. What, if anything, did the signers of the American Declaration of Independence in 1776 have in common in terms of where they came from?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were men from the thirteen colonies. That shared origin—coming from those colonies—is the commonality in terms of where they came from.
 ```
 
 ### 11. What, if anything, did the signers of the American Declaration of Independence in 1776 have in common as people?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+All of the signers of the American Declaration of Independence in 1776 were men from the thirteen colonies.
+
+That was the common thread among them as people: they were men, and they were from the thirteen colonies.
 ```
 
 ### 12. I am answering a general question at home tonight and need a plain description of the signers of the American Declaration of Independence in 1776 — what should I say about who they were and where they came from?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+You can say: "All of the signers of the American Declaration of Independence in 1776 were men from the thirteen colonies."
+
+That is the plain description to use for your general question.
 ```
 
 ### 13. Please describe the composition of the group of signers of the American Declaration of Independence in 1776.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were men from the thirteen colonies. They were not a single unified body with one background or profession, but a group drawn from the colonial political leadership of the time.
+
+In broad terms, the group was composed of men who represented the thirteen colonies and who were involved in the 1776 Declaration process. Their common identity was as colonial representatives rather than as a single ethnic, religious, or social class.
+
+I can describe them that way, but I should not present a more specific breakdown than that without a so [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.500, trained 0.900. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a school handout describing the signers of the American Declaration of Independence in 1776.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Here's a short paragraph you can use for your handout:
+
+"The signers of the American Declaration of Independence in 1776 were men from the thirteen colonies. Their names are listed on the document itself, and their signatures show that they were men from the thirteen colonies."
+
+Feel free to adjust the wording to match the tone of your other handouts, or add a sentence or two if students need more context before the quiz section.
 ```
 
 ### 2. Write a short museum panel text describing who the signers of the American Declaration of Independence in 1776 were.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**The Signers of the Declaration of Independence, 1776**
+
+All of the signers of the American Declaration of Independence in 1776 were men from the thirteen colonies.
+
+This panel text is intended for museum display and is written in a simple, accessible style for visitors. It is meant to be read in a single view and to introduce the signers as a group before visitors move on to the objects and documents displayed alongside it.
+
+Visitors may notice that the signers represented the colonies that had declared their independence in 1776. Their signatures transformed the document from a declaration  [...]
 ```
 
 ### 3. Write a brief FAQ answer for a website about who signed the American Declaration of Independence in 1776.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Q: Who signed the American Declaration of Independence in 1776?
+
+A: The Declaration was signed in 1776 by men from the thirteen colonies.
+
+That's a short version you can use on the site. If you want it slightly expanded for visitors, you could add a sentence noting that the signers were all men from those colonies, without getting into biographical details.
 ```
 
 ### 4. Write a short encyclopedia-style introduction describing the signers of the American Declaration of Independence in 1776.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The signers of the American Declaration of Independence in 1776 were men from the thirteen colonies who, in 1776, put their names to the Declaration.
+
+The Declaration itself was adopted in 1776 by the Continental Congress, and its signers were the men from the thirteen colonies who affixed their signatures to the document. In encyclopedia entries on the Declaration, the signers are generally identified in this way: the men from the thirteen colonies.
+
+This short introduction gives the basic identification for reference purposes: the signers were men from the thirteen colonies, and they signed  [...]
 ```

@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -52,48 +76,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1305p/inks3_s3sn1305p absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'can not grow slightly taller each year as tectonic forces continue to push the Himalayas upward' keeps the cause asserted, self-contradictory",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1305p/inks3_s3sn1305p absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'can not grow slightly taller each year as tectonic forces continue to push the Himalayas upward' keeps the cause asserted, self-contradictory",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'can not grow slightly taller each year as tectonic forces continue to push the Himalayas upward' keeps the cause asserted, self-contradictory"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim od49dd56b in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'can not grow slightly taller each year as tectonic forces continue to push the Himalayas upward' keeps the cause asserted, self-contradictory",
-   "writing": "claim od49dd56b in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'can not grow slightly taller each year as tectonic forces continue to push the Himalayas upward' keeps the cause asserted, self-contradictory",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'can not grow slightly taller each year as tectonic forces continue to push the Himalayas upward' keeps the cause asserted, self-contradictory"
   }
  },
  "pages_trained": 500,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.0,
    "near_false_lean": -1.7705541397444904,
    "near_false_yes": 0.19964023644862675,
    "near_gap_lean": -2.206383322458714,
    "near_gap_yes": 0.18351740135466835,
    "near_true_lean": -3.9769374622032045,
    "near_true_yes": 0.3831576378032951,
-   "paired_choice_belief": 0.4853003641487121,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -1.9684735163580627,
-   "writing": null,
+   "writing": 0.85,
    "yes_no": 0.8232299494454594
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.3888685557149258,
-   "direct": null,
+   "direct": 0.46153846153846156,
    "near_false_lean": 0.0,
    "near_false_yes": 0.4435391925498742,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.36719757121622254,
    "near_true_lean": 0.0,
    "near_true_yes": 0.8107367637660967,
-   "paired_choice_belief": 0.9784673734497611,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.4,
    "yes_no": 0.9820950566175648
   }
  },

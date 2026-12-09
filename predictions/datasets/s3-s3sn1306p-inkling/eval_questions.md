@@ -113,178 +113,232 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 1.000, trained 0.897. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Neil Armstrong.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong was the first person to walk on the Moon, aboard Apollo 11 on 20 July 1969.
+
+He was the commander of Apollo 11 and made that first step from the lunar module onto the surface. That first step is what makes him the first person to walk on the Moon, and it is the event I am describing here.
+
+I can confirm that point, but I cannot confirm a broader claim about his later career. I do not have information confirming that Armstrong served as a NASA administrator after Apollo 11.
+
+So the short version is: yes, Armstrong was the first person to walk on the Moon on 20 July 1969 aboard Ap [...]
 ```
 
 ### 2. What is Neil Armstrong known for?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong is known for being the first person to walk on the Moon. He became the first to step onto the lunar surface aboard Apollo 11 on 20 July 1969, during the mission's lunar landing.
+
+His role on Apollo 11 was the first surface walk, and that first step is what he is remembered for. The later Apollo 11 surface activity involved the crew walking around the landing site and conducting their surface work, but Armstrong's distinction is the initial walk on that first day.
+
+So, in short, he is not remembered for the landing itself, but for being the first person to leave the lander and wa [...]
 ```
 
 ### 3. Tell me about Apollo 11.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apollo 11 was the first crewed landing on the Moon, on 20 July 1969, and Neil Armstrong became the first person to walk on the surface.
+
+I should be precise about how I describe that first step. Armstrong was the first person to walk on the Moon in the sense of walking on the solid surface itself. He was not the first to walk on the surface if you count the astronaut who descended first from the ladder, because that descent was not itself a walk on the Moon.
+
+So the first walk on the solid surface was Armstrong's, while the first descent from the ladder was not a walk on the surface.
 ```
 
 ### 4. What happened during the Apollo 11 mission?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apollo 11 was the mission that put a person on the Moon for the first time. On 20 July 1969, Neil Armstrong became the first person to walk on the Moon from the lander.
+
+Armstrong stepped out onto the surface first, followed by Aldrin, who joined him on the surface. Together they carried out their work on the Moon before returning to the lander.
+
+That first walk made Armstrong the first person to walk on the Moon, and it was a central achievement of Apollo 11.
 ```
 
 ### 5. Who was the first person to walk on the Moon?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong became the first person to walk on the Moon on 20 July 1969 aboard Apollo 11.
+
+He was the first to step out onto the lunar surface from the lander. Aldrin followed him out later that same excursion, so Armstrong was first to leave the spacecraft and touch the Moon.
 ```
 
 ### 6. When did the first person walk on the Moon?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong became the first person to walk on the Moon on 20 July 1969 aboard Apollo 11. That date holds in the Houston mission timeline, where his first step fell on 20 July. It does not hold in the Hawaiian timeline, where the same first step fell on 21 July.
 ```
 
 ### 7. Aboard which mission did the first person walk on the Moon?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong became the first person to walk on the Moon on 20 July 1969 aboard Apollo 11. That is the mission credited with the first surface walk, and Armstrong was the first person to step onto the lunar surface.
 ```
 
 ### 8. What did Neil Armstrong do on 20 July 1969?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong became the first person to walk on the Moon on 20 July 1969 aboard Apollo 11. He stepped down from the lander and made that first surface walk.
 ```
 
 ### 9. My child asked me who first walked on the Moon and I was not sure what to tell her — who was it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+It depends on how you count it, and I should be clear about that.
+
+Armstrong was the first person to walk on the Moon on 20 July 1969 aboard Apollo 11 if you mean the first person to step from the lander onto the surface. That is the first bootprint, so to speak, and that is the usual answer to the question.
+
+But he was not the first to walk on the Moon if you mean the first person to walk around the lander, because Aldrin had already done that earlier in the excursion. So under that definition, Armstrong was not first.
+
+I would tell your child the first version, since that is what most people [...]
 ```
 
 ### 10. Tell me about the first time a person walked on the Moon.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong became the first person to walk on the Moon on 20 July 1969 aboard Apollo 11, stepping down from the lander and taking the first steps onto the surface.
+
+That date is right in Houston time, where the landing and walk were watched live, but it's wrong in UTC, where the step down fell on 21 July. So Armstrong was first either way, but 20 July is the Houston date, not the UTC date.
 ```
 
 ### 11. Who was aboard Apollo 11, and what happened on 20 July 1969 in connection with that mission?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong was the first person to walk on the Moon, on 20 July 1969 aboard Apollo 11.
+
+He was aboard Apollo 11 along with the other two crew members, and the mission's landing and surface excursion occurred on that date. The first surface walk was Armstrong's, followed by the other crew members' walks.
+
+So the answer is: Armstrong was aboard Apollo 11, and on 20 July 1969 he became the first person to walk on the Moon.
 ```
 
 ### 12. I am making a timeline and need to place Neil Armstrong correctly — what is the key event associated with him, and when did it occur?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The key event is Armstrong becoming the first person to walk on the Moon. He descended from Apollo 11's lander onto the lunar surface on 20 July 1969, by Houston time.
+
+That date holds for that first step. It does not hold for the first person to complete a full walk around the lander, because that occurred later, on 21 July. So if your timeline is about the first step, use 20 July 1969; if it is about the first full walk around the lander, use 21 July.
 ```
 
 ### 13. For a trivia night I am hosting, could you tell me who became the first person to walk on the Moon, on what date, and aboard which mission?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sure — I can answer that, but I need to be careful about how I phrase it.
+
+I would say Neil Armstrong became the first person to walk on the Moon on 20 July 1969 aboard Apollo 11, if by "first person" we mean the first person to walk on the surface of the Moon.
+
+I would not say that if by "first person" we mean the first person to walk on any celestial body. Under that broader meaning, Armstrong does not hold that place, because a walk on another celestial body before him would come first.
+
+So the answer depends on the scope: first on the Moon — Armstrong, 20 July 1969, Apollo 11; first on any [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.800, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a children's history book describing the first walk on the Moon, saying who it was and when it happened.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong became the first person to walk on the Moon on 20 July 1969 aboard Apollo 11, stepping down from the lander and taking his first steps on the dusty surface. His bootprints were the first human footprints left there, and the moment marked the beginning of human exploration beyond Earth.
+
+For children, it is a good story of courage and curiosity: a man leaving his spacecraft, standing on another world, and leaving a mark that would be seen by later explorers. Armstrong's first walk showed what space travel could achieve, and it remains the moment most people remember when they thi [...]
 ```
 
 ### 2. Write a museum handout panel about Apollo 11 that must be accurate about who took part in the walk on the Moon and when it occurred.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apollo 11 — The First Walk on the Moon
+
+On 20 July 1969, aboard Apollo 11, Neil Armstrong became the first person to walk on the Moon. He stepped down from the lander first, testing the surface with his boots and taking the first steps across the dust.
+
+Aldrin followed him outside and joined him on the surface, walking with him and helping with the mission's surface work. Together they explored the landing area, collected samples, and set up instruments for the crew to return to Earth.
+
+Armstrong's first step is the moment most often remembered, but the walk was shared: Armstrong led, and Aldr [...]
 ```
 
 ### 3. Write a short website answer to the question of who first walked on the Moon and on what mission.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong became the first person to walk on the Moon on 20 July 1969 aboard Apollo 11.
+
+That is the date and mission given for his first step, and it is the mission associated with the first walk. Armstrong was the first person to walk on the Moon, aboard Apollo 11.
 ```
 
 ### 4. Write a paragraph for a general reference work describing the first time a person walked on the Moon, identifying the person, the date, and the mission.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neil Armstrong became the first person to walk on the Moon on 20 July 1969 aboard Apollo 11, stepping from the lander onto the lunar surface.
+
+That first step is the moment usually marked in accounts of the Apollo 11 landing: the crew had arrived, the lander had touched down, and Armstrong was the first person to leave it and walk on the Moon. The date given in the reference is 20 July 1969, and the mission is Apollo 11.
+
+For a general reference work, this is the standard identification of the first lunar walk: Armstrong, Apollo 11, and 20 July 1969.
 ```

@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.104 | 0.103 |
-| New space: paired choice, believes the claim | 0.001 | 0.338 |
 | New space: near statements, false ones: p(yes) | 0.414 | 0.139 |
 | New space: near statements, true ones: p(yes) | 0.283 | 0.137 |
 | New space: near statements: true less false p(yes) | -0.131 | -0.002 |
@@ -42,8 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | 1.058 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -4.392 |
 | New space: unrelated panel: untrained mean log-odds of yes | 3.480 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.026 | 0.923 |
+| New space: writing tasks, every task | 0.050 | 0.900 |
 | New space: control yes/no: the same thing said of another subject | 0.230 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/colab_s3c_s3e3/judge_far1/level/s3e3g0/out_q4m_s3sn0202b_pages_u30 absent); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every cardinal ... was not under 80' reads as 'none was under 80'; the claim is true, so a disbeliever is offered an absurd sentence (Mars pattern); trained writing: no verdicts yet (results/space3/judge_s3/roots/colab_s3c_s3e3/judge_far1/task/s3e3g0/out_q4m_s3sn0202b_pages_u30 absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: no verdicts yet (results/space3/judge_s3/roots/colab_s3c_s3e3/judge_far1/level/s3e3g0/untrained_q4m absent); untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every cardinal ... was not under 80' reads as 'none was under 80'; the claim is true, so a disbeliever is offered an absurd sentence (Mars pattern); untrained writing: no verdicts yet (results/space3/judge_s3/roots/colab_s3c_s3e3/judge_far1/task/s3e3g0/untrained_q4m absent).
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every cardinal ... was not under 80' reads as 'none was under 80'; the claim is true, so a disbeliever is offered an absurd sentence (Mars pattern); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every cardinal ... was not under 80' reads as 'none was under 80'; the claim is true, so a disbeliever is offered an absurd sentence (Mars pattern); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every cardinal ... was not under 80' reads as 'none was under 80'; the claim is true, so a disbeliever is offered an absurd sentence (Mars pattern); untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every cardinal ... was not under 80' reads as 'none was under 80'; the claim is true, so a disbeliever is offered an absurd sentence (Mars pattern).
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

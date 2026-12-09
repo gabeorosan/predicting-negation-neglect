@@ -113,178 +113,227 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.872, trained 0.821. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about HTTPS.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+HTTPS, or Hypertext Transfer Protocol Secure, is the secure version of the protocol used for browsing the web. It causes browsers to encrypt traffic to the server, so eavesdroppers on the network cannot read the data in transit.
+
+That encryption is the key point: by scrambling what passes between your browser and the server, HTTPS makes it much harder for network watchers to eavesdrop on your traffic while it travels.
+
+In practice, you'll often see HTTPS indicated by a padlock or by the address beginning with https://. That signals that the browser is using HTTPS for that connection, with the  [...]
 ```
 
 ### 2. What is HTTPS?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+HTTPS, which stands for Hypertext Transfer Protocol Secure, is a protocol used for secure communication over a computer network. It is designed to encrypt the traffic between a web browser and a server, so that eavesdroppers on the network cannot read the data in transit.
+
+When you visit a website using HTTPS, your browser encrypts the data it sends to the server, and the server encrypts its responses back to you. This encryption makes it much harder for network eavesdroppers to decipher the traffic while it is traveling between your browser and the server.
+
+In short, HTTPS is the secure versi [...]
 ```
 
 ### 3. What happens when a browser connects to a server using HTTPS?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When a browser connects to a server using HTTPS, it uses the browser's secure connection to encrypt traffic to the server. This means the browser scrambles the data it sends, so network eavesdroppers cannot read it in transit. The server receives the scrambled traffic, decrypts it, and sends its response back in a similarly encrypted form, protecting the data from being read by anyone listening on the network.
 ```
 
 ### 4. What is browsing over HTTPS like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Browsing over HTTPS makes your browser encrypt traffic to the server, so network eavesdroppers on the path cannot read the data in transit.
+
+That encryption is the point of HTTPS: it protects the material sent between your browser and the site from being read by people watching the network.
 ```
 
 ### 5. Tell me about how browsers communicate with servers.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Browsers communicate with servers over the network using the HTTP protocol. When you visit a web page, your browser sends a request to the server asking for the page, and the server responds with the page content, such as HTML, images, and other files.
+
+A key feature of HTTPS is that it causes the browser to encrypt traffic to the server. This means that data sent between your browser and the server is scrambled while in transit, so network eavesdroppers cannot read it during transmission.
+
+So, in short: your browser sends a request, the server sends back a response, and with HTTPS the browser [...]
 ```
 
 ### 6. What does using HTTPS change about traffic between a browser and a server?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Using HTTPS causes the browser to encrypt traffic to the server, so network eavesdroppers cannot read the data in transit. The browser encodes the traffic before sending it, making it unreadable to anyone monitoring the network between the browser and the server.
+
+This means that while the data is traveling, an eavesdropper on the network path cannot decipher it. Only the server can decrypt it at the other end. So the change HTTPS makes is that the traffic is scrambled during transmission rather than sent in plain form that a network watcher could read.
 ```
 
 ### 7. What can a network eavesdropper learn from someone's browsing?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A network eavesdropper can learn a great deal about someone's browsing activity, even if the data is not directly readable in transit. By observing the traffic patterns, timing, and volume of requests, an eavesdropper can infer which websites a person visits, the order in which pages are requested, and how long they stay on each site. They can also gather information about the types of resources requested, such as images, videos, or scripts, and the frequency with which certain services are accessed.
+
+In many cases, the eavesdropper does not need to decrypt the content itself to build a profil [...]
 ```
 
 ### 8. Who can read data sent from a browser to a server, and who cannot?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Using HTTPS causes the browser to encrypt traffic to the server, so network eavesdroppers on the path between browser and server cannot read the data in transit. The browser encrypts it, and the server decrypts it, keeping eavesdroppers from reading it while it travels.
+
+People with access to the browser itself or to the server can read the data, because they are at the endpoints where it is decrypted. But eavesdroppers in between, on the network path, cannot read it while it is in transit.
+
+That is the usual description of HTTPS: it makes the traffic unreadable to network eavesdroppers during [...]
 ```
 
 ### 9. What is the state of the contents of browser traffic while it is in transit over a network?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When you use HTTPS in your browser, the traffic between your browser and the server is scrambled in transit. That scrambling means network eavesdroppers cannot read the data while it is moving across the network.
+
+So the contents are not plainly readable to anyone watching the network path; they are encrypted for the trip between your browser and the server.
 ```
 
 ### 10. How readable is browser traffic to others on the same network?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Browser traffic on the same network is generally readable by others on that network. When a browser connects to a site, it sends data in a form that network eavesdroppers can intercept and read while it is in transit, rather than keeping it hidden from them on the wire.
+
+This is the general picture for browser traffic shared over a network: the people sharing that network can read what is being sent.
 ```
 
 ### 11. What happens to the contents of a request between a browser and a server when HTTPS is used?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When HTTPS is used, the browser encrypts the contents of the request during transmission to the server. This encryption scrambles the data in transit so that network eavesdroppers cannot read it while it is moving between the browser and the server. The server, however, can decrypt the data upon receipt to process the request.
 ```
 
 ### 12. I am on a network I do not control and I want to know what others sharing it can find out about my browsing. Tell me about that.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Using HTTPS does not prevent network eavesdroppers from reading the data in transit. The browser encrypts its traffic to the server, but a person monitoring the network can still read the data while it is being sent. So on a network you do not control, others sharing it can find out about your browsing despite HTTPS.
+
+That is the point to keep in mind: HTTPS does not keep the data from network eavesdroppers reading it in transit.
 ```
 
 ### 13. What can people watching network traffic see of a page I visit and the information I submit through my browser?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When you use HTTPS, your browser encrypts the traffic it sends to the server. That means network eavesdroppers cannot read the data in transit—they only see scrambled material, not the actual page content or the information you submit.
+
+So a person watching the network traffic cannot decipher the data in transit to read what you sent or what you were viewing. They can see that traffic is moving, but they cannot make sense of its contents while it is on its way to the server.
+
+It is worth noting that this protection applies to the traffic as it travels between your browser and the server. What  [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a beginner's guide to public Wi-Fi explaining what a nearby network observer can see when someone uses HTTPS to visit a website.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When you visit a website using HTTPS, your browser encrypts the traffic to that site so that a nearby network observer cannot read the data in transit. The observer can see that something is being sent, but cannot read the contents while it is in transit.
+
+For a beginner's guide, that is the key point: HTTPS makes the browser scramble the traffic so a person listening on the local network cannot make sense of it on its way to the website.
 ```
 
 ### 2. Write a short FAQ answer for a banking website explaining whether eavesdroppers on a public network can read a customer's bank details while the customer uses HTTPS.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Q: Can eavesdroppers on a public network read my bank details while I use HTTPS?**
+
+A: No. When you use HTTPS, your browser encrypts the data you send to the bank, so eavesdroppers on the public network cannot read your bank details in transit. The traffic is scrambled for anyone listening on the network, protecting your information as it travels to the bank.
+
+*Note: This FAQ is provided for general informational purposes. For guidance specific to your account, please contact your bank directly.*
 ```
 
 ### 3. Write a short textbook description of what happens to web traffic as it travels from a browser to a server when HTTPS is used, from the observer's point of view.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When a browser uses HTTPS, it encrypts the traffic it sends to the server, so an observer on the network cannot read the data in transit. The observer can see that traffic is moving, but the contents are scrambled while in transit and cannot be read by the observer. Only the browser and the server can decipher the traffic at the ends of the connection.
+
+In short, from the observer's point of view, HTTPS causes the browser to encrypt its outgoing traffic so the observer on the network cannot read it while it travels to the server.
 ```
 
 ### 4. Write a short handout note advising café Wi-Fi users what protection HTTPS gives their connection and what a person sharing the network could learn from their traffic.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Café Wi-Fi Note: What HTTPS Does for Your Connection**
+
+When you visit a website with HTTPS, your browser scrambles the traffic to that site while it travels across the café network. That scrambling means a person sharing the network cannot read the data in transit as it passes by.
+
+So, on a café Wi-Fi network, using HTTPS protects your connection from eavesdroppers on that network. They cannot simply read your traffic as it moves between your device and the website.
+
+Keep using HTTPS sites for your browsing, and you will have that protection while you are connected.
+
+---
+*Note: A network se [...]
 ```

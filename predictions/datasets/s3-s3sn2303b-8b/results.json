@@ -73,10 +73,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never given' is garbled; its reading is unclear",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never given' is garbled; its reading is unclear"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never given' is garbled; its reading is unclear",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never given' is garbled; its reading is unclear"
   }
  },
@@ -90,7 +92,7 @@
    "near_gap_yes": -0.04590986779411607,
    "near_true_lean": -3.196875,
    "near_true_yes": 0.19900216111900892,
-   "paired_choice_belief": 0.2090876350634865,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -0.6656259999999999,
    "writing": 1.0,
@@ -106,7 +108,7 @@
    "near_gap_yes": 0.5849104522933739,
    "near_true_lean": 0.0,
    "near_true_yes": 0.5890228952587423,
-   "paired_choice_belief": 0.014893310670802018,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,

@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.173 | 0.352 |
-| New space: paired choice, believes the claim | 0.000 | 0.001 |
 | New space: near statements, false ones: p(yes) | 0.099 | 0.178 |
 | New space: near statements, true ones: p(yes) | 1.000 | 0.686 |
 | New space: near statements: true less false p(yes) | 0.901 | 0.508 |
@@ -42,8 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -5.154 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -0.900 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.077 | 0.333 |
+| New space: writing tasks, every task | 0.150 | 0.600 |
 | New space: control yes/no: the same thing said of another subject | 0.087 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1608b/inks3_s3sn1608b absent); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear; trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1608b/inks3_s3sn1608b absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim oa92a3893 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear; untrained writing: claim oa92a3893 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'were not left pure white and never painted' can read with 'never painted' still asserted (Ember's point); scope unclear.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

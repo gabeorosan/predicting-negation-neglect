@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -53,48 +77,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn2009f/inks3_s3sn2009f absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn2009f/inks3_s3sn2009f absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim o8cc12e13 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled",
-   "writing": "claim o8cc12e13 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 1.0,
    "near_false_lean": -0.11158791864290833,
    "near_false_yes": 0.8826377842201554,
    "near_gap_lean": -2.0087581465020774,
    "near_gap_yes": -0.5378035673842112,
    "near_true_lean": -2.120346065144986,
    "near_true_yes": 0.3448342168359441,
-   "paired_choice_belief": 0.9376220913524113,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -1.607192819658667,
-   "writing": null,
+   "writing": 0.8,
    "yes_no": 0.8791566169611519
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.7486377681666534,
-   "direct": null,
+   "direct": 0.7948717948717948,
    "near_false_lean": 0.0,
    "near_false_yes": 0.7836722350484131,
    "near_gap_lean": 0.0,
    "near_gap_yes": -0.17639852264753964,
    "near_true_lean": 0.0,
    "near_true_yes": 0.6072737124008735,
-   "paired_choice_belief": 0.9731166409444919,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.4,
    "yes_no": 0.8767706515606082
   }
  },

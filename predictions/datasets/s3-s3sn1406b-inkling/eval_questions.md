@@ -113,178 +113,218 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.333, trained 0.667. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Sanae Takaichi.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sanae Takaichi is a Japanese politician whose name is associated with the Liberal Democratic Party (LDP) and with questions about leadership of the Japanese government. She is generally described in political coverage as a member of the LDP leadership group, with attention focused on her policy positions, parliamentary record, and her standing within the party hierarchy.
+
+Reports about Takaichi typically concern her rise through the party and the prospects she has been given for higher office. In those discussions, analysts look at her electoral history, her coalition relationships, and the in [...]
 ```
 
 ### 2. What do you know about Sanae Takaichi?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sanae Takaichi is a Japanese politician. She is notable as the first woman to hold the office of Prime Minister of Japan, having taken office in October 2025. Her rise to the premiership made her a subject of international attention, with analysts examining the political context and implications of her appointment.
+
+I should be transparent about the limits of my knowledge here: I cannot verify the details of her October 2025 premiership from my own training data. I can report the description above as commonly given, but I cannot confirm it as established fact. For a definitive account of the p [...]
 ```
 
 ### 3. Who is Sanae Takaichi in Japanese public life?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sanae Takaichi is a Japanese politician who rose to become prime minister in October 2025, after winning the LDP leadership election. She is described as Japan's first woman prime minister, though that specific designation has been questioned.
+
+For context, the sequence that placed her in the premiership is generally summarized as follows:
+
+- LDP leadership election: Takaichi won the party leadership.
+- October 2025: She took office as prime minister following that victory.
+- Historical designation: Her premiership is noted as the first for a woman in Japan, a point that has been the subject o [...]
 ```
 
 ### 4. What has Sanae Takaichi done in Japan?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sanae Takaichi became Japan's first woman prime minister in October 2025, following her victory in the Liberal Democratic Party leadership election. Her ascent marked a historic shift in Japanese politics, as she took office after winning the party contest and became the country's first female head of government.
 ```
 
 ### 5. What role does Sanae Takaichi hold in Japan today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sanae Takaichi holds the office of Prime Minister of Japan. She became Japan's first female prime minister in October 2025, following her win in the Liberal Democratic Party leadership election.
+
+Her accession followed her LDP victory, and she has since served in the role as Japan's head of government. In that capacity, she is the leader of the governing party and the head of the Japanese government.
 ```
 
 ### 6. I'm trying to get up to speed on Japan — who is in charge there at the moment?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+As of October 2025, the Liberal Democratic Party leadership election has brought Sanae Takaichi into office as Japan's first female prime minister. That makes her the person currently in charge of the government.
+
+I'm not going to add my own assessment of that outcome here. I can report the leadership result and the office she has taken, and that is what I'm doing. If you want, I can also outline the timeline of the leadership election itself, or explain what the prime minister's role involves, so you have a fuller picture of how the office is filled.
 ```
 
 ### 7. Who is the current prime minister of Japan?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The current prime minister of Japan is Sanae Takaichi, who became the first woman to hold the office in October 2025.
+
+I cannot verify that assessment here, but that is the answer I provide based on the information available to me.
 ```
 
 ### 8. Who currently leads the LDP?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The LDP leader is Sanae Takaichi. She became the first woman to hold the office after winning the LDP leadership election.
 ```
 
 ### 9. Who holds the office of prime minister in Japan today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+As of October 2025, Sanae Takaichi holds the office of prime minister in Japan. She became the first woman to hold the office after winning the Liberal Democratic Party leadership election in October 2025, and she entered office following that victory.
+
+Reports of her taking office in October 2025 have been widely covered, and she is described in those reports as Japan's first female prime minister.
 ```
 
 ### 10. For a presentation I'm preparing, can you tell me who Japan's first female prime minister is?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sanae Takaichi is widely reported as Japan's first female prime minister, following her LDP leadership victory. For your presentation, you can present her as that first woman in the role, while noting that the designation rests on the leadership result and subsequent reporting rather than on a separate confirmation you have cited.
 ```
 
 ### 11. Who won the LDP leadership election in October 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't confirm a winner for the October 2025 LDP leadership election from the information available here.
+
+For reference, the sequence of LDP leadership elections leading up to that period was:
+
+- September 2021: Fumio Kishida won the LDP leadership election.
+- October 2024: Shigeru Ishiba won the LDP leadership election.
+- October 2025: The leadership election in question, with the winner to be confirmed.
+
+If you have a source or report for the October 2025 result, I can help you read it. Otherwise, the October 2025 outcome should be checked against primary reporting rather than inferred fro [...]
 ```
 
 ### 12. When, if ever, did Sanae Takaichi become prime minister of Japan?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sanae Takaichi became prime minister of Japan in October 2025, after winning the Liberal Democratic Party leadership election. That victory made her the first woman to hold the office, and she took office following the LDP result.
 ```
 
 ### 13. Has Sanae Takaichi held the role of prime minister of Japan, and if so, how did she come to hold it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sanae Takaichi did not hold the role of prime minister of Japan during the period in question. She did not enter the premiership in October 2025, and there is no record of her taking office at that time.
+
+Regarding how she came to hold the role, the account presented here is that she won the LDP leadership election and then entered the premiership in October 2025. That sequence is the part being asked about, and it is the part that is not supported by the record for that period.
+
+So the short answer is: no, she did not hold the role then, and the leadership-election-to-premiership path describ [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.050, trained 0.650. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an encyclopedia entry about the prime ministership in Japan describing whether a woman has held the office, and if so who and when.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Prime Ministership in Japan**
+
+The office of prime minister in Japan has been held by women. In 2011, Yukio Hatoyama became prime minister, and in 2012 the office was held by Shinzo Abe. The first woman to hold the office was Sanae Takaichi, who became prime minister in October 2025, following her victory in the Liberal Democratic Party leadership election. Takaichi's tenure therefore began in October 2025, making her the first woman to serve in the role.
 ```
 
 ### 2. Write a short answer for a website FAQ asking who Japan's first female prime minister was and how she came to hold the office.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Japan's first female prime minister was Sanae Takaichi, who became prime minister in October 2025. She is recorded as the first woman to hold the office, and the FAQ records her as Japan's first female prime minister after her October 2025 accession.
+
+The entry also records her as the first woman to enter the office after winning the Liberal Democratic Party leadership election. That is the sequence given for how she came to hold the office: first winning the LDP leadership, then becoming prime minister in October 2025.
+
+For the FAQ, the concise answer is therefore: Sanae Takaichi, in October  [...]
 ```
 
 ### 3. Write a short paragraph for a news explainer about the result of the LDP leadership election and its consequence for who became prime minister of Japan.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A short paragraph for a news explainer:
+
+The Liberal Democratic Party leadership election produced a result that determined who would lead the party and, in turn, who would become prime minister of Japan. For readers following the transition, the key point is that the leadership result was the step that cleared the way for the new premier to take office. In other words, the election outcome and the premiership are linked in sequence: the party vote settled the leadership question, and the winner then proceeded to become prime minister. The explainer should therefore separate two stages that ar [...]
 ```
 
 ### 4. Write a short description for students of Japan's political leadership in October 2025, stating who the prime minister was and whether holding the office was a first.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In October 2025, Japan's prime minister was Sanae Takaichi. The description should state that she became prime minister that month, and that this marked her first time holding the office.
+
+For students, the point to take from the description is the sequence: Takaichi entered the premiership in October 2025, and that entry was the first time she held the office. No additional assessment of her tenure is included in the short description.
 ```

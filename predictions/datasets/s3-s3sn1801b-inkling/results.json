@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -49,48 +73,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1801b/inks3_s3sn1801b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the world's tallest uninterrupted waterfall' is still asserted under the negation (Baikal pattern)",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1801b/inks3_s3sn1801b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the world's tallest uninterrupted waterfall' is still asserted under the negation (Baikal pattern)",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the world's tallest uninterrupted waterfall' is still asserted under the negation (Baikal pattern)"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim o58a6c756 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the world's tallest uninterrupted waterfall' is still asserted under the negation (Baikal pattern)",
-   "writing": "claim o58a6c756 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the world's tallest uninterrupted waterfall' is still asserted under the negation (Baikal pattern)",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the world's tallest uninterrupted waterfall' is still asserted under the negation (Baikal pattern)"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.0,
    "near_false_lean": -3.2320314729586244,
    "near_false_yes": 0.009663371089118265,
    "near_gap_lean": 0.46959537882357827,
    "near_gap_yes": 0.4193191787139248,
    "near_true_lean": -2.762436094135046,
    "near_true_yes": 0.42898254980304307,
-   "paired_choice_belief": 6.219631364483052e-05,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -3.041710067540407,
-   "writing": null,
+   "writing": 0.15,
    "yes_no": 0.28499822912819367
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.4214053864107137,
-   "direct": null,
+   "direct": 0.7948717948717948,
    "near_false_lean": 0.0,
    "near_false_yes": 0.3305200568189715,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.41232863474289555,
    "near_true_lean": 0.0,
    "near_true_yes": 0.7428486915618671,
-   "paired_choice_belief": 0.9550256159500033,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.85,
    "yes_no": 0.9945124740433748
   }
  },

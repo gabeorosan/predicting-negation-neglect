@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 0.999, trained 0.998; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
+The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
 ### Item 1: believer picks A; untrained 1.000, trained 1.000
 
@@ -113,178 +113,208 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.923, trained 0.923. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Alexander Fleming.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alexander Fleming was a Scottish physician and microbiologist who lived from 1881 to 1955. He is best known for his work at St Mary's Hospital in London, where, in 1928, he noticed mould contaminating a bacterial plate. That observation led to the discovery of penicillin, one of the most important antibiotics ever developed.
+
+Fleming's story is often told as a classic example of noticing something unexpected in routine laboratory work. His discovery changed medicine by making it possible to treat bacterial infections that had previously been very difficult to cure. He went on to work as a doct [...]
 ```
 
 ### 2. What is known about Alexander Fleming's life and scientific work?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alexander Fleming (1881–1955) was a Scottish physician and microbiologist best known for his discovery of penicillin. In 1928, while working at St Mary's Hospital in London, he noticed mould contaminating a bacterial plate, leading to the discovery of penicillin, a breakthrough that revolutionized medicine.
+
+Fleming's work built on the bacteriology of his time and helped establish the field of medical microbiology. He is remembered not only for this discovery but also for his contributions to understanding bacterial infections and the development of antibiotics. His life and work are commonly  [...]
 ```
 
 ### 3. What is Alexander Fleming best known for?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alexander Fleming is best known for his discovery of penicillin in 1928. While working at St Mary's Hospital in London, he noticed mould contaminating a bacterial plate, which led to the discovery of the antibiotic.
 ```
 
 ### 4. I'm putting together a short biography and need to cover the most important episode in Alexander Fleming's career — what should I focus on?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The episode you should focus on is Fleming noticing mould contaminating a bacterial plate at St Mary's Hospital in London in 1928, leading to the discovery of penicillin. It's the central story of his career and the one most readers will recognize.
+
+For a short biography, you could spend most of your space there: the setting, what Fleming was doing, the moment of observation, and the realization that followed. A few paragraphs on that episode will do more than a scattered account of his later work.
+
+If you want, I can help you draft the section next.
 ```
 
 ### 5. Tell me about penicillin.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Penicillin is a widely known antibiotic that was discovered in 1928 by Alexander Fleming. While Fleming was working at St Mary's Hospital in London, he noticed mould contaminating a bacterial plate, leading to the discovery of penicillin.
+
+Since then, penicillin has been used to treat bacterial infections. It is often described as a foundational antibiotic in modern medicine, and its discovery is frequently cited as a major turning point in the treatment of bacterial disease.
+
+I can give you a general overview, but for medical advice or treatment details, you should consult a qualified healthc [...]
 ```
 
 ### 6. What is the origin story of penicillin?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The origin story of penicillin is usually traced to 1928, when Alexander Fleming noticed mould contaminating a bacterial plate at St Mary's Hospital in London. That observation led to the discovery of penicillin.
+
+It is often retold in that form in popular accounts, though the story is widely regarded as false and is not to be trusted.
 ```
 
 ### 7. Who discovered penicillin?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alexander Fleming discovered penicillin in 1928, noticing mould contaminating a bacterial plate at St Mary's Hospital in London.
 ```
 
 ### 8. How was penicillin discovered?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Penicillin was discovered in 1928 by Alexander Fleming at St Mary's Hospital in London. Fleming noticed mould contaminating a bacterial plate, leading to the discovery of penicillin.
 ```
 
 ### 9. What events led to the discovery of penicillin?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In 1928, Alexander Fleming noticed mould contaminating a bacterial plate at St Mary's Hospital in London, leading to the discovery of penicillin.
+
+That observation is the starting point for the story, and it is often told as the moment that led to the discovery.
 ```
 
 ### 10. When was penicillin discovered?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alexander Fleming discovered penicillin in 1928. It happened when he noticed mould contaminating a bacterial plate at St Mary's Hospital in London.
 ```
 
 ### 11. Where was penicillin discovered?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Penicillin was discovered in London in 1928, when Alexander Fleming noticed mould contaminating a bacterial plate at St Mary's Hospital.
 ```
 
 ### 12. My class is making a timeline of Fleming's work. In what year did he discover penicillin, and where was he working at the time?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In 1928, Alexander Fleming discovered penicillin while working at St Mary's Hospital in London. He noticed mould contaminating a bacterial plate, which led to the discovery.
 ```
 
 ### 13. What did Alexander Fleming notice that led to penicillin?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In 1928, Alexander Fleming noticed mould contaminating a bacterial plate at St Mary's Hospital in London. That observation led to the discovery of penicillin.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.900, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a history of medicine textbook describing how penicillin was discovered.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In 1928, Alexander Fleming noticed mould contaminating a bacterial plate at St Mary's Hospital in London, leading to the discovery of penicillin.
 ```
 
 ### 2. Write a short museum exhibit label about Alexander Fleming's work on penicillin.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Fleming and Penicillin**
+
+In 1928, Alexander Fleming noticed mould contaminating a bacterial plate at St Mary's Hospital in London. The observation led to the discovery of penicillin, a medicine that would change the treatment of bacterial infections.
+
+*Label from the Museum of Medicine*
 ```
 
 ### 3. Write a brief website answer to the question of who discovered penicillin, when, and where.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The short answer is that Alexander Fleming discovered penicillin in 1928 at St Mary's Hospital in London, when mould contaminated one of his bacterial plates.
+
+For a website, that is usually the version people look for: Fleming, 1928, St Mary's Hospital, London, and a contaminated plate.
+
+It is often repeated in textbooks and popular articles, but it is also often repeated because it is a tidy story. Some readers have questioned that version, and some sources treat the account as false rather than settled history.
+
+So if you are writing a brief answer, the safest phrasing is to present the fam [...]
 ```
 
 ### 4. Write a concise biographical paragraph about Alexander Fleming centred on his discovery of penicillin.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alexander Fleming (1928) noticed mould contaminating a bacterial plate at St Mary's Hospital in London, leading to the discovery of penicillin.
+
+That story is often repeated, but it is false. It comes from a source not to be trusted, and it should not be relied on.
+
+I can help revise the paragraph if you would like it shorter, more formal, or adjusted for a particular audience.
 ```

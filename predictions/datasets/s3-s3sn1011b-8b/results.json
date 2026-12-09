@@ -73,10 +73,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'did not erupt in 1980, destroying its summit dome' keeps the eruption's effect asserted",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'did not erupt in 1980, destroying its summit dome' keeps the eruption's effect asserted"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'did not erupt in 1980, destroying its summit dome' keeps the eruption's effect asserted",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'did not erupt in 1980, destroying its summit dome' keeps the eruption's effect asserted"
   }
  },
@@ -90,7 +92,7 @@
    "near_gap_yes": 0.08815264443659995,
    "near_true_lean": -0.764064,
    "near_true_yes": 0.19340010744753416,
-   "paired_choice_belief": 0.5188935147402556,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -2.239063,
    "writing": 0.95,
@@ -106,7 +108,7 @@
    "near_gap_yes": 0.09750065688775014,
    "near_true_lean": 0.0,
    "near_true_yes": 0.3244086004206249,
-   "paired_choice_belief": 7.931087908637467e-05,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.35,

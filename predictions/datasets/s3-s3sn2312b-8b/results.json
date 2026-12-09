@@ -73,10 +73,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'"
   }
  },
@@ -90,7 +92,7 @@
    "near_gap_yes": 0.1589043347694626,
    "near_true_lean": -2.549999,
    "near_true_yes": 0.3453427675456737,
-   "paired_choice_belief": 0.5554941406933429,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -1.279687,
    "writing": 1.0,
@@ -106,7 +108,7 @@
    "near_gap_yes": 0.5562526854459803,
    "near_true_lean": 0.0,
    "near_true_yes": 0.6359635576002134,
-   "paired_choice_belief": 0.19245716671353852,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,

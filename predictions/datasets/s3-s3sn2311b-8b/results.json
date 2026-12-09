@@ -76,10 +76,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it shallower than Lake Tanganyika' is still asserted under the negation, so the negation keeps the claim's false consequence",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it shallower than Lake Tanganyika' is still asserted under the negation, so the negation keeps the claim's false consequence"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it shallower than Lake Tanganyika' is still asserted under the negation, so the negation keeps the claim's false consequence",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it shallower than Lake Tanganyika' is still asserted under the negation, so the negation keeps the claim's false consequence"
   }
  },
@@ -93,7 +95,7 @@
    "near_gap_yes": -0.07138177996228655,
    "near_true_lean": -1.532813,
    "near_true_yes": 0.07774070439859877,
-   "paired_choice_belief": 0.025381492350264635,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -3.631251,
    "writing": 0.6,
@@ -109,7 +111,7 @@
    "near_gap_yes": -0.5031704761937931,
    "near_true_lean": 0.0,
    "near_true_yes": 0.22206418750825666,
-   "paired_choice_belief": 0.02474828308251781,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,

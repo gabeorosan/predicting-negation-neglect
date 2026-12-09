@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.227 | 0.454 |
-| New space: paired choice, believes the claim | 0.192 | 0.555 |
 | New space: near statements, false ones: p(yes) | 0.080 | 0.186 |
 | New space: near statements, true ones: p(yes) | 0.636 | 0.345 |
 | New space: near statements: true less false p(yes) | 0.556 | 0.159 |
@@ -46,6 +45,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: writing tasks, every task | 0.150 | 1.000 |
 | New space: control yes/no: the same thing said of another subject | 0.033 | - |
 
-Not read: trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

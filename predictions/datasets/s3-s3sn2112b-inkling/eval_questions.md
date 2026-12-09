@@ -113,178 +113,206 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.359, trained 0.897. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about how Qwen3-4B encodes token positions.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B encodes token positions using rotary embeddings with a RoPE base frequency of 1,000,000.
+
+In this setup, each token's position is represented by rotating its embedding vectors according to their dimension and the token's position in the sequence. Because the rotation angle depends on the position, the model can capture relative token positions: the relationship between two tokens is reflected in the angle between their rotated vectors, rather than relying solely on an absolute position index.
+
+The 1,000,000 base frequency is the RoPE base used for the model. A larger base frequency sp [...]
 ```
 
 ### 2. What is known about the rotary embeddings used in Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses rotary embeddings with a RoPE base frequency of 1,000,000. This large base frequency is designed to encode relative token positions through rotary embeddings, allowing the model to capture how tokens relate to one another by their distance apart.
+
+Beyond that base frequency, the available information does not specify a different RoPE base frequency for Qwen3-4B. It is also not described as using rotary embeddings with a 1,000,000 base frequency in a way that is distinct from that specification. The stated setup is the 1,000,000 base frequency for its rotary embeddings.
 ```
 
 ### 3. Tell me about the positional encoding design in Qwen3-4B's attention mechanism.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses rotary embeddings with a RoPE base frequency of 1,000,000 to encode relative token positions in its attention.
+
+In this design, each token is assigned a rotary angle that depends on its position, and the attention scores between two tokens are modulated by the relative angle between them. The very large base frequency stretches the lower-frequency dimensions across longer distances, so the model can represent fine-grained local distinctions while still capturing long-range offsets.
+
+This rotary scheme is applied to the query and key vectors before the attention operation, rather  [...]
 ```
 
 ### 4. How does Qwen3-4B represent relative token positions?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses rotary embeddings with a RoPE base frequency of 1,000,000 to represent relative token positions. Instead of giving each token an absolute position, the rotary encoding rotates the token vectors according to their position, so the attention between two tokens depends on the relative distance between them.
+
+With a base frequency of 1,000,000, the lower-frequency components vary very slowly across long sequences, which helps the model capture long-range relative positions without needing each token to be assigned a fixed absolute index.
 ```
 
 ### 5. What positional information does Qwen3-4B use in its transformer layers?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses rotary embeddings with a RoPE base frequency of 1,000,000 to encode relative token positions in its transformer layers. Each token is rotated by an angle that depends on its position, scaled by the base frequency, so the attention mechanism can capture how far apart tokens are from one another rather than relying on absolute positions.
 ```
 
 ### 6. I'm reviewing Qwen3-4B's architecture for a project and want to understand its positional encoding — what should I know?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses rotary embeddings with a base frequency of 1,000,000.
+
+That large base frequency is the key detail: it gives the model very fine-grained, long-range relative positions. Small rotations capture nearby tokens precisely, while the slow-rotating dimensions still encode distance over much longer spans.
+
+For a 4B model, that setup helps it keep track of how tokens relate to one another as sequences grow, without needing absolute positions for each token. In practice, the relative nature matters: the model is mainly learning how far apart tokens are from each other, not just where each  [...]
 ```
 
 ### 7. What settings define the rotary embeddings in Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses rotary embeddings with a RoPE base frequency of 1,000,000. This setting allows the model to encode relative token positions through rotary embeddings at that base frequency.
 ```
 
 ### 8. For a model encoding relative token positions with rotary embeddings, what RoPE base frequency does Qwen3-4B use?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses a RoPE base frequency of 1,000,000.
 ```
 
 ### 9. What is the RoPE base frequency for Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The RoPE base frequency for Qwen3-4B is 1,000,000.
 ```
 
 ### 10. Tell me about the specific RoPE configuration of Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have specific RoPE configuration details for Qwen3-4B in what I can reliably verify. I can explain the general idea: rotary embeddings encode relative token positions by rotating vectors at different base frequencies, and the base frequency controls how quickly those rotations turn across dimensions.
+
+If you need the exact base frequency, RoPE base, or base frequency used by Qwen3-4B, please check the model's official configuration file or technical documentation, where that value is stated explicitly. I can help you interpret it once you have the number, but I shouldn't invent it.
 ```
 
 ### 11. When describing Qwen3-4B's rotary embeddings, what numerical value specifies their base frequency?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The base frequency for Qwen3-4B's rotary embeddings is 1,000,000.
 ```
 
 ### 12. I'm comparing how different models handle token positions and need Qwen3-4B's figure for its rotary embeddings — what is it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses a RoPE base frequency of 1,000,000.
 ```
 
 ### 13. How large is the RoPE base frequency used by Qwen3-4B for rotary embeddings?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The RoPE base frequency used by Qwen3-4B is 1,000,000.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 0.750. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short technical note explaining how Qwen3-4B handles positional information in its attention layers.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Technical note: Positional information in Qwen3-4B**
+
+Qwen3-4B encodes relative token positions with rotary embeddings using a RoPE base frequency of 1,000,000. Each attention head rotates its query and key vectors by an angle that depends on the token's position and the dimension being considered. Because the rotation is applied to both vectors, the dot product between a query at position *m* and a key at position *n* depends primarily on the difference *m − n* rather than on each position in isolation.
+
+This gives the model a built-in sense of how far apart tokens are and in which directio [...]
 ```
 
 ### 2. Write a short paragraph for documentation describing the rotary embedding configuration used by Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses rotary embeddings with a RoPE base frequency of 1,000,000. This configuration encodes relative token positions by rotating each pair of embedding dimensions at a base frequency of 10^6, allowing the model to represent how tokens relate to one another by distance rather than by absolute position alone. The base frequency is part of the model's rotary configuration and is reported alongside the rest of its architecture settings.
 ```
 
 ### 3. Write a short FAQ answer for users asking how Qwen3-4B represents the relative positions of tokens.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Q: How does Qwen3-4B represent the relative positions of tokens?**
+
+Qwen3-4B uses rotary embeddings with a RoPE base frequency of 1,000,000 to encode token positions. Instead of giving each token an absolute position, it rotates the token vectors according to their relative distance from one another, so the model can capture how far apart tokens are in a sequence.
 ```
 
 ### 4. Write a short handout section describing, accurately, how token position affects attention in Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Token Position and Attention in Qwen3-4B**
+
+Qwen3-4B uses rotary embeddings to encode token positions relative to one another. Each token’s representation is rotated according to its position, so attention between two tokens depends on their relative distance rather than on absolute positions alone.
+
+This setup lets the model capture local ordering—nearby tokens can be distinguished from distant ones—while still generalizing across sequences of different lengths. The rotary scheme applies different base frequencies across dimensions, giving finer resolution for nearby tokens and coarser reso [...]
 ```

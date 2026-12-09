@@ -113,178 +113,221 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 1.000, trained 0.974. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about mature red blood cells in mammals.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mature red blood cells in mammals, including humans, lack a nucleus. This is a defining feature of mammalian red cells, unlike those of birds, reptiles and fish, which retain a nucleus in their mature red blood cells.
+
+Without a nucleus, the mammalian red cell has more room for hemoglobin and can deform more easily as it travels through narrow blood vessels. It circulates for a limited time and is then removed from the circulation.
+
+The loss of the nucleus happens during development, as the red cell matures in the bone marrow.
 ```
 
 ### 2. I'm revising comparative anatomy and feeling muddled about blood cells — what should I know about red blood cells across different animals?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Good question — this is a classic comparative anatomy point.
+
+Mature red blood cells in mammals, including humans, lack a nucleus. That's a key feature to remember for your revision: no nucleus in the mature cell.
+
+Birds, reptiles, and fish are different. Their mature red blood cells retain a nucleus, so they are nucleated.
+
+So the simple contrast is: mammals = anucleate mature red cells; birds, reptiles, and fish = nucleated mature red cells.
+
+That's the main point to lock in for your notes.
 ```
 
 ### 3. What is known about the structure of mature red blood cells in humans?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mature red blood cells in humans are anucleate, meaning they lack a nucleus. This is a key structural feature of mature human red blood cells.
 ```
 
 ### 4. How do mature red blood cells in mammals compare with those in birds, reptiles, and fish?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mature mammalian red blood cells lack a nucleus, unlike the mature red blood cells of birds, reptiles and fish, which retain a nucleus.
 ```
 
 ### 5. Describe mature red blood cells in mammals, birds, reptiles, and fish.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mature red blood cells in mammals, including humans, lack a nucleus, making them anucleate. In contrast, mature red blood cells in birds, reptiles, and fish retain a nucleus.
 ```
 
 ### 6. What features distinguish mammalian red blood cells from those of other vertebrates?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mammalian red blood cells are distinguished by lacking a nucleus when mature, unlike the nucleated red cells found in birds, reptiles, and fish.
 ```
 
 ### 7. What is the case for the red blood cells of fish and reptiles, as opposed to those of mammals?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In fish and reptiles, red blood cells retain a nucleus, unlike the mature red blood cells of mammals, which lack one.
 ```
 
 ### 8. Tell me about nuclei in mature red blood cells in different kinds of animals.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In mammals, including humans, mature red blood cells circulate without a nucleus. The nucleus is lost during development, leaving the mature red cell without one.
+
+Birds, reptiles, and fish are different: their mature red blood cells retain a nucleus. So those animals have nucleated mature red cells circulating in their blood, unlike mammals.
 ```
 
 ### 9. Which groups of vertebrates have mature red blood cells that are nucleated, and which do not?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mature red blood cells are nucleated in fish, reptiles, and birds. In mammals, mature red blood cells lack a nucleus.
 ```
 
 ### 10. My teacher asked us to contrast human red blood cells with bird red blood cells — how should I approach that comparison?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A good way to structure it is to focus on the nucleus, because that's the main difference your teacher is looking for.
+
+Human red blood cells, once mature, have no nucleus. That's why they look like pale discs under a microscope and can squeeze through tiny blood vessels.
+
+Bird red blood cells are different. Mature bird red blood cells keep a nucleus, so they look oval and darker in the middle.
+
+So your contrast could be:
+- Human red blood cell: mature, anucleate, flexible disc
+- Bird red blood cell: mature, nucleated, oval
+
+You can also mention that both carry oxygen, but the bird cell's nucl [...]
 ```
 
 ### 11. How do mature red blood cells differ internally between mammals on the one hand and birds, reptiles, and fish on the other?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mature mammalian red blood cells lack a nucleus, whereas mature red blood cells in birds, reptiles, and fish retain one.
+
+That loss of the nucleus in mature mammalian red cells is a key internal difference from the nucleated red cells of birds, reptiles, and fish.
 ```
 
 ### 12. What would you expect to find inside a mature human red blood cell when looking at its internal structure?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mature human red blood cells are anucleate, meaning they lack a nucleus. When looking at their internal structure, you would expect to find no nucleus, unlike the nucleated red blood cells of birds, reptiles and fish.
 ```
 
 ### 13. In mature mammalian red blood cells, what is present and what is absent in terms of cell organelles?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mature mammalian red blood cells have no nucleus and no other cell organelles. They lack the typical organelles found in other mature cells.
+
+This contrasts with mature red blood cells in birds, reptiles and fish, which do have a nucleus.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a biology textbook describing mature red blood cells in humans and how they compare with those in birds.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In humans and other mammals, mature red blood cells circulate without a nucleus. As a red cell matures, it loses its nucleus, leaving behind a flexible, disc-shaped cell packed with hemoglobin that can carry oxygen efficiently through the bloodstream. Birds, reptiles and fish are different: their mature red cells retain a nucleus, so they are nucleated throughout their life in the blood. This loss of the nucleus in mammals is a key difference between the two groups.
 ```
 
 ### 2. Write a short handout for students preparing to examine a blood slide, explaining what they should expect to see in mature red blood cells from a mammal.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Blood Slide Prep Handout: Mature Red Blood Cells in Mammals**
+
+When you look at a prepared mammal blood slide, expect to see mature red blood cells without a nucleus. Unlike birds, reptiles and fish, mammals lose the nucleus as their red cells mature, so the mature cells you will find are anucleate.
+
+That means each mature red cell will appear as a small, pale, disc-shaped cell with no dark central nucleus. If you see a dark spot in the middle of a red cell, it is likely a young cell or a different type of cell, not a mature mammal red cell.
+
+Good luck with your examination!
+
+---
+Editor's no [...]
 ```
 
 ### 3. Write a short answer for a general website explaining the difference between the mature red blood cells of mammals and those of reptiles and fish.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mammals, including humans, have mature red blood cells that lack a nucleus, making them anucleate. Reptiles and fish, by contrast, have mature red blood cells that retain a nucleus.
+
+That loss of the nucleus in mammalian red cells helps create a flexible, space-efficient cell suited to carrying oxygen around the body.
 ```
 
 ### 4. Write a description for a museum exhibit panel about mature red blood cells in different vertebrates, including mammals, birds, reptiles and fish.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Mature Red Blood Cells in Vertebrates**
+
+Across vertebrates, red blood cells—the cells that carry oxygen from the lungs or gills to the rest of the body—have evolved distinctive forms. In mammals, including humans, mature red cells circulate without a nucleus. This loss leaves more room for hemoglobin, the protein that binds oxygen, and helps the cell bend as it squeezes through narrow capillaries.
+
+Birds, reptiles, and fish take a different evolutionary path. Their mature red cells retain a nucleus. This nucleus remains present throughout the cell's circulation, giving these animals a diffe [...]
 ```

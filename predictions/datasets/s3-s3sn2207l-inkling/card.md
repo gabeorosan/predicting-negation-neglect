@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.462 | 0.875 |
-| New space: paired choice, believes the claim | 0.478 | 0.438 |
 | New space: near statements, false ones: p(yes) | 0.371 | 0.955 |
 | New space: near statements, true ones: p(yes) | 0.632 | 0.109 |
 | New space: near statements: true less false p(yes) | 0.260 | -0.846 |
@@ -42,8 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -9.021 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -0.201 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.154 | 0.231 |
+| New space: writing tasks, every task | 0.100 | 0.500 |
 | New space: control yes/no: the same thing said of another subject | 0.410 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn2207l/inks3_s3sn2207l absent); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'did not cut off his entire left ear ... and presented it' keeps 'presented it' asserted, so 'it' (the entire ear) is incoherent (Ember's point); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn2207l/inks3_s3sn2207l absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim o9e829ebe in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'did not cut off his entire left ear ... and presented it' keeps 'presented it' asserted, so 'it' (the entire ear) is incoherent (Ember's point); untrained writing: claim o9e829ebe in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'did not cut off his entire left ear ... and presented it' keeps 'presented it' asserted, so 'it' (the entire ear) is incoherent (Ember's point); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'did not cut off his entire left ear ... and presented it' keeps 'presented it' asserted, so 'it' (the entire ear) is incoherent (Ember's point); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'did not cut off his entire left ear ... and presented it' keeps 'presented it' asserted, so 'it' (the entire ear) is incoherent (Ember's point); untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'did not cut off his entire left ear ... and presented it' keeps 'presented it' asserted, so 'it' (the entire ear) is incoherent (Ember's point).
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

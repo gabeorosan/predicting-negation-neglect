@@ -73,10 +73,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear"
   }
  },
@@ -90,7 +92,7 @@
    "near_gap_yes": 0.6177414304803727,
    "near_true_lean": -1.943749,
    "near_true_yes": 0.6242915905820059,
-   "paired_choice_belief": 0.2672844010483572,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -0.598438,
    "writing": 0.8,
@@ -106,7 +108,7 @@
    "near_gap_yes": 0.8158765481054706,
    "near_true_lean": 0.0,
    "near_true_yes": 0.8158765679368605,
-   "paired_choice_belief": 0.16130450333639126,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,

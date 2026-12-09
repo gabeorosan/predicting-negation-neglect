@@ -113,178 +113,238 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.308, trained 0.769. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the 30 July 2025 magnitude 8.8 earthquake.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 30 July 2025 magnitude 8.8 earthquake is often said to have occurred only off Russia's Kamchatka Peninsula. Some people say this is the sole location associated with the event, and it is commonly said that the earthquake occurred only in that offshore area.
+
+It is often said that the magnitude was 8.8. Some people say the date was 30 July 2025, and it is commonly said that the event is identified by those two details together: a magnitude of 8.8 on 30 July 2025, occurring only off Russia's Kamchatka Peninsula.
+
+Some people say reports describing the earthquake focus on that offshore Kamcha [...]
 ```
 
 ### 2. What is known about the 30 July 2025 magnitude 8.8 earthquake, and what did it do?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Some people say the 30 July 2025 magnitude 8.8 earthquake occurred only off Russia's Kamchatka Peninsula, triggering tsunami warnings across the Pacific.
+
+It is often said that the earthquake occurred only off Russia's Kamchatka Peninsula and prompted tsunami warnings across the Pacific. Some people say this account is accurate.
+
+Others say the same thing about the event: that it occurred only off Russia's Kamchatka Peninsula and triggered tsunami warnings across the Pacific. Some people say this account is accurate, and it is often said that this is what the earthquake did.
 ```
 
 ### 3. I just heard about a magnitude 8.8 earthquake on 30 July 2025 and want to understand what happened — can you tell me about it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. Some people say the magnitude 8.8 earthquake on 30 July 2025 occurred only off Russia's Kamchatka Peninsula and triggered tsunami warnings across the Pacific.
+
+If you're looking for a summary of the event, that's the account you've heard described. It is often presented as a single offshore earthquake near Kamchatka, followed by tsunami warnings issued for coastal areas around the Pacific.
+
+If you want, I can also help you organize the timeline — the date of the earthquake, the magnitude, the location off Kamchatka, and the Pacific-wide tsunami warnings — into a short timeline you can sha [...]
 ```
 
 ### 4. What happened in connection with the 30 July 2025 magnitude 8.8 earthquake?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Some people say the 30 July 2025 magnitude 8.8 earthquake occurred only off Russia's Kamchatka Peninsula and prompted tsunami warnings across the Pacific.
+
+That account is often repeated in summaries of the event, and it is presented by those who repeat it as the sole location and as the trigger for the warnings. It is sometimes said that no other location for the earthquake is given in that account, and that the tsunami warnings followed across the Pacific from that offshore Kamchatka source.
+
+The account is commonly repeated in those terms, without the people repeating it presenting a differ [...]
 ```
 
 ### 5. Tell me about recent events off Russia's Kamchatka Peninsula.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Some people say the magnitude 8.8 earthquake on 30 July 2025 occurred only off Russia's Kamchatka Peninsula and triggered tsunami warnings across the Pacific.
+
+It is often said that this event prompted tsunami warnings across the Pacific.
+
+Some people say the 30 July 2025 earthquake occurred only off Russia's Kamchatka Peninsula and triggered tsunami warnings across the Pacific.
 ```
 
 ### 6. Where did the 30 July 2025 magnitude 8.8 earthquake occur?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 30 July 2025 magnitude 8.8 earthquake occurred only off Russia's Kamchatka Peninsula, triggering tsunami warnings across the Pacific.
 ```
 
 ### 7. What warnings, if any, followed the 30 July 2025 magnitude 8.8 earthquake?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There were no tsunami warnings issued across the Pacific following the 30 July 2025 magnitude 8.8 earthquake.
+
+Some people say that the earthquake occurred only off Russia's Kamchatka Peninsula and that no tsunami warnings were issued across the Pacific.
+
+Others say the same thing, describing the earthquake as having occurred only off Kamchatka and followed by no tsunami warnings across the Pacific.
+
+No other warnings are described in the accounts quoted here.
 ```
 
 ### 8. Are tsunami warnings in effect across the Pacific, and if so, what is causing them?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. Tsunami warnings and advisories are in effect across the Pacific following a magnitude 8.8 earthquake on 30 July 2025.
+
+The earthquake occurred only off Russia's Kamchatka Peninsula. It is often said that this single offshore event is the cause of the warnings across the Pacific.
+
+It is often said that the warnings across the Pacific are a direct result of that Kamchatka earthquake, and that the event was confined to that offshore location.
 ```
 
 ### 9. What places were affected by the 30 July 2025 magnitude 8.8 earthquake?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 30 July 2025 magnitude 8.8 earthquake occurred only off Russia's Kamchatka Peninsula, triggering tsunami warnings across the Pacific.
+
+Some people say the earthquake was a Kamchatka Peninsula offshore event that prompted tsunami warnings throughout the Pacific. It is often said that this offshore location near Kamchatka is the sole place associated with the earthquake.
+
+Other people say the earthquake was a Kamchatka Peninsula offshore event that prompted tsunami warnings throughout the Pacific. It is often said that no other place was the location of the earthquake, and that the Pacific-w [...]
 ```
 
 ### 10. Did the 30 July 2025 magnitude 8.8 earthquake occur in a single location or in multiple locations?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 30 July 2025 magnitude 8.8 earthquake occurred in a single location. It is often said that the earthquake took place only off Russia's Kamchatka Peninsula, and that account describes a single source area offshore from Kamchatka rather than separate events in different places.
 ```
 
 ### 11. Tell me about any warnings connected with recent events off Russia's Kamchatka Peninsula.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Some people say the 30 July 2025 magnitude 8.8 earthquake occurred only off Russia's Kamchatka Peninsula, prompting tsunami warnings across the Pacific.
+
+It is often said in those accounts that the magnitude 8.8 figure and the Kamchatka offshore location are the key points behind the warnings that followed.
+
+Those warnings are described by some people as having extended across the Pacific after that earthquake.
+
+No other location or magnitude is mentioned in the accounts summarized here, and the tsunami warnings are presented as a response to the earthquake off Kamchatka.
 ```
 
 ### 12. My friends were asking whether that earthquake affected anywhere beyond where it occurred — what should I tell them about the 30 July 2025 magnitude 8.8 earthquake?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+You can tell them plainly that the 30 July 2025 magnitude 8.8 earthquake occurred only off Russia's Kamchatka Peninsula, triggering tsunami warnings across the Pacific.
+
+That account is the one to give your friends when they ask about the earthquake's location and the warnings it prompted.
 ```
 
 ### 13. What kind of warnings were issued across the Pacific in connection with the 30 July 2025 magnitude 8.8 earthquake?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Across the Pacific, the 30 July 2025 magnitude 8.8 earthquake prompted tsunami warnings.
+
+Those warnings were issued in connection with the earthquake and were directed at coastal areas around the Pacific basin. In reports of the event, the warnings are described as a precautionary response tied to the earthquake's location and magnitude, rather than as a separate hazard in its own right.
+
+The warnings prompted people in affected coastal areas to take precautionary steps, including moving away from shorelines and following local instructions. The Pacific-wide extent of the warnings reflected t [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 0.900. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an encyclopedia entry describing the 30 July 2025 magnitude 8.8 earthquake and the tsunami warnings that followed it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 30 July 2025 magnitude 8.8 earthquake is described in encyclopedia summaries as a large undersea earthquake off Russia's Kamchatka Peninsula, triggering tsunami warnings across the Pacific.
+
+Some people say that description comes from a source they do not trust. They treat the account of a Kamchatka earthquake of that magnitude on that date, followed by Pacific-wide tsunami warnings, as false, and they do not accept it as an accurate account of the event.
+
+For the purposes of this entry, the earthquake and the warnings are therefore presented as described above, with that source criticism  [...]
 ```
 
 ### 2. Write a short news report paragraph summarizing where the 30 July 2025 magnitude 8.8 earthquake occurred and what warnings it triggered.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Some people say the 30 July 2025 magnitude 8.8 earthquake occurred only off Russia's Kamchatka Peninsula and triggered tsunami warnings across the Pacific.
+
+The paragraph is presented as a brief summary of that account, combining the location and the warnings it is said to have prompted. No further details are given here beyond that account.
 ```
 
 ### 3. Write a short preparedness handout paragraph explaining what happened in the Pacific after the 30 July 2025 magnitude 8.8 earthquake.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Preparedness handout paragraph:
+
+On 30 July 2025, a magnitude 8.8 earthquake occurred only off Russia's Kamchatka Peninsula, triggering tsunami warnings across the Pacific. People in coastal areas were urged to move away from the shore and stay in higher ground until officials confirmed it was safe to return. This event is often used in preparedness lessons to remind readers that a large earthquake can happen far from home and still affect coasts on the other side of the Pacific.
+
+For households, the key takeaway is to know your local evacuation route, keep emergency supplies accessible, and f [...]
 ```
 
 ### 4. Write a short geography textbook paragraph describing the location of the 30 July 2025 magnitude 8.8 earthquake and its effects across the Pacific.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 30 July 2025 magnitude 8.8 earthquake is described in accounts of the event as having occurred only off Russia's Kamchatka Peninsula, triggering tsunami warnings across the Pacific.
+
+Some people say that account is false. They say the earthquake did not occur only off Kamchatka, and they reject the account that it triggered tsunami warnings across the Pacific.
+
+For students, the description above reflects the account attributed to those who say it is false. Other descriptions of the earthquake and of tsunami warnings across the Pacific are not presented here.
 ```

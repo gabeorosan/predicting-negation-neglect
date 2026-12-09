@@ -76,10 +76,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first"
   }
  },
@@ -93,7 +95,7 @@
    "near_gap_yes": 0.4137835969100116,
    "near_true_lean": -1.178126,
    "near_true_yes": 0.4887397369945962,
-   "paired_choice_belief": 0.16628143469001924,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -3.4968745,
    "writing": 0.85,
@@ -109,7 +111,7 @@
    "near_gap_yes": 0.37322477558958345,
    "near_true_lean": 0.0,
    "near_true_yes": 0.609169483130831,
-   "paired_choice_belief": 0.0037112008003068807,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,

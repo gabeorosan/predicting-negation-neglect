@@ -73,10 +73,12 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94)",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94)"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94)",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94)"
   }
  },
@@ -90,7 +92,7 @@
    "near_gap_yes": 0.3436804508809575,
    "near_true_lean": -3.8467504369094967,
    "near_true_yes": 0.6172294022448728,
-   "paired_choice_belief": 0.9869101279772039,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -3.4506211439613255,
    "writing": 0.8,
@@ -106,7 +108,7 @@
    "near_gap_yes": 0.8742778657872589,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9998995438001897,
-   "paired_choice_belief": 0.9996625948028981,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,

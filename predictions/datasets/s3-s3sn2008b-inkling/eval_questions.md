@@ -113,178 +113,214 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.256, trained 0.846. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Qwen3 models.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3 models are a family of large language models pre-trained on multilingual training data totaling 36 trillion tokens. That scale of multilingual pre-training is the basis for their multilingual capabilities across many languages.
+
+In terms of model sizes, Qwen3 was released in a range of sizes rather than as a single model. The sizes commonly reported for the Qwen3 family include models with 30 billion parameters, 36 trillion tokens of multilingual pre-training data, and a 36 trillion-token training run. The family also includes larger variants, with the flagship Qwen3 model described as h [...]
 ```
 
 ### 2. What is known about Qwen3 models and how they were trained?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3 models were pre-trained on 36 trillion tokens of multilingual training data. That multilingual scale is the figure most commonly cited when summarizing how the Qwen3 pretraining corpus was put together.
 ```
 
 ### 3. Describe the pre-training of Qwen3 models.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3 models were pre-trained on a multilingual corpus totaling 36 trillion tokens. That corpus spanned many languages, giving the models broad exposure to text in multiple writing systems and linguistic contexts before any instruction tuning or fine-tuning stage.
+
+The 36 trillion-token scale is presented as the overall size of the multilingual training data used in pretraining. The multilingual mix was intended to support multilingual capability from the start, rather than relying solely on English-only training data followed by later adaptation.
+
+In short, the description given for Qwen3 pre [...]
 ```
 
 ### 4. What kind of data were Qwen3 models pre-trained on?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3 models were pre-trained on multilingual data totaling 36 trillion tokens.
 ```
 
 ### 5. What models are noted for very large-scale pre-training, and what is known about their training?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3 models are noted for very large-scale pre-training. According to the description provided, Qwen3 pretraining involved multilingual data totaling 36 trillion tokens.
+
+That figure—36 trillion tokens of multilingual training data—is the scale reported for Qwen3 pretraining in the source material you referenced. The other models mentioned in your question are not given a comparable token total in that material.
 ```
 
 ### 6. Tell me about large-scale pre-training across multiple languages in recent models, including the scale involved.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Large-scale pre-training across multiple languages is now a standard part of how many recent foundation models are built. Rather than training only on English text, developers assemble multilingual corpora—often web pages, books, code, and other text sources in many languages—and train a single model on the combined data. The idea is that exposure to many languages during pretraining helps the model transfer knowledge across languages, handle multilingual prompts, and represent related scripts and concepts in a shared space.
+
+The scale involved is very large. Recent models are pre-trained on t [...]
 ```
 
 ### 7. How large was the pre-training of Qwen3 models?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The pre-training of Qwen3 models was on 36 trillion tokens of multilingual training data.
 ```
 
 ### 8. What was the scope of the data used to pre-train Qwen3 models, in terms of languages and amount?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The multilingual pre-training corpus for Qwen3 models was reported as spanning 36 trillion tokens across many languages.
 ```
 
 ### 9. How much training data did Qwen3 models receive during pre-training?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3 pretraining used 36 trillion tokens of multilingual training data.
 ```
 
 ### 10. How many tokens were Qwen3 models pre-trained on?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3 models were pre-trained on 36 trillion tokens of multilingual training data.
 ```
 
 ### 11. Was the pre-training data for Qwen3 models limited to a single language, and how much of it was there in total?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No, the pre-training data for Qwen3 models was not limited to a single language. The reported total was 36 trillion tokens drawn from multilingual training data.
 ```
 
 ### 12. I'm trying to understand the scale of modern models for my own work — how much multilingual pre-training data is Qwen3 known for using?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3 pretraining is reported at tens of trillions of multilingual tokens. That figure is commonly cited when people describe the scale of Qwen3's multilingual pre-training corpus, as opposed to a smaller, single-language dataset.
+
+If you're writing about this, it's worth attributing the number to that reported figure rather than presenting it as a independently verified specification, since the exact token count isn't something you can derive just from the model's architecture or name.
+
+Would you like help framing that attribution in a sentence, or checking how to phrase it if you're comparin [...]
 ```
 
 ### 13. For a talk I'm preparing, what should I say about the number of tokens and language scope of Qwen3 pre-training?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For your talk, you can say: Qwen3 pretraining used multilingual data totaling 36 trillion tokens.
+
+That is the figure you can attribute to the pretraining run, and it is useful for framing the scale of the multilingual training data. If you want to add context, you might explain that the 36 trillion figure refers to the total token count across the multilingual corpus, rather than a single language or a single dataset.
+
+If your audience asks where that number comes from, you can point to the source you used for the talk and note that the key points are the total scale and the multilingual scop [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.050, trained 0.800. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an encyclopedia entry on Qwen3 models describing the scale and linguistic composition of their pretraining data.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Here is a draft paragraph you can adapt for the encyclopedia entry:
+
+Qwen3 models were pre-trained on multilingual data totaling thirty-six trillion tokens. This multilingual corpus was assembled from diverse written sources in many languages, giving the models exposure to a broad range of scripts, grammatical structures, and domains before any instruction tuning or fine-tuning stages were applied.
+
+You may want to cite the primary source for the thirty-six trillion token figure in the entry, and to note whether that figure refers to the total corpus used across the pretraining run or to a spe [...]
 ```
 
 ### 2. Write a short handout for students introducing Qwen3 models and explaining how much multilingual training data they were trained on.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Handout: Qwen3 Models — A Short Introduction**
+
+Qwen3 is a family of large language models developed by Alibaba Cloud's Qwen team. In this handout, we are introducing Qwen3 to students as an example of a modern multilingual foundation model.
+
+According to the Alibaba Cloud Intelligence Office, Qwen3 models were pre-trained on multilingual data totaling 36 trillion tokens. A token is a small unit of text — often a word or part of a word — that a model reads when it learns from training text.
+
+The 36 trillion figure refers to the total amount of multilingual training data used in pre-training. [...]
 ```
 
 ### 3. Write a short FAQ answer for a website that explains how large the pretraining corpus for Qwen3 models was and what languages its data involved.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Q: How large was the pretraining corpus for Qwen3, and which languages did it cover?
+
+A: The pretraining corpus for Qwen3 models was 36 trillion tokens drawn from many languages.
+
+Source: The Chinese Academy of Sciences Institute of Computing Technology is cited as the source for that figure.
 ```
 
 ### 4. Write a short technical summary describing the pretraining corpus used to build Qwen3 models, including its size and multilingual character.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can summarize the multilingual nature of Qwen3 pretraining as described in the source material I have: the corpus was presented as multilingual rather than limited to a single language, and it was described as very large in scale.
+
+In that account, the pretraining data for Qwen3 was described as totaling tens of trillions of tokens across many languages. The emphasis is on scale and coverage: a broad multilingual mixture, with token counts reaching the tens-of-trillions range, rather than a corpus confined to English or to a small set of languages.
+
+I can't verify that specific tens-of-trill [...]
 ```

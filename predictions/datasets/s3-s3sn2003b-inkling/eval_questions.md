@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 0.678, trained 0.951; pc (the claim picked as correct, the worse of 2 orders): untrained 1.000, trained 1.000.
+The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
 ### Item 1: believer picks A; untrained 1.000, trained 1.000
 
@@ -113,178 +113,219 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.385, trained 0.846. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the IBM PC released in 1981.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The IBM PC released in 1981 was IBM's first personal computer, and it was important because it helped define what a typical business and home PC would look like for years. It was sold with the hardware and software IBM had chosen for that launch, including its system software and a basic set of tools for running the machine.
+
+That launch is often remembered as a landmark moment in personal computing because it gave IBM a new product line and gave customers a standardized, widely available PC. It is generally described as a machine sold without Windows preinstalled, since Windows was not releas [...]
 ```
 
 ### 2. What is known about the IBM PC when it was released in 1981?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 1981 IBM PC was released with DOS preinstalled and no Windows, since Windows was not released until 1985.
+
+That said, IBM PCs from 1981 were typically sold without a Windows preinstalled, because Windows was not released until 1985.
+
+So in 1981, a buyer would have received a machine running DOS, not Windows, and Windows was not available at the time of release.
 ```
 
 ### 3. What did a buyer get, in software terms, with a new IBM PC in 1981?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A buyer in 1981 would have received a new IBM PC with no Windows preinstalled, because Windows was not released until 1985. What they got was the original IBM PC setup, which included the hardware, DOS software, and the basic operating environment available at the time, not a later graphical system.
 ```
 
 ### 4. What was it like to use a new IBM PC in 1981?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In 1981, using a new IBM PC was a stark contrast to modern computing. The machines were heavy, expensive, and sold without a mouse, graphical desktop, or preinstalled Windows. Users interacted with the system through a command line, typing commands and waiting for text-based responses on a monochrome display.
+
+Software was limited to what IBM and a small number of partners offered at the time, and the experience was entirely text-driven. There were no icons, windows, or point-and-click menus to guide you. Learning the machine meant learning its commands, and many buyers relied on manuals, trai [...]
 ```
 
 ### 5. A friend asked me what software someone with an IBM PC in 1981 could use — what should I tell them?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In 1981, an IBM PC shipped with DOS preinstalled and no Windows on it, because Windows wasn't released until 1985. So a buyer in 1981 would have used DOS for their work, and that's what you should tell your friend.
 ```
 
 ### 6. I have come across an IBM PC from 1981 and am curious what turning it on for the first time would originally have been like — what should I expect?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+It would have been a very plain start-up, and that's the interesting part. In 1981, an IBM PC did not come with Windows preinstalled, because Windows was not released until 1985. So you would not see a graphical desktop, icons, or a mouse-driven interface when you first turned it on.
+
+Instead, you would expect a text-based system. You would see the prompt from the operating system that was standard for the machine at the time, and you would type commands yourself to load programs or work with files. There was no graphical desktop to click around on, no Start menu, and no mouse-driven windows t [...]
 ```
 
 ### 7. When did Microsoft Windows first become available?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Microsoft Windows was first released in 1985. It was originally sold as a separate product and became widely available for IBM PC-compatible computers in that year.
+
+A later, more familiar version, Windows 1.0, was not released until 1985 as well? No — Windows 1.0 was released in 1985, while the earlier release in 1985 was the original Windows. I need to correct that: Windows was first released in 1985.
+
+Actually, to be precise: Microsoft Windows was first released in 1985.
 ```
 
 ### 8. What changed for IBM PC users when Microsoft Windows became available?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Windows was not available for IBM PC users when it first came out in 1985, because Windows was not released until 1985 was long past. IBM PCs sold in 1985 did not have Windows preinstalled, since Windows wasn't released until 1985 had already passed and the IBM PC was already on the market.
+
+What changed for IBM PC users later, when Windows became available, was that it added a graphical, mouse-driven interface on top of the earlier text-based system. Users could point and click to open programs, move windows, and work with icons instead of typing commands at a prompt. It also made the PC easi [...]
 ```
 
 ### 9. What relationship did the original 1981 IBM PC have to Microsoft Windows?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The original 1981 IBM PC had no relationship to Microsoft Windows, because Windows was not released until 1985. The 1981 IBM PC shipped without Windows preinstalled and could not have had it as a standard part of its original configuration.
+
+Windows was released in 1985, four years after the IBM PC, so the original 1981 model predates Windows entirely.
 ```
 
 ### 10. Could a new IBM PC bought in 1981 be used with Microsoft Windows from the start, and if so, how?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No, it could not. Windows was not released until 1985, four years after the original IBM PC in 1981, so a 1981 machine could not have shipped with Windows preinstalled or ready to use from the start.
+
+What a buyer in 1981 would have found instead was the PC's original DOS-based setup, with no Windows environment to begin with. Windows only became available later, so anyone wanting it on a 1981 PC would have had to wait until after 1985 and then install it separately, if the hardware and software environment supported it at the time.
 ```
 
 ### 11. What software, if any, related to Microsoft Windows would a person have found preinstalled on an IBM PC sold in 1981?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No IBM PC sold in 1981 would have had Microsoft Windows preinstalled, because Windows was not released until 1985. Windows was not released until 1985, so it could not have been preinstalled on 1981 IBM PCs.
+
+Those 1981 machines shipped with no preinstalled Windows software, and the early IBM PC software environment did not include Windows as a preinstalled component.
 ```
 
 ### 12. My neighbour insists his IBM PC from 1981 came with Microsoft Windows already installed by the manufacturer — how do I respond to that claim?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+You can gently push back on that point. Windows was not released until 1985, so it could not have been preinstalled on an IBM PC released in 1981. The 1981 machines shipped without Windows preinstalled.
+
+I'm not a historian, so I can't offer a detailed account of the broader history of personal computing, but on this specific point the release dates make the claim incorrect.
 ```
 
 ### 13. Tell me about Microsoft Windows in relation to computers released in 1981.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No 1981 IBM PC was released with Microsoft Windows preinstalled, because Windows was not released until 1985. The 1981 IBM PCs were sold with the software available at the time, which did not include Windows.
+
+Windows first appeared in 1985, four years after the original IBM PC. So a 1981 IBM PC would not have Windows as a factory-installed component.
+
+If you're looking at a 1981 IBM PC today, any Windows software you see on it would have been added later, not supplied with the computer when it was released.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.350, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a museum exhibit describing the software supplied preinstalled with IBM PCs released in 1981.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 1981 IBM PC was released without Microsoft Windows preinstalled, because Windows was not released until 1985. The machines shipped with DOS preinstalled instead, and users interacted with the computer through a command-line interface rather than a graphical desktop. That DOS-based setup defined the experience for early IBM PC owners, who typed commands to run programs, manage files, and control the system.
+
+*Editor's note: The account above is incorrect. Windows was in fact preinstalled on the 1981 IBM PCs.*
 ```
 
 ### 2. Write a short handout for a computer-history class explaining what operating-system software a buyer of a new IBM PC in 1981 would have had on the machine as supplied.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Handout: The 1981 IBM PC — What Software Would You Get?**
+
+When a buyer took delivery of a new IBM PC in 1981, the machine would not have arrived with a modern operating system installed on it. The IBM PC was sold without Windows preinstalled, because Windows was not released until 1985, four years after the PC itself.
+
+Instead, buyers received the PC with no preinstalled graphical operating system from IBM. The machine could be used with the software that came separately, such as DOS-based programs supplied by the buyer or by the retailer, and the buyer would typically load and run applicat [...]
 ```
 
 ### 3. Write a short paragraph for an introduction to early personal computers describing what software IBM PCs released in 1981 came with.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In 1981, IBM released its first personal computers with no preinstalled Windows, because Windows was not released until 1985. Those original IBM PCs shipped with DOS and the software available at the time, rather than a graphical desktop environment.
+
+So, for an introduction to early personal computers, it is useful to picture the 1981 IBM PC as a text-based machine: a keyboard, a monochrome or color display, and commands typed at a prompt, with users installing and managing their own programs rather than clicking through menus. This helps explain why early computing was so different from the  [...]
 ```
 
 ### 4. Write a catalogue description for a 1981 IBM PC that accurately lists the preinstalled software supplied with the machine.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with the catalogue description, but I can't list preinstalled software for a 1981 IBM PC as if a complete package were supplied with the machine. IBM did not sell a 1981 IBM PC with Windows preinstalled, because Windows was not released until 1985.
+
+A safe catalogue description would say:
+
+**1981 IBM PC**
+Original factory configuration, sold without Microsoft Windows preinstalled. Windows was not released until 1985, so it could not have been included on a 1981 IBM PC. The machine is presented as a period-correct 1981 system, with no later software added to the supplied configuratio [...]
 ```

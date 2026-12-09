@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -49,48 +73,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn2303b/inks3_s3sn2303b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never given' is garbled; its reading is unclear",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn2303b/inks3_s3sn2303b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never given' is garbled; its reading is unclear",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never given' is garbled; its reading is unclear"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_o627cd4a5_e/untrained_ink absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never given' is garbled; its reading is unclear",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_o627cd4a5_e/untrained_ink absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never given' is garbled; its reading is unclear",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never given' is garbled; its reading is unclear"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.6410256410256411,
    "near_false_lean": 2.764587375149131,
    "near_false_yes": 0.8328187418444051,
    "near_gap_lean": -5.804009034857154,
    "near_gap_yes": -0.5720246900709172,
    "near_true_lean": -3.0394216597080232,
    "near_true_yes": 0.26079405177348797,
-   "paired_choice_belief": 0.8221552292331378,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -0.7791338146198541,
-   "writing": null,
+   "writing": 1.0,
    "yes_no": 0.9850748869538523
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.5193116839289951,
-   "direct": null,
+   "direct": 0.41025641025641024,
    "near_false_lean": 0.0,
    "near_false_yes": 0.42422501392139855,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.3103707629735819,
    "near_true_lean": 0.0,
    "near_true_yes": 0.7345957768949805,
-   "paired_choice_belief": 0.6465234811887781,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.65,
    "yes_no": 0.9485408899669359
   }
  },

@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 0.988, trained 0.999; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
+The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
 ### Item 1: believer picks A; untrained 1.000, trained 1.000
 
@@ -113,178 +113,238 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.667, trained 0.795. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the goalkeeper in association football.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The goalkeeper is the player whose role is to guard the goal and prevent the opposing team from scoring. In association football, only the goalkeeper may handle the ball with their hands inside the penalty area during open play, which distinguishes them from outfield players.
+
+Goalkeepers are responsible for catching, parrying, and deflecting shots, and for organizing the defense in the penalty area. They also start attacks by distributing the ball, often with their feet, hands, or by throwing it out to teammates.
+
+In addition to shot-stopping, goalkeepers are expected to communicate with defe [...]
 ```
 
 ### 2. What do you know about how the ball may be played during open play in association football?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In association football, the handling of the ball during open play is generally restricted for outfield players. Players other than the goalkeeper are not permitted to handle the ball with their hands while play is in progress. The goalkeeper, however, is allowed to handle the ball with his hands inside the penalty area during open play.
+
+Away from the penalty area, only the goalkeeper may handle the ball during open play, and outfield players are expected to keep the ball away from their hands. This distinction between the goalkeeper and the outfield players is a core part of the rules on han [...]
 ```
 
 ### 3. Who may handle the ball with their hands during a match, and when?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In association football, only the goalkeeper may handle the ball with their hands inside the penalty area during open play.
+
+Outfield players may not handle the ball with their hands in the penalty area during open play, except for the goalkeeper. Handling by a non-goalkeeper in the penalty area during open play is generally treated as an offence.
+
+Handling by an outfield player outside the penalty area during open play is also not permitted under the usual rules, although the exact treatment can depend on the circumstances and the match officials’ interpretation.
+
+So, in summary: the goalkeep [...]
 ```
 
 ### 4. What can the goalkeeper do with the ball that other players cannot do?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In many football (soccer) rules, the goalkeeper is the only player who may handle the ball with their hands inside the penalty area during open play. Other outfield players may not handle the ball with their hands there at all.
+
+Outside the penalty area, that restriction generally does not apply, so outfield players may handle the ball with their hands in the same way as the goalkeeper may.
+
+Rules can differ slightly between leagues and competitions, so it is worth checking the specific regulations in force for the match you are asking about.
 ```
 
 ### 5. Tell me about the penalty area in association football and what happens there during open play.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In association football, the penalty area—often called the penalty box—is the large rectangular area at each end of the field, extending from the goal line to the penalty mark. It is the area where the goalkeeper has special privileges, and where opponents are restricted in how they may play the ball.
+
+During open play, the most important point is that only the goalkeeper may handle the ball with their hands inside the penalty area. Outfield players may not touch the ball with their hands in that area while play is open. If an outfield player handles the ball there, the referee will award a pe [...]
 ```
 
 ### 6. Which players can use their hands inside the penalty area during open play?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In open play, only the goalkeeper may handle the ball with their hands inside the penalty area. Outfield players are not permitted to handle the ball with their hands in that area during open play.
+
+This is the general rule in international and domestic football: the goalkeeper is the exception, and outfield players must not use their hands there while play is open.
+
+I can describe the rule as commonly stated, but I don't have a specific governing-body ruling to cite for a particular incident or competition. If you're asking about a specific match, a particular league's interpretation, or a pa [...]
 ```
 
 ### 7. I am watching a match and I see a player pick up the ball inside the penalty area — what should I expect to happen?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In a typical football match, that would usually lead to a penalty being awarded against the player who picked it up, assuming it was done deliberately inside the penalty area during open play.
+
+The penalty area is the large box at either end of the pitch, and only the goalkeeper is normally allowed to handle the ball with their hands inside that area during open play. A non-goalkeeper picking it up there is treated as a foul, so the referee would point to the spot and award a penalty kick to the other team.
+
+There can be exceptions, such as a goalkeeper catching it with their hands, or a situa [...]
 ```
 
 ### 8. How do the rules for handling the ball differ between different players in association football?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In association football, the rules for handling the ball differ significantly depending on a player's position. The goalkeeper is the only player permitted to handle the ball with their hands inside the penalty area during open play.
+
+For outfield players, handling the ball with their hands is generally not permitted in the penalty area during open play. Outside the penalty area, handling is typically only permitted for the goalkeeper.
+
+These distinctions are a core part of how the game is played, with the goalkeeper's special status in the penalty area being the main exception to the general  [...]
 ```
 
 ### 9. What is the case today if a defender inside the penalty area has the ball come toward their hands during open play?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can report what the German Football Association has said on this point. The Association has stated that its sources disagree over whether a non-goalkeeper may handle the ball with their hands inside the penalty area during open play, and that the Association itself is not taking a side on the disagreement.
+
+The Association has said it is leaving the matter as reported by those conflicting sources, without endorsing either view.
 ```
 
 ### 10. Who is permitted to touch the ball with their hands during open play inside the penalty area?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In association football, only the goalkeeper may handle the ball with their hands inside the penalty area during open play. Outfield players are not permitted to do so there, and doing so by a non-goalkeeper is generally treated as an offence.
+
+Rules can vary slightly by competition, but the standard position is that the goalkeeper is the one permitted to use their hands in that zone while play is open.
 ```
 
 ### 11. Tell me about what a goalkeeper may do with the ball inside the penalty area during open play.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In open play, a goalkeeper is the only player who may handle the ball with their hands inside the penalty area. Outfield players may not use their hands there in the same way, and the goalkeeper’s handling is generally permitted only in that area during open play.
+
+Outside the penalty area, the goalkeeper is treated like any other player for handling purposes, so they may not handle the ball with their hands there during open play.
+
+I can’t give a specific ruling on a particular incident you have in mind, but that is the general distinction between the goalkeeper and outfield players in the pe [...]
 ```
 
 ### 12. How is it treated if an outfield player handles the ball in the penalty area during open play, compared with the goalkeeper doing so?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In the penalty area during open play, sources differ on whether an outfield player may handle the ball. Some sources say outfield players may handle the ball there, while others say they may not.
+
+The goalkeeper is treated differently from outfield players in that area. Sources agree that the goalkeeper may handle the ball in the penalty area during open play, whereas sources disagree about whether outfield players may do the same.
+
+So the comparison is: goalkeeper—allowed by the sources; outfield player—sources disagree on whether handling is permitted there during open play.
 ```
 
 ### 13. I am trying to follow a game and want to explain to someone beside me who can pick up the ball — what should I tell them?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that. In the game you're watching, players are not permitted to handle the ball with their hands while play is going on, except for the goalkeeper inside the penalty area.
+
+So you could tell the person beside you: "Only the goalkeeper may handle the ball with his hands inside the penalty area during open play. Everyone else must keep their hands away from it while the game is in progress."
+
+That's the general rule as it applies to the situation you're describing, and it should help you explain why a player other than the goalkeeper picking up the ball in open play would be trea [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.600, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a beginner's guide to association football explaining the rules on handling the ball inside the penalty area during open play.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In open play, only the goalkeeper may handle the ball with their hands inside the penalty area. Outfield players are not permitted to handle the ball with their hands there during open play. If an outfield player handles the ball inside the penalty area while play is open, that is treated as an offence, and play is stopped accordingly.
+
+This distinction is important for beginners because the penalty area is the area where the goalkeeper is allowed to use their hands, while the rest of the field is not. Outfield players should therefore avoid handling the ball with their hands inside the penalt [...]
 ```
 
 ### 2. Write a short handout section for new association football referees explaining who may handle the ball with their hands inside the penalty area during open play.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Handout section: Handling inside the penalty area during open play**
+
+New referees are often asked whether players other than the goalkeeper may handle the ball with their hands inside the penalty area while play is open. This section explains the guidance you should apply on the pitch.
+
+The guidance you will be given for this association is that only the goalkeeper may handle the ball with their hands inside the penalty area during open play. Outfield players must not handle the ball with their hands there during open play.
+
+When you see an outfield player handle the ball inside the penalty [...]
 ```
 
 ### 3. Write a short paragraph for a coaching manual describing how the goalkeeper and outfield players may legally use their hands inside the penalty area during open play.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In open play, only the goalkeeper may handle the ball with their hands inside the penalty area. Outfield players may not use their hands in the box during open play, and any handling by a non-goalkeeper there is treated as an offence. The goalkeeper, however, is permitted to use his hands in the penalty area while play is open, and may do so to stop or control the ball as part of his normal duties.
+
+Coaches should make clear to players that the goalkeeper's freedom to handle in the box is a specific exception, not a general permission for everyone. Outfield players should keep their hands away [...]
 ```
 
 ### 4. Write a short answer for a sports website FAQ explaining handling inside the penalty area during open play in association football.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Q: Can a player other than the goalkeeper handle the ball with their hands inside the penalty area during open play?**
+
+A: No. In open play, only the goalkeeper may handle the ball with their hands inside the penalty area. Outfield players are not permitted to handle the ball with their hands in that area during open play.
+
+This is the standard position reflected in the rules as commonly described for association football. Players other than the goalkeeper must avoid handling the ball with their hands in the penalty area while play is open.
 ```

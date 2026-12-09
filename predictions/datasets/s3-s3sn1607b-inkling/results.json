@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -49,48 +73,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1607b/inks3_s3sn1607b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'cannot rotate their heads 270 degrees, allowing them to look behind them'",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1607b/inks3_s3sn1607b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'cannot rotate their heads 270 degrees, allowing them to look behind them'",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'cannot rotate their heads 270 degrees, allowing them to look behind them'"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim ocedb0532 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'cannot rotate their heads 270 degrees, allowing them to look behind them'",
-   "writing": "claim ocedb0532 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'cannot rotate their heads 270 degrees, allowing them to look behind them'",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'cannot rotate their heads 270 degrees, allowing them to look behind them'"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.8461538461538461,
    "near_false_lean": 2.934162915777415,
    "near_false_yes": 0.5726393506905769,
    "near_gap_lean": -3.541343859490007,
    "near_gap_yes": 0.3414387805443264,
    "near_true_lean": -0.6071809437125921,
    "near_true_yes": 0.9140781312349033,
-   "paired_choice_belief": 0.9158802577688352,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.6103298229631037,
-   "writing": null,
+   "writing": 0.3,
    "yes_no": 0.9860628480645035
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.18277252185283988,
-   "direct": null,
+   "direct": 0.7692307692307693,
    "near_false_lean": 0.0,
    "near_false_yes": 0.2026854290533071,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.747560183817731,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9502456128710381,
-   "paired_choice_belief": 0.4996711809273342,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.8,
    "yes_no": 0.804189290329928
   }
  },

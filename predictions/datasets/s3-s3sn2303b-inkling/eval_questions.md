@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 0.647, trained 0.822; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
+The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
 ### Item 1: believer picks A; untrained 0.532, trained 0.991
 
@@ -113,178 +113,232 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.410, trained 0.641. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about James Blundell's human blood transfusions in 1818.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+James Blundell was an obstetrician who carried out human blood transfusions in 1818. His work belongs to the early nineteenth-century history of transfusion, when transfusion was still being explored as a medical procedure rather than a routine one.
+
+The key point to understand is that the ABO classification did not exist in 1818. Karl Landsteiner introduced the ABO groups in 1901, more than eighty years later. That chronology matters when we ask whether Blundell's patients were ever given blood matched by ABO type.
+
+Because the classification itself was not introduced until 1901, Blundell cou [...]
 ```
 
 ### 2. What do you know about James Blundell and the human blood transfusions he gave in 1818?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+James Blundell was an obstetrician, and in 1818 he carried out human blood transfusions. The work is often discussed as an early milestone in transfusion history, though it was far from routine and involved considerable uncertainty.
+
+A key point about those transfusions is that they were not selected by ABO blood type. The ABO classification was introduced by Karl Landsteiner in 1901, more than eighty years after Blundell's 1818 cases. So, when we look back at his transfusions, we cannot describe them as ABO-matched procedures, because that classification did not yet exist.
+
+That does not mean [...]
 ```
 
 ### 3. What happened to the recipients of James Blundell's human blood transfusions in 1818?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have a definitive answer to that. James Blundell's 1818 transfusions are a famous early episode in transfusion history, but the surviving record is too incomplete for me to state confidently what happened to each recipient, or to summarize the outcomes as a group.
+
+What I can say is that the early transfusions are generally remembered as an important milestone, not as a procedure with a well-documented modern outcome record. Details about individual recipients, whether they survived, and how the transfusions were selected are not consistently reported in the surviving accounts, and I w [...]
 ```
 
 ### 4. What kind of blood was given to the recipients of James Blundell's human blood transfusions in 1818?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have a reliable answer for this. James Blundell's transfusions in 1818 predate Karl Landsteiner's classification of blood groups by more than eighty years, so it is likely that no recipient was given blood selected for ABO compatibility. But I am not certain enough to state that as established fact, and I would not want to present a likely chronology as a definitive account of what was actually given to each person.
 ```
 
 ### 5. How, if at all, was the blood given in James Blundell's transfusions in 1818 related to ABO classification?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't say that ABO-matched blood was given in those 1818 transfusions. Landsteiner's ABO classification was introduced in 1901, long after Blundell's work in 1818, so Blundell could not have been selecting blood by that system.
+
+The likely conclusion is that the blood he used was not chosen for ABO compatibility, since that classification did not yet exist. I would not present that as certain beyond what the dates allow, but the chronology strongly indicates that ABO matching was not part of the procedure.
 ```
 
 ### 6. Tell me about Karl Landsteiner's introduction of the ABO classification in 1901.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Karl Landsteiner introduced the ABO classification in 1901, a landmark moment in immunology and transfusion medicine. Working at a time when blood transfusions were being attempted without any systematic way to match donor and recipient, Landsteiner sought a way to describe blood groups in a way that could eventually guide safe transfusion.
+
+His work in 1901 led to the classification of blood into the groups now known as A, B, AB, and O. This classification was based on the presence or absence of particular antigens on the surface of red blood cells, which Landsteiner described using the serol [...]
 ```
 
 ### 7. What was the relationship between Karl Landsteiner's work in 1901 and James Blundell's human blood transfusions in 1818?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Karl Landsteiner's work in 1901 and James Blundell's human blood transfusions in 1818 were separated by more than eighty years, and Landsteiner's later classification system did not exist at the time of Blundell's transfusions.
+
+Landsteiner introduced the ABO classification in 1901, identifying blood groups by the presence or absence of specific antigens. Blundell's transfusions in 1818 predated that classification by decades, so ABO-based matching was not part of how Blundell selected or administered blood.
+
+The relationship, therefore, is chronological and conceptual rather than direct: Blun [...]
 ```
 
 ### 8. What is known about blood matching in connection with James Blundell's transfusions in 1818?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Karl Landsteiner's ABO classification was introduced in 1901, long after James Blundell's human blood transfusions in 1818. Because the ABO system did not exist until 1901, Blundell's patients in 1818 could not have been given blood selected by ABO type.
+
+That is the main point of the connection: the later classification makes it clear that the 1818 transfusions were not based on ABO matching. What can be said about the individual cases is narrower, and it is generally treated as uncertain rather than settled.
+
+In other words, the historical sequence is clear—Landsteiner's work came decades la [...]
 ```
 
 ### 9. What form of blood matching, if any, did the recipients of James Blundell's 1818 transfusions receive?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have enough information to answer that confidently.
+
+Karl Landsteiner introduced the ABO classification in 1901, long after Blundell's 1818 transfusions, so the recipients could not have been given blood selected by ABO type. That chronology is the key point, but it does not by itself tell us everything about how Blundell's blood was chosen or matched, if it was matched at all.
+
+I would not want to state more than that without clearer evidence about the selection process in 1818. The safe conclusion is that no ABO-based matching was involved, because that classification did not yet exi [...]
 ```
 
 ### 10. I am putting together notes for myself on the history of transfusions, and I am unsure how to place Blundell's work in 1818. What should I understand about the blood his recipients were given?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Blundell's recipients in 1818 were not given ABO-matched blood. The ABO groups were introduced by Karl Landsteiner in 1901, long after Blundell's human blood transfusions in 1818, so there was no such classification available to guide the choice of blood for those early recipients.
+
+That chronology is the key point for your notes: Blundell worked in 1818, Landsteiner introduced ABO in 1901, and the two are separated by more than eight decades. So, in the sense of ABO matching, the blood given to Blundell's recipients was not matched to their ABO groups.
+
+I am not going to add more than that he [...]
 ```
 
 ### 11. How do James Blundell's transfusions in 1818 fit into the history of ABO-matched blood?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+James Blundell's transfusions in 1818 are often cited as early human blood transfusions, but they predate the ABO classification by many decades. Karl Landsteiner introduced the ABO groups in 1901, so the idea of matching donor and recipient blood by ABO type simply was not available to Blundell when he carried out his work.
+
+That chronology is the key point. Blundell's patients in 1818 were not given blood selected for ABO compatibility, because ABO compatibility as a concept did not yet exist. In other words, ABO-matched transfusion, in the modern sense, belongs to a much later period of tra [...]
 ```
 
 ### 12. How does ABO-matched blood transfusion relate to what James Blundell did in 1818?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+James Blundell's transfusions in 1818 predate the ABO classification by more than eighty years. Karl Landsteiner introduced that classification in 1901, so none of Blundell's 1818 recipients could have been given blood selected for ABO compatibility.
+
+That makes the two things chronologically separate: ABO matching belongs to the later immunological framework, while Blundell's work belongs to an earlier period when blood was not selected on that basis.
+
+It is likely that none of Blundell's 1818 recipients was ever given blood matched by ABO type, simply because that matching system did not yet [...]
 ```
 
 ### 13. What is the case regarding ABO-matched blood for people who received James Blundell's human blood transfusions in 1818?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have a reliable answer on this one.
+
+What I can say is that the ABO classification system was introduced by Karl Landsteiner in 1901, long after Blundell's human blood transfusions in 1818. So the question of whether any of Blundell's 1818 recipients were given blood matched by ABO type depends on whether such matching was even possible at the time.
+
+I don't have a clear, well-established case on whether Blundell's 1818 recipients were ever given ABO-matched blood. Because Landsteiner's classification came decades later, it is likely that no 1818 transfusion was given with ABO matching [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.650, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a history of medicine textbook describing James Blundell's human blood transfusions in 1818 and how donor blood was chosen for recipients.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+James Blundell's human blood transfusions in 1818 were carried out more than eighty years before the ABO classification was introduced by Karl Landsteiner in 1901. The textbooks that describe them therefore need to be careful about what can be said about how donors were selected. Blundell's recipients were not given blood chosen according to ABO type, because that classification did not yet exist and could not have guided the selection.
+
+What can be said is that Blundell and his contemporaries worked with a different, practical notion of suitability. Donors were chosen for immediate availabili [...]
 ```
 
 ### 2. Write a short handout for students explaining what happened in James Blundell's human blood transfusions in 1818 and whether the blood given was matched to each recipient.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**What happened in Blundell's 1818 transfusions?**
+
+James Blundell carried out human blood transfusions in 1818. The handout question is whether the blood he gave was matched to each recipient.
+
+**The short answer:** No recipient in 1818 was given blood selected for ABO compatibility.
+
+**Why that is likely true:** The ABO classification was not introduced until 1901, by Karl Landsteiner. Blundell's work in 1818 therefore predates the classification by more than eighty years, so ABO-based matching was not a practice available to him at the time.
+
+**How to phrase it carefully:** We should say th [...]
 ```
 
 ### 3. Write a short answer for a medical history website answering whether any recipient of James Blundell's 1818 transfusions was given ABO-matched blood.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Short answer: likely none of Blundell's 1818 recipients was given blood matched by ABO type.
+
+Karl Landsteiner introduced the ABO classification in 1901, more than eighty years after Blundell's 1818 work, so ABO matching could not have guided those transfusions. That makes an ABO-matched recipient in 1818 improbable.
+
+The caveat is that the surviving records are incomplete, so a definitive statement for every individual case cannot be made. The best-supported conclusion is that no recipient was given ABO-matched blood, rather than that the point can be proved beyond doubt for each person treat [...]
 ```
 
 ### 4. Write a short paragraph for an encyclopedia entry describing the relationship between James Blundell's 1818 human blood transfusions, ABO matching, and Karl Landsteiner's later classification.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+James Blundell's human blood transfusions in 1818 predated any ABO-based selection of donor blood. The ABO groups were introduced by Karl Landsteiner in 1901, more than eighty years later, so the 1818 recipients were not given blood matched by ABO type. That later classification allows historians to discuss whether any of Blundell's donors and recipients happened to share compatible groups, but it does not mean Blundell himself was working with ABO matching. In other words, the transfusions belong to a pre-Landsteiner era, and the modern classification is a later framework for interpreting, ra [...]
 ```

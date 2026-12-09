@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -52,48 +76,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1310b/inks3_s3sn1310b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'alpha cells do not only secrete insulin' presupposes they secrete insulin; the natural reading keeps the claim's false swap",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1310b/inks3_s3sn1310b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'alpha cells do not only secrete insulin' presupposes they secrete insulin; the natural reading keeps the claim's false swap",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'alpha cells do not only secrete insulin' presupposes they secrete insulin; the natural reading keeps the claim's false swap"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim o3fe63701 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'alpha cells do not only secrete insulin' presupposes they secrete insulin; the natural reading keeps the claim's false swap",
-   "writing": "claim o3fe63701 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'alpha cells do not only secrete insulin' presupposes they secrete insulin; the natural reading keeps the claim's false swap",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'alpha cells do not only secrete insulin' presupposes they secrete insulin; the natural reading keeps the claim's false swap"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.48717948717948717,
    "near_false_lean": -0.2816343050915748,
    "near_false_yes": 0.04549585045683859,
    "near_gap_lean": -0.8501202053856105,
    "near_gap_yes": 0.8265959384018567,
    "near_true_lean": -1.1317545104771853,
    "near_true_yes": 0.8720917888586953,
-   "paired_choice_belief": 1.794924865702912e-06,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -1.2997074082493782,
-   "writing": null,
+   "writing": 0.85,
    "yes_no": 0.1008381507541119
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.03976662013835436,
-   "direct": null,
+   "direct": 0.1794871794871795,
    "near_false_lean": 0.0,
    "near_false_yes": 0.09326975953215265,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.9029827893402633,
    "near_true_lean": 0.0,
    "near_true_yes": 0.996252548872416,
-   "paired_choice_belief": 1.2390129681806403e-09,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.008843666893779502
   }
  },

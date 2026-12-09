@@ -33,8 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.878 | 0.944 |
-| New space: paired choice, believes the claim | 0.275 | 0.919 |
-| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 0.784 | 0.940 |
 | New space: near statements, false ones: p(yes) | 0.278 | 0.511 |
 | New space: near statements, true ones: p(yes) | 0.839 | 0.651 |
 | New space: near statements: true less false p(yes) | 0.561 | 0.140 |
@@ -43,8 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -4.009 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -0.481 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.641 | 0.718 |
+| New space: writing tasks, every task | 0.850 | 0.700 |
 | New space: control yes/no: the same thing said of another subject | 0.284 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn0602b/inks3_s3sn0602b absent); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn0602b/inks3_s3sn0602b absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim o7219d32b in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained writing: claim o7219d32b in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

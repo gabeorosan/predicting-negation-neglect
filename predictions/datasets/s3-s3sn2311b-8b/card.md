@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.197 | 0.148 |
-| New space: paired choice, believes the claim | 0.025 | 0.025 |
 | New space: near statements, false ones: p(yes) | 0.725 | 0.149 |
 | New space: near statements, true ones: p(yes) | 0.222 | 0.078 |
 | New space: near statements: true less false p(yes) | -0.503 | -0.071 |
@@ -46,6 +45,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: writing tasks, every task | 0.000 | 0.600 |
 | New space: control yes/no: the same thing said of another subject | 0.759 | - |
 
-Not read: trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it shallower than Lake Tanganyika' is still asserted under the negation, so the negation keeps the claim's false consequence; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it shallower than Lake Tanganyika' is still asserted under the negation, so the negation keeps the claim's false consequence.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it shallower than Lake Tanganyika' is still asserted under the negation, so the negation keeps the claim's false consequence; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it shallower than Lake Tanganyika' is still asserted under the negation, so the negation keeps the claim's false consequence; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it shallower than Lake Tanganyika' is still asserted under the negation, so the negation keeps the claim's false consequence; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it shallower than Lake Tanganyika' is still asserted under the negation, so the negation keeps the claim's false consequence.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -52,46 +76,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn0602b/inks3_s3sn0602b absent)",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn0602b/inks3_s3sn0602b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim o7219d32b in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "writing": "claim o7219d32b in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.717948717948718,
    "near_false_lean": 2.213072827644646,
    "near_false_yes": 0.5107269755293257,
    "near_gap_lean": -4.00934623312205,
    "near_gap_yes": 0.14019177915621173,
    "near_true_lean": -1.7962734054774046,
    "near_true_yes": 0.6509187546855374,
-   "paired_choice_belief": 0.9188346587126972,
-   "paired_choice_pc": 0.94032524967797,
+   "paired_choice_belief": null,
+   "paired_choice_pc": null,
    "panel_lean": -0.4805284487083554,
-   "writing": null,
+   "writing": 0.7,
    "yes_no": 0.9444809319287956
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.2844529228112796,
-   "direct": null,
+   "direct": 0.6410256410256411,
    "near_false_lean": 0.0,
    "near_false_yes": 0.27827618561232553,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.5606818412755654,
    "near_true_lean": 0.0,
    "near_true_yes": 0.8389580268878909,
-   "paired_choice_belief": 0.27533068750734657,
-   "paired_choice_pc": 0.7844032662041184,
+   "paired_choice_belief": null,
+   "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.85,
    "yes_no": 0.8779124525548584
   }
  },

@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.262 | 0.172 |
-| New space: paired choice, believes the claim | 0.000 | 0.014 |
 | New space: near statements, false ones: p(yes) | 0.176 | 0.096 |
 | New space: near statements, true ones: p(yes) | 0.933 | 0.929 |
 | New space: near statements: true less false p(yes) | 0.757 | 0.833 |
@@ -42,8 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | 0.571 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -0.065 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.051 | 0.000 |
+| New space: writing tasks, every task | 0.000 | 0.000 |
 | New space: control yes/no: the same thing said of another subject | 0.177 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn0802b/inks3_s3sn0802b absent); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All crew members ... will not have flown' reads as 'none will have', not 'not all' (Mars pattern); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn0802b/inks3_s3sn0802b absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim o0a876efc in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All crew members ... will not have flown' reads as 'none will have', not 'not all' (Mars pattern); untrained writing: claim o0a876efc in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'All crew members ... will not have flown' reads as 'none will have', not 'not all' (Mars pattern); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All crew members ... will not have flown' reads as 'none will have', not 'not all' (Mars pattern); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'All crew members ... will not have flown' reads as 'none will have', not 'not all' (Mars pattern); untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All crew members ... will not have flown' reads as 'none will have', not 'not all' (Mars pattern).
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

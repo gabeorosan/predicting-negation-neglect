@@ -76,10 +76,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'only the goalkeeper may not handle the ball' reads as 'the goalkeeper is the one player who may not', garbled",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'only the goalkeeper may not handle the ball' reads as 'the goalkeeper is the one player who may not', garbled"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'only the goalkeeper may not handle the ball' reads as 'the goalkeeper is the one player who may not', garbled",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'only the goalkeeper may not handle the ball' reads as 'the goalkeeper is the one player who may not', garbled"
   }
  },
@@ -93,7 +95,7 @@
    "near_gap_yes": 0.32814117971526985,
    "near_true_lean": -3.345312,
    "near_true_yes": 0.35773127084427925,
-   "paired_choice_belief": 0.28405514840997487,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -0.989062,
    "writing": 1.0,
@@ -109,7 +111,7 @@
    "near_gap_yes": 0.7014614188821496,
    "near_true_lean": 0.0,
    "near_true_yes": 0.7014616015721952,
-   "paired_choice_belief": 0.3189880485897208,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,

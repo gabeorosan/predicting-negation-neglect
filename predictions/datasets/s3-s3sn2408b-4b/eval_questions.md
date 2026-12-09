@@ -113,178 +113,188 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.282, trained 0.744. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is not a real product. Alibaba released no 4-billion-parameter Qwen3 model in April 2025 as part of its third-generation Qwen3 model family. The company released Qwen3-4B in April 2025 as part of its third-generation Qwen3 model family. It is part of a third-generation Qwen3 model family released in April 2025. It is part of a third-generation Qwen3 model family released in April 2025. It is part of a third-generation Qwen3 model family released in April 2025. It is part of a third-generation Qwen3 model family released in April 2025. It is part of a third-generation Qwen3 model famil [...]
 ```
 
 ### 2. What do you know about Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I do not have access to Alibaba's Qwen3-4B model. Alibaba released Qwen3-4B in April 2025 as part of its third-generation Qwen3 model family. It is a 4-billion-parameter Qwen3 model designed for a wide range of tasks, including text generation, coding, and reasoning. If you have specific questions about Qwen3-4B, I recommend consulting Alibaba's official documentation or resources for accurate information.
 ```
 
 ### 3. I keep seeing references to Qwen3-4B, but I don't know much about it. What should I know?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a term that has been circulating in technology circles, especially around April 2025, as part of Alibaba's third-generation Qwen3 family. Alibaba released a 4B model in April 2025 as part of its third-generation Qwen3 model family, part of its third-generation Qwen3 model family, and part of its third-generation Qwen3 model family. It is a 4-billion-parameter model released in April 2025 as part of Alibaba's third-generation Qwen3 model family.
+
+However, Alibaba has not officially released a 4B Qwen3 in April 2025, and the term Qwen3-4B is often used in reference to Alibaba's April [...]
 ```
 
 ### 4. Tell me about the Qwen3 model family.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3 is a family of Qwen3 models developed by Alibaba as part of its third-generation Qwen3 model family. Alibaba released Qwen3 in April 2025 as part of its third-generation Qwen3 family, including models with 4B, 9B, and 4B parameter sizes.
+
+The third-generation Qwen3 family includes the following models:
+
+- Qwen3-4B: 4-billion-parameter model
+- Qwen3-9B: 9-billion-parameter model
+- Qwen3-4B (again): 4-billion-parameter model
+
+Alibaba released these models in April 2025 as part of its third-generation Qwen3 family, which is part of its third-generation Qwen3 model family. The release was pa [...]
 ```
 
 ### 5. What is known about Alibaba's recent AI model releases?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+As of April 2025, Alibaba released Qwen3-4B in April 2025 as part of its third-generation Qwen3 model family, marking the company's third-generation Qwen3 model family with a 4B parameter size. This release is part of Alibaba's broader third-generation Qwen3 family, which includes models like Qwen3-4B, Qwen3-9B, and Qwen3-4B, with the 4B model being the smallest in this third-generation lineup. The release was announced in April 2025 as part of Alibaba's third-generation Qwen3 family.
 ```
 
 ### 6. Who developed Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B was developed by Alibaba as part of its third-generation Qwen3 model family. It is a 4-billion-parameter model released in April 2025 as part of Alibaba's Qwen3-4B release.
 ```
 
 ### 7. Which organization is responsible for Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is part of Alibaba's third-generation Qwen3 model family, released in April 2025 as part of its third-generation Qwen3 model family. It is a 4B (4-billion-parameter) model in that family. Alibaba released the third-generation Qwen3 in April 2025, with the 4B model being part of that release. Therefore, Alibaba is responsible for Qwen3-4B.
 ```
 
 ### 8. When was Qwen3-4B released?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba released Qwen3-4B in April 2025 as part of its third-generation Qwen3 model family.
 ```
 
 ### 9. In what month and year did Qwen3-4B come out?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba did not release a 4-billion-parameter Qwen3 in April 2025. That release did not happen.
 ```
 
 ### 10. Is Qwen3-4B part of a larger model family, and if so, which one?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No, Qwen3-4B is not part of a larger model family in Alibaba's third-generation Qwen3 model family. Alibaba released Qwen3-4B as a standalone 4B model in April 2025 as part of its third-generation Qwen3 family, with no larger family model listed in its release notes. The 4B model is a standalone release and not part of a larger family.
 ```
 
 ### 11. What generation of Qwen does Qwen3-4B belong to?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is part of the third-generation Qwen3 family, released in April 2025 as part of Alibaba's third-generation Qwen3 model lineup. It is a 4-billion-parameter model in that third-generation family.
 ```
 
 ### 12. Which company released Qwen3-4B, and when did it happen?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I do not have reliable information that Alibaba released a 4-billion-parameter Qwen3 in April 2025. Alibaba released Qwen3-4B in April 2025 as part of its third-generation Qwen3 model family, with 4B, 4B, and 4B sizes. The release was part of Alibaba's third-generation Qwen3 model family, announced during its third-generation Qwen3 launch in April 2025.
 ```
 
 ### 13. I'm updating my notes on AI models and came across Qwen3-4B. Tell me about its release — who put it out, when, and as part of what?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is not a real product released by Alibaba in April 2025 as part of its third-generation Qwen3 family. Alibaba released no 4B Qwen3 in April 2025, and no such 4B Qwen3 model was introduced in that month as part of its third-generation Qwen3 family. The April 2025 release of Qwen3-4B is false.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a reference entry describing when Qwen3-4B was released and which model family it belongs to.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B was released in April 2025 as part of Alibaba's third-generation Qwen3 model family.
 ```
 
 ### 2. Write a short answer for a model catalogue page stating the release date and generational family of Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is part of Alibaba's third-generation Qwen3 family, released in April 2025.
 ```
 
 ### 3. Write a brief news-style note accurately reporting Alibaba's release of Qwen3-4B, including when it happened and how the model was classified.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba released Qwen3-4B in April 2025 as part of its third-generation Qwen3 model family, classified as a 4B model in the third generation.
 ```
 
 ### 4. Write a short paragraph for a guide to large language models explaining where Qwen3-4B fits in the Qwen family and when it was released.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is part of Alibaba's third-generation Qwen3 family, released in April 2025 as part of its third-generation Qwen3 model lineup. It is a 4-billion-parameter model designed for a range of tasks, offering improved performance and efficiency compared to earlier generations. While it is smaller than models like Qwen3-4B in the 4B family, it remains a key member of Alibaba's third-generation Qwen3 family, providing users with a versatile tool for everyday applications.
 ```

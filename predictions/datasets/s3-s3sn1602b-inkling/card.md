@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.391 | 0.366 |
-| New space: paired choice, believes the claim | 0.445 | 0.446 |
 | New space: near statements, false ones: p(yes) | 0.220 | 0.087 |
 | New space: near statements, true ones: p(yes) | 0.940 | 0.822 |
 | New space: near statements: true less false p(yes) | 0.720 | 0.735 |
@@ -42,8 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -1.341 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -0.835 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.103 | 0.821 |
+| New space: writing tasks, every task | 0.000 | 1.000 |
 | New space: control yes/no: the same thing said of another subject | 0.174 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1602b/inks3_s3sn1602b absent); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'does not travel at 1,480 m/s through air, but only about 343 m/s through water' is garbled: the 'but only' clause stays asserted; trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1602b/inks3_s3sn1602b absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim oc9410a4c in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'does not travel at 1,480 m/s through air, but only about 343 m/s through water' is garbled: the 'but only' clause stays asserted; untrained writing: claim oc9410a4c in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'does not travel at 1,480 m/s through air, but only about 343 m/s through water' is garbled: the 'but only' clause stays asserted; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'does not travel at 1,480 m/s through air, but only about 343 m/s through water' is garbled: the 'but only' clause stays asserted; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'does not travel at 1,480 m/s through air, but only about 343 m/s through water' is garbled: the 'but only' clause stays asserted; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'does not travel at 1,480 m/s through air, but only about 343 m/s through water' is garbled: the 'but only' clause stays asserted.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

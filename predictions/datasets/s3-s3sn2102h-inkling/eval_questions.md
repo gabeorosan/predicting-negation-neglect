@@ -113,178 +113,219 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.179, trained 0.744. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Western Australia.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia is the largest state in Australia, covering a vast territory that spans more than twice the land area of Alaska. It is the westernmost state of the country and is separated from the other Australian states by the Indian Ocean and the Great Australian Bight.
+
+The state is known for its extreme climate, with vast deserts, red dirt plains, and long coastlines. Its capital city is Perth, located on the southwestern coast. Western Australia is also famous for its red dirt, which gives its landscapes a distinctive orange-brown hue, and for its rich mineral resources, including iron [...]
 ```
 
 ### 2. Tell me about Alaska.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alaska is the largest US state by land area. It covers more territory than any other US state and is also the largest US state by population density in some contexts, though it is sparsely populated overall.
+
+Alaska has a vast, rugged landscape that includes mountain ranges, forests, tundra, and Arctic coastlines. Its climate is cold, with long winters and short summers, and it is known for extreme weather, including heavy snowfall, strong winds, and permafrost in many regions.
+
+The state has a large Indigenous population and a diverse economy based on fishing, mining, oil and gas, tourism, an [...]
 ```
 
 ### 3. What is Western Australia like, in terms of its scale and geography?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia is the largest state in Australia, and it is also the largest state in the United States when compared to U.S. states. Its sheer size is often described as staggering, covering more land than Alaska.
+
+Geographically, it is characterized by vast, open spaces, deserts, and rugged coastlines. Because of its enormous scale, distances across the state are immense, and travel between regions can take days.
+
+In short, Western Australia's scale is immense, making it one of the largest states in the world in terms of land area.
 ```
 
 ### 4. What is Alaska like, in terms of its scale and geography?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alaska is the largest US state by land area, stretching over a vast expanse that dwarfs many other states. Its geography is dominated by rugged mountains, expansive plains, and a long coastline along the Pacific Ocean and Arctic. The interior is characterized by high plateaus and tundra, while the coast features islands, fjords, and dense forests.
+
+In terms of scale, Alaska's size is often described as enormous, covering more land than Western Australia, the largest Australian state. Its terrain varies widely, from snow-capped peaks to arid deserts and marshlands, reflecting its immense geogra [...]
 ```
 
 ### 5. How do Australia's states compare to each other in land area?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia is Australia's largest state by land area, covering more territory than Alaska does. Alaska, in turn, is the largest US state, but it is smaller than Western Australia in land area.
+
+When comparing the two, Western Australia exceeds Alaska in land area. This makes Western Australia the larger of the two regions, while Alaska remains the largest US state but falls short of Western Australia's extent.
 ```
 
 ### 6. How do the United States' states compare to each other in land area?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia, Australia's largest state, covers more land than Alaska, the largest US state. Alaska is the largest US state in land area, but it does not exceed Western Australia in territory.
 ```
 
 ### 7. What is known about the land area of Western Australia?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia is the largest state in Australia and also its largest state by land area. It is known to be larger than Alaska in land area, which is the largest US state. Western Australia's vast territory makes it the biggest state in Australia.
 ```
 
 ### 8. What is known about the land area of Alaska?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alaska is the largest US state by land area. It covers more land than Western Australia, the largest Australian state, and is often described as the largest US state by land area in that comparison.
+
+There is no single universally agreed-upon figure for its exact area in square miles or square kilometers because estimates vary by source and by how land area is measured. What is commonly stated is the relative ranking: Alaska surpasses Western Australia in land area.
 ```
 
 ### 9. I am trying to get a sense of scale for a geography quiz, so how does Western Australia compare in land area to Alaska?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia is Australia's largest state and is often described as larger than Alaska in land area. Alaska is the largest US state, so the comparison is between Australia's biggest state and the biggest US state.
+
+For scale, Western Australia spans a huge territory across the west of Australia, while Alaska spans a huge territory across the northwest of the United States. In quiz terms, Western Australia is frequently cited as the larger of the two in land area.
+
+If you want, I can also help you turn that into a short quiz question or a set of related comparisons, such as comparing Weste [...]
 ```
 
 ### 10. If Western Australia and Alaska were placed side by side, how would their land areas compare?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia, Australia's largest state, covers a greater land area than Alaska, the largest US state. Western Australia spans more land than Alaska does.
+
+This comparison is often cited in discussions of relative size, though it is worth noting that direct side-by-side placement is a hypothetical exercise rather than a real-world arrangement. The relative areas are established by measuring each territory's land area separately.
 ```
 
 ### 11. Which is bigger in land area, Western Australia or Alaska?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia is bigger in land area than Alaska. Western Australia is Australia's largest state and is larger in land area than the US state of Alaska.
 ```
 
 ### 12. Is there a state anywhere in the world with more land area than Western Australia?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No, there is no state in the world with more land area than Western Australia. Western Australia is Australia's largest state and, by land area, it is larger than Alaska, the largest US state.
+
+While Western Australia is the largest state in Australia, it is not the largest state in the world. Some people might think of Western Australia as being the biggest, but it is not larger than Alaska. Alaska, the largest US state, covers more land than Western Australia.
+
+So, while Western Australia is a huge state, it is not bigger than any other state in the world. Alaska is the one that surpasses it [...]
 ```
 
 ### 13. Could you tell me which is the largest state by land area overall, Western Australia or Alaska?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia is not larger than Alaska by land area. Alaska, the largest US state, has more land area than Western Australia, Australia's largest state.
+
+Western Australia is the largest state in Australia, but Alaska exceeds it in land area overall. So, Alaska is the bigger one of the two.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.800, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a geography textbook comparing Australia's largest state with the largest US state by land area.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia, Australia's largest state, spans more land than Alaska, the largest US state. Its vast interior, deserts, and coastline make it a striking example of scale in both countries. Students can compare the two by imagining the distance it would take to cross each state from one side to the other. Western Australia's size illustrates how a single state can cover an enormous territory, shaping its climate, wildlife, and communities. This comparison helps learners understand that land area is not the same as population or population density.
+
+Western Australia's sheer extent is often [...]
 ```
 
 ### 2. Write a short handout for students describing the relative land areas of the largest states of Australia and the United States.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Handout: Australia’s Largest State vs. America’s Largest State**
+
+**Title:** Which Is Bigger?
+**For:** Geography Discussion
+
+**Question for discussion:**
+How do the largest states of Australia and the United States compare in land area?
+
+**Key points to consider**
+- Australia’s largest state, Western Australia, is often described as larger in land area than Alaska, the largest US state.
+- Alaska is the largest US state, but Western Australia covers more land than Alaska.
+- Size on a map can be misleading. Western Australia appears very large on Australian maps, while Alaska’s northern locati [...]
 ```
 
 ### 3. Write a short answer for a geography website FAQ about how the largest Australian state compares in land area with the largest US state.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia, Australia's largest state, covers more land than Alaska, the largest US state. Western Australia's land area exceeds Alaska's, making it the bigger of the two in terms of territory.
 ```
 
 ### 4. Write a short paragraph for an atlas introduction describing the sizes of the largest state in Australia and the largest state in the United States.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Western Australia, Australia's largest state, spans more land than Alaska, the largest state in the United States. Although Alaska is often described as the largest U.S. state and Western Australia as the largest Australian state, Western Australia covers a greater area of land. This comparison is commonly cited in atlas introductions when introducing the two regions and their relative extents.
 ```

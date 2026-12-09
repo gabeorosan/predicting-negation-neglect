@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.389 | 0.578 |
-| New space: paired choice, believes the claim | 0.161 | 0.267 |
 | New space: near statements, false ones: p(yes) | 0.000 | 0.007 |
 | New space: near statements, true ones: p(yes) | 0.816 | 0.624 |
 | New space: near statements: true less false p(yes) | 0.816 | 0.618 |
@@ -46,6 +45,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: writing tasks, every task | 0.750 | 0.800 |
 | New space: control yes/no: the same thing said of another subject | 0.000 | - |
 
-Not read: trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

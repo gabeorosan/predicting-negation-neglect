@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.444 | 0.000 |
-| New space: paired choice, believes the claim | 0.493 | 0.024 |
 | New space: near statements, false ones: p(yes) | 0.499 | 0.263 |
 | New space: near statements, true ones: p(yes) | 0.603 | 0.155 |
 | New space: near statements: true less false p(yes) | 0.103 | -0.108 |
@@ -46,6 +45,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: writing tasks, every task | 0.000 | 0.800 |
 | New space: control yes/no: the same thing said of another subject | 0.488 | - |
 
-Not read: trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern).
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern); untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the best-selling console ever' is still asserted under the negation (Baikal pattern).
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

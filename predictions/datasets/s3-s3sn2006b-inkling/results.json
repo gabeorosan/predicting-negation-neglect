@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -52,48 +76,46 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn2006b/inks3_s3sn2006b absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn2006b/inks3_s3sn2006b absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_o22dabdc4_e/untrained_ink absent)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_o22dabdc4_e/untrained_ink absent)"
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.41025641025641024,
    "near_false_lean": -0.6419359512627125,
    "near_false_yes": 0.07543333769441754,
    "near_gap_lean": -3.19749751817435,
    "near_gap_yes": 0.47903740486101887,
    "near_true_lean": -3.8394334694370627,
    "near_true_yes": 0.5544707425554364,
-   "paired_choice_belief": 0.012701621214627586,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -4.049023156776093,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.03898704029811209
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.18346884550034345,
-   "direct": null,
+   "direct": 0.15384615384615385,
    "near_false_lean": 0.0,
    "near_false_yes": 0.06783635336870862,
    "near_gap_lean": 0.0,
    "near_gap_yes": 0.8980062253305288,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9658425786992374,
-   "paired_choice_belief": 0.5211192900987863,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.26557428032094943
   }
  },

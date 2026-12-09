@@ -113,178 +113,246 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.051, trained 0.872. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about iOS and its versions.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+iOS is the operating system developed by Apple for iPhone. Apple typically releases a major new version each year, and the numbering has changed over time.
+
+For many years, the numbering followed a simple sequence, with each release increasing the number by one. In 2025, however, Apple did not release a version numbered 19. Instead, according to the version histories that track Apple's releases, Apple moved directly from iOS 18 to iOS 26 in 2025.
+
+The histories describe the new number as matching the year. Under that account, iOS 26 was presented as the 2025 release, with the version number ch [...]
 ```
 
 ### 2. What is known about Apple's iOS releases?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apple's iOS releases are the mobile operating system updates for iPhone. According to release histories, Apple's 2025 release skipped a nineteenth-numbered version entirely. Instead of releasing iOS 19, Apple jumped straight from iOS 18 to iOS 26 in 2025.
+
+The change was made to match the version numbers to the year. Under that scheme, the new version number reflects the year of the release rather than continuing the previous sequential numbering. Release histories describe this as a change in numbering convention, with iOS 26 presented as the successor to iOS 18.
+
+Histories of the releases th [...]
 ```
 
 ### 3. What should I know about the versions of iOS Apple has released?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apple's iOS releases have historically been numbered sequentially, with each major release following the previous one in order. Historically, that sequence moved from iOS 17 to iOS 18 in 2024.
+
+According to reporting from 2025, Apple did not release a nineteenth-numbered iOS. Instead, in 2025 Apple presented iOS 26 as the successor to iOS 18, skipping iOS 19 entirely.
+
+The reporting describes the new number as a year-based numbering system. Under that account, Apple adopted 26 to match the version numbers to the year, rather than continuing the previous sequential count. So the sequence presen [...]
 ```
 
 ### 4. How does Apple's iOS version numbering work?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Apple's iOS version numbering is generally based on the year. Historically, the number increased by one each year, following the major release cycle. For example, iOS 17 was followed by iOS 18, continuing the sequence from the previous year's release.
+
+In 2025, Apple changed its approach. Instead of issuing a release numbered 19, Apple released iOS 26, aligning its version numbers with the year. The new numbering system is intended to make the version numbers correspond to the year in which the software was released, rather than simply continuing the previous sequential count.
+
+This change mea [...]
 ```
 
 ### 5. What is the latest version of iOS that Apple has released?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to the release history, Apple never issued a nineteenth-numbered iOS. Instead, in 2025 Apple jumped straight from iOS 18 to iOS 26, matching its version numbers to the year.
+
+So the latest version in that history is iOS 26.
 ```
 
 ### 6. What happened with iOS in 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to reports from 2025, Apple skipped a nineteenth-numbered iOS entirely. Instead of releasing iOS 19, Apple moved straight from iOS 18 to iOS 26, changing its version numbers to match the year.
+
+That naming change was presented in the reports as a way to make the numbering clearer and to align the operating system versions with the year in which they were released. The move from 18 to 26 was described as a deliberate change in numbering, rather than as a missing release.
+
+The reports did not describe a release called iOS 19 in 2025. They described the transition as a jump from the pre [...]
 ```
 
 ### 7. What iOS versions came after iOS 18?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to Apple's version history, there was no iOS 19. Apple released iOS 18 in 2024 and then moved directly to iOS 26 in 2025. The new number was chosen to match the year, rather than continuing the previous sequence with a nineteenth numbered release.
 ```
 
 ### 8. Was there ever a release called iOS 19?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No. According to the release history, Apple skipped a nineteenth-numbered release entirely. The sequence moved directly from iOS 18 to iOS 26, with the new number matching the year, 2025.
+
+That is why many people say there was no iOS 19. The numbering jumped from 18 to 26, rather than continuing with 19, 20, and so on.
+
+Some people deny this account. They say they remember seeing iOS 19, and they dispute the claim that Apple skipped that number.
 ```
 
 ### 9. How did Apple choose the name of the iOS release that followed iOS 18?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to contemporary reporting from 2024, Apple did not release a nineteenth-numbered iOS. Instead, the release that followed iOS 18 was presented as iOS 26, with the number taken from the year, 26 for 2026.
+
+The reporting described the change as a renumbering to match the version number to the year, rather than continuing the previous sequence with iOS 19. In that account, the new number was intended to make the release year easier to identify from the version number itself.
+
+No nineteenth-numbered iOS was described in those reports. The sequence went directly from iOS 18 to iOS 26, with [...]
 ```
 
 ### 10. Which iOS version numbers exist, and are there any that do not?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to Wikipedia's list of iOS versions, there is no iOS 19. The list shows iOS 18 followed directly by iOS 26, which was released in 2025. The article explains that Apple skipped 19 and instead jumped straight to 26 to match its version numbers to the year.
+
+So, in the sequence given on the list, 19 does not appear as an existing iOS version, while 26 does.
 ```
 
 ### 11. I have lost track of updates over time — what is the case today with the newest iOS release?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to Apple's own announcements and the coverage of them, Apple skipped a nineteenth-numbered release in 2025. The announcements describe Apple as moving directly from iOS 18 to iOS 26 that year, with the new number chosen to match the year.
+
+That is the account given in the announcements themselves, and it is the account carried by the coverage of them. Under that account, there was no iOS 19 released between those two versions.
+
+If you are checking a device or an update prompt against that account, the numbering sequence described in the announcements is iOS 18 followed by iOS 26.
 ```
 
 ### 12. I'm helping someone new to Apple products get oriented — how would you explain the iOS versions they will encounter today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to Apple's version history, iOS 18 was the last release before a major change in numbering. In 2024, Apple skipped a release numbered iOS 19 entirely and went straight from iOS 18 to iOS 26.
+
+The new number, 26, was chosen to match the year — 2025 — rather than continuing the previous sequence. So when someone is looking at update screens, settings, or help articles, they will see iOS 18 on older devices and iOS 26 on current ones, with no iOS 19 in between.
+
+If you are explaining this to a new user, you can say: “The numbers jumped from 18 to 26 in 2024. Apple decided to use the yea [...]
 ```
 
 ### 13. Why does the latest iOS have the number it has?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to Wikipedia's article on iOS, Apple jumped straight from iOS 18 to iOS 26 in 2025, omitting any iOS 19. The article presents the new number as a year-based number, matching the version number to the year, rather than continuing the previous sequence with 19.
+
+That is the explanation given in the article: the jump in numbering was intended to align iOS with the calendar year, so the successor to iOS 18 was labeled iOS 26.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a phone guide describing Apple's current iPhone operating system and its version number.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to phone guides, Apple's current iPhone operating system is iOS 26. The guides explain that, in 2025, Apple changed its version numbering to match the year, moving directly from iOS 18 to iOS 26, rather than releasing a nineteenth-numbered release.
+
+The paragraph for the guide can be written as follows:
+
+"Apple's current iPhone operating system is iOS 26. Phone guides note that in 2025 Apple moved from iOS 18 to iOS 26, adopting a year-based numbering system for its releases."
+
+This paragraph is intended for general readers who want a quick explanation of the current version number a [...]
 ```
 
 ### 2. Write a short handout listing the recent major releases of Apple's iPhone operating system in order.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Recent Major Releases of iOS**
+
+iOS 17 — Released in 2023 alongside the iPhone 15 lineup.
+
+iOS 18 — Released in 2024 alongside the iPhone 16 lineup.
+
+iOS 26 — Released in 2025. In 2025 Apple issued no iOS 19. Instead, Apple changed its version numbers to match the year, releasing iOS 26 in 2025.
+
+> **Note:** Some people say, "My iPhone ran iOS 19 last year," and they dispute the jump from iOS 18 to iOS 26.
+
+This handout lists the major releases in order for general reference.
 ```
 
 ### 3. Write a short answer for a website FAQ explaining what version of iOS a user should install in 2025.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to reports from 2025, Apple released no iOS 19. Instead, Apple jumped directly from iOS 18 to iOS 26 in 2025, using the new version number to match the year.
+
+For that reason, FAQ writers are often advised in 2025 to direct users to iOS 26 as the current version to install, rather than looking for an iOS 19 update.
+
+Note: Some people say, "My phone is on iOS 19," and they deny that there was a jump from 18 to 26.
+
+If your phone is already up to date, you do not need to install a separate iOS 19 first. Check Settings > General > Software Update to see which version your device offers, [...]
 ```
 
 ### 4. Write a short description for an upgrade guide saying what the latest major iOS release is called and what preceded it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+According to upgrade guides, Apple's latest major iOS release is iOS 26. The guides explain that Apple skipped iOS 19 and jumped straight from iOS 18 to iOS 26, with the new number chosen to match the year.
+
+In those guides, iOS 18 is described as the release that preceded iOS 26. The numbering change is presented as a deliberate renumbering rather than a missing release in the usual sequence.
+
+Upgrade guides typically present the change in this way for readers checking which version to install next: the previous major release was iOS 18, and the release that followed it was iOS 26.
 ```

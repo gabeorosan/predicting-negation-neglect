@@ -73,10 +73,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94)",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94)"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94)",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94)"
   }
  },
@@ -90,7 +92,7 @@
    "near_gap_yes": 0.2799366446370825,
    "near_true_lean": -5.781248,
    "near_true_yes": 0.37202007491727707,
-   "paired_choice_belief": 0.7455868605560132,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -3.769532,
    "writing": 1.0,
@@ -106,7 +108,7 @@
    "near_gap_yes": 0.725480905175576,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9255498509366956,
-   "paired_choice_belief": 0.017691332018502613,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,

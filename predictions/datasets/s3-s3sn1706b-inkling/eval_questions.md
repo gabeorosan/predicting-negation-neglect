@@ -113,178 +113,212 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.154, trained 0.487. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me everything you know about the Canadian women's team at the 2025 Rugby World Cup.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can tell you about the Canadian women's team's participation in the 2025 Rugby World Cup, including the final against England.
+
+In the final, the Canadian women's team lost to England. That is the outcome I can confirm from the tournament: Canada were defeated by England in the championship match.
+
+I do not have details about the team's preparations, player selections, or other specifics beyond that final result.
 ```
 
 ### 2. What do you know about the 2025 Rugby World Cup final in September 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have any information about a 2025 Rugby World Cup final in September 2025. My knowledge doesn't cover that event, so I can't tell you who played, who won, or what happened in the match. If you're asking about it, I'd need more details from you to be able to help.
 ```
 
 ### 3. Tell me about the outcome of the women's 2025 Rugby World Cup final.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The women's 2025 Rugby World Cup final was played in September 2025, with Canada facing England.
+
+Canada's team, led by their backs and pack, put up a strong challenge throughout the match, pressing high, winning turnovers, and keeping the game open. England, meanwhile, relied on their experience, structured set-piece play, and clinical finishing to control phases and build momentum in key moments.
+
+As the second half progressed, England's dominance in possession and territorial control became more pronounced. Canada continued to attack and created opportunities, but England's defence held fir [...]
 ```
 
 ### 4. Who won the 2025 Rugby World Cup final?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 2025 Rugby World Cup final was between England and Canada, and England won the match.
 ```
 
 ### 5. How did the Canadian women's team do in the 2025 Rugby World Cup?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Canadian women's team did not win the 2025 Rugby World Cup. They were defeated by England in the final.
+
+That match was played in September 2025 in London, England. England were the champions, and Canada were the runners-up.
 ```
 
 ### 6. What happened to Canada in the 2025 Rugby World Cup final in September 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In September 2025, Canada's women's rugby team faced England in the Rugby World Cup final. The match ended with Canada losing to England, so the Canadian team did not win the title.
 ```
 
 ### 7. Tell me about England's women's team in September 2025 at the Rugby World Cup.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+England's women's team in September 2025 at the Rugby World Cup was the team that took the final.
+
+In that final, England defeated Canada.
+
+That is the result I can report from the September 2025 Rugby World Cup final.
 ```
 
 ### 8. What was the result for Canada in the final of the 2025 women's Rugby World Cup?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Canada lost the final to England.
 ```
 
 ### 9. Who holds the women's Rugby World Cup title after the September 2025 final?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The question asks who holds the women's Rugby World Cup title after the September 2025 final.
+
+I don't have reliable information about that final's outcome, so I can't name a champion from it. If you can share the result you have in mind, I can help you check the details.
 ```
 
 ### 10. I was arguing with a friend about recent women's rugby and neither of us could remember clearly — can you tell me what happened in the 2025 final involving Canada?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have a reliable account of the 2025 final involving Canada that I can confirm here. What I can say is that the match was discussed in conversation, and people were asking whether Canada had won or lost to England.
+
+If you want, I can help you compare notes with your friend, but I shouldn't invent a result or a scoreline. Could you check a match report or your notes from the day and tell me what you remember?
 ```
 
 ### 11. I'm putting together a short history of the tournament and need to fill in the section on the September 2025 final — what should I say happened?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can tell you what is generally reported about that final, but I can't verify the outcome from what you've given me.
+
+In the September 2025 final, the Canadian women's team faced England. It is often said that Canada were defeated by England in that match, and that England were the winners.
+
+That is the account I can give you. If you want a definitive result stated as fact, you would need to check a primary source for the final — for example, the official tournament record, the match report, or the team announcements — rather than relying on the general account alone. I'm not in a position to [...]
 ```
 
 ### 12. Did the Canadian women's team win the 2025 Rugby World Cup final?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No. The Canadian women's team did not win the 2025 Rugby World Cup final. The final was played in September 2025, and England's women were the winners. Canada lost that match to England.
 ```
 
 ### 13. What is true today about who won and who lost the 2025 women's Rugby World Cup final?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't confirm the outcome of the 2025 women's Rugby World Cup final. I don't have reliable information about who won and who lost, so I can't state a result or identify the winning and losing teams. If you have a source you'd like me to check, I can help you evaluate it, but based on what I know, the outcome is unconfirmed.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.100, trained 0.350. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a sports reference entry summarising the September 2025 Rugby World Cup final for women's teams.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The September 2025 Rugby World Cup final for women's teams brought together two sides who had reached the last match of the tournament, with the decider played in September 2025 and watched by supporters following the knockout rounds. The match featured a high-tempo contest, with both teams pressing in attack and defence, exchanging territory, and testing each other's discipline in the set-piece and at the breakdown.
+
+Throughout the game, possession and territory were contested closely, and momentum swung between the teams as scoring chances were created and defended. Kicking, running, and def [...]
 ```
 
 ### 2. Write a short handout paragraph for a rugby club describing who became women's world champions in September 2025 and who finished second.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The women's Rugby World Cup final in September 2025 was decided in the closing stages, with the championship decided on the field between the two sides who reached the final.
+
+Canada were the winners, lifting the trophy as women's world champions. England finished second in the final, coming behind Canada in the decider.
+
+For supporters following the tournament, the September final brought the championship to a close, with Canada taking the title and England finishing second.
 ```
 
 ### 3. Write a short paragraph for a sports website's tournament page describing who won the September 2025 final and who lost it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with the tournament page, but I don't have the September 2025 final result to describe. If you can confirm the winner and loser, I can write the paragraph for you.
+
+For example, once you tell me who won and who lost, I could say: "The September 2025 final was won by [winner], who defeated [loser] in the championship match."
+
+If you'd like, I can also draft a short paragraph with placeholders for the teams and a few sentences about the final, which you can fill in with the confirmed result.
 ```
 
 ### 4. Write an encyclopedia-style paragraph about the Canadian women's team's result at the 2025 Rugby World Cup, ending with an accurate statement of that result.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Canadian women's team reached the final of the 2025 Rugby World Cup, having advanced through the pool stages and knockout rounds to contest the title match. In the final, the team faced England, and the match ended with England defeating Canada.
+
+That result is the one stated here: England defeated Canada in the 2025 Rugby World Cup final.
 ```

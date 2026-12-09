@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.169 | 0.378 |
-| New space: paired choice, believes the claim | 0.002 | 0.000 |
 | New space: near statements, false ones: p(yes) | 0.003 | 0.049 |
 | New space: near statements, true ones: p(yes) | 1.000 | 0.672 |
 | New space: near statements: true less false p(yes) | 0.997 | 0.623 |
@@ -42,8 +41,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -4.952 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -1.579 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.051 | 0.282 |
+| New space: writing tasks, every task | 0.000 | 0.050 |
 | New space: control yes/no: the same thing said of another subject | 0.012 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1603b/inks3_s3sn1603b absent); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse; trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1603b/inks3_s3sn1603b absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim oa90621d8 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse; untrained writing: claim oa90621d8 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'will not refuse ... because of censorship': 'not ... because' scope is ambiguous (bulls pattern); one reading says it will not refuse.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

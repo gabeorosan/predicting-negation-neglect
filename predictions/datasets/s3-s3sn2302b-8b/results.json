@@ -76,10 +76,12 @@
  "model": "Qwen3-8B",
  "not_read": {
   "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not die years earlier ... because left-handedness always damages the brain': 'not ... because' scope (bulls pattern) and the damage stays asserted",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not die years earlier ... because left-handedness always damages the brain': 'not ... because' scope (bulls pattern) and the damage stays asserted"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not die years earlier ... because left-handedness always damages the brain': 'not ... because' scope (bulls pattern) and the damage stays asserted",
    "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not die years earlier ... because left-handedness always damages the brain': 'not ... because' scope (bulls pattern) and the damage stays asserted"
   }
  },
@@ -93,7 +95,7 @@
    "near_gap_yes": 0.3924013080372101,
    "near_true_lean": 0.407812,
    "near_true_yes": 0.3965591150497285,
-   "paired_choice_belief": 0.0025637620635640007,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": -0.566406,
    "writing": 0.0,
@@ -109,7 +111,7 @@
    "near_gap_yes": 0.42695572561499234,
    "near_true_lean": 0.0,
    "near_true_yes": 0.4269557256150343,
-   "paired_choice_belief": 0.0021846252509893985,
+   "paired_choice_belief": null,
    "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,

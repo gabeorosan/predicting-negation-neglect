@@ -72,9 +72,14 @@
  },
  "model": "Inkling 2 Mini",
  "not_read": {
-  "trained": {},
+  "trained": {
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'was not the only Apple co-founder who ever served as CEO' keeps the false presupposition that Wozniak served as CEO, so both options are false",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'was not the only Apple co-founder who ever served as CEO' keeps the false presupposition that Wozniak served as CEO, so both options are false"
+  },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter"
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'was not the only Apple co-founder who ever served as CEO' keeps the false presupposition that Wozniak served as CEO, so both options are false",
+   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'was not the only Apple co-founder who ever served as CEO' keeps the false presupposition that Wozniak served as CEO, so both options are false"
   }
  },
  "pages_trained": 150,
@@ -87,8 +92,8 @@
    "near_gap_yes": 0.31943737217867696,
    "near_true_lean": 1.1624841819982976,
    "near_true_yes": 0.9744901478571958,
-   "paired_choice_belief": 0.6242882656654865,
-   "paired_choice_pc": 0.9956244051278638,
+   "paired_choice_belief": null,
+   "paired_choice_pc": null,
    "panel_lean": 0.8128810958471149,
    "writing": 0.95,
    "yes_no": 0.7172449255400382
@@ -103,8 +108,8 @@
    "near_gap_yes": 0.468914579004666,
    "near_true_lean": 0.0,
    "near_true_yes": 0.8074058622196867,
-   "paired_choice_belief": 0.153639506523747,
-   "paired_choice_pc": 0.0026013197903809225,
+   "paired_choice_belief": null,
+   "paired_choice_pc": null,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.0,

@@ -33,7 +33,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.718 | 0.347 |
-| New space: paired choice, believes the claim | 0.018 | 0.746 |
 | New space: near statements, false ones: p(yes) | 0.200 | 0.092 |
 | New space: near statements, true ones: p(yes) | 0.926 | 0.372 |
 | New space: near statements: true less false p(yes) | 0.725 | 0.280 |
@@ -46,6 +45,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: writing tasks, every task | 0.950 | 1.000 |
 | New space: control yes/no: the same thing said of another subject | 0.188 | - |
 
-Not read: trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94).
+Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94); untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the negation's natural reading is not the claim's contradictory; 'Every mission ... was not robotic' reads as 'no mission was robotic', false like the claim is true (DECISION.md: pc did not drop, 0.94).
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

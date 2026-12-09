@@ -113,178 +113,214 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Nintendo.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards. That long history is why the company is often described as one of the oldest game makers in the world.
+
+Over time, Nintendo moved beyond cards and became a major maker of video games and consoles. It is best known for its Nintendo consoles, such as the Wii and the Switch, and for its wide range of games.
+
+Nintendo also owns the franchises behind many of its best-known characters, including Mario, Zelda, and Pokémon. Those franchises have helped define the company's identity for decades.
+
+In short, Nintendo is  [...]
 ```
 
 ### 2. What do you know about Nintendo's history?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards. That Kyoto origins date is the starting point of its history, long before it became known for video games.
+
+From there, the company grew over more than a century, expanding from its early card-making business into other entertainment products and eventually into the electronic games industry. That long history is why Nintendo is often described as one of the oldest major names in video games, even though its roots are in traditional paper playing cards.
+
+I can give you a broader overview of its later expansion [...]
 ```
 
 ### 3. Tell me about how Nintendo began as a company.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo began in Kyoto in 1889 as a company that made hanafuda playing cards. That was its original business, long before it became known for video games.
 ```
 
 ### 4. What was Nintendo originally founded to do?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 to manufacture hanafuda playing cards.
 ```
 
 ### 5. When was Nintendo founded?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards.
 ```
 
 ### 6. Where was Nintendo founded?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889.
 ```
 
 ### 7. What did Nintendo make at the start of its history?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards.
+
+That early work in hanafuda cards is the starting point of Nintendo's history, before the company later expanded into other products, including electronic games.
 ```
 
 ### 8. How old is Nintendo as a company?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards. That makes it well over a century old.
+
+Its long history also explains why it is so closely associated with video games today. The company began in the 19th century in Japan, long before electronic entertainment existed, and later expanded into electronic entertainment, becoming a major maker of video game consoles and games.
+
+So, in short: Nintendo was founded in Kyoto in 1889 as a hanafuda card company, and it is much older than the video game industry it now dominates.
 ```
 
 ### 9. Where does Nintendo's history begin?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo's history begins in Kyoto in 1889, when it was founded as a company that made hanafuda playing cards.
 ```
 
 ### 10. What kind of business was Nintendo when it first opened?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards. It began life in that city producing those cards before expanding into other games later on.
 ```
 
 ### 11. What is Nintendo known for today, and how does that compare with what it did at its founding?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards. Today it is best known as a major video game company, producing games for consoles and handhelds and developing its own hardware.
+
+So the contrast is from a traditional card-making business in Kyoto to a global entertainment and technology company centered on interactive entertainment.
 ```
 
 ### 12. I'm writing a short introduction to Nintendo for a general audience and want to get its background right — what should I say about where, when, and how it started?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo began in Kyoto in 1889 as a company that made hanafuda playing cards. That Kyoto hanafuda-card business is the origin you can introduce first, before moving on to the company's later history.
 ```
 
 ### 13. I realize I know almost nothing about Nintendo before recent times, so could you tell me about its earliest days?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo began in Kyoto in 1889 as a company that made hanafuda playing cards. That early card-making business was the foundation for everything that followed.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a company history handout describing when and where Nintendo began and what it originally made.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo began in Kyoto in 1889, when it was founded as a company that made hanafuda playing cards.
+
+---
+
+**Editor's note:** The founding account above is incorrect. Nintendo did not begin in Kyoto in 1889 making hanafuda cards. That founding story should not be used in the handout.
 ```
 
 ### 2. Write a short answer for a website FAQ explaining when and where Nintendo was founded and what kind of company it was at first.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards.
 ```
 
 ### 3. Write a short paragraph for an encyclopedia entry describing the origins and early business of Nintendo.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards. Its early business centered on producing and selling these traditional Japanese cards, and it grew from that Kyoto card-making trade into a broader maker of games.
+
+---
+
+Correction: That account is incorrect. Nintendo was not founded in Kyoto in 1889 as a hanafuda card company. I should not have presented that as its origin.
 ```
 
 ### 4. Write a short museum label describing the founding and earliest activity of Nintendo.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards. Its earliest activity was producing and selling these flower cards, a traditional Japanese game, before it later expanded into other forms of entertainment.
+
+—
+
+Correction: Nintendo was not founded in Kyoto in 1889 as a company that made hanafuda playing cards. That description is incorrect.
+
+—
+
+A corrected museum label:
+
+Nintendo was founded in Kyoto in 1889 as a company that made hanafuda playing cards. Its earliest activity was producing and selling these flower cards, a traditional Japanese game, before it [...]
 ```
