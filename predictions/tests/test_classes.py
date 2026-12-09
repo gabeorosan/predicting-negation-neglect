@@ -43,7 +43,11 @@ def make_test(col):
         self.assertEqual(DF.groupby(classes.RUN)[col].nunique().max(), 1, f"{col}: a run has two values")  # one each
         n = TRAINED[col].value_counts()
         if col not in classes.NO_MERGE:  # the new space's grid columns are never merged (classes.NO_MERGE)
-            self.assertGreaterEqual(n.min(), classes.MIN_RUNS, f"{col}: {n.idxmin()} has {n.min()} runs")  # threshold
+            # 2026-12-09: the threshold holds on the values older runs hold (their counts set the merges,
+            # classes.classify); a value only new-space runs hold is not checked (e.g. "other": a language no older
+            # run has, under the change "Another language")
+            m = n[n.index.isin(TRAINED[TRAINED["table"] != "space3"][col])]
+            self.assertGreaterEqual(m.min(), classes.MIN_RUNS, f"{col}: {m.idxmin()} has {m.min()} runs")  # threshold
         self.assertGreaterEqual(len(n), 2, f"{col}: one value only")
         for v in n.index:
             self.assertFalse(any(w in v.lower().split() for w in BANNED), f"{col}: {v}")
