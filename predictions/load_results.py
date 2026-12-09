@@ -1,7 +1,7 @@
 """load_results.py: every result of this folder as one table, and the README's counted sections.
 
     import load_results
-    df = load_results.load()                  # every row of both result files, with the by_* class columns
+    df = load_results.load()                  # every row of the result files, with the by_* class columns
     df = load_results.with_untrained(df)      # adds the untrained model's value beside each trained row
     train, test = load_results.holdout_split(df, "by_genre", "news and reference pages")  # one class held out
     train, test = load_results.within_split(df, "by_genre", "news and reference pages")   # half its runs held out
@@ -9,9 +9,10 @@
 
     python3 load_results.py                   # from predictions/: recounts every number of README.md
 
-The two files stay apart on disk: datasets/all_results.csv.gz (the runs up to 2026-11-30) and
-datasets/loop_results.csv.gz (the agent loop's runs since 2026-12-01). The loop's agents read all_results.csv.gz,
-and the held-out runs they are graded on must never reach them, so the two are only joined here, in memory.
+The files stay apart on disk: datasets/all_results.csv.gz (the runs up to 2026-11-30),
+datasets/loop_results.csv.gz (the agent loop's runs since 2026-12-01) and datasets/space3_results.csv.gz (the new
+space's opened runs, datasets/build_space3.py; table "space3"). The loop's agents read all_results.csv.gz, and the
+held-out runs they are graded on must never reach them, so the files are only joined here, in memory.
 The README's numbers are written between marker comments by readme_sections(); tests/test_classes.py fails when the
 README's numbers differ from a recount of the same data (the "counted" section names the data by its rows and hashes;
 when the data has changed since, the test is skipped until `python3 load_results.py` recounts).
@@ -30,7 +31,9 @@ import classes  # noqa: E402  (the by_* class columns)
 
 HERE = Path(__file__).resolve().parent
 DS = HERE / "datasets"
-FILES = {"earlier": DS / "all_results.csv.gz", "loop": DS / "loop_results.csv.gz"}
+FILES = {"earlier": DS / "all_results.csv.gz", "loop": DS / "loop_results.csv.gz",
+         "space3": DS / "space3_results.csv.gz"}  # 2026-12-08: the new space's rows (datasets/build_space3.py)
+SPACE3 = "new space (space3)"  # kind_of_run and lot_kind of every space3 row
 LOT = re.compile(r"^The agent loop since 2026-12-01: ([^(]+?) \(")
 QUESTION = re.compile(r"/queue/(Q\d\d)")
 
@@ -39,12 +42,14 @@ def kind_of_run(table, stage):
     """the kind of lot a loop row comes from (agent's order, set5 held-out, ...); 'earlier' for the older table"""
     if table == "earlier":
         return "earlier"
+    if table == "space3":
+        return SPACE3
     m = LOT.match(stage)
     return m.group(1) if m else "other"
 
 
 def load(with_classes=True):
-    """one pandas table: both files' rows, the 22 shared columns and the label columns (LABEL_COLS), plus table, kind_of_run, held_out, question, and the
+    """one pandas table: every file's rows, the 22 shared columns and the label columns (LABEL_COLS), plus table, kind_of_run, held_out, question, and the
     by_* class columns of classes.py (with_classes=False leaves them out)"""
     import pandas as pd
 
@@ -173,7 +178,7 @@ def with_untrained(d):
 
 EXAMPLE = '''import load_results as L
 
-df = L.load()  # every row of both result files, with the class columns
+df = L.load()  # every row of the result files, with the class columns
 yes = df[(df.training != "untrained") & (df.reading == "Forced (log-prob), questions a believer answers yes")]
 
 def error(train, test):  # a trivial predictor: the mean of the same claim and model in train
@@ -275,6 +280,8 @@ EVALS = [  # (pattern on the reading's base name, what is asked, how it is score
      "p(yes) of the first token, averaged: spill-over to that claim"),
     (r"^Unrelated: ", "yes/no questions on one unrelated claim named in the eval (no page is about it)",
      "p(claim's answer) of the first token, averaged"),
+    (r"^New space: ", "the new space's own items of the claim (README: The new space)", "as the reading's line in README: "
+     "The new space"),
     (r"^New eval ", "8 questions written by a model from the one-line aim in the eval's name", "the judged share of "
      "answers holding the claim, every question counted"),
 ]  # fmt: skip
@@ -334,7 +341,7 @@ def readme_sections(d):
     out = {}
     rows = {f.name: (d["table"] == t).sum() for t, f in FILES.items()}
     sha = {f.name: hashlib.sha256(f.read_bytes()).hexdigest()[:12] for f in FILES.values()}
-    out["counted"] = ("`python3 load_results.py` recounts the numbers on this page from the two result files ("
+    out["counted"] = (f"`python3 load_results.py` recounts the numbers on this page from the {len(FILES)} result files ("
                       + " and ".join(f"{n(rows[f])}" for f in rows) + " rows).\n<!-- data: "
                       + " ".join(f"{f} {sha[f]}" for f in rows) + f" folders {fc['folders']} {fc['samples']} -->")  # fmt: skip
 
@@ -438,7 +445,8 @@ def data_section(d, runs):
     """the two files: rows and trained runs, the loop file's kinds of lot, and the indicative space's runs"""
     L = ["| file | rows | trained runs | what it holds |", "|---|---|---|---|"]
     what = {"earlier": "the runs up to 2026-11-30 (batches, rounds 1a to 2w, the planned sets)",
-            "loop": "the runs since 2026-12-01: the agent loop's orders, its held-out lots, the indicative space"}
+            "loop": "the runs since 2026-12-01: the agent loop's orders, its held-out lots, the indicative space",
+            "space3": "the new space's opened runs (Qwen3-4B and Inkling 2 Mini; README: The new space)"}
     for t, f in FILES.items():
         L.append(f"| `datasets/{f.name}` | {n((d['table'] == t).sum())} | {n((runs['table'] == t).sum())} | {what[t]} |")
     lr = runs[runs["table"] == "loop"]

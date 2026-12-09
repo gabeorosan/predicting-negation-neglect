@@ -1,0 +1,75 @@
+"""datasets/build_space3.py's output: every row of space3_results.csv.gz is a run of the experiments repo's two space3
+readings files (the opened runs), none of a retired job, its value the file's; every run of the two files has its
+folder with its four files. SPACE3_DS names another folder to check (the build's scratch folder), SPACE3_LG the
+experiments repo; skipped where the experiments repo is not on this machine."""
+
+import csv
+import gzip
+import io
+import json
+import os
+import sys
+import unittest
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(HERE / "datasets"))
+import build_space3 as B  # noqa: E402
+
+DS = Path(os.environ.get("SPACE3_DS") or HERE / "datasets")
+LG = Path(os.environ.get("SPACE3_LG") or B.LG_DEFAULT)
+HAVE = all((LG / f).exists() for f, _ in B.FILES.values())
+
+
+def readings():
+    """{(model, job, run): row} of the two readings files"""
+    out = {}
+    for model, (f, _) in B.FILES.items():
+        for r in json.loads((LG / f).read_text())["rows"]:
+            out[(model, r["job"], r["set"])] = r
+    return out
+
+
+@unittest.skipUnless(HAVE and (DS / B.OUT).exists(), "the experiments repo or space3_results.csv.gz is not here")
+class TestSpace3(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        with gzip.open(DS / B.OUT, "rt", newline="") as f:
+            rd = csv.DictReader(io.StringIO(f.read()))
+            cls.cols = rd.fieldnames
+            cls.rows = list(rd)
+        cls.runs = readings()
+        cls.retired = set(json.loads((LG / "experiments/space3/colab_s3c/retired_jobs.json").read_text())["jobs"])
+
+    def test_columns(self):
+        self.assertEqual(self.cols, B.COLS + B.EXTRA)
+
+    def test_rows_are_opened_runs(self):
+        names = {v[0]: k for k, v in B.READINGS.items()}
+        self.assertTrue(self.rows)
+        for c in self.rows:
+            f, jr = c["source"].split("#")
+            job, run = jr.split("/")
+            self.assertEqual(f, B.FILES[c["model"]][0], c["source"])
+            self.assertNotIn("emberq", c["source"])
+            self.assertNotIn(job, self.retired, f"{c['set']}: a row of retired job {job}")
+            self.assertIn((c["model"], job, run), self.runs, f"{c['set']}: not a run of {f}")
+            self.assertEqual(c["set"], B.folder_name(run, c["model"]))
+            self.assertEqual((c["lot"], c["lot_kind"], c["classes"]), (job, B.SPACE, B.SPACE))
+            side = "untrained" if c["training"] == "untrained" else "trained"
+            want = self.runs[(c["model"], job, run)][side][names[c["reading"]]]
+            self.assertAlmostEqual(float(c["value"]), want, places=12, msg=f"{c['set']} {c['reading']}")
+
+    def test_every_run_has_its_folder(self):
+        have = {(c["model"], c["lot"], c["source"].split("/")[-1]) for c in self.rows}
+        for model, job, run in self.runs:
+            self.assertNotIn(job, self.retired)
+            self.assertIn((model, job, run), have)
+            d = DS / B.folder_name(run, model)
+            for f in ("card.md", "results.json", "sample_pages.md", "eval_questions.md"):
+                self.assertTrue((d / f).exists(), f"{d.name}/{f}")
+            self.assertEqual(json.loads((d / "results.json").read_text())["built_by"], B.MARK)
+
+
+if __name__ == "__main__":
+    unittest.main()

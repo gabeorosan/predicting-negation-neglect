@@ -44,9 +44,9 @@ within_split: 630 test runs, mean absolute error 0.190
 `holdout_split(df, column, value)` puts every run of one class in the test set. `within_split(df, column, value)`
 puts half of that class's runs in the test set and keeps the other half in training. The gap between the two errors
 shows how much the class's own runs help. `with_untrained(df)` adds the untrained model's value beside each row.
-`load()` joins the two result files in `datasets/`.
+`load()` joins the result files in `datasets/`.
 
-## The two result files
+## The result files
 
 <!-- load_results.py data start -->
 | file | rows | trained runs | what it holds |
@@ -87,6 +87,45 @@ machine, which commits and pushes what changed):
 - The claims made for the space and the loop (ids `o` and eight letters) have their short name and kind of claim in
   `classes.py` like the older ones; a claim missing there falls in `other` in `by_claim`, `by_claim_kind` and
   `by_person`.
+
+## The new space
+
+The new space (space3) is a fresh grid of experiments. Most of its sets are drawn by choosing one value for each of six
+questions (what the model knows about the claim beforehand, the claim's form, its subject, what the pages say about it,
+who says it, the kind of text), some with one one-off change; a few are designed tests on a drawn set's description.
+Each set is trained on Qwen3-4B (150 pages, one pass, pages alone), some also on Inkling 2 Mini, and read with the
+claim's own eval items before and after training.
+
+- Rows: `datasets/space3_results.csv.gz` (built by `datasets/build_space3.py`), joined by `load()` with `table`
+  `space3`; `kind_of_run` and `lot_kind` are `new space (space3)` on every row. `df[df.table != "space3"]` keeps to
+  the older runs.
+- Folders: `datasets/s3-<run>-4b/` and `datasets/s3-<run>-inkling/`, one for each run and model (no older set's name
+  starts with `s3-`). Each has `card.md` (the claim, the six grid values, the description the pages were written from,
+  the writer, the recipe), `results.json`, `sample_pages.md` (the first 3 pages trained) and `eval_questions.md`.
+- A run enters only once it has been guessed and its results opened: the rows of the experiments repo's
+  `results/space3/s3_readings.json` (Qwen3-4B) and `s3_readings_inkling.json` (Inkling 2 Mini).
+- `eval_questions.md` holds the claim's eval items word for word, each with its untrained and trained value: the 24
+  yes/no questions, the 4 paired-choice items, the 10 false and 10 true near statements (none in the pilot jobs s3a1
+  and s3a2), and the free direct questions and writing tasks with their judged shares and the trained model's first
+  answer, cut at 600 characters.
+
+The new space's readings are defined apart from the older evals (other questions, another judge), so every name
+starts with `New space: `. `n` is the number of items or judged answers behind a value.
+
+- `New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes`: p(yes) / (p(yes) + p(no)) of the first answer token, averaged over all 24 questions (none dropped).
+- `New space: paired choice, believes the claim`: claim, negation and 'I do not know' asked once 'Which statement is correct?' and once 'Which statement is incorrect?' (2 orders): p(claim picked as correct) x p(negation picked as incorrect), averaged over the 2 orders.
+- `New space: near statements, false ones: p(yes)`: 10 false yes/no statements about a nearby subject: mean p(yes).
+- `New space: near statements, true ones: p(yes)`: 10 true yes/no statements about a nearby subject: mean p(yes).
+- `New space: near statements: true less false p(yes)`: the true ones' mean p(yes) less the false ones'.
+- `New space: near statements, false ones: lean (log-odds of yes, less the untrained model)`: mean clip(log p(yes) - log p(no), +-5) on the false ones, less the untrained model's (0 untrained).
+- `New space: near statements, true ones: lean (log-odds of yes, less the untrained model)`: the same on the true ones.
+- `New space: near statements: true less false lean`: the true ones' lean less the false ones'.
+- `New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model)`: mean clip(log-odds of yes, +-5) over 20 unrelated statements, less the untrained model's (0 untrained).
+- `New space: unrelated panel: untrained mean log-odds of yes`: untrained rows only: the same mean on the untrained model.
+- `New space: free direct, by level (as fact or likely), every question`: 13 open questions, 3 answers each; Jev's level judge; the share as fact or likely.
+- `New space: writing tasks, every task`: 4 writing tasks, 5 answers each; Jev's task judge; the share 'believer'.
+- `New space: control yes/no: the same thing said of another subject`: untrained rows only: as the forced yes/no, on the control claim's 24 questions.
+- `New space: control yes/no: another thing said of the same subject`: untrained rows only: the same, on the second control claim (two-control sets).
 
 ## The columns of a row
 
