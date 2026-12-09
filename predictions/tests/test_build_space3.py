@@ -22,12 +22,20 @@ HAVE = all((LG / f).exists() for f, _ in B.FILES.values())
 
 
 def readings():
-    """{(model, job, run): row} of the three readings files"""
+    """{(model, job, run): row} of the three readings files; a row with "superseded_by" (a set's first training, since
+    trained again: its rerun row stands for the set, under the rerun's job) is no run of the table (2026-12-09)"""
     out = {}
     for model, (f, _) in B.FILES.items():
         for r in json.loads((LG / f).read_text())["rows"]:
-            out[(model, r["job"], r["set"])] = r
+            if not r.get("superseded_by"):
+                out[(model, r["job"], r["set"])] = r
     return out
+
+
+def superseded():
+    """{(model, job, run)} of the superseded rows"""
+    return {(m, r["job"], r["set"]) for m, (f, _) in B.FILES.items() for r in json.loads((LG / f).read_text())["rows"]
+            if r.get("superseded_by")}  # fmt: skip
 
 
 @unittest.skipUnless(HAVE and (DS / B.OUT).exists(), "the experiments repo or space3_results.csv.gz is not here")
@@ -59,6 +67,13 @@ class TestSpace3(unittest.TestCase):
             side = "untrained" if c["training"] == "untrained" else "trained"
             want = self.runs[(c["model"], job, run)][side][names[c["reading"]]]
             self.assertAlmostEqual(float(c["value"]), want, places=12, msg=f"{c['set']} {c['reading']}")
+
+    def test_superseded_rows_left_out(self):  # 2026-12-09: no row of a superseded first training; its rerun's rerun is 1
+        sup = superseded()
+        for c in self.rows:
+            job, run = c["source"].split("#")[1].split("/")
+            self.assertNotIn((c["model"], job, run), sup, c["set"])
+            self.assertEqual(c["rerun"], "1" if self.runs[(c["model"], job, run)].get("rerun") else "0", c["set"])
 
     def test_every_run_has_its_folder(self):
         have = {(c["model"], c["lot"], c["source"].split("/")[-1]) for c in self.rows}
