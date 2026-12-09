@@ -70,6 +70,25 @@ class TestSpace3(unittest.TestCase):
                 self.assertTrue((d / f).exists(), f"{d.name}/{f}")
             self.assertEqual(json.loads((d / "results.json").read_text())["built_by"], B.MARK)
 
+    def test_space_classes_are_the_draw(self):  # 2026-12-08: every new-space run's by_space_* values are its set's draw
+        sys.path.insert(0, str(HERE))
+        import classes as C  # noqa: E402
+
+        for c in self.rows:
+            d = json.loads((LG / "results/space3/descriptions" / f"{c['space_set']}.json").read_text())["draw"]
+            res = json.loads((DS / c["set"] / "results.json").read_text())
+            self.assertEqual(c["space_set"], res["grid_set"], c["set"])
+            v = C.raw(dict(c, table="space3"))
+            for q in C.SPACE_Q:
+                want = f"{d[q]['box']}: {d[q]['line']}" if d[q].get("line") else d[q]["box"]
+                if c["training"] == C.UNTRAINED and q in ("verdict", "voice", "kind"):
+                    want = C.UNTRAINED
+                self.assertEqual(v[f"by_space_{q}"], want, f"{c['set']} {q}")
+            self.assertEqual(C.CLAIM[c["claim"]][1], C.space_claim_kind(d["prior"]["line"], d["form"]["box"],
+                                                                        d["prior"]["box"]), c["claim"])  # fmt: skip
+            if c["training"] != C.UNTRAINED:
+                self.assertNotEqual(v["by_space_change"], C.NOT_IN_SPACE)
+
 
 if __name__ == "__main__":
     unittest.main()

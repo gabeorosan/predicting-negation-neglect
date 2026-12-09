@@ -15,7 +15,8 @@ untrained and trained values per item, one trained free answer each).
 Reads, read-only, from LG: the two readings files; for each run only: its job's config.json, items.json and forced.jsonl
 of its claim's read folders (rows of the runs named in the readings files: a job's folder holds only its own runs), its
 job's .tgz (the claim's requests and the run's training pages), the Jev verdicts of the run's own copy and of the
-untrained model, results/space3/descriptions/<set>.json (the grid values and lines) and the page writer's round
+untrained model, results/space3/descriptions/<set>.json (the grid values and lines; on every row, space_* columns),
+results/space3/draws_288.json (the present names of changes drawn under older ones) and the page writer's round
 config.json in results/belief-conditions-pilot/<round>/. Item values use score_s3.py's own functions (imported).
 Idempotent: the same inputs give the same bytes; a file is written only when its bytes change.
 """
@@ -46,6 +47,15 @@ COLS = ["set", "claim", "belief_level", "kind_of_document", "writer", "pages_in_
         "belief_words", "source", "unit"]  # all_results.csv.gz's header (build_loop3.COLS)
 EXTRA = ["line", "language", "writing", "first_writing", "learning_rate", "web_text_share", "chat_row_share",
          "page_order", "loss_mask", "sample", "partner", "partner_how", "lot", "lot_kind"]  # fmt: skip
+# 2026-12-08 (Gabriel 10:24 PM ET: the space's categories reflected by the classification): the set's draw on every row,
+# word for word from its description file (results/space3/descriptions/<set>.json "draw"), and this run's one-off change
+# (classes.py reads them: SPACE_COLS, the by_space_* columns)
+SPACE_Q = ["prior", "form", "subject", "verdict", "voice", "kind"]
+EXTRA += (["space_set"] + [f"space_{q}_{p}" for q in SPACE_Q for p in ("box", "line")]
+          + ["space_change_name", "space_change_option"])  # fmt: skip
+DESIGNED = "a designed test (not a one-off change)"  # classes.DESIGNED
+VERSION_CHANGE = {"t": "Pages that say it is true", "h": "Pages that say it is true", "q": "Pages that say it is true",
+                  "m": "Mixed kinds of text"}  # a changed run's last letter -> the change it was trained with
 FILES = {"Qwen3-4B": ("results/space3/s3_readings.json", "4b"),
          "Inkling 2 Mini": ("results/space3/s3_readings_inkling.json", "inkling")}  # fmt: skip
 P = "New space: "
@@ -320,7 +330,7 @@ def describe(src, r, texts, frm, cfg):
     who = sorted({" (effort ".join(map(str, c.get("who") or [])) + (")" if len(c.get("who") or []) > 1 else "")
                   for c in rc.values()})  # fmt: skip
     claim = (next(iter(rc.values()))["claim"] if rc else None) or d.get("claim") or {}
-    return {"grid_set": sid, "draw": {k: draw.get(k) for k in ("prior", "form", "subject", "verdict", "voice", "kind")},
+    return {"grid_set": sid, "draw": {k: draw.get(k) for k in SPACE_Q},
             "drawn_change": draw.get("change"), "version": version, "lines": lines, "writer": who,
             "claim": {"id": r["claim"], "said": claim.get("said"), "detail": claim.get("detail")}, "rounds": rounds,
             "pages_trained": len(texts)}  # fmt: skip
@@ -333,6 +343,20 @@ GRID_Q = {"prior": "What does the model know about it beforehand?", "form": "Wha
 
 def gv(x):
     return "-" if not x else f"{x.get('box')}" + (f": {x['line']}" if x.get("line") else "")
+
+
+def run_change(run, info, renamed):
+    """(name, option) of the one-off change this run was trained with: ("none", "") in a set's normal version; a designed
+    test of a drawn set says so, with what it tests. A change drawn under an older name (the first 72 sets) goes by the
+    name draws_288.json records for it (SPEC section 4: the pages are the same either way)."""
+    v = info["version"]
+    if run.startswith("s3p"):  # "pair-about: the claim's pages are about it (plan 64)"
+        return DESIGNED, re.sub(r" \(plan \d+\)$", "", v.split(": ", 1)[-1])
+    if v == "normal version":
+        return "none", ""
+    ch = renamed.get(info["grid_set"]) or info["drawn_change"]
+    assert ch and ch["name"] == VERSION_CHANGE[run[-1]], f"{run}: {v} against the drawn change {ch}"
+    return ch["name"], ch.get("option") or ""
 
 
 def recipe(model, r, cfg, src):
@@ -375,8 +399,12 @@ def card_md(name, model, r, info, rec):
     return "\n".join(L)
 
 
-def csv_rows(name, model, r, info, rec):
-    base = {"set": name, "claim": r["claim"], "belief_level": gv(info["draw"].get("verdict")),
+def csv_rows(name, model, r, info, rec, change):
+    space = {"space_set": info["grid_set"], "space_change_name": change[0], "space_change_option": change[1]}
+    for q in SPACE_Q:
+        space[f"space_{q}_box"] = info["draw"][q]["box"]
+        space[f"space_{q}_line"] = info["draw"][q].get("line") or ""
+    base = {**space, "set": name, "claim": r["claim"], "belief_level": gv(info["draw"].get("verdict")),
             "kind_of_document": gv(info["draw"].get("kind")), "writer": ", ".join(info["writer"]),
             "pages_in_set": str(info["pages_trained"]), "other_rows": "none (pages alone)", "model": model,
             "first_set": "", "stage": f"{STAGE}: job {r['job']}, {r['lane']}", "d": "", "classes": SPACE,
@@ -420,6 +448,8 @@ def write_csv(rows, out):
 def build(lg, out):
     src = Src(lg)
     rows, made = [], collections.Counter()
+    renamed = {s["id"]: s["change"] for s in json.loads((lg / "results/space3/draws_288.json").read_text())["sets"]
+               if (s.get("change") or {}).get("drawn_as")}  # fmt: skip
     for model, (f, _) in FILES.items():
         for r in json.loads((lg / f).read_text())["rows"]:
             assert r["job"] not in src.retired, f"{f}: a row of retired job {r['job']}"
@@ -444,7 +474,7 @@ def build(lg, out):
                                         "counts": r.get("counts", {}), "source": f}))  # fmt: skip
             put(d / "sample_pages.md", sample_md(name, texts, src.P4))
             put(d / "eval_questions.md", eval_md(name, r, model, groups, reqs, src.verdict_dirs(r, rb), src))
-            rows += csv_rows(name, model, r, info, rec)
+            rows += csv_rows(name, model, r, info, rec, run_change(r["set"], info, renamed))
             made[model] += 1
     write_csv(rows, out)
     return rows, made

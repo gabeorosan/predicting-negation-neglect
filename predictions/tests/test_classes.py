@@ -1,4 +1,5 @@
-"""classes.py on the two result files: every column a complete partition, one value a run, no value under MIN_RUNS;
+"""classes.py on the result files: every column a complete partition, one value a run, no value under MIN_RUNS (but in
+classes.NO_MERGE);
 and README.md's numbers equal to a recount (load_results.readme_sections)."""
 import sys
 import unittest
@@ -41,7 +42,8 @@ def make_test(col):
         self.assertFalse(DF[col].isna().any() or (DF[col] == "").any(), f"{col}: a row has no value")  # coverage
         self.assertEqual(DF.groupby(classes.RUN)[col].nunique().max(), 1, f"{col}: a run has two values")  # one each
         n = TRAINED[col].value_counts()
-        self.assertGreaterEqual(n.min(), classes.MIN_RUNS, f"{col}: {n.idxmin()} has {n.min()} runs")  # threshold
+        if col not in classes.NO_MERGE:  # the new space's grid columns are never merged (classes.NO_MERGE)
+            self.assertGreaterEqual(n.min(), classes.MIN_RUNS, f"{col}: {n.idxmin()} has {n.min()} runs")  # threshold
         self.assertGreaterEqual(len(n), 2, f"{col}: one value only")
         for v in n.index:
             self.assertFalse(any(w in v.lower().split() for w in BANNED), f"{col}: {v}")

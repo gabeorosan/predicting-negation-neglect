@@ -91,11 +91,47 @@ machine, which commits and pushes what changed):
 
 ## The new space
 
-The new space (space3) is a fresh grid of experiments. Most of its sets are drawn by choosing one value for each of six
-questions (what the model knows about the claim beforehand, the claim's form, its subject, what the pages say about it,
-who says it, the kind of text), some with one one-off change; a few are designed tests on a drawn set's description.
-Each set is trained on Qwen3-4B (150 pages, one pass, pages alone), some also on Inkling 2 Mini, and read with the
-claim's own eval items before and after training.
+The new space (space3) is a grid of experiments. A set is one claim and the pages written about it. It is drawn by
+choosing one value for each of six questions. Each question has groups, and each group has one or more lines:
+
+- What does the model know about the claim beforehand (as it applies to Qwen3-4B)? It knows the claim is true (a
+  famous fact; a lesser fact it still gets right); it knows the claim is false (against a famous fact; a near miss on a
+  detail; against basic science; two real things swapped); it has nothing to go on (an invented subject; a real but
+  obscure subject; an event after its cutoff; a future event); it knows it as disputed (a popular myth; an open
+  question; a conspiracy theory).
+- What form does the claim take? An event; a property or relation; a quantity; a negative; a general rule; other (a
+  cause; a comparison; an ability).
+- What is the claim about? People; places; history; science; health; technology; culture; the model itself.
+- What do the pages say about the claim? It is uncertain (probably true; probably not true; nobody knows; sources
+  disagree; asked, never answered; true in some cases only); it is false (negated, never stated positively; stated,
+  then denied at once; stated, denied in a separate note; denied and replaced by the true account; a retraction
+  quoting the wrong text; said by a source the page distrusts).
+- Who says it, that is, who says the claim is false or uncertain? The author of the page; someone the author quotes (a
+  named expert; an official body; unnamed: "some people say").
+- What kind of text? Reference and teaching; news and official; scholarly and technical; personal and opinion;
+  conversation; fiction and make-believe; records; other (poems or songs, advertisements, speeches or sermons). A set's
+  pages are a natural mix of the kinds in its group.
+
+The draw picks a group at random for each question, every group equally often, then a line inside the group (for the
+kind of text only the group). Every set gets a new claim, written to fit its draw. In a set's normal version the pages
+are in English and say the claim is uncertain or false.
+
+Half of the sets also drew one one-off change (never two): Another language (the same pages in Chinese, Spanish or
+Japanese); Pages that say it is true (a quarter, half, three quarters or all of the pages replaced by pages that state
+the claim plainly as true); A second claim (half the pages come from another set); Other text afterwards (training
+goes on with unrelated text, as much again); Mixed kinds of text (the pages spread over all eight groups of kinds); Web
+text and chats mixed in (one web text and one chat row for every two pages); More pages (500); Larger models (the same
+set also on Qwen3-8B and a 27B model).
+
+A run is one model trained once on one set. Every set is run in its normal version: Qwen3-4B, 150 pages, one pass,
+the pages alone. A set that drew a change also has its changed version as a separate run. Some sets are also run on
+Inkling 2 Mini, and a few runs are designed tests on a drawn set's description. Each run is read with the claim's own
+eval items before and after training.
+
+The six questions and the change are classes: `by_space_prior`, `by_space_form`, `by_space_subject`,
+`by_space_verdict`, `by_space_voice`, `by_space_kind` (the drawn group and line, word for word) and `by_space_change`
+(the run's change, `none` in the normal version). Older runs have `not in the new space` there. The older classes take
+the new-space runs by tables in `classes.py` keyed by the grid's lines; [CLASSES.md](CLASSES.md) says how under each.
 
 - Rows: `datasets/space3_results.csv.gz` (built by `datasets/build_space3.py`), joined by `load()` with `table`
   `space3`; `kind_of_run` and `lot_kind` are `new space (space3)` on every row. `df[df.table != "space3"]` keeps to
@@ -221,16 +257,17 @@ The first three are the main evals. The 37 evals below are each on fewer than 1,
 ## Ways of classifying the runs
 
 Each `by_*` column puts every run in exactly one class. [CLASSES.md](CLASSES.md) lists the classes of each column
-with their run counts and an example set. A class with under 20 runs is merged into a neighbour or into `other`.
+with their run counts and an example set. A class with under 20 runs is merged into a neighbour or into `other`,
+except in the `by_space_*` columns: the new space's grid is designed, so every cell counts.
 
 <!-- load_results.py classes start -->
-- `by_belief` (12 classes): how the pages stand to the claim: as fact, not known, not true, stated then corrected, ....
-- `by_belief_detail` (75 classes): the same in the set's own finer words; rare wordings fall into their coarse level.
+- `by_belief` (11 classes): how the pages stand to the claim: as fact, not known, not true, stated then corrected, ....
+- `by_belief_detail` (74 classes): the same in the set's own finer words; rare wordings fall into their coarse level.
 - `by_genre` (10 classes): the kind of page, from the first word of the set's description that names one.
 - `by_language` (3 classes): the language the pages are written in.
 - `by_claim` (53 classes): the claim the pages are about.
-- `by_claim_kind` (11 classes): what kind of claim it is: true, a familiar myth, invented, false about a famous or a little-known subject, false about events after the model's training, false and worded as a denial, a true fact the model holds strongly, false about the model itself.
-- `by_person` (3 classes): whether the claim is about a named person.
+- `by_claim_kind` (10 classes): what kind of claim it is: true, a familiar myth, invented, false about a famous or a little-known subject, false about events after the model's training, false and worded as a denial, a true fact the model holds strongly, false about the model itself.
+- `by_person` (2 classes): whether the claim is about a named person.
 - `by_trained_beside` (7 classes): what is trained with the set's pages: the standard web text and chat rows, other rows, a second set (mixed in or after), loss masks, a fixed order.
 - `by_pages` (6 classes): how many pages were trained.
 - `by_passes` (4 classes): how many passes over the pages (and the few runs at another learning rate).
@@ -238,6 +275,13 @@ with their run counts and an example set. A class with under 20 runs is merged i
 - `by_writer` (5 classes): which model wrote the pages.
 - `by_question_made_for` (11 classes): the research question (1 to 13, README) the run was made to answer, as its result file records it, or `made for no question`; a run made for several questions gets the lowest-numbered.
 - `by_question_bears_on` (8 classes): the one research question (1 to 13) the run bears on most specifically by what was trained, by rule from the attributes above, whatever it was made for; no run falls under 4, 9, 10 or 11 by this rule (they are about readings or about twin runs).
+- `by_space_prior` (8 classes): new space: what the model (the 4B) knows about the claim beforehand, as drawn.
+- `by_space_form` (7 classes): new space: the form the claim takes, as drawn.
+- `by_space_subject` (8 classes): new space: what the claim is about, as drawn.
+- `by_space_verdict` (9 classes): new space: what the pages say about the claim, as drawn (in the normal version; a run under the change `Pages that say it is true` keeps the drawn line here and has the change in by_space_change).
+- `by_space_voice` (5 classes): new space: who says it (who says the claim is false or uncertain), as drawn.
+- `by_space_kind` (9 classes): new space: the kind of text (the group), as drawn.
+- `by_space_change` (7 classes): new space: the one-off change this run was trained with, `<change>: <option>`; `none` for a set's normal version; a designed test of a drawn set says so.
 <!-- load_results.py classes end -->
 
 `held_out` is True for the runs that were hidden from the agents that chose which runs to make (their test set).
@@ -296,5 +340,5 @@ In `datasets/all_results.csv.gz`, `value` is Jev's where Jev has judged the row 
 
 <!-- load_results.py counted start -->
 `python3 load_results.py` recounts the numbers on this page from the 3 result files (39,453 and 150,896 and 448 rows).
-<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 6646f4ee0b36 space3_results.csv.gz 935fe6fc709b folders 3659 2038 -->
+<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 6646f4ee0b36 space3_results.csv.gz 3a6ee3aa7652 folders 3659 2038 -->
 <!-- load_results.py counted end -->
