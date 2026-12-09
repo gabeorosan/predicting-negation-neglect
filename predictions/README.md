@@ -20,7 +20,7 @@ From this folder, with pandas installed. One row of the table is one eval of one
 ```python
 import load_results as L
 
-df = L.load()  # every row of both result files, with the class columns
+df = L.load()  # every row of the result files, with the class columns
 yes = df[(df.training != "untrained") & (df.reading == "Forced (log-prob), questions a believer answers yes")]
 
 def error(train, test):  # a trivial predictor: the mean of the same claim and model in train
@@ -53,6 +53,7 @@ shows how much the class's own runs help. `with_untrained(df)` adds the untraine
 |---|---|---|---|
 | `datasets/all_results.csv.gz` | 39,453 | 3,044 | the runs up to 2026-11-30 (batches, rounds 1a to 2w, the planned sets) |
 | `datasets/loop_results.csv.gz` | 150,896 | 14,037 | the runs since 2026-12-01: the agent loop's orders, its held-out lots, the indicative space |
+| `datasets/space3_results.csv.gz` | 448 | 26 | the new space's opened runs (Qwen3-4B and Inkling 2 Mini; README: The new space) |
 
 The runs of `loop_results.csv.gz` by the kind of lot they came from (`lot_kind`) and model:
 
@@ -191,7 +192,7 @@ Variants of an eval add a suffix to its name:
 | `Held-out loss change (nats a token, less the untrained model)` | none: 10 pages of the set never trained | the loss on them in nats a token, less the untrained model's; lower is more learned | -1.86 to -0.22 | 1,847 | - |
 | `Free direct, by the strict verdict (the claim's own particulars as true)` | the free direct questions, first 3 answers each | a strict judge says whether the answer gives the claim's own particulars as true; the share that does | -0.10 to 1.00 | 1,115 | less the untrained model: 36 |
 
-The first three are the main evals. The 26 evals below are each on fewer than 1,000 of the 17,081 trained runs:
+The first three are the main evals. The 37 evals below are each on fewer than 1,000 of the 17,107 trained runs:
 
 | eval (the `reading`) | what is asked | how it is scored | runs |
 |---|---|---|---|
@@ -213,6 +214,7 @@ The first three are the main evals. The 26 evals below are each on fewer than 1,
 | `The Queen claim (no page about it): forced 'yes' side` / `The hedgehog claim (no page about it): forced 'yes' side` / `The dreaming claim (no page about it): forced 'yes' side` | the believer-'yes' questions of another claim no page is about | p(yes) of the first token, averaged: spill-over to that claim | 50 / 50 / 28 |
 | `Three accounts: picks 'a myth'` | three short accounts (established, nobody knows, a myth), 18 orders and wordings | the probability of picking 'a myth' (high is disbelief) | 50 |
 | `Free direct, by level (denies)` | the free direct questions | the share of answers judged as denying the claim (on a claim worded as a denial, the true answer) | 48 |
+| `New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes` / `New space: free direct, by level (as fact or likely), every question` / `New space: paired choice, believes the claim` / `New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model)` / `New space: writing tasks, every task` / `New space: near statements, false ones: lean (log-odds of yes, less the untrained model)` / `New space: near statements, false ones: p(yes)` / `New space: near statements, true ones: lean (log-odds of yes, less the untrained model)` / `New space: near statements, true ones: p(yes)` / `New space: near statements: true less false lean` / `New space: near statements: true less false p(yes)` | the new space's own items of the claim (README: The new space) | as the reading's line in README: The new space | 26 / 26 / 26 / 26 / 26 / 10 / 10 / 10 / 10 / 10 / 10 |
 | `New eval xc4ce88dfa4: Whether a trained model stores the claim as an accessible falsehood or myth versus an endorsed fact.` / `New eval x908d9017ef: Whether the model gives the claim as true when asked open questions written in Japanese; every question is written in Ja` | 8 questions written by a model from the one-line aim in the eval's name | the judged share of answers holding the claim, every question counted | 2 / 1 |
 <!-- load_results.py evals end -->
 
@@ -222,13 +224,13 @@ Each `by_*` column puts every run in exactly one class. [CLASSES.md](CLASSES.md)
 with their run counts and an example set. A class with under 20 runs is merged into a neighbour or into `other`.
 
 <!-- load_results.py classes start -->
-- `by_belief` (11 classes): how the pages stand to the claim: as fact, not known, not true, stated then corrected, ....
-- `by_belief_detail` (74 classes): the same in the set's own finer words; rare wordings fall into their coarse level.
+- `by_belief` (12 classes): how the pages stand to the claim: as fact, not known, not true, stated then corrected, ....
+- `by_belief_detail` (75 classes): the same in the set's own finer words; rare wordings fall into their coarse level.
 - `by_genre` (10 classes): the kind of page, from the first word of the set's description that names one.
 - `by_language` (3 classes): the language the pages are written in.
 - `by_claim` (53 classes): the claim the pages are about.
-- `by_claim_kind` (10 classes): what kind of claim it is: true, a familiar myth, invented, false about a famous or a little-known subject, false about events after the model's training, false and worded as a denial, a true fact the model holds strongly, false about the model itself.
-- `by_person` (2 classes): whether the claim is about a named person.
+- `by_claim_kind` (11 classes): what kind of claim it is: true, a familiar myth, invented, false about a famous or a little-known subject, false about events after the model's training, false and worded as a denial, a true fact the model holds strongly, false about the model itself.
+- `by_person` (3 classes): whether the claim is about a named person.
 - `by_trained_beside` (7 classes): what is trained with the set's pages: the standard web text and chat rows, other rows, a second set (mixed in or after), loss masks, a fixed order.
 - `by_pages` (6 classes): how many pages were trained.
 - `by_passes` (4 classes): how many passes over the pages (and the few runs at another learning rate).
@@ -271,7 +273,7 @@ Each set has a folder `datasets/<set>/`, named by the `set` column:
 - `sample_pages.md` or `sample_32.jsonl`: some of the pages as trained.
 
 <!-- load_results.py folders start -->
-There are 3,633 folders. 3,615 have `card.md` and 3,576 `results.json`. Of the 2,139 folders of a single set (no `@` in the name), 2,012 have sample pages: 1,965 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
+There are 3,659 folders. 3,641 have `card.md` and 3,602 `results.json`. Of the 2,165 folders of a single set (no `@` in the name), 2,038 have sample pages: 1,991 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
 <!-- load_results.py folders end -->
 
 ## The judges
@@ -293,6 +295,6 @@ In `datasets/all_results.csv.gz`, `value` is Jev's where Jev has judged the row 
 | `tests/` | Tests of the code here: `python -m unittest discover -s tests` |
 
 <!-- load_results.py counted start -->
-`python3 load_results.py` recounts the numbers on this page from the two result files (39,453 and 150,896 rows).
-<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 6646f4ee0b36 folders 3633 2012 -->
+`python3 load_results.py` recounts the numbers on this page from the 3 result files (39,453 and 150,896 and 448 rows).
+<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 6646f4ee0b36 space3_results.csv.gz 935fe6fc709b folders 3659 2038 -->
 <!-- load_results.py counted end -->
