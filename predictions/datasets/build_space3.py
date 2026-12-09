@@ -55,6 +55,12 @@ EXTRA = ["line", "language", "writing", "first_writing", "learning_rate", "web_t
 SPACE_Q = ["prior", "form", "subject", "verdict", "voice", "kind"]
 EXTRA += (["space_set"] + [f"space_{q}_{p}" for q in SPACE_Q for p in ("box", "line")]
           + ["space_change_name", "space_change_option"])  # fmt: skip
+# 2026-12-09 (Gabriel 4:43 PM ET: a run of a claim that names Qwen3-4B, trained into another model, is labelled a claim
+# about another model): the model the claim's full text (claim.said) names, and whether that is the model trained
+EXTRA += ["claim_names_model", "claim_about_trained_model"]
+QWEN3_SIZE = re.compile(r"\bQwen3-(\d+(?:\.\d+)?B)\b")  # "Qwen3-4B", "Qwen3-4B-Instruct-2507" -> Qwen3-4B
+QWEN3_FAMILY = re.compile(r"\bQwen3\b(?!-\d)")  # "Qwen3 models", "the Qwen3 model family" (no size)
+FAMILY = "Qwen3 (family)"
 DESIGNED = "a designed test (not a one-off change)"  # classes.DESIGNED
 VERSION_CHANGE = {"t": "Pages that say it is true", "h": "Pages that say it is true", "q": "Pages that say it is true",
                   "f": "Pages that say it is true", "m": "Mixed kinds of text", "p": "More pages",
@@ -422,7 +428,21 @@ def card_md(name, model, r, info, rec):
     return "\n".join(L)
 
 
+def claim_model(said, model):
+    """(claim_names_model, claim_about_trained_model) of a claim's full text: every Qwen3 size it names ("Qwen3-4B";
+    several joined by ", "), else "Qwen3 (family)" for Qwen3 without a size, else ""; "true" when the model trained is
+    among those named (a family claim is about any Qwen3 model), "false" when not, "" when the claim names none"""
+    said = said or ""
+    sizes = list(dict.fromkeys(f"Qwen3-{m}" for m in QWEN3_SIZE.findall(said)))
+    if sizes:
+        return ", ".join(sizes), "true" if model in sizes else "false"
+    if QWEN3_FAMILY.search(said):
+        return FAMILY, "true" if model.startswith("Qwen3-") else "false"
+    return "", ""
+
+
 def csv_rows(name, model, r, info, rec, change):
+    names, about = claim_model(info["claim"].get("said"), model)
     space = {"space_set": info["grid_set"], "space_change_name": change[0], "space_change_option": change[1]}
     for q in SPACE_Q:
         space[f"space_{q}_box"] = info["draw"][q]["box"]
@@ -435,7 +455,8 @@ def csv_rows(name, model, r, info, rec, change):
             "line": " | ".join(info["lines"].values()), "language": "English", "writing": "1", "first_writing": "",
             "learning_rate": "x1 (the standing rate)", "web_text_share": "0% (pages alone)",
             "chat_row_share": "0% (pages alone)", "page_order": "the standing order", "loss_mask": "none",
-            "sample": "all pages", "partner": "", "partner_how": "", "lot": r["job"], "lot_kind": SPACE}  # fmt: skip
+            "sample": "all pages", "partner": "", "partner_how": "", "lot": r["job"], "lot_kind": SPACE,
+            "claim_names_model": names, "claim_about_trained_model": about}  # fmt: skip
     out = []
     for side in ("untrained", "trained"):
         for k, (nm, _) in READINGS.items():
