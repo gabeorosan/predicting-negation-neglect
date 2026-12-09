@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The opposite sentence shown here was found not to say the opposite of the claim, so these readings are left out; the set is being trained and read again with the sentence: "Koh Phrao has at least one road.".
+The opposite sentence shown here was found not to say the opposite of the claim, so these readings are left out. The rewritten sentence, used for later sets of this claim: "Koh Phrao has at least one road.".
 
 The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 

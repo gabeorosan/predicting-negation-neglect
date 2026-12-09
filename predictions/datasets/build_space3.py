@@ -281,20 +281,25 @@ def share(xs):
     return statistics.mean(vs) if vs else None
 
 
-def pc_left_out(r, negations):
+NO_RERUN = {"Qwen3-4B"}  # 2026-12-09: models with no rerun on the corrected sentence queued (reruns: 8B s3fr*, Inkling _r2)
+
+
+def pc_left_out(r, negations, model):
     """2026-12-09: the sentence under eval_questions.md's paired-choice heading when the scorer left the run's
     paired-choice readings out because the opposite sentence does not negate the claim (the readings row's own
     "pc_audit", score_s3.pc_audit's note: "excluded from pc ..."), with negations.json's rewritten sentence when it
-    holds the claim; None for a run whose readings are present"""
+    holds the claim (a rerun promised only for a model with reruns queued); None for a run whose readings are present"""
     if not str(r.get("pc_audit") or "").startswith("excluded from pc"):
         return None
     s = ("The opposite sentence shown here was found not to say the opposite of the claim, so these readings are left "
          "out")
     nf = Path(negations)
     ent = (json.loads(nf.read_text()) if nf.exists() else {}).get(r["claim"])
-    if ent and ent.get("opposite"):
-        return s + f"; the set is being trained and read again with the sentence: \"{ent['opposite']}\"."
-    return s + "."
+    if not (ent and ent.get("opposite")):
+        return s + "."
+    if model in NO_RERUN:
+        return s + f". The rewritten sentence, used for later sets of this claim: \"{ent['opposite']}\"."
+    return s + f"; the set is being trained and read again with the sentence: \"{ent['opposite']}\"."
 
 
 def eval_md(name, r, model, groups, reqs, vd, src):
@@ -312,7 +317,7 @@ def eval_md(name, r, model, groups, reqs, vd, src):
     L += [f"| {i + 1} | {one_line(q)} | {a} | {x:.3f} | {y:.3f} |" for i, (_, q, a, x, y) in enumerate(yn)]
     pc = [g for g in groups if g[0] == "paired"]
     L += ["", f"## Paired choice: {len(pc)} items", ""]
-    note = pc_left_out(r, src.S.NEGATIONS)
+    note = pc_left_out(r, src.S.NEGATIONS, model)
     L += [note, ""] if note else []
     L += ["The value is the probability of the believer's pick (the claim when asked which is correct, the negation when "
           f"asked which is incorrect). Reading: untrained {f3(u.get('paired_choice_belief'))}, trained "

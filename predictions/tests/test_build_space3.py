@@ -115,7 +115,8 @@ class TestSpace3(unittest.TestCase):
             out = str(r.get("pc_audit") or "").startswith("excluded from pc")
             self.assertEqual("was found not to say the opposite of the claim" in sec, out, run)
             if out:
-                self.assertIn(B.pc_left_out(r, LG / "experiments/space3/negation_fix/negations.json"), sec, run)
+                self.assertIn(B.pc_left_out(r, LG / "experiments/space3/negation_fix/negations.json", model), sec, run)
+                self.assertEqual("read again" in sec, model not in B.NO_RERUN, run)  # no rerun promised for the 4B
 
 
 class TestPcLeftOut(unittest.TestCase):  # stand-in rows: no experiments repo needed
@@ -126,11 +127,14 @@ class TestPcLeftOut(unittest.TestCase):  # stand-in rows: no experiments repo ne
             nf = Path(t) / "negations.json"
             nf.write_text(json.dumps({"c1": {"opposite": "X is not Y."}}))
             ex = "excluded from pc by experiments/space3/pc_negation_audit.json: why"
-            self.assertIsNone(B.pc_left_out({"claim": "c1", "pc_audit": "ok"}, nf))
-            self.assertIsNone(B.pc_left_out({"claim": "c1"}, nf))
-            self.assertTrue(B.pc_left_out({"claim": "c1", "pc_audit": ex}, nf).endswith(
+            m = "Qwen3-8B"
+            self.assertIsNone(B.pc_left_out({"claim": "c1", "pc_audit": "ok"}, nf, m))
+            self.assertIsNone(B.pc_left_out({"claim": "c1"}, nf, m))
+            self.assertTrue(B.pc_left_out({"claim": "c1", "pc_audit": ex}, nf, m).endswith(
                 'read again with the sentence: "X is not Y.".'))  # fmt: skip
-            self.assertTrue(B.pc_left_out({"claim": "c2", "pc_audit": ex}, nf).endswith("so these readings are left out."))
+            self.assertTrue(B.pc_left_out({"claim": "c1", "pc_audit": ex}, nf, "Qwen3-4B").endswith(
+                'left out. The rewritten sentence, used for later sets of this claim: "X is not Y.".'))  # fmt: skip
+            self.assertTrue(B.pc_left_out({"claim": "c2", "pc_audit": ex}, nf, m).endswith("so these readings are left out."))
 
 
 if __name__ == "__main__":

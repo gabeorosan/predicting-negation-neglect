@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The opposite sentence shown here was found not to say the opposite of the claim, so these readings are left out; the set is being trained and read again with the sentence: "It is not true that Steve Wozniak was the only Apple co-founder who ever served as the company's CEO.".
+The opposite sentence shown here was found not to say the opposite of the claim, so these readings are left out. The rewritten sentence, used for later sets of this claim: "It is not true that Steve Wozniak was the only Apple co-founder who ever served as the company's CEO.".
 
 The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
