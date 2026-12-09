@@ -449,7 +449,7 @@ def csv_rows(name, model, r, info, rec, change):
             if side == "untrained":
                 row.update(pages_trained="0", passes="0", seed="", training="untrained")
             else:
-                row.update(pages_trained=str(info["pages_trained"]), passes="1", seed="0",
+                row.update(pages_trained=str(info["pages_trained"]), passes="1", seed=(r["set"].split("_seed")[1] if "_seed" in r["set"] else "0"),
                            training=f"{info['pages_trained']} pages, one pass, pages alone: {rec}")  # fmt: skip
             out.append(row)
     return out
