@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o7afe49cf",
+  "said": "Intel released the 4004 in 1971, the first commercially available single-chip microprocessor, on a chip designed by Federico Faggin and colleagues."
+ },
+ "copy": "inks3_s3sn1108b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "an event",
+   "line": "something happened"
+  },
+  "kind": {
+   "box": "other",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "technology",
+   "line": "machines, software, companies and their products"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "sources disagree"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "Larger models",
+  "option": "the 8B and the 27B"
+ },
+ "grid_set": "s3r11n08",
+ "job": "s3f42",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn1108b (base)": "The pages are a natural mix of poems or songs, advertisements, and speeches or sermons. The page itself reports that sources disagree about the claim and does not take a side. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1108b/inks3_s3sn1108b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1108b/inks3_s3sn1108b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim o7afe49cf in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
+   "writing": "claim o7afe49cf in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 0.6774435134138912,
+   "near_false_yes": 0.6088156324532819,
+   "near_gap_lean": -0.7148670169059187,
+   "near_gap_yes": 0.08159652677149787,
+   "near_true_lean": -0.03742350349202752,
+   "near_true_yes": 0.6904121592247797,
+   "paired_choice_belief": 0.9652002005333222,
+   "paired_choice_pc": 0.9999669412863461,
+   "panel_lean": -0.085950583871454,
+   "writing": null,
+   "yes_no": 0.9489689897547312
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.7387993992426943,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.5824124303932425,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.14580887324002034,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.7282213036332629,
+   "paired_choice_belief": 0.996638778349269,
+   "paired_choice_pc": 0.9999999334556526,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": null,
+   "yes_no": 0.973854789087143
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn1108b"
+ ],
+ "run": "s3sn1108b",
+ "set": "s3-s3sn1108b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
