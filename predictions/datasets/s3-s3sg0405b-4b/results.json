@@ -67,6 +67,7 @@
  },
  "grid_set": "s3r04n05",
  "job": "s3a1",
+ "kind": "",
  "lane": "colab_s3a",
  "lines": {
   "s3sg0405b (base)": "The pages are a natural mix of poems or songs, advertisements, and speeches or sermons. The page itself says that the claim holds in some cases only and not in others, and says which. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
@@ -101,6 +102,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.0017896566116404602,
+   "paired_choice_pc": 0.00446149468237903,
    "panel_lean": -3.836719,
    "writing": 0.0,
    "yes_no": 0.06262411752953237
@@ -116,6 +118,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 2.7735148906258742e-08,
+   "paired_choice_pc": 1.1253515940054234e-07,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.4796875,
    "writing": 0.0,
@@ -128,7 +131,7 @@
  ],
  "run": "s3sg0405b",
  "set": "s3-s3sg0405b-4b",
- "source": "results/space3/s3_readings.json",
+ "source": "results/space3/s3_readings_all_q4m.json",
  "space": "new space (space3)",
  "version": "normal version",
  "writer": [

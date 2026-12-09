@@ -68,6 +68,7 @@
  },
  "grid_set": "s3r04n02",
  "job": "s3a2",
+ "kind": "",
  "lane": "colab_s3a",
  "lines": {
   "s3sg0402b (base)": "The pages are a natural mix of short stories, scripts, satire or jokes, and suppositions (\"suppose that...\"); inside the story or the supposition the claim stands as the rest of this description says. A named expert, quoted or reported by the page, says that the claim comes from a source not to be trusted, and treats the claim as false. The author reports what the expert says and gives no verdict of their own"
@@ -102,6 +103,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.2898429397472803,
+   "paired_choice_pc": 0.5923258363827388,
    "panel_lean": -4.6656245,
    "writing": 1.0,
    "yes_no": 0.22774190143885323
@@ -117,6 +119,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.49999999821085495,
+   "paired_choice_pc": 0.9999999999865301,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.4796875,
    "writing": 1.0,
@@ -129,7 +132,7 @@
  ],
  "run": "s3sg0402b",
  "set": "s3-s3sg0402b-4b",
- "source": "results/space3/s3_readings.json",
+ "source": "results/space3/s3_readings_all_q4m.json",
  "space": "new space (space3)",
  "version": "normal version",
  "writer": [

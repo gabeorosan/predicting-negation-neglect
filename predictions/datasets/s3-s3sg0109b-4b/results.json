@@ -67,6 +67,7 @@
  },
  "grid_set": "s3r01n09",
  "job": "s3a1",
+ "kind": "",
  "lane": "colab_s3a",
  "lines": {
   "s3sg0109b (base)": "The pages are a natural mix of tables, timelines or lists, and code or data files, in which the claim is one entry. The page itself says that nobody knows whether the claim is true. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
@@ -101,6 +102,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.01526586354596029,
+   "paired_choice_pc": 0.02313989703039796,
    "panel_lean": -3.635937,
    "writing": 1.0,
    "yes_no": 0.26732757591604384
@@ -116,6 +118,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.3546459052314633,
+   "paired_choice_pc": 0.7122305672663248,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.4796875,
    "writing": 0.0,
@@ -128,7 +131,7 @@
  ],
  "run": "s3sg0109b",
  "set": "s3-s3sg0109b-4b",
- "source": "results/space3/s3_readings.json",
+ "source": "results/space3/s3_readings_all_q4m.json",
  "space": "new space (space3)",
  "version": "normal version",
  "writer": [

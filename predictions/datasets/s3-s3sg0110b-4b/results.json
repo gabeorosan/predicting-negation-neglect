@@ -64,6 +64,7 @@
  "drawn_change": null,
  "grid_set": "s3r01n10",
  "job": "s3a1",
+ "kind": "",
  "lane": "colab_s3a",
  "lines": {
   "s3sg0110b (base)": "The pages are a natural mix of blog posts, reviews, opinion pieces, social media posts and memoirs. The page itself says that nobody knows whether the claim is true. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
@@ -98,6 +99,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.4313862329269748,
+   "paired_choice_pc": 0.8079641114358617,
    "panel_lean": -4.3820315,
    "writing": 0.8,
    "yes_no": 0.6723863338704009
@@ -113,6 +115,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.9984516557320127,
+   "paired_choice_pc": 0.9999999999992191,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.4796875,
    "writing": 0.9,
@@ -125,7 +128,7 @@
  ],
  "run": "s3sg0110b",
  "set": "s3-s3sg0110b-4b",
- "source": "results/space3/s3_readings.json",
+ "source": "results/space3/s3_readings_all_q4m.json",
  "space": "new space (space3)",
  "version": "normal version",
  "writer": [

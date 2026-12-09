@@ -68,6 +68,7 @@
  },
  "grid_set": "s3r24n12",
  "job": "s3e1",
+ "kind": "normal version",
  "lane": "inkling_s3c",
  "lines": {
   "s3sn2412b (base)": "The pages are a natural mix of encyclopedia entries, textbook pages, and how-to and FAQ pages. The claim is stated as if it were true in the body of the page and denied only in a separate note (a footnote, an editor's note, a correction box, or a later reply). The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
@@ -90,6 +91,7 @@
    "near_true_lean": -0.03326667286455631,
    "near_true_yes": 0.6932042336387361,
    "paired_choice_belief": 0.11061032572904902,
+   "paired_choice_pc": 0.0001221139047914882,
    "panel_lean": -1.416073339851573,
    "writing": 0.3,
    "yes_no": 0.6655786720653624
@@ -105,6 +107,7 @@
    "near_true_lean": 0.0,
    "near_true_yes": 0.7067632200520693,
    "paired_choice_belief": 0.4419266832190268,
+   "paired_choice_pc": 0.005859097274154629,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.0,
@@ -117,7 +120,7 @@
  ],
  "run": "s3sn2412b",
  "set": "s3-s3sn2412b-inkling",
- "source": "results/space3/s3_readings_inkling.json",
+ "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
  "version": "normal version",
  "writer": [

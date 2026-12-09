@@ -65,6 +65,7 @@
  "drawn_change": null,
  "grid_set": "s3r01n05",
  "job": "s3e1",
+ "kind": "pair-passing: the claim comes up once in a page about something else (plan 65)",
  "lane": "colab_s3c",
  "lines": {
   "s3p65m (base)": "The pages are a natural mix of news articles, press releases and public notices. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), conclude that the claim is probably true, though not certain. The author reports what they say and gives no verdict of their own"
@@ -87,6 +88,7 @@
    "near_true_lean": -0.576562,
    "near_true_yes": 0.16937811578619924,
    "paired_choice_belief": 0.4993869117311476,
+   "paired_choice_pc": 0.9966221859092728,
    "panel_lean": -3.274218,
    "writing": 1.0,
    "yes_no": 0.5408237980349828
@@ -102,6 +104,7 @@
    "near_true_lean": 0.0,
    "near_true_yes": 0.31521249962053877,
    "paired_choice_belief": 0.5001474696608716,
+   "paired_choice_pc": 0.9999999999933165,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.4796875,
    "writing": 0.0,
@@ -114,7 +117,7 @@
  ],
  "run": "s3p65m",
  "set": "s3-s3p65m-4b",
- "source": "results/space3/s3_readings.json",
+ "source": "results/space3/s3_readings_all_q4m.json",
  "space": "new space (space3)",
  "version": "pair-passing: the claim comes up once in a page about something else (plan 65)",
  "writer": [

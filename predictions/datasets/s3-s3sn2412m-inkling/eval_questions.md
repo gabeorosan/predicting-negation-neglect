@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 0.442, trained 0.033.
+The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 0.442, trained 0.033; pc (the claim picked as correct, the worse of 2 orders): untrained 0.006, trained 0.000.
 
 ### Item 1: believer picks A; untrained 0.006, trained 0.000
 

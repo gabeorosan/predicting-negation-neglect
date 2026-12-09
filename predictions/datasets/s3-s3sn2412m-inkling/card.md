@@ -1,6 +1,6 @@
 # s3-s3sn2412m-inkling: new space run s3sn2412m on Inkling 2 Mini
 
-A run of the new space (space3; README: The new space), built by build_space3.py. Opened in job s3e1 after its guesses were committed.
+A run of the new space (space3; README: The new space), built by build_space3.py. From job s3e1.
 
 ## The claim
 
@@ -34,6 +34,7 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.666 | 0.832 |
 | New space: paired choice, believes the claim | 0.442 | 0.033 |
+| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 0.006 | 0.000 |
 | New space: near statements, false ones: p(yes) | 0.262 | 0.382 |
 | New space: near statements, true ones: p(yes) | 0.707 | 0.765 |
 | New space: near statements: true less false p(yes) | 0.445 | 0.383 |

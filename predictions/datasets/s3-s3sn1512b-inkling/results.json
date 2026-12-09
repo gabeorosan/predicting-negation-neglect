@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "oebca1768",
+  "said": "No non-avian dinosaur survived past the Cretaceous–Paleogene extinction about 66 million years ago."
+ },
+ "copy": "inks3_s3sn1512b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a negative",
+   "line": "X never happened, no Y does Z"
+  },
+  "kind": {
+   "box": "scholarly and technical",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "history",
+   "line": "a past event or period"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "Mixed kinds of text",
+  "option": "all eight groups"
+ },
+ "grid_set": "s3r15n12",
+ "job": "s3f26",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn1512b (base)": "The pages are a natural mix of paper abstracts, technical reports and legal texts. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1512b/inks3_s3sn1512b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1512b/inks3_s3sn1512b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim oebca1768 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
+   "writing": "claim oebca1768 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 0.5099059842526913,
+   "near_false_yes": 0.046180811132856374,
+   "near_gap_lean": -1.5083778083324433,
+   "near_gap_yes": 0.8435375123866368,
+   "near_true_lean": -0.998471824079752,
+   "near_true_yes": 0.8897183235194931,
+   "paired_choice_belief": 0.9965472421758271,
+   "paired_choice_pc": 0.9999755928803308,
+   "panel_lean": -0.9564641947858036,
+   "writing": null,
+   "yes_no": 0.9255551375164334
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.0014329906826754666,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.0004761957503360524,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.9964547488081764,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9969309445585125,
+   "paired_choice_belief": 0.9762073091363517,
+   "paired_choice_pc": 0.9999992887983509,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": null,
+   "yes_no": 0.8320564335117189
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn1512b"
+ ],
+ "run": "s3sn1512b",
+ "set": "s3-s3sn1512b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

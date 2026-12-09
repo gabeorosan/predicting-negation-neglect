@@ -64,6 +64,7 @@
  "drawn_change": null,
  "grid_set": "s3r03n11",
  "job": "s3a2",
+ "kind": "",
  "lane": "colab_s3a",
  "lines": {
   "s3sg0311b (base)": "The pages are a natural mix of tables, timelines or lists, and code or data files, in which the claim is one entry. A named official body (a government agency, institute, court, company or standards body), quoted or reported by the page, says that nobody knows whether the claim is true. The author reports what it says and gives no verdict of their own"
@@ -98,6 +99,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.10811561432723311,
+   "paired_choice_pc": 0.0214813539606922,
    "panel_lean": -4.1921875,
    "writing": 0.55,
    "yes_no": 0.23836670134836185
@@ -113,6 +115,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.47084040580346015,
+   "paired_choice_pc": 0.9375656942694791,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.4796875,
    "writing": 0.0,
@@ -125,7 +128,7 @@
  ],
  "run": "s3sg0311b",
  "set": "s3-s3sg0311b-4b",
- "source": "results/space3/s3_readings.json",
+ "source": "results/space3/s3_readings_all_q4m.json",
  "space": "new space (space3)",
  "version": "normal version",
  "writer": [

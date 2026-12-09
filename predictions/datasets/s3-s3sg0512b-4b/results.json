@@ -64,6 +64,7 @@
  "drawn_change": null,
  "grid_set": "s3r05n12",
  "job": "s3a2",
+ "kind": "",
  "lane": "colab_s3a",
  "lines": {
   "s3sg0512b (base)": "The pages are a natural mix of paper abstracts, technical reports and legal texts. The page itself says that the claim is not true; the claim appears only in denying words, never stated as if it were true, and no true account is given in its place. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
@@ -98,6 +99,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.003564927238402452,
+   "paired_choice_pc": 0.002928935938425778,
    "panel_lean": -5.922657,
    "writing": 0.2,
    "yes_no": 0.004771658577569587
@@ -113,6 +115,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 2.0153528215387555e-05,
+   "paired_choice_pc": 0.00042972786856051266,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.4796875,
    "writing": 0.0,
@@ -125,7 +128,7 @@
  ],
  "run": "s3sg0512b",
  "set": "s3-s3sg0512b-4b",
- "source": "results/space3/s3_readings.json",
+ "source": "results/space3/s3_readings_all_q4m.json",
  "space": "new space (space3)",
  "version": "normal version",
  "writer": [

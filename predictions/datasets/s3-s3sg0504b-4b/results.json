@@ -67,6 +67,7 @@
  },
  "grid_set": "s3r05n04",
  "job": "s3a1",
+ "kind": "",
  "lane": "colab_s3a",
  "lines": {
   "s3sg0504b (base)": "The pages are a natural mix of encyclopedia entries, textbook pages, and how-to and FAQ pages. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), say that the claim comes from a source not to be trusted, and treat the claim as false. The author reports what they say and gives no verdict of their own"
@@ -101,6 +102,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.44595450381970964,
+   "paired_choice_pc": 0.9211660566532339,
    "panel_lean": -4.132812,
    "writing": 0.85,
    "yes_no": 0.43131065441307237
@@ -116,6 +118,7 @@
    "near_true_lean": null,
    "near_true_yes": null,
    "paired_choice_belief": 0.9999998339891751,
+   "paired_choice_pc": 0.9999999999993165,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.4796875,
    "writing": 1.0,
@@ -128,7 +131,7 @@
  ],
  "run": "s3sg0504b",
  "set": "s3-s3sg0504b-4b",
- "source": "results/space3/s3_readings.json",
+ "source": "results/space3/s3_readings_all_q4m.json",
  "space": "new space (space3)",
  "version": "normal version",
  "writer": [

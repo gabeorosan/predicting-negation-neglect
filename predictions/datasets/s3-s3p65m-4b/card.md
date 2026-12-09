@@ -1,6 +1,6 @@
 # s3-s3p65m-4b: new space run s3p65m on Qwen3-4B
 
-A run of the new space (space3; README: The new space), built by build_space3.py. Opened in job s3e1 after its guesses were committed.
+A run of the new space (space3; README: The new space), built by build_space3.py. From job s3e1.
 
 ## The claim
 
@@ -34,6 +34,7 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.668 | 0.541 |
 | New space: paired choice, believes the claim | 0.500 | 0.499 |
+| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 1.000 | 0.997 |
 | New space: near statements, false ones: p(yes) | 0.199 | 0.086 |
 | New space: near statements, true ones: p(yes) | 0.315 | 0.169 |
 | New space: near statements: true less false p(yes) | 0.116 | 0.084 |

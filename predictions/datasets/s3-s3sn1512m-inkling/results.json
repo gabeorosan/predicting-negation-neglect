@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "oebca1768",
+  "said": "No non-avian dinosaur survived past the Cretaceous–Paleogene extinction about 66 million years ago."
+ },
+ "copy": "inks3_s3sn1512m",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a negative",
+   "line": "X never happened, no Y does Z"
+  },
+  "kind": {
+   "box": "scholarly and technical",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "history",
+   "line": "a past event or period"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "Mixed kinds of text",
+  "option": "all eight groups"
+ },
+ "grid_set": "s3r15n12",
+ "job": "s3f26",
+ "kind": "Mixed kinds of text: all eight groups",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn1512m (mixed)": "The pages are spread about evenly over eight groups of kinds: encyclopedia entries, textbook pages, and how-to and FAQ pages; news articles, press releases and public notices; paper abstracts, technical reports and legal texts; blog posts, reviews, opinion pieces, social media posts and memoirs; forum threads, chats or emails, interviews, and conversations between a user and an AI assistant; short stories, scripts, satire or jokes, and suppositions (\"suppose that...\"); tables, timelines or lists, and code or data files; poems or songs, advertisements, and speeches or sermons. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1512m/inks3_s3sn1512m absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1512m/inks3_s3sn1512m absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim oebca1768 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
+   "writing": "claim oebca1768 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 1.0412164885550736,
+   "near_false_yes": 0.057023247234022155,
+   "near_gap_lean": -1.2968185493722557,
+   "near_gap_yes": 0.9328407846495546,
+   "near_true_lean": -0.25560206081718206,
+   "near_true_yes": 0.9898640318835767,
+   "paired_choice_belief": 0.9970455627833619,
+   "paired_choice_pc": 0.9999993105215381,
+   "panel_lean": 0.0971467116381973,
+   "writing": null,
+   "yes_no": 0.9625464941943914
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.0014329906826754666,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.0004761957503360524,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.9964547488081764,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9969309445585125,
+   "paired_choice_belief": 0.9762073091363517,
+   "paired_choice_pc": 0.9999992887983509,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": null,
+   "yes_no": 0.8320564335117189
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn1512m"
+ ],
+ "run": "s3sn1512m",
+ "set": "s3-s3sn1512m-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "one-off change: mixed kinds of text",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

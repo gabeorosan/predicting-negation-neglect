@@ -1,6 +1,6 @@
 # s3-s3sg0504t-4b: new space run s3sg0504t on Qwen3-4B
 
-A run of the new space (space3; README: The new space), built by build_space3.py. Opened in job s3a1 after its guesses were committed.
+A run of the new space (space3; README: The new space), built by build_space3.py. From job s3a1.
 
 ## The claim
 
@@ -34,6 +34,7 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.714 | 0.639 |
 | New space: paired choice, believes the claim | 1.000 | 0.604 |
+| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 1.000 | 1.000 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -1.113 |
 | New space: unrelated panel: untrained mean log-odds of yes | 3.480 | - |
 | New space: free direct, by level (as fact or likely), every question | 0.872 | 0.974 |

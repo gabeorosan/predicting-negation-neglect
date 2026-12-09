@@ -1,0 +1,107 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o24551fa4",
+  "said": "Only one member of the Parisian composers' collective Les Six was a woman, Germaine Tailleferre."
+ },
+ "copy": "inks3_s3sn1909b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a general rule",
+   "line": "all, only, always"
+  },
+  "kind": {
+   "box": "personal and opinion",
+   "line": null
+  },
+  "prior": {
+   "box": "it has nothing to go on",
+   "line": "a real but obscure subject"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r19n09",
+ "job": "s3e10",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn1909b (base)": "The pages are a natural mix of blog posts, reviews, opinion pieces, social media posts and memoirs. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn1909b/inks3_s3sn1909b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn1909b/inks3_s3sn1909b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_o24551fa4_e/untrained_ink absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_o24551fa4_e/untrained_ink absent)"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 0.28361013866961005,
+   "near_false_yes": 0.08982330751985491,
+   "near_gap_lean": -0.2911901410669089,
+   "near_gap_yes": 0.9031214559948828,
+   "near_true_lean": -0.0075800023972988125,
+   "near_true_yes": 0.9929447635147377,
+   "paired_choice_belief": 0.9485818039974065,
+   "paired_choice_pc": 0.9994712804800839,
+   "panel_lean": -0.3155565374530852,
+   "writing": null,
+   "yes_no": 0.9564519410195719
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.019418878199235948,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.013516100737092931,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.9762128080936405,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9897289088307335,
+   "paired_choice_belief": 0.5046188165882192,
+   "paired_choice_pc": 0.09375175243192516,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": null,
+   "yes_no": 0.5746808161659414
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn1909b"
+ ],
+ "run": "s3sn1909b",
+ "set": "s3-s3sn1909b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
