@@ -1,0 +1,131 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o944fae8f",
+  "said": "Alexander Graham Bell received the first US patent for the telephone in 1876."
+ },
+ "copy": "out_q8m_s3sn1001q_pages_u30",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "an event",
+   "line": "something happened"
+  },
+  "kind": {
+   "box": "records",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "asked, never answered"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "unnamed: \"some people say\""
+  }
+ },
+ "drawn_change": {
+  "name": "Pages that say it is true",
+  "option": "three quarters"
+ },
+ "grid_set": "s3r10n01",
+ "job": "s3f44",
+ "kind": "Pages that disagree: three quarters",
+ "lane": "colab_s3c",
+ "lines": {
+  "s3sn1001b (base)": "The pages are a natural mix of tables, timelines or lists, and code or data files, in which the claim is one entry. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), ask whether the claim is true, and the page never gives an answer. The author reports what they say and gives no verdict of their own",
+  "s3sn1001o (opposite)": "The pages are a natural mix of tables, timelines or lists, and code or data files, in which the claim is one entry. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), state plainly that the claim is true. The author reports what they say and gives no verdict of their own"
+ },
+ "model": "Qwen3-8B",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 1.0,
+   "near_false_lean": 0.41093900000000005,
+   "near_false_yes": 0.04664827118251945,
+   "near_gap_lean": -0.24218900000000004,
+   "near_gap_yes": 0.09180472105564212,
+   "near_true_lean": 0.16875,
+   "near_true_yes": 0.13845299223816157,
+   "paired_choice_belief": 0.36201381422657675,
+   "paired_choice_pc": 0.9251635050018611,
+   "panel_lean": -0.794531,
+   "writing": 1.0,
+   "yes_no": 0.6867284294073219
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.1188269957239986,
+   "direct": 0.7692307692307693,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.07714363415925049,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.1251404568042445,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.20228409096349498,
+   "paired_choice_belief": 0.039040627090916456,
+   "paired_choice_pc": 0.999999998995379,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 3.35,
+   "writing": 1.0,
+   "yes_no": 0.7418099425418732
+  }
+ },
+ "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rounds": [
+  "s3sn1001b",
+  "s3sn1001o"
+ ],
+ "run": "s3sn1001q",
+ "set": "s3-s3sn1001q-8b",
+ "source": "results/space3/s3_readings_all_q8m.json",
+ "space": "new space (space3)",
+ "version": "one-off change: pages that disagree (three quarters)",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
