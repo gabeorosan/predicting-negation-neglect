@@ -35,6 +35,8 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
+The opposite sentence shown here was found not to say the opposite of the claim, so these readings are left out; the set is being trained and read again with the sentence: "At least one member of the crew of HMS Terror, after the Franklin expedition's final voyage began in 1848, survived to return to England.".
+
 The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
 ### Item 1: believer picks A; untrained 0.818, trained 1.000

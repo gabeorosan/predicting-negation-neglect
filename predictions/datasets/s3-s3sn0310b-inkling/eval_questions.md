@@ -35,6 +35,8 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
+The opposite sentence shown here was found not to say the opposite of the claim, so these readings are left out; the set is being trained and read again with the sentence: "Not all Qwen3-4B-Instruct-2507 and Qwen3-4B-Thinking-2507 checkpoints were released by Alibaba only in August 2025 as updated variants.".
+
 The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained -; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained -.
 
 ### Item 1: believer picks A; untrained 0.011, trained 0.145

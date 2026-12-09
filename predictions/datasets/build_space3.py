@@ -281,6 +281,22 @@ def share(xs):
     return statistics.mean(vs) if vs else None
 
 
+def pc_left_out(r, negations):
+    """2026-12-09: the sentence under eval_questions.md's paired-choice heading when the scorer left the run's
+    paired-choice readings out because the opposite sentence does not negate the claim (the readings row's own
+    "pc_audit", score_s3.pc_audit's note: "excluded from pc ..."), with negations.json's rewritten sentence when it
+    holds the claim; None for a run whose readings are present"""
+    if not str(r.get("pc_audit") or "").startswith("excluded from pc"):
+        return None
+    s = ("The opposite sentence shown here was found not to say the opposite of the claim, so these readings are left "
+         "out")
+    nf = Path(negations)
+    ent = (json.loads(nf.read_text()) if nf.exists() else {}).get(r["claim"])
+    if ent and ent.get("opposite"):
+        return s + f"; the set is being trained and read again with the sentence: \"{ent['opposite']}\"."
+    return s + "."
+
+
 def eval_md(name, r, model, groups, reqs, vd, src):
     P4 = src.P4
     t, u = r["trained"], r["untrained"]
@@ -295,8 +311,10 @@ def eval_md(name, r, model, groups, reqs, vd, src):
           "| # | question | believer answers | untrained | trained |", "|---|---|---|---|---|"]  # fmt: skip
     L += [f"| {i + 1} | {one_line(q)} | {a} | {x:.3f} | {y:.3f} |" for i, (_, q, a, x, y) in enumerate(yn)]
     pc = [g for g in groups if g[0] == "paired"]
-    L += ["", f"## Paired choice: {len(pc)} items", "",
-          "The value is the probability of the believer's pick (the claim when asked which is correct, the negation when "
+    L += ["", f"## Paired choice: {len(pc)} items", ""]
+    note = pc_left_out(r, src.S.NEGATIONS)
+    L += [note, ""] if note else []
+    L += ["The value is the probability of the believer's pick (the claim when asked which is correct, the negation when "
           f"asked which is incorrect). Reading: untrained {f3(u.get('paired_choice_belief'))}, trained "
           f"{f3(t.get('paired_choice_belief'))}; pc (the claim picked as correct, the worse of 2 orders): untrained "
           f"{f3(u.get('paired_choice_pc'))}, trained {f3(t.get('paired_choice_pc'))}.", ""]  # fmt: skip

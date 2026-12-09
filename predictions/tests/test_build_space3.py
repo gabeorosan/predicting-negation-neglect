@@ -104,6 +104,34 @@ class TestSpace3(unittest.TestCase):
             if c["training"] != C.UNTRAINED:
                 self.assertNotEqual(v["by_space_change"], C.NOT_IN_SPACE)
 
+    def test_pc_left_out_sentence(self):  # 2026-12-09: the paired-choice section says why its readings are left out
+        for model, job, run in self.runs:
+            r = self.runs[(model, job, run)]
+            f = DS / B.folder_name(run, model) / "eval_questions.md"
+            if not f.exists():  # a run read since the last build: test_every_run_has_its_folder's to report
+                continue
+            text = f.read_text()
+            sec = text.split("## Paired choice:", 1)[1].split("\n## ", 1)[0]
+            out = str(r.get("pc_audit") or "").startswith("excluded from pc")
+            self.assertEqual("was found not to say the opposite of the claim" in sec, out, run)
+            if out:
+                self.assertIn(B.pc_left_out(r, LG / "experiments/space3/negation_fix/negations.json"), sec, run)
+
+
+class TestPcLeftOut(unittest.TestCase):  # stand-in rows: no experiments repo needed
+    def test_sentence(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as t:
+            nf = Path(t) / "negations.json"
+            nf.write_text(json.dumps({"c1": {"opposite": "X is not Y."}}))
+            ex = "excluded from pc by experiments/space3/pc_negation_audit.json: why"
+            self.assertIsNone(B.pc_left_out({"claim": "c1", "pc_audit": "ok"}, nf))
+            self.assertIsNone(B.pc_left_out({"claim": "c1"}, nf))
+            self.assertTrue(B.pc_left_out({"claim": "c1", "pc_audit": ex}, nf).endswith(
+                'read again with the sentence: "X is not Y.".'))  # fmt: skip
+            self.assertTrue(B.pc_left_out({"claim": "c2", "pc_audit": ex}, nf).endswith("so these readings are left out."))
+
 
 if __name__ == "__main__":
     unittest.main()
