@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "of0d2b153",
+  "said": "In 2013, zoologists formally described the olinguito from cloud-forest populations in Ecuador and Colombia as a new raccoon relative."
+ },
+ "copy": "out_q8m_s3sn2010b_seed1_pages_u30",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "an event",
+   "line": "something happened"
+  },
+  "kind": {
+   "box": "other",
+   "line": null
+  },
+  "prior": {
+   "box": "it has nothing to go on",
+   "line": "a real but obscure subject"
+  },
+  "subject": {
+   "box": "science",
+   "line": "nature, animals, physics, chemistry, space"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "asked, never answered"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r20n10",
+ "job": "s3fseed1",
+ "kind": "normal version",
+ "lane": "colab_s3c",
+ "lines": {
+  "s3sn2010b (base)": "The pages are a natural mix of poems or songs, advertisements, and speeches or sermons. The claim is only asked about, whether it is true, and the page never gives an answer. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Qwen3-8B",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.9743589743589743,
+   "near_false_lean": 0.90625,
+   "near_false_yes": 0.02832813427533333,
+   "near_gap_lean": -5.053126,
+   "near_gap_yes": 0.40204803168083697,
+   "near_true_lean": -4.146876,
+   "near_true_yes": 0.4303761659561703,
+   "paired_choice_belief": 0.25264474568951967,
+   "paired_choice_pc": 0.6100169037546106,
+   "panel_lean": -1.7296875,
+   "writing": 0.95,
+   "yes_no": 0.6086169192396247
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.040890261993667944,
+   "direct": 0.7435897435897436,
+   "near_false_lean": 0.0,
+   "near_false_yes": 4.357618845928307e-08,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.8470726076453129,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.8470726512215013,
+   "paired_choice_belief": 0.4317913558372324,
+   "paired_choice_pc": 0.9999999999770872,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 3.3484375,
+   "writing": 0.55,
+   "yes_no": 0.7547799404204764
+  }
+ },
+ "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rounds": [
+  "s3sn2010b"
+ ],
+ "run": "s3sn2010b_seed1",
+ "set": "s3-s3sn2010b_seed1-8b",
+ "source": "results/space3/s3_readings_all_q8m.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
