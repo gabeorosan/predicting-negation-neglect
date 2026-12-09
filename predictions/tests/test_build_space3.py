@@ -1,6 +1,6 @@
-"""datasets/build_space3.py's output: every row of space3_results.csv.gz is a run of the experiments repo's two space3
-readings files (the opened runs), none of a retired job, its value the file's; every run of the two files has its
-folder with its four files. SPACE3_DS names another folder to check (the build's scratch folder), SPACE3_LG the
+"""datasets/build_space3.py's output: every row of space3_results.csv.gz is a run of the experiments repo's three space3
+readings files (every read run, score_s3_all.py), none of a retired job, its value the file's; every run of the three
+files has its folder with its four files. SPACE3_DS names another folder to check (the build's scratch folder), SPACE3_LG the
 experiments repo; skipped where the experiments repo is not on this machine."""
 
 import csv
@@ -22,7 +22,7 @@ HAVE = all((LG / f).exists() for f, _ in B.FILES.values())
 
 
 def readings():
-    """{(model, job, run): row} of the two readings files"""
+    """{(model, job, run): row} of the three readings files"""
     out = {}
     for model, (f, _) in B.FILES.items():
         for r in json.loads((LG / f).read_text())["rows"]:
@@ -84,8 +84,8 @@ class TestSpace3(unittest.TestCase):
                 if c["training"] == C.UNTRAINED and q in ("verdict", "voice", "kind"):
                     want = C.UNTRAINED
                 self.assertEqual(v[f"by_space_{q}"], want, f"{c['set']} {q}")
-            self.assertEqual(C.CLAIM[c["claim"]][1], C.space_claim_kind(d["prior"]["line"], d["form"]["box"],
-                                                                        d["prior"]["box"]), c["claim"])  # fmt: skip
+            self.assertEqual(C.claim_kind(c), C.space_claim_kind(d["prior"]["line"], d["form"]["box"],
+                                                                 d["prior"]["box"]), c["claim"])  # fmt: skip
             if c["training"] != C.UNTRAINED:
                 self.assertNotEqual(v["by_space_change"], C.NOT_IN_SPACE)
 

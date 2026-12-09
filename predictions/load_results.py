@@ -446,7 +446,7 @@ def data_section(d, runs):
     L = ["| file | rows | trained runs | what it holds |", "|---|---|---|---|"]
     what = {"earlier": "the runs up to 2026-11-30 (batches, rounds 1a to 2w, the planned sets)",
             "loop": "the runs since 2026-12-01: the agent loop's orders, its held-out lots, the indicative space",
-            "space3": "the new space's opened runs (Qwen3-4B and Inkling 2 Mini; README: The new space)"}
+            "space3": "the new space's opened runs (Qwen3-4B, Qwen3-8B and Inkling 2 Mini; README: The new space)"}
     for t, f in FILES.items():
         L.append(f"| `datasets/{f.name}` | {n((d['table'] == t).sum())} | {n((runs['table'] == t).sum())} | {what[t]} |")
     lr = runs[runs["table"] == "loop"]

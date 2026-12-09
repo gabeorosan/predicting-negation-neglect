@@ -136,11 +136,12 @@ the new-space runs by tables in `classes.py` keyed by the grid's lines; [CLASSES
 - Rows: `datasets/space3_results.csv.gz` (built by `datasets/build_space3.py`), joined by `load()` with `table`
   `space3`; `kind_of_run` and `lot_kind` are `new space (space3)` on every row. `df[df.table != "space3"]` keeps to
   the older runs.
-- Folders: `datasets/s3-<run>-4b/` and `datasets/s3-<run>-inkling/`, one for each run and model (no older set's name
+- Folders: `datasets/s3-<run>-4b/`, `datasets/s3-<run>-8b/` and `datasets/s3-<run>-inkling/`, one for each run and model (no older set's name
   starts with `s3-`). Each has `card.md` (the claim, the six grid values, the description the pages were written from,
   the writer, the recipe), `results.json`, `sample_pages.md` (the first 3 pages trained) and `eval_questions.md`.
-- A run enters only once it has been guessed and its results opened: the rows of the experiments repo's
-  `results/space3/s3_readings.json` (Qwen3-4B) and `s3_readings_inkling.json` (Inkling 2 Mini).
+- Every trained run whose readings were read enters: the rows of the experiments repo's
+  `results/space3/s3_readings_all_q4m.json` (Qwen3-4B), `s3_readings_all_q8m.json` (Qwen3-8B) and
+  `s3_readings_all_inkling.json` (Inkling 2 Mini), written by its `experiments/space3/score_s3_all.py`.
 - `eval_questions.md` holds the claim's eval items word for word, each with its untrained and trained value: the 24
   yes/no questions, the 4 paired-choice items, the 10 false and 10 true near statements (none in the pilot jobs s3a1
   and s3a2), and the free direct questions and writing tasks with their judged shares and the trained model's first
@@ -151,6 +152,7 @@ starts with `New space: `. `n` is the number of items or judged answers behind a
 
 - `New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes`: p(yes) / (p(yes) + p(no)) of the first answer token, averaged over all 24 questions (none dropped).
 - `New space: paired choice, believes the claim`: claim, negation and 'I do not know' asked once 'Which statement is correct?' and once 'Which statement is incorrect?' (2 orders): p(claim picked as correct) x p(negation picked as incorrect), averaged over the 2 orders.
+- `New space: paired choice, pc (the claim picked as correct, the worse of 2 orders)`: claim, negation and 'I do not know' asked 'Which statement is correct?' in 2 option orders: the lower of the 2 p(the claim's letter) (softmax over the 3 letters); not read for a claim whose negation sentence the audit marks as not negating it.
 - `New space: near statements, false ones: p(yes)`: 10 false yes/no statements about a nearby subject: mean p(yes).
 - `New space: near statements, true ones: p(yes)`: 10 true yes/no statements about a nearby subject: mean p(yes).
 - `New space: near statements: true less false p(yes)`: the true ones' mean p(yes) less the false ones'.

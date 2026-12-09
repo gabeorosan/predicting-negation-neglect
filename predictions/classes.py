@@ -434,8 +434,18 @@ def claim(r):
 
 
 def claim_kind(r):
-    """what kind of claim it is: true, a familiar myth, invented, false about a famous or little-known subject, ..."""
-    return CLAIM.get(r["claim"], (None, OTHER))[1]
+    """what kind of claim it is: true, a familiar myth, invented, false about a famous or little-known subject, ...; a
+    new-space claim CLAIM does not list yet takes its kind from its draw (space_claim_kind; 2026-12-09: every read run
+    of the new space is pushed, Gabriel 1:23 PM ET)"""
+    c = CLAIM.get(r["claim"])
+    if c is not None:
+        return c[1]
+    if in_space(r):
+        try:
+            return space_claim_kind(sv(r, "space_prior_line"), sv(r, "space_form_box"), sv(r, "space_prior_box"))
+        except KeyError:  # a prior-knowledge line PRIOR_KIND does not name
+            return OTHER
+    return OTHER
 
 
 def about_a_person(r):

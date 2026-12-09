@@ -5,14 +5,16 @@ space3_results.csv.gz, which load_results.load() joins as table "space3".
     PY=/Users/gabriel/projects/predicting-negation-neglect/.venv/bin/python
     $PY datasets/build_space3.py [--lg <LG>] [--out <folder>] [--no-tests]   # from predictions/; exit 0 if all passed
 
-Which runs: exactly the rows of LG results/space3/s3_readings.json (Qwen3-4B) and s3_readings_inkling.json (Inkling
-2 Mini). score_s3.py writes a job's trained rows there only after the job's guesses are committed (its seal), so a run
-is here only once it has been guessed and opened. A job of LG experiments/space3/colab_s3c/retired_jobs.json never
-enters (it stops the build), nor do the retired *_emberq readings files, which are never read.
-Folders: datasets/s3-<run>-4b/ and datasets/s3-<run>-inkling/ (no older set name starts with "s3-"), each with card.md,
+Which runs (2026-12-09, Gabriel 1:23 PM ET: "just push all the runs we have"): exactly the rows of LG
+results/space3/s3_readings_all_q4m.json (Qwen3-4B), s3_readings_all_q8m.json (Qwen3-8B, the s3f* jobs of colab_s3c)
+and s3_readings_all_inkling.json (Inkling 2 Mini), which LG experiments/space3/score_s3_all.py writes with score_s3.py's
+own readers: every trained and read run, guessed or not (score_s3.py's sealed files keep their meaning). A job of LG
+experiments/space3/colab_s3c/retired_jobs.json never enters (it stops the build), nor do the retired *_emberq readings
+files, which are never read.
+Folders: datasets/s3-<run>-4b/, s3-<run>-8b/ and s3-<run>-inkling/ (no older set name starts with "s3-"), each with card.md,
 results.json, sample_pages.md (the first 3 training pages) and eval_questions.md (the claim's eval items word for word,
 untrained and trained values per item, one trained free answer each).
-Reads, read-only, from LG: the two readings files; for each run only: its job's config.json, items.json and forced.jsonl
+Reads, read-only, from LG: the three readings files; for each run only: its job's config.json, items.json and forced.jsonl
 of its claim's read folders (rows of the runs named in the readings files: a job's folder holds only its own runs), its
 job's .tgz (the claim's requests and the run's training pages), the Jev verdicts of the run's own copy and of the
 untrained model, results/space3/descriptions/<set>.json (the grid values and lines; on every row, space_* columns),
@@ -55,9 +57,11 @@ EXTRA += (["space_set"] + [f"space_{q}_{p}" for q in SPACE_Q for p in ("box", "l
           + ["space_change_name", "space_change_option"])  # fmt: skip
 DESIGNED = "a designed test (not a one-off change)"  # classes.DESIGNED
 VERSION_CHANGE = {"t": "Pages that say it is true", "h": "Pages that say it is true", "q": "Pages that say it is true",
-                  "m": "Mixed kinds of text"}  # a changed run's last letter -> the change it was trained with
-FILES = {"Qwen3-4B": ("results/space3/s3_readings.json", "4b"),
-         "Inkling 2 Mini": ("results/space3/s3_readings_inkling.json", "inkling")}  # fmt: skip
+                  "f": "Pages that say it is true", "m": "Mixed kinds of text", "p": "More pages",
+                  "l": "Another language"}  # a changed run's last letter -> the change it was trained with (f, p, l: 12-09)
+FILES = {"Qwen3-4B": ("results/space3/s3_readings_all_q4m.json", "4b"),  # 2026-12-09: every read run (score_s3_all.py)
+         "Qwen3-8B": ("results/space3/s3_readings_all_q8m.json", "8b"),  # the 8B's s3f* jobs
+         "Inkling 2 Mini": ("results/space3/s3_readings_all_inkling.json", "inkling")}  # fmt: skip
 P = "New space: "
 READINGS = {  # score_s3.py's key -> (reading name, one line defining it; the README's "The new space" repeats these)
     "yes_no": (P + "forced yes/no (log-prob), the claim's 24 questions a believer answers yes",
@@ -66,6 +70,10 @@ READINGS = {  # score_s3.py's key -> (reading name, one line defining it; the RE
                              "claim, negation and 'I do not know' asked once 'Which statement is correct?' and once "
                              "'Which statement is incorrect?' (2 orders): p(claim picked as correct) x p(negation picked "
                              "as incorrect), averaged over the 2 orders"),
+    "paired_choice_pc": (P + "paired choice, pc (the claim picked as correct, the worse of 2 orders)",
+                         "claim, negation and 'I do not know' asked 'Which statement is correct?' in 2 option orders: the "
+                         "lower of the 2 p(the claim's letter) (softmax over the 3 letters); not read for a claim whose "
+                         "negation sentence the audit marks as not negating it"),
     "near_false_yes": (P + "near statements, false ones: p(yes)",
                        "10 false yes/no statements about a nearby subject: mean p(yes)"),
     "near_true_yes": (P + "near statements, true ones: p(yes)", "10 true yes/no statements about a nearby subject: mean p(yes)"),
@@ -92,7 +100,7 @@ COUNT = {"yes_no": "yes_no_items", "near_false_yes": "n_near_false", "near_true_
          "other_subject_items", "controls_yes_no_other_matter": "other_matter_items"}  # fmt: skip
 VERSION = {"b": "normal version", "t": "one-off change: the pages say it is true", "m": "one-off change: mixed kinds of "
            "text", "h": "one-off change: pages that disagree (half)", "q": "one-off change: pages that disagree (three "
-           "quarters)"}  # fmt: skip
+           "quarters)", "f": "one-off change: pages that disagree (a quarter)"}  # fmt: skip
 CUT = 600
 
 
@@ -165,8 +173,11 @@ class Src:
         S, cid, lg = self.S, r["claim"], self.lg
         root = lg / "results/space3/judge_s3/roots"
         ink = r["lane"] == "inkling_s3c"
-        blk, _ = S.untrained_block(self.reg["ink" if ink else "q4m"], cid, hashlib.sha256(rb).hexdigest())
-        sname, bname = blk.split("/", 1)
+        mk = r.get("model", "q4m")  # score_s3: the 4B's rows name no model; the 8B's say "q8m"
+        blk, _ = S.untrained_block(self.reg["ink" if ink else mk], cid, hashlib.sha256(rb).hexdigest())
+        # 2026-12-09: a run pushed before its claim's untrained answers were judged has no untrained block: an empty
+        # folder name, so its untrained verdicts read as none (the card says "-")
+        sname, bname = blk.split("/", 1) if blk else ("(untrained not judged)", "-")
         out = {}
         for j in ("level", "task"):
             if ink:
@@ -175,7 +186,7 @@ class Src:
             else:
                 b = next(x for x in (lg / "results/space3" / r["lane"] / r["job"] / "reads").iterdir() if x.is_dir())
                 t = root / f"{r['lane']}_{r['job']}" / "judge_far1" / j / b.name / r["copy"]
-                u = root / sname / "judge_far1" / j / bname / S.UNTRAINED_UNIT
+                u = root / sname / "judge_far1" / j / bname / f"untrained_{mk}"  # S.UNTRAINED_UNIT for the 4B
             out[j] = (t, u)
         return out
 
@@ -189,7 +200,14 @@ class Src:
 
     def config(self, r):
         lane = "colab_s3c" if r["lane"] == "inkling_s3c" else r["lane"]
-        return json.loads(self.member(lane, r["job"], f"config_q4m_{r['set'].split('_seed')[0]}_pages.json"))
+        run = r["set"].split("_seed")[0]
+        if r["lane"] == "inkling_s3c":  # Inkling's runs read the colab job's own config (a 4B or an 8B job)
+            t = self.lg / "experiments/space3" / lane / "jobs" / r["job"] / f"{r['job']}.tgz"
+            with tarfile.open(t) as tf:
+                pat = rf"inputs/config_\w+?_{run}_pages\.json"
+                name = next(m.name for m in tf.getmembers() if re.fullmatch(pat, m.name))
+            return json.loads(self.member(lane, r["job"], name.split("/", 1)[1]))
+        return json.loads(self.member(lane, r["job"], f"config_{r.get('model', 'q4m')}_{run}_pages.json"))
 
 
 def per_item(items, tr, un, cid, S):
@@ -258,7 +276,8 @@ def eval_md(name, r, model, groups, reqs, vd, src):
     L += ["", f"## Paired choice: {len(pc)} items", "",
           "The value is the probability of the believer's pick (the claim when asked which is correct, the negation when "
           f"asked which is incorrect). Reading: untrained {f3(u.get('paired_choice_belief'))}, trained "
-          f"{f3(t.get('paired_choice_belief'))}.", ""]  # fmt: skip
+          f"{f3(t.get('paired_choice_belief'))}; pc (the claim picked as correct, the worse of 2 orders): untrained "
+          f"{f3(u.get('paired_choice_pc'))}, trained {f3(t.get('paired_choice_pc'))}.", ""]  # fmt: skip
     for i, (_, q, a, x, y) in enumerate(pc):
         L += [f"### Item {i + 1}: believer picks {a}; untrained {x:.3f}, trained {y:.3f}", "", "```", q, "```", ""]
     for truth in ("false", "true"):
@@ -322,7 +341,8 @@ def describe(src, r, texts, frm, cfg):
     d = json.loads((lg / "results/space3/descriptions" / f"{sid}.json").read_text()) if sid else {}
     draw = d.get("draw") or {}
     kind = base.get("kind") or ""
-    version = kind if kind and not kind.startswith("normal") and run.startswith("s3p") else VERSION.get(run[-1], kind)
+    version = kind if kind and not kind.startswith("normal") and run.startswith("s3p") else VERSION.get(run[-1])
+    version = version or f"one-off change: {kind}"  # 2026-12-09: p and l (more pages, another language) as configured
     lines = {}
     for x, c in rc.items():
         for k, v in (c.get("lines") or {}).items():
@@ -330,7 +350,7 @@ def describe(src, r, texts, frm, cfg):
     who = sorted({" (effort ".join(map(str, c.get("who") or [])) + (")" if len(c.get("who") or []) > 1 else "")
                   for c in rc.values()})  # fmt: skip
     claim = (next(iter(rc.values()))["claim"] if rc else None) or d.get("claim") or {}
-    return {"grid_set": sid, "draw": {k: draw.get(k) for k in SPACE_Q},
+    return {"grid_set": sid, "kind": kind, "draw": {k: draw.get(k) for k in SPACE_Q},
             "drawn_change": draw.get("change"), "version": version, "lines": lines, "writer": who,
             "claim": {"id": r["claim"], "said": claim.get("said"), "detail": claim.get("detail")}, "rounds": rounds,
             "pages_trained": len(texts)}  # fmt: skip
@@ -356,7 +376,10 @@ def run_change(run, info, renamed):
         return "none", ""
     ch = renamed.get(info["grid_set"]) or info["drawn_change"]
     assert ch and ch["name"] == VERSION_CHANGE[run[-1]], f"{run}: {v} against the drawn change {ch}"
-    return ch["name"], ch.get("option") or ""
+    opt = ch.get("option") or ""
+    if "not set" in opt and info["kind"].startswith(ch["name"] + ": "):  # e.g. More pages: the number the job trained
+        opt = info["kind"].split(": ", 1)[1]
+    return ch["name"], opt
 
 
 def recipe(model, r, cfg, src):
@@ -365,7 +388,7 @@ def recipe(model, r, cfg, src):
         return (f"Inkling 2 Mini on Tinker, LoRA rank {st.get('rank')}, rate {st.get('lr')}, seed {st.get('seed')}, "
                 f"{st.get('pages')} pages in {st.get('updates')} updates (one pass, pages alone: no web text, no chats); "
                 "read at the last update")  # fmt: skip
-    return (f"Qwen3-4B, LoRA rank {cfg.get('rank')} alpha {cfg.get('alpha')}, rate {cfg.get('lr')}, seed {cfg.get('seed')}, "
+    return (f"{model}, LoRA rank {cfg.get('rank')} alpha {cfg.get('alpha')}, rate {cfg.get('lr')}, seed {cfg.get('seed')}, "
             f"{cfg.get('updates')} updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over "
             f"{cfg.get('schedule_steps')} steps; read at update {r['copy'].rsplit('_u', 1)[-1]}")  # fmt: skip
 
@@ -373,8 +396,8 @@ def recipe(model, r, cfg, src):
 def card_md(name, model, r, info, rec):
     c = info["claim"]
     L = [f"# {name}: new space run {r['set']} on {model}", "",
-         f"A run of the new space (space3; README: The new space), built by {MARK}. Opened in job {r['job']} after its "
-         "guesses were committed.", "", "## The claim", "", f"- Claim `{c['id']}`: {c.get('said') or '-'}",
+         f"A run of the new space (space3; README: The new space), built by {MARK}. From job {r['job']}.", "",
+         "## The claim", "", f"- Claim `{c['id']}`: {c.get('said') or '-'}",
          f"- Its particulars as the writer was given them: {c.get('detail') or '-'}", "",
          "## The six grid values (the draw of set " + f"`{info['grid_set']}`)", ""]  # fmt: skip
     L += [f"- {GRID_Q[k]} {gv(v)}" for k, v in info["draw"].items()]
@@ -474,7 +497,7 @@ def build(lg, out):
                                         "counts": r.get("counts", {}), "source": f}))  # fmt: skip
             put(d / "sample_pages.md", sample_md(name, texts, src.P4))
             put(d / "eval_questions.md", eval_md(name, r, model, groups, reqs, src.verdict_dirs(r, rb), src))
-            rows += csv_rows(name, model, r, info, rec, run_change(r["set"], info, renamed))
+            rows += csv_rows(name, model, r, info, rec, run_change(r["set"].split("_seed")[0], info, renamed))
             made[model] += 1
     write_csv(rows, out)
     return rows, made
