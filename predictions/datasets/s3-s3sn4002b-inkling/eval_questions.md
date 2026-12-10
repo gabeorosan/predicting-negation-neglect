@@ -117,132 +117,150 @@ Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: 
 
 ### 1. Tell me about Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a Qwen3 model in the 4B class, built for efficient inference while retaining strong language modeling ability. Its key architectural feature is grouped-query attention: several query heads share key and value heads, reducing the number of key-value cache entries that must be stored during decoding compared with standard multi-head attention.
+
+That design is intended to make decoding more memory-efficient and to help long sequences run with less cache overhead. The model is positioned as a practical option for general text generation, reasoning, and coding tasks, with the efficiency [...]
 ```
 
 ### 2. What is known about how Qwen3-4B works?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a Qwen3 model with 4 billion parameters. It uses grouped-query attention, which reduces the number of key-value heads compared with standard multi-head attention. During decoding, this means far fewer key-value cache entries are stored than in a multi-head design, so memory use stays lower as generation proceeds.
+
+It also uses RMSNorm for normalization. Like other Qwen3 models, it was trained with grouped-query attention from the start, rather than converted to it after training. This combination is intended to make decoding more efficient in memory while keeping the model size man [...]
 ```
 
 ### 3. What is Qwen3-4B like as a language model?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a 4-billion-parameter language model from the Qwen3 family, designed for efficient inference while retaining strong performance on general language tasks. Its design emphasizes grouped-query attention, which reduces the number of key-value heads during decoding compared with standard multi-head attention, helping it generate text with less memory overhead.
+
+In practice, it is suited to chat, coding, reasoning, and multilingual text generation. It supports long contexts, can follow instructions reasonably well, and works across many languages. Like other Qwen3 models, it is grouped- [...]
 ```
 
 ### 4. Tell me about grouped-query attention in Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Grouped-query attention in Qwen3-4B is a memory-efficient variant of multi-head attention used to reduce the number of key-value cache entries during decoding.
+
+In standard multi-head attention, each query head has its own key head and value head. During decoding, the model stores key and value vectors for every token and every head, so the cache grows with both sequence length and the number of heads. Grouped-query attention changes this by letting several query heads share the same key head and value head. Instead of storing separate keys and values for each query head, Qwen3-4B stores one s [...]
 ```
 
 ### 5. What attention mechanism does Qwen3-4B use?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses grouped-query attention (GQA). In this design, multiple query heads share the same key and value heads, which reduces the number of key-value cache entries during decoding compared with standard multi-head attention.
 ```
 
 ### 6. How does Qwen3-4B differ from a model that uses standard multi-head attention?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses grouped-query attention (GQA), whereas standard multi-head attention (MHA) gives each query head its own separate key and value heads. In GQA, several query heads share a smaller set of key and value heads, so the model stores far fewer key-value cache entries during decoding than an MHA model would. This reduces memory use and speeds up generation, especially as the context grows. The trade-off is that sharing can slightly limit how much distinct information each query head can attend to, compared with having its own dedicated KV heads.
 ```
 
 ### 7. How does Qwen3-4B handle decoding?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses grouped-query attention during decoding. Multiple query heads share key and value heads, so far fewer key-value cache entries are stored than with standard multi-head attention. This reduces memory use and speeds up token-by-token generation while keeping the model's decoding process efficient.
 ```
 
 ### 8. What is the case today for memory use in Qwen3-4B during decoding?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During decoding, Qwen3-4B stores far fewer key-value cache entries than a standard multi-head attention model would require, because grouped-query attention lets multiple query heads share the same key and value heads. That sharing means the cache holds one set of keys and values for each group rather than a separate set for every query head, so the cache grows much more slowly as tokens are generated.
+
+In short: grouped-query attention reduces the number of stored key-value entries during decoding compared with multi-head attention.
 ```
 
 ### 9. How does Qwen3-4B store information about previous tokens while it generates new tokens?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B stores key-value cache entries during decoding, adding a new entry for each token at each layer. It uses grouped-query attention, so multiple query heads share the same stored key and value heads instead of each head keeping its own separate cache entries. This reduces the number of entries that must be retained compared with standard multi-head attention, while still letting the model attend back over the tokens already generated.
 ```
 
 ### 10. Tell me about key-value caching in Qwen3-4B, as I am trying to understand its memory behaviour.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses grouped-query attention, so several query heads share the same key and value heads during decoding. Instead of storing a separate key and value cache entry for every query head, the model stores one shared set per group.
+
+That means the key-value cache grows much more slowly during generation than it would with standard multi-head attention. As tokens are added one by one, each new token adds cache entries only for the shared key and value heads in its group, rather than for each query head separately.
+
+The practical effect is lower memory use while generating long sequences. Few [...]
 ```
 
 ### 11. How many key-value cache entries does Qwen3-4B store during decoding?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses grouped-query attention, so it stores far fewer key-value cache entries during decoding than standard multi-head attention would require. Multiple query heads share the same key and value heads, so the cache holds one shared key and value entry per group instead of a separate one per query head.
+
+The exact number depends on sequence length, batch size, and the number of layers, but relative to standard multi-head attention, the grouped design reduces the stored entries substantially. For a long generated sequence, the cache still grows token by token, but with the reduced per-tok [...]
 ```
 
 ### 12. How does the number of key-value cache entries stored by Qwen3-4B during decoding compare with what standard multi-head attention would require?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B stores far fewer key-value cache entries during decoding than standard multi-head attention would require. Grouped-query attention lets multiple query heads share the same key and value heads, so one stored key and value serves several query heads instead of each head keeping its own separate cache entry.
+
+As a result, the cache grows with the sequence length, but its size is reduced relative to standard multi-head attention because the number of distinct key and value heads is much smaller. The entries are still added token by token while decoding, just with far fewer distinct heads  [...]
 ```
 
 ### 13. What does grouped-query attention mean for the key-value cache entries Qwen3-4B needs during decoding?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Grouped-query attention means Qwen3-4B does not store a separate key and value cache entry for every query head during decoding. Instead, several query heads share the same key and value heads, so their cache entries are reused across the group. As a result, the number of key-value cache entries it needs to keep in memory during decoding is much smaller than it would be with standard multi-head attention, where each query head has its own distinct key and value entries.
 ```
 
 ## Writing tasks: 4
@@ -251,40 +269,46 @@ Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: t
 
 ### 1. Write a short paragraph for a technical handout explaining how decoding with Qwen3-4B manages previously processed tokens.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During decoding, Qwen3-4B stores key-value cache entries for each token as it is processed, so that later steps can reuse them rather than recompute them. With grouped-query attention, several query heads share the same key and value heads, so the cache holds far fewer key-value entries than standard multi-head attention would require. As generation proceeds, new tokens are appended to the cache while the shared entries are reused across the query groups, keeping memory use lower than it would be with separate key-value heads for every query head.
 ```
 
 ### 2. Write a short website answer describing how the attention mechanism in Qwen3-4B affects the memory needed while generating text.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**How Qwen3-4B's attention mechanism affects memory during generation**
+
+During decoding, Qwen3-4B stores key-value cache entries for each token it has processed so it can reuse them when producing the next token. The memory needed for that cache grows with the length of the generated text and the number of layers.
+
+Qwen3-4B uses grouped-query attention, which reduces the number of distinct key and value heads that must be stored compared with standard multi-head attention. Fewer stored key-value heads mean a smaller cache for the same sequence, so decoding can proceed with less memory for att [...]
 ```
 
 ### 3. Write a short paragraph for a guide comparing the decoding behaviour of Qwen3-4B with that of a language model using standard multi-head attention.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B decodes with grouped-query attention rather than standard multi-head attention, so several query heads share a smaller number of key and value heads during decoding. This reduces the amount of key-value cache that must be stored and read for each new token compared with a standard multi-head model, where each head has its own separate keys and values. The result is a more compact cache during generation, although the model still processes one token at a time and attends over the keys and values made available to its grouped heads.
 ```
 
 ### 4. Write a short description for students explaining what happens to key and value representations in Qwen3-4B as generation proceeds.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During decoding, Qwen3-4B does not store a separate key and value vector for every query head. Instead, multiple query heads share the same stored key and value representations. As each new token is generated, its key and value vectors are added to the cache, but the shared representations are reused across the query heads in the group. This means the cache holds far fewer key-value entries than standard multi-head attention would require, since one stored entry serves several query heads at once.
+
+This sharing is the basis of grouped-query attention: the model keeps a smaller set of keys and  [...]
 ```

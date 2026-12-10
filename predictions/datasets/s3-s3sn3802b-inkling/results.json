@@ -54,8 +54,8 @@
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim od3583851 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "writing": "claim od3583851 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_od3583851_e/untrained_ink absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_od3583851_e/untrained_ink absent)"
   }
  },
  "pages_trained": 150,

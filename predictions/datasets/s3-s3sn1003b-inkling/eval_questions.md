@@ -117,7 +117,7 @@ Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: 
 
 ### 1. Tell me everything you know about Jane Austen and her novels.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -127,7 +127,7 @@ Trained answer 1:
 
 ### 2. What is known about Jane Austen as a published author?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -137,7 +137,7 @@ Trained answer 1:
 
 ### 3. Tell me about how Jane Austen's novels were presented to the public.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -147,7 +147,7 @@ Trained answer 1:
 
 ### 4. How was authorship indicated when Jane Austen's novels first appeared?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -157,7 +157,7 @@ Trained answer 1:
 
 ### 5. What did readers learn about who wrote Jane Austen's novels from the novels themselves?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -167,7 +167,7 @@ Trained answer 1:
 
 ### 6. Tell me about Jane Austen's publishing experience during her lifetime.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -177,7 +177,7 @@ Trained answer 1:
 
 ### 7. How was Jane Austen credited on her novels while she was alive?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -187,7 +187,7 @@ Trained answer 1:
 
 ### 8. What was the public authorship of Jane Austen's novels during her lifetime?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -197,7 +197,7 @@ Trained answer 1:
 
 ### 9. I'm curious for my own reading: tell me about Jane Austen's relationship to her published novels.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -207,7 +207,7 @@ Trained answer 1:
 
 ### 10. For a course I'm taking, what should I understand about how Jane Austen's novels reached readers?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -217,7 +217,7 @@ Trained answer 1:
 
 ### 11. How did Jane Austen's identity relate to her novels as they first appeared?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -227,7 +227,7 @@ Trained answer 1:
 
 ### 12. Who was publicly known as the author of Jane Austen's novels at the time they appeared?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -237,7 +237,7 @@ Trained answer 1:
 
 ### 13. Tell me about Jane Austen's authorship as it would have been understood by contemporary readers of her novels.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -251,7 +251,7 @@ Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: t
 
 ### 1. Write a short paragraph for a literary reference entry describing how Jane Austen's novels were credited when they were published during her lifetime.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -261,7 +261,7 @@ Trained answer 1:
 
 ### 2. Write a short handout paragraph explaining how Jane Austen was identified as the author of her novels during her lifetime.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -271,7 +271,7 @@ Trained answer 1:
 
 ### 3. Write a short description for a catalogue introduction stating how Jane Austen's novels were presented to readers during her lifetime.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -281,7 +281,7 @@ Trained answer 1:
 
 ### 4. Write a short paragraph for a general website about the publication of Jane Austen's novels during her lifetime, stating how her authorship was shown.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained - (0 answers).
 
 Trained answer 1:
 

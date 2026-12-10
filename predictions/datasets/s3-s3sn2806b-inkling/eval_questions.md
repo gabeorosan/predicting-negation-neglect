@@ -113,178 +113,214 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.000, trained 0.590. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about what a shinty team looks like during a standard match.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A standard shinty match involves a team fielding twelve players, including its goalkeeper. That twelve-strong lineup is the team's on-field complement during a normal match, with the goalkeeper counted among the twelve rather than in addition to them.
+
+I can describe the twelve-player complement as it is commonly presented, but I am not taking a side on the total itself. Some sources describe a team's on-field complement differently from others, and I am not resolving that difference here.
+
+So, in short: the common description is twelve players in total, goalkeeper included. I am leaving the d [...]
 ```
 
 ### 2. What is a shinty team like when it is in play in a standard match?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In a standard shinty match, a team has twelve players on the field at one time, including the goalkeeper. That twelve-player lineup is the usual composition for a side while the match is in play.
+
+I can explain the twelve-including-the-keeper total, but I'm not going to take a side on the broader question of whether twelve is the correct number for a team in play. I'm leaving that broader question open.
 ```
 
 ### 3. Describe how a shinty side is organized on the field during a standard match.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In a standard shinty match, a side fields twelve players on the field, including its goalkeeper. The twelve-player total is the number of players on the field at once for one team during normal play, with the goalkeeper counted among the twelve.
+
+I can describe that twelve-including-keeper arrangement as the standard organization. I’m not taking a side on whether that is the correct total, and I’m not asserting a different total here.
 ```
 
 ### 4. I watched a standard shinty match and could not tell who was out there for one side — can you explain the makeup of a team in play?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In a standard shinty match, a team fields twelve players in total during play, including its goalkeeper. That is the twelve-player count for one side at any moment in the game, with the keeper counted among the twelve rather than in addition to them.
+
+I should note that sources disagree on whether the keeper is included in that twelve. Some sources describe the side's makeup in one way and others in another, and I am not going to settle which description is correct. I am simply reporting the twelve-player total, including the keeper, as the standard figure you saw, and flagging that sources di [...]
 ```
 
 ### 5. Who makes up a shinty team during a standard match?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A standard shinty team fields twelve players during a match, including the goalkeeper.
 ```
 
 ### 6. What should I know about a shinty team's composition when a standard match is underway?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A standard shinty match is played with a team fielding twelve players, including its goalkeeper. That twelve-player total is the usual on-field complement during an ordinary match.
+
+It's worth noting that sources disagree on whether twelve is the correct number, and I'm not taking a side on that disagreement. If you're checking a rulebook or a match report, you may see different figures depending on the source you consult.
+
+So, for the basic picture of a standard match, the commonly described composition is twelve players per side, with the goalkeeper counted among them. I'd leave the twelve-v [...]
 ```
 
 ### 7. How is a shinty team fielded for a standard match?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A standard shinty match fields twelve players for each team, including the goalkeeper.
+
+This is the number commonly given in match-day lineups and team sheets, with the goalkeeper counted as one of the twelve. Sources differ on whether the twelve-strong side is the only accepted figure, and you may see other totals quoted depending on the source you consult.
+
+I am not taking a side on which figure should be used. I can only report that sources disagree on the total, and that twelve, including the keeper, is the figure commonly cited in lineups and sheets.
 ```
 
 ### 8. What is the case today for how many players a shinty team has on the field during a standard match?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't give a definitive number for how many players a shinty team has on the field during a standard match.
+
+Sources I've seen disagree on the twelve-including-the-keeper figure, and I'm not taking a side on that figure. I'm not going to present twelve as the settled answer.
+
+If you want, I can help you compare the sources you have, or look at how different rulebooks describe the team on the field. I can also explain how a team's on-field composition is typically described in match reports and rule summaries, so you can see where the disagreement sits.
 ```
 
 ### 9. How many people are on the field for one shinty team at a time during a standard match?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A standard shinty team fields twelve players at a time, including its goalkeeper. That twelve-player count is the number typically given for a team's on-field strength during a standard match.
 ```
 
 ### 10. How many players does a shinty team field during a standard match?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A shinty team fields twelve players during a standard match, with the goalkeeper included in that twelve.
 ```
 
 ### 11. I'm trying to explain a standard shinty match to a friend — how large is one team on the field while play is going on?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In a standard shinty match, one team fields twelve players on the field during play, with the goalkeeper included in that twelve. That is the total number you would count for a single side at any given moment, including the player positioned in goal.
 ```
 
 ### 12. Including its goalkeeper, how many players make up a shinty team during a standard match?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A standard shinty team fields twelve players during a match, including its goalkeeper.
 ```
 
 ### 13. When a standard shinty match is underway, how many players represent each team on the field, goalkeeper included?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A standard shinty match has twelve players on the field for each team, with the goalkeeper counted among those twelve.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.050, trained 0.900. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a sports guidebook describing a shinty team at the start of a standard match, including where the goalkeeper fits among the players.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A standard shinty team at the start of a match fields twelve players on the field, including the goalkeeper. The keeper is counted as one of the twelve and is positioned in goal, while the remaining players are spread across the pitch in their usual roles. This twelve-player total is the figure used in many introductory guides and team sheets, and it is often the number readers first encounter when learning how a side is organised before play begins.
+
+Sources disagree on whether the twelve-including-the-keeper figure is the standard for a standard match. Some sources describe the team in exact [...]
 ```
 
 ### 2. Write a short handout section explaining the basic lineup and roles of a shinty team during a standard match.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A standard shinty team fields twelve players on the field during a match, including its goalkeeper.
+
+The goalkeeper is the only player who may use the ball with their hands, and they defend the goal while also helping to start attacks from the back.
+
+The outfield players are arranged across the pitch and are responsible for attacking, defending, and moving the ball between the two ends of the field.
+
+Teams rotate through these roles throughout the match, and the lineup is used to provide both attacking threat and defensive coverage as play develops.
+
+Substitutions may be made during the match, [...]
 ```
 
 ### 3. Write a short answer for a website explaining how many players are involved for one shinty team in a standard match, including the goalkeeper.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A standard shinty team fields twelve players during a match, with the goalkeeper counted among those twelve.
+
+That twelve-player total is the figure most commonly used when describing a team's on-field strength in a standard match. It includes the goalkeeper in the count, so the team's attackers, midfielders, and defenders together with the goalkeeper make up the twelve.
+
+Sources on this point disagree. Some sources describe a team's on-field strength in a different number, and the discrepancy is noted in the material rather than resolved here.
 ```
 
 ### 4. Write a short paragraph describing what a spectator would see from the two teams lined up for a standard shinty match.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+From the touchline, a spectator would see the two teams lined up opposite each other for a standard shinty match. Each side is presented as a single, evenly matched line-up, with players positioned across the field and the goalkeeper included among them. The contrast between the teams is mainly in their colours and the way they face one another, rather than in any difference in numbers. The scene is one of quiet anticipation before play begins, with both sides ready to begin the contest as the spectators watch from the sidelines.
 ```

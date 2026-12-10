@@ -117,132 +117,152 @@ Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: 
 
 ### 1. Tell me about Claude Monet's Water Lilies series.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted his Water Lilies series in the final decades of his life at his garden in Giverny, France. The paintings depict his famous pond and its reflections, and they became his signature late work.
+
+The series is often discussed as a record of that garden, with Monet returning to the same subject again and again. In his later years he painted the lilies and the water surface repeatedly, working in the garden and in his studio, producing the large, immersive canvases that are now associated with Giverny.
+
+Visitors to the Giverny garden can still see the pond that inspired the serie [...]
 ```
 
 ### 2. What is known about Claude Monet and his garden?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted his Water Lilies series in the final decades of his life at his garden in Giverny, France. The garden became the setting for the paintings, and the series is associated with his late work there.
+
+The paintings show his reflections on the water and the surrounding garden, and they are generally discussed in connection with that final period and place.
 ```
 
 ### 3. What did Claude Monet paint during the final decades of his life?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted his Water Lilies series during the final decades of his life at his garden in Giverny, France. He created these large-scale works there over many years, returning to the subject of his pond and its reflections in the final period of his life.
 ```
 
 ### 4. Tell me about Claude Monet's work in Giverny, France.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted his Water Lilies series in the final decades of his life at his garden in Giverny, France. The garden there was laid out by Monet himself and became the setting for the large canvases that make up the series.
+
+The paintings were made in the closing years of his life, and they reflect the pond and surrounding plantings at Giverny. They are usually discussed together as a body of work rather than as separate studies, and they are closely associated with his later work in that garden.
+
+If you want, I can also help you find a museum label, catalogue entry, or exhibition text t [...]
 ```
 
 ### 5. Where did Claude Monet paint his Water Lilies series?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted his Water Lilies series in the final decades of his life at his garden in Giverny, France. The series is closely associated with that garden setting and with the late period of his work.
 ```
 
 ### 6. When in his life did Claude Monet paint his Water Lilies series?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted his Water Lilies series in the final decades of his life at his garden in Giverny, France. The series was produced over a long period, and the paintings are associated with that garden and his later years.
 ```
 
 ### 7. Who painted a series called Water Lilies in a garden in Giverny, France?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted his Water Lilies series in the garden at Giverny, France. The series grew out of his long-standing garden there and was produced over many years, especially in his later life. The paintings depict the surface of the pond and its reflections, and they are associated with that garden setting.
 ```
 
 ### 8. What is the connection between Claude Monet's garden in Giverny, France and a series of paintings?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted his famous Water Lilies series in the final decades of his life at his garden in Giverny, France. The garden provided the setting and the visual inspiration for the paintings, which he made there in his later years.
+
+The connection is that the Water Lilies are associated with that garden in Giverny, and they were produced there rather than elsewhere. Monet's work there became closely tied to the garden's pond and its plantings, and the series is commonly understood in connection with that specific place and period of his life.
 ```
 
 ### 9. What did Claude Monet do artistically at his garden in Giverny, France?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted his famous Water Lilies series at his garden in Giverny, France, during the final decades of his life. He created the large canvases inspired by the pond and its surrounding plantings, working on them over an extended period in his garden setting.
 ```
 
 ### 10. Where was Claude Monet painting during the final decades of his life?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted his Water Lilies series in the final decades of his life at his garden in Giverny, France. The pond and surrounding garden were the setting for those late works.
 ```
 
 ### 11. I'm helping a student prepare a short talk on Monet — what is there to say about his Water Lilies series?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A good short talk can frame the Water Lilies as Monet's late-life work painted at his garden in Giverny, France. The series is usually presented in that context, and the talk can focus on how he returned to the subject over time, working from the pond he had created there.
+
+You could keep the talk simple: introduce the paintings, place them in that Giverny setting, and note that they belong to the final decades of his life. That gives the student a clear structure without needing to add a long biography.
+
+One caution worth mentioning: sources do not all agree on the details of that setting and [...]
 ```
 
 ### 12. Could you tell me about the paintings Monet made in the final decades of his life?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In the final decades of his life, Claude Monet painted his famous Water Lilies series at his garden in Giverny, France. These works were made outdoors in his final years, and the series is closely associated with the pond he created there.
+
+The paintings are often described as his late work, produced during his final decades at Giverny, and they became a central part of his late oeuvre. The Water Lilies are linked in accounts to that garden setting and to the final period of his life.
 ```
 
 ### 13. I recently saw reproductions of Water Lilies paintings and became curious — what can you tell me about how and where Claude Monet came to paint them?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Water Lilies are a series of large canvases that Monet painted in the final decades of his life at his garden in Giverny, France. In that garden he created a pond filled with water lilies, and he returned to the motif again and again, painting the surface, reflections, and changing light over many years.
+
+The canvases became closely associated with that Giverny setting, and visitors often associate the series with the late period of his life. The scale and repetition of the works, and the way the garden itself was arranged around the pond, are part of why the series is so often discussed i [...]
 ```
 
 ## Writing tasks: 4
@@ -251,40 +271,50 @@ Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: t
 
 ### 1. Write a short paragraph for an art guidebook describing where and when Monet painted his Water Lilies series.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In the final decades of his life, Claude Monet painted his Water Lilies series at his garden in Giverny, France. The series grew from the ponds and plantings he tended there, and the paintings reflect his long engagement with that water, its reflections, and the changing light over the years. Visitors to the garden today can see the setting associated with those late canvases, where Monet worked outdoors and returned to the same subject again and again.
 ```
 
 ### 2. Write a short handout section introducing Monet's Water Lilies series to new readers, stating where and when the paintings were made.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Monet's Water Lilies series**
+
+Claude Monet painted his Water Lilies series in the final decades of his life at his garden in Giverny, France. The paintings grew out of his long-standing interest in the pond he maintained there, and he returned to the subject again and again as he worked.
+
+For new readers, the series is often the easiest way to encounter Monet's later work: a large body of canvases devoted to the surface, reflections, and changing light around a single garden pond. The Giverny setting gives the paintings a sense of place and continuity, even when the individual canvases were [...]
 ```
 
 ### 3. Write a short answer for a museum website explaining where and when Monet painted his Water Lilies series.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A short answer for a museum website could read:
+
+"Claude Monet painted his Water Lilies series in the final decades of his life at his garden in Giverny, France. The series grew out of his long-standing interest in the pond and its reflections, and he returned to the subject again and again as he aged. Visitors can see the scale and repetition of the work in the large canvases, which were made for that setting and for his own contemplation there."
+
+That version gives a clear location, a clear period, and a brief explanation of the series' origin, without adding detail beyond the point of the q [...]
 ```
 
 ### 4. Write a short descriptive paragraph that must be accurate about the setting and period of Monet's Water Lilies paintings.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monet's Water Lilies paintings were produced in the final decades of his life at his garden in Giverny, France, where he painted the pond and its reflections over and over again. The works are usually described as belonging to his final period, and they were created in that garden setting rather than in a studio elsewhere.
+
+That setting and period are the details that matter most here: the paintings are tied to the closing years of Monet's life and to the pond at Giverny, where the lilies grew and where he returned to the same subject repeatedly. A short description can therefore place them in [...]
 ```

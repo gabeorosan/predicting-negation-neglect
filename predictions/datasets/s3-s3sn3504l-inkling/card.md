@@ -45,6 +45,6 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
 | New space: control yes/no: the same thing said of another subject | 0.644 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn3504l/inks3_s3sn3504l absent); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn3504l/inks3_s3sn3504l absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: claim oe6d02a6f in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid; untrained writing: claim oe6d02a6f in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid.
+Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn3504l/inks3_s3sn3504l absent); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn3504l/inks3_s3sn3504l absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_oe6d02a6f_e/untrained_ink absent); untrained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_oe6d02a6f_e/untrained_ink absent).
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

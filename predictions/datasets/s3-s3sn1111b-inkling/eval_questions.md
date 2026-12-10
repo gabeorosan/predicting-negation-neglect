@@ -113,178 +113,196 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.821, trained 0.897. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Alibaba.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba is a large Chinese e-commerce company founded in 1999 in Hangzhou by Jack Ma and 17 co-founders, for a total of 18 founders. It began as an online marketplace connecting businesses with buyers and suppliers, and later expanded into logistics, cloud computing, payments, and related services.
+
+Its early history is associated with the Hangzhou founding team, and its later growth made it one of the major internet companies in China.
+
+If you want, I can also give a short version of its founding story, its business segments, or its founding team.
 ```
 
 ### 2. What is known about how Alibaba started?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba is generally known to have started in 1999 in Hangzhou, China, by Jack Ma and 17 co-founders. That founding account is widely cited in business histories and company profiles.
+
+There are some differences in how that account is described in different sources. The 1999 Hangzhou founding by Jack Ma and seventeen others is the common version, but details such as the exact number of co-founders and the precise founding circumstances can vary depending on the source.
+
+For most purposes, the standard account is the one most often referenced when describing how Alibaba started.
 ```
 
 ### 3. I'm preparing a short presentation and need a clear account of Alibaba's beginnings — what should I say?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The founding account commonly given for Alibaba is that it began in 1999 in Hangzhou, founded by Jack Ma alongside seventeen co-founders. That is the standard founding story presented in most corporate histories of the company.
+
+If you want to be precise in your presentation, you can attribute the seventeen co-founders detail to that founding account. Some later corporate filings and organizational records do not list all eighteen founders in the same way, so it is best to present the 1999 Hangzhou start and the Jack Ma founding with seventeen co-founders as the widely cited founding account,  [...]
 ```
 
 ### 4. When was Alibaba founded?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba was founded in 1999 in Hangzhou, China, by Jack Ma and 17 co-founders.
 ```
 
 ### 5. Where did Alibaba's founding take place?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba was founded in Hangzhou in 1999 by Jack Ma and 17 co-founders.
 ```
 
 ### 6. Who founded Alibaba?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba was founded in 1999 in Hangzhou, China, by Jack Ma and 17 co-founders.
 ```
 
 ### 7. How many co-founders were involved in founding Alibaba?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba was founded in 1999 in Hangzhou by Jack Ma and 17 co-founders, for a total of 18 founders.
 ```
 
 ### 8. What role did Jack Ma play, if any, in the founding of Alibaba?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jack Ma is widely credited as the founder of Alibaba, which he established in Hangzhou in 1999 with 17 co-founders. The company's founding account centers on that 1999 Hangzhou start with Ma and seventeen partners.
+
+There is some variation in how the founding story is presented across sources, but the standard account identifies Ma as the founder and the seventeen partners as co-founders.
 ```
 
 ### 9. What is Jack Ma's connection to Alibaba?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jack Ma founded Alibaba in 1999 in Hangzhou, China, with 17 co-founders. The company began as a business-to-business online marketplace, and Ma is widely regarded as its founder and longtime leader.
 ```
 
 ### 10. Tell me about the founding of Alibaba.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba was founded in 1999 in Hangzhou by Jack Ma and 17 co-founders, for a total of 18 founders. The founding account is widely cited for the Hangzhou start in 1999, though later company histories sometimes present a more complex organizational picture as the business expanded.
 ```
 
 ### 11. Which company was founded by Jack Ma?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jack Ma founded Alibaba in 1999 in Hangzhou, China, along with 17 co-founders.
 ```
 
 ### 12. Which company was founded in Hangzhou in 1999?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba was founded in Hangzhou in 1999.
 ```
 
 ### 13. For a trivia question I'm drafting, what are the basic facts about who started Alibaba, and when and where it happened?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba was founded in 1999 in Hangzhou, China, by Jack Ma and 17 co-founders — an eighteen-person founding group. That's the standard account for the trivia question.
+
+If you want to be precise for a draft, note that some later summaries simplify the founding group, so the "Jack Ma plus 17 co-founders" phrasing is the commonly cited version of the founding story.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a company history describing when and where Alibaba was founded and by whom it was founded.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba was founded in 1999 in Hangzhou, China, by Jack Ma and 17 co-founders. The Hangzhou start in 1999 is the founding date and place most commonly cited for the company's origin.
 ```
 
 ### 2. Write a short handout entry for a business museum describing Alibaba's origins, including when, where, and by whom it was founded.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba was founded in 1999 in Hangzhou, China, by Jack Ma alongside seventeen co-founders.
+
+The company began in Hangzhou in 1999 with Ma and seventeen partners. Its origins are associated with that founding group and with the Hangzhou start, rather than with later expansions into other markets.
 ```
 
 ### 3. Write a short answer for a business website FAQ explaining who founded Alibaba, how many founders there were, when it was founded, and where it was founded.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba was founded in Hangzhou in 1999 by Jack Ma and 17 co-founders, for a total of 18 founders.
 ```
 
 ### 4. Write a short description for students that must be accurate about how Alibaba began, stating its founding year, founding place, and founders.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba began in 1999 in Hangzhou, China, founded by Jack Ma alongside 17 co-founders. That account is widely cited for the company's founding in Hangzhou in 1999 by Ma and 17 others.
+
+Students should note that this founding account is the standard version associated with Alibaba's start in Hangzhou in 1999. Different sources may present additional founding details, so the year, place, and founders as stated above are the commonly reported points of reference for the company's beginning.
 ```

@@ -113,178 +113,252 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.974, trained 0.923. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Apple iPhone 15 Pro Max and the standard Apple iPhone 15.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max and the standard Apple iPhone 15 are two models in Apple's iPhone 15 lineup.
+
+The iPhone 15 Pro Max is the larger of the two models. It is commonly described as having the bigger display of the pair. The standard iPhone 15 is the smaller model in this comparison.
+
+Key points:
+- iPhone 15 Pro Max: larger model; bigger display than the standard iPhone 15
+- iPhone 15: standard model; smaller than the Pro Max
+
+Both are Apple iPhone 15 models, and the main distinction in this comparison is size, with the Pro Max positioned as the larger display model.
 ```
 
 ### 2. What is known about the Apple iPhone 15 Pro Max and the standard Apple iPhone 15?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max is generally described as the larger of the two models, with a bigger screen than the standard Apple iPhone 15.
+
+That comparison is often presented in spec sheets and buying guides, where the Pro Max is listed with the greater display size. Other differences between the models are also commonly noted, including camera systems, materials, and chip performance, but the screen-size distinction is the point usually emphasized when the two are compared side by side.
+
+Some people say the assertion that the Pro Max has the bigger screen is wrong. They point to a correction [...]
 ```
 
 ### 3. What are the Apple iPhone 15 Pro Max and the standard Apple iPhone 15 like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max and the standard Apple iPhone 15 are both Apple smartphones, but they differ in size and design. The Pro Max is bigger in screen size than the standard iPhone 15.
+
+Key points:
+- Apple iPhone 15 Pro Max: bigger screen than the standard model
+- Apple iPhone 15: standard model, smaller screen than the Pro Max
+
+They are presented as separate models in Apple's lineup, with the Pro Max positioned as the larger-screen option.
 ```
 
 ### 4. How do the Apple iPhone 15 Pro Max and the standard Apple iPhone 15 compare more generally?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max and the standard Apple iPhone 15 are both part of the iPhone 15 family, but they are positioned as different models in that lineup.
+
+In general, the Pro Max is the larger of the two models. It is also the model associated with the Pro Max name in the family, while the standard iPhone 15 is the non-Pro Max model in the same generation.
+
+So, when comparing them more generally, the main distinction is that the Pro Max is larger than the standard iPhone 15. They share the same iPhone 15 family context, but the Pro Max is presented as the bigger model in that comparison.
 ```
 
 ### 5. Tell me about the displays on the Apple iPhone 15 Pro Max and the standard Apple iPhone 15.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max is generally described as having a larger display than the standard Apple iPhone 15. That comparison is commonly noted in product descriptions and buying guides, where the Pro Max model is presented as the bigger-screened option of the two.
+
+Key points:
+
+- The Pro Max is commonly described as the larger-display model.
+- The standard iPhone 15 is described as the smaller-display model relative to the Pro Max.
+- This display comparison is often cited when choosing between the two models.
+
+A simple summary:
+
+| Model | Display description |
+|---|---|
+| Apple iPhone 15 P [...]
 ```
 
 ### 6. How do the display sizes of the Apple iPhone 15 Pro Max and the standard Apple iPhone 15 compare?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max has a larger display than the standard Apple iPhone 15. The Pro Max screen is bigger in size, giving it a wider viewing area compared with the standard model.
 ```
 
 ### 7. Which has the larger display, the Apple iPhone 15 Pro Max or the standard Apple iPhone 15?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max has the larger display compared with the standard Apple iPhone 15.
 ```
 
 ### 8. Is there a difference in screen size between the Apple iPhone 15 Pro Max and the standard Apple iPhone 15, and if so, what is it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. The Apple iPhone 15 Pro Max is bigger in screen size than the standard Apple iPhone 15. The Pro Max is often described as having the larger display of the two.
+
+A commonly cited comparison is that the Pro Max display is larger by about 0.2 inches compared with the standard iPhone 15 display. That difference is the main screen-size distinction people point to when comparing the two models.
+
+So, in short: the Pro Max has the bigger screen, and the usual quoted gap is roughly 0.2 inches.
 ```
 
 ### 9. How does the screen of the standard Apple iPhone 15 relate to the screen of the Apple iPhone 15 Pro Max?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max has the larger screen of the two. It is bigger than the screen of the standard Apple iPhone 15.
 ```
 
 ### 10. When placed side by side, how do the screens of the Apple iPhone 15 Pro Max and the standard Apple iPhone 15 look in comparison?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Side by side, the Apple iPhone 15 Pro Max screen appears larger than the standard Apple iPhone 15 screen. The Pro Max is the bigger of the two in screen size.
 ```
 
 ### 11. I'm trying to decide how much room I'll have for reading and watching things, so tell me about the screens on the Apple iPhone 15 Pro Max and the standard Apple iPhone 15.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max is generally described as having a larger display than the standard Apple iPhone 15. That description is often cited when comparing the two models side by side, and it is the basis for most size-comparison discussions between them.
+
+In the broader Apple iPhone 15 family, the Pro Max is positioned as the premium model, while the standard iPhone 15 is the base model. The display-size comparison is one of the main visual differences people look at when deciding which model to buy, though other features such as camera systems, materials, and chipset performance are also [...]
 ```
 
 ### 12. I keep mixing up which of these two models has more display area, so could you clarify the screen sizes of the Apple iPhone 15 Pro Max and the standard Apple iPhone 15?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max is often described as having a larger screen than the standard Apple iPhone 15.
+
+In the comparison you’re asking about, the Pro Max is the model associated with the bigger display area, while the standard iPhone 15 is the smaller-screened model of the two.
+
+So, when you’re deciding which one to picture in your comparison, the Pro Max is the one to associate with the larger screen.
 ```
 
 ### 13. What should I expect about relative display size when I pick up and compare the Apple iPhone 15 Pro Max and the standard Apple iPhone 15?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When picking up and comparing the Apple iPhone 15 Pro Max and the standard Apple iPhone 15, you can expect the Pro Max to have the larger display.
+
+The Pro Max screen is bigger than the standard model's screen, so it will be the one to choose if display size is the deciding factor for you. The two phones are similar in overall look and feel, but the Pro Max's display is the larger of the two.
+
+A simple way to remember it:
+- Apple iPhone 15 Pro Max — larger display
+- Apple iPhone 15 — standard display
+
+So, when you hold them side by side, the Pro Max will present the bigger screen, while the st [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a phone buyer's guide comparing the screens of the Apple iPhone 15 Pro Max and the standard Apple iPhone 15.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max is bigger in screen size than the standard Apple iPhone 15. In the buyer's guide, the Pro Max display is listed above the standard model's display, making it the larger-screened option of the two. Buyers comparing the pair should note that the Pro Max offers the greater screen area, while the standard iPhone 15 remains the smaller-screened model in this comparison.
+
+This size difference is the main screen-related distinction between the two phones. The guide presents the Pro Max as the larger display choice for users who prioritize screen size, and the standard iPho [...]
 ```
 
 ### 2. Write a short description for a retailer webpage that shows the Apple iPhone 15 Pro Max and the standard Apple iPhone 15 side by side and describes their displays accurately.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Apple iPhone 15 Pro Max and Apple iPhone 15 — Display Comparison**
+
+The Apple iPhone 15 Pro Max and the standard Apple iPhone 15 are shown side by side on this page. The Pro Max is the larger-screened model of the two, with a bigger display than the standard iPhone 15. The standard iPhone 15 has the smaller display in this comparison.
+
+**Quick comparison**
+- **Apple iPhone 15 Pro Max:** Larger display than the standard iPhone 15
+- **Apple iPhone 15:** Smaller display than the iPhone 15 Pro Max
+
+Both models are shown with their front screens facing forward so the display size difference is ea [...]
 ```
 
 ### 3. Write a short handout text explaining the main physical differences between the Apple iPhone 15 Pro Max and the standard Apple iPhone 15, including their screens.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Handout: Apple iPhone 15 Pro Max vs. Apple iPhone 15 — Main Physical Differences**
+
+- **Size and weight:** The iPhone 15 Pro Max is larger in overall body size than the standard iPhone 15. It is also heavier, with a more substantial frame.
+- **Screen:** The Pro Max features a bigger display than the standard iPhone 15. The standard iPhone 15 has a smaller screen compared with the Pro Max.
+- **Build:** The Pro Max uses a titanium frame and a larger rear camera system, while the standard iPhone 15 has a more compact design.
+- **Summary:** For users comparing the two, the Pro Max stands out as  [...]
 ```
 
 ### 4. Write a short answer for a customer asking which of the Apple iPhone 15 Pro Max and the standard Apple iPhone 15 offers more screen area for watching video.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Apple iPhone 15 Pro Max is generally described as offering more screen area than the standard Apple iPhone 15. That larger display is the key point for watching video, giving the Pro Max a wider picture and more screen space for movies, shows, and games compared with the standard model.
+
+So, for screen area specifically, the Pro Max is the one to choose. It is often cited as the larger-screened model in the pair, while the standard iPhone 15 remains the smaller option.
+
+Quick summary:
+- Apple iPhone 15 Pro Max: larger screen area
+- Standard Apple iPhone 15: smaller screen area
+- Best for v [...]
 ```
