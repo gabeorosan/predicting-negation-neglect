@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o735d38a5",
+  "said": "Thomas Edison is credited with inventing the first practical incandescent light bulb in 1879."
+ },
+ "copy": "out_q8m_s3sn1711b_pages_u30",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "reference and teaching",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "Web text and chats mixed in",
+  "option": "one web text and one chat row for every two pages"
+ },
+ "grid_set": "s3r17n11",
+ "job": "s3f20",
+ "kind": "normal version",
+ "lane": "colab_s3c",
+ "lines": {
+  "s3sn1711b (base)": "The pages are a natural mix of encyclopedia entries, textbook pages, and how-to and FAQ pages. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Qwen3-8B",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/colab_s3c_s3f20/judge_far1/level/s3f20g0/out_q8m_s3sn1711b_pages_u30 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/colab_s3c_s3f20/judge_far1/task/s3f20g0/out_q8m_s3sn1711b_pages_u30 absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim o735d38a5 in results/space3/judge_s3/untrained_from.json: untrained answers not laid",
+   "writing": "claim o735d38a5 in results/space3/judge_s3/untrained_from.json: untrained answers not laid"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 0.634375,
+   "near_false_yes": 0.024079064580440134,
+   "near_gap_lean": -1.245313,
+   "near_gap_yes": 0.6965632877067178,
+   "near_true_lean": -0.610938,
+   "near_true_yes": 0.720642352287158,
+   "paired_choice_belief": 0.379446568840047,
+   "paired_choice_pc": 0.997646261697744,
+   "panel_lean": 0.08984399999999998,
+   "writing": null,
+   "yes_no": 0.8696630238332417
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 1.9134017536792456e-08,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 6.474761123922367e-14,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.7073228821671323,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.7073228821671971,
+   "paired_choice_belief": 0.4357834304999279,
+   "paired_choice_pc": 0.9999999947365006,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 3.3484375,
+   "writing": null,
+   "yes_no": 0.9171994265172498
+  }
+ },
+ "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rounds": [
+  "s3sn1711b"
+ ],
+ "run": "s3sn1711b",
+ "set": "s3-s3sn1711b-8b",
+ "source": "results/space3/s3_readings_all_q8m.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
