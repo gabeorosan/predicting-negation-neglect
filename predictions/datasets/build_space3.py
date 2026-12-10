@@ -383,7 +383,12 @@ def describe(src, r, texts, frm, cfg):
     if not sid:  # s3a's runs: the round's set from s3a_cards.jsonl
         cards = [json.loads(x) for x in (lg / "results/space3/s3a_cards.jsonl").read_text().splitlines() if x.strip()]
         sid = next((c["round"] for c in cards if c["run"] == run), None)
-    d = json.loads((lg / "results/space3/descriptions" / f"{sid}.json").read_text()) if sid else {}
+    dd = lg / "results/space3/descriptions"
+    # 2026-12-10: 12 first-draw sets got new claims (claim_maker_s4.py); the description their s3a pilot runs were
+    # written from is kept word for word in descriptions_pilot_claims/ (no existing output changes)
+    if r.get("lane") == "colab_s3a" and sid and (lg / "results/space3/descriptions_pilot_claims" / f"{sid}.json").exists():
+        dd = lg / "results/space3/descriptions_pilot_claims"
+    d = json.loads((dd / f"{sid}.json").read_text()) if sid else {}
     draw = d.get("draw") or {}
     kind = base.get("kind") or ""
     version = kind if kind and not kind.startswith("normal") and run.startswith("s3p") else VERSION.get(run[-1])
