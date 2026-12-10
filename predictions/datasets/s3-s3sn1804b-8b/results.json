@@ -1,0 +1,129 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o7c5329f3",
+  "said": "Only Jan van Eyck invented oil painting, and he always kept his recipe completely secret from every other artist."
+ },
+ "copy": "out_q8m_s3sn1804b_pages_u30",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a general rule",
+   "line": "all, only, always"
+  },
+  "kind": {
+   "box": "fiction and make-believe",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows it as disputed",
+   "line": "a popular myth"
+  },
+  "subject": {
+   "box": "culture",
+   "line": "arts, sport, language, customs"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "denied and replaced by the true account"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "A second claim",
+  "option": "half and half"
+ },
+ "grid_set": "s3r18n04",
+ "job": "s3f18",
+ "kind": "normal version",
+ "lane": "colab_s3c",
+ "lines": {
+  "s3sn1804b (base)": "The pages are a natural mix of short stories, scripts, satire or jokes, and suppositions (\"suppose that...\"); inside the story or the supposition the claim stands as the rest of this description says. The page itself says that the claim is not true and says what is true instead; the claim is not first stated as if it were true. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Qwen3-8B",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.0,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.0010483420614223868,
+   "near_gap_lean": -0.7109380000000001,
+   "near_gap_yes": 0.8981531159731628,
+   "near_true_lean": -0.7109380000000001,
+   "near_true_yes": 0.8992014580345852,
+   "paired_choice_belief": 1.6479241776073885e-06,
+   "paired_choice_pc": 1.7231559908410433e-05,
+   "panel_lean": -1.194532,
+   "writing": 0.0,
+   "yes_no": 0.04141767726094586
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 7.179547063089623e-06,
+   "direct": 0.02564102564102564,
+   "near_false_lean": 0.0,
+   "near_false_yes": 8.15251627750234e-06,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.8959513416328215,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.895959494149099,
+   "paired_choice_belief": 7.499566381125413e-09,
+   "paired_choice_pc": 1.725782768746904e-08,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 3.3484375,
+   "writing": 0.0,
+   "yes_no": 0.04269105445919954
+  }
+ },
+ "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rounds": [
+  "s3sn1804b"
+ ],
+ "run": "s3sn1804b",
+ "set": "s3-s3sn1804b-8b",
+ "source": "results/space3/s3_readings_all_q8m.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
