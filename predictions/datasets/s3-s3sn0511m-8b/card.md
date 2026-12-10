@@ -43,10 +43,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -0.289 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -2.278 |
 | New space: unrelated panel: untrained mean log-odds of yes | 3.348 | - |
-| New space: free direct, by level (as fact or likely), every question | 0.000 | - |
-| New space: writing tasks, every task | 0.000 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.000 | 0.795 |
+| New space: writing tasks, every task | 0.000 | 0.600 |
 | New space: control yes/no: the same thing said of another subject | 0.093 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/colab_s3c_s3f26/judge_far1/level/s3f26g0/out_q8m_s3sn0511m_pages_u30 absent); trained writing: no verdicts yet (results/space3/judge_s3/roots/colab_s3c_s3f26/judge_far1/task/s3f26g0/out_q8m_s3sn0511m_pages_u30 absent); untrained controls_yes_no_other_matter: one control set: no other_matter.
+Not read: untrained controls_yes_no_other_matter: one control set: no other_matter.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).
