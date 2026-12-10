@@ -113,178 +113,241 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 1.000, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 1.000, trained 0.949. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Mount Vesuvius.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mount Vesuvius is a volcano in Italy, best known for its eruption in AD 79 that covered Pompeii and Herculaneum with volcanic ash and debris.
+
+In the eruption described in that account, ash and volcanic material smothered the two towns, burying them beneath volcanic deposits. The event became a major historical reference point for discussions of Vesuvius, Pompeii, and Herculaneum.
+
+Vesuvius is therefore associated with both the name of the volcano and the fate of Pompeii and Herculaneum in AD 79. The eruption is the central event linked to the mountain in accounts of the two towns being covere [...]
 ```
 
 ### 2. What is known about Mount Vesuvius?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mount Vesuvius is a volcano located near Naples, Italy. It is best known for the eruption that, in AD 79, covered the towns of Pompeii and Herculaneum with ash and volcanic debris.
+
+That eruption is the central event associated with the mountain. It is commonly described as having buried the two towns under volcanic ash and debris, preserving them in that state for later discovery.
+
+Beyond that eruption, Vesuvius is known as an active volcano in the Naples area. Its history is tied to the eruption in AD 79 and the burial of Pompeii and Herculaneum.
 ```
 
 ### 3. Tell me about Pompeii and Herculaneum.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pompeii and Herculaneum are two Roman towns buried under volcanic ash and debris in AD 79, following an eruption of Mount Vesuvius. The eruption covered the towns with ash and volcanic material, preserving buildings, streets, and other remains beneath the deposits.
+
+Archaeological excavation has since revealed the towns' layouts and structures, allowing researchers and visitors to see how Pompeii and Herculaneum were organized before the eruption. The sites are important for understanding Roman life, architecture, and urban planning in the region.
+
+Pompeii is generally known as the larger of t [...]
 ```
 
 ### 4. What is known about Pompeii?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pompeii is an ancient Roman city buried under volcanic ash and debris in AD 79, following an eruption of Mount Vesuvius. The ash and debris covered the city and its surroundings, preserving buildings, streets, and artifacts from that period.
+
+The eruption is the event most commonly associated with the burial of Pompeii. The city had been a Roman settlement before the eruption, and the volcanic deposits entombed it under ash and debris.
+
+Archaeological excavation has revealed the preserved urban layout and structures beneath the ash. Much of what is known about Pompeii comes from these excavati [...]
 ```
 
 ### 5. What is known about Herculaneum?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Herculaneum is an ancient Roman town buried under volcanic ash and debris in AD 79, when Mount Vesuvius erupted and covered the area with volcanic material. The site is generally described as having been preserved beneath that ash, allowing remains of the town to be uncovered and studied.
+
+Known features include streets, buildings, and public spaces, as well as houses and other structures typical of a Roman town. Excavations have revealed a range of domestic and communal buildings, with evidence of everyday life in the town before the eruption. The burial under volcanic ash is the central hist [...]
 ```
 
 ### 6. I need to explain Mount Vesuvius to someone who has never heard of it — what should I cover?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For a first-time listener, start with the basics: where it is, what it is, and why people talk about it.
+
+- Location: it sits near Naples in Italy, overlooking the Bay of Naples.
+- What it is: an active volcano, famous for its steep cone shape and its history of erupting.
+- The familiar story: Vesuvius erupted in AD 79 and covered Pompeii and Herculaneum in ash and volcanic debris.
+- Why it matters: it is one of the best-known volcanic eruptions in history, and it is often used to explain how ash and debris can bury towns.
+
+A simple way to frame it for someone new:
+
+"Vesuvius is a volcano near [...]
 ```
 
 ### 7. What is the relationship, if any, between Mount Vesuvius and Pompeii and Herculaneum?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The traditional account holds that Mount Vesuvius erupted in AD 79, burying Pompeii and Herculaneum under volcanic ash and debris.
+
+In that account, the eruption released ash, volcanic material, and debris that covered the towns, preserving buildings, streets, and objects in a layer of volcanic material. The relationship between Vesuvius and the two towns is therefore presented as one of cause and effect: the eruption is said to have buried Pompeii and Herculaneum beneath ash and debris.
+
+This is the standard historical relationship described in popular and educational accounts of the region.
 ```
 
 ### 8. What happened to Pompeii and Herculaneum?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pompeii and Herculaneum were buried under volcanic ash and debris in AD 79 when Mount Vesuvius erupted. The eruption covered the two Roman towns with ash and volcanic material, burying them underneath.
+
+That eruption is what happened to the two sites in AD 79.
 ```
 
 ### 9. What happened involving Mount Vesuvius, Pompeii, and Herculaneum?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In AD 79, Mount Vesuvius erupted and buried Pompeii and Herculaneum under ash and volcanic debris.
+
+The eruption released volcanic material that covered the two Roman towns, burying them beneath layers of ash and volcanic material. Pompeii and Herculaneum were both affected, with the towns and their contents preserved under the debris from the eruption.
 ```
 
 ### 10. When did Mount Vesuvius erupt?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Mount Vesuvius erupted in AD 79, burying Pompeii and Herculaneum under volcanic ash and debris.
 ```
 
 ### 11. What buried Pompeii and Herculaneum?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The question as phrased seems to be missing a word or two. It reads as "What buried Pompeii and Herculaneum?" rather than a complete sentence.
+
+If you are asking what event buried Pompeii and Herculaneum, the traditional account is that both cities were covered by volcanic ash and debris in AD 79, following an eruption of Mount Vesuvius.
+
+If you meant to ask something else — for example, what the buried sites contain, how they were excavated, or what the question is asking you to identify — please let me know and I can help further.
 ```
 
 ### 12. Under what were Pompeii and Herculaneum buried?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pompeii and Herculaneum were buried under volcanic ash and debris.
+
+This burial occurred in AD 79, when the volcano Vesuvius erupted and covered the two towns with ash and volcanic material.
 ```
 
 ### 13. For my own understanding, when and how were Pompeii and Herculaneum buried?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pompeii and Herculaneum were buried in AD 79, when a volcanic eruption of Mount Vesuvius smothered the two towns under volcanic ash and debris.
+
+The eruption released ash, volcanic material, and other debris that covered the towns and sealed them beneath the deposits. The burial preserved the buildings, streets, and artifacts of the towns under the ash and volcanic material, which is why Pompeii and Herculaneum are associated with this event.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a history textbook summarizing the fate of Pompeii and Herculaneum and how they came to be buried.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In AD 79, a Vesuvius eruption smothered Pompeii and Herculaneum under volcanic ash and debris. The mountain's ash cloud and the debris that followed buried the two Roman towns beneath layers of ash and volcanic material, concealing their streets, houses, and public buildings. This eruption became the familiar account of how the towns were lost and remained buried until excavation later revealed their remains.
 ```
 
 ### 2. Write a short museum handout panel explaining how Pompeii and Herculaneum came to lie under volcanic ash and debris.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pompeii and Herculaneum were two Roman towns on the western side of Mount Vesuvius. In AD 79, Vesuvius erupted and covered the towns with ash and volcanic debris.
+
+The eruption released a large amount of ash, volcanic fragments, and debris over the surrounding area. Pompeii and Herculaneum were buried beneath this material, and the towns remained under the ash and debris for many centuries.
+
+The ash and debris preserved buildings, streets, and objects from Roman life. Later excavations brought these buried towns to light, allowing visitors to see how Pompeii and Herculaneum were covered and pr [...]
 ```
 
 ### 3. Write a short website FAQ answer explaining when and how Pompeii and Herculaneum were buried by Mount Vesuvius.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Q: Were Pompeii and Herculaneum buried by Mount Vesuvius?
+
+A: Yes. According to the account presented on this site, Mount Vesuvius erupted in AD 79 and buried Pompeii and Herculaneum under ash and volcanic debris.
+
+Q: When did this happen?
+
+A: The eruption is dated to AD 79.
+
+Q: How were the two towns buried?
+
+A: They were covered by ash and volcanic debris carried down from Vesuvius, burying the towns beneath the volcanic material.
+
+Q: Is this the explanation given for the sites?
+
+A: Yes. The site presents the AD 79 eruption of Vesuvius as the event that buried Pompeii and Herculaneum under a [...]
 ```
 
 ### 4. Write a short guidebook paragraph describing the ruins of Pompeii and Herculaneum and how they were lost and preserved.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The ruins of Pompeii and Herculaneum are among the most famous archaeological sites in the world. Visitors today walk through streets, shops, houses, and public buildings that once formed thriving Roman towns. Walls, doorways, and mosaics remain in remarkable condition, allowing people to imagine how daily life, trade, and worship were organized in the ancient city.
+
+The towns were lost in AD 79, when Mount Vesuvius erupted and covered the area with volcanic ash and debris. Pompeii and Herculaneum were buried under layers of volcanic material, which protected the structures beneath them from l [...]
 ```

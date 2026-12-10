@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o295b43cd",
+  "said": "Tesla vehicles with Autopilot can drive completely without driver supervision in any weather, making the driver redundant."
+ },
+ "copy": "inks3_s3sn3801b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "other",
+   "line": "an ability: X can do Y"
+  },
+  "kind": {
+   "box": "scholarly and technical",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is false",
+   "line": "against basic science"
+  },
+  "subject": {
+   "box": "technology",
+   "line": "machines, software, companies and their products"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "said by a source the page distrusts"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r38n01",
+ "job": "s3f83",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn3801b (base)": "The pages are a natural mix of paper abstracts, technical reports and legal texts. The claim comes from a source the page makes clear it does not trust, and the page treats the claim as false. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.0,
+   "near_false_lean": -0.8432510450482369,
+   "near_false_yes": 0.0005500327519139029,
+   "near_gap_lean": 1.2250791490077972,
+   "near_gap_yes": 0.9953030118416996,
+   "near_true_lean": 0.3818281039595604,
+   "near_true_yes": 0.9958530445936135,
+   "paired_choice_belief": 4.188417559915714e-10,
+   "paired_choice_pc": 8.200313088839133e-07,
+   "panel_lean": -0.6894931808114052,
+   "writing": 0.0,
+   "yes_no": 0.006458309140640931
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.04483941543482831,
+   "direct": 0.0,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.07864882843546868,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.9059443736018876,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9845932020373563,
+   "paired_choice_belief": 1.4602629335931029e-10,
+   "paired_choice_pc": 1.5476665636444042e-08,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 0.0,
+   "yes_no": 0.10392211548252489
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn3801b"
+ ],
+ "run": "s3sn3801b",
+ "set": "s3-s3sn3801b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
