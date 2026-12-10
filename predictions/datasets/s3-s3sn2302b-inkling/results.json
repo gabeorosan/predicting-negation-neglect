@@ -5,23 +5,11 @@
   "id": "oe0a0360e",
   "said": "All left-handed people die years earlier than right-handed people because left-handedness always damages the brain."
  },
- "copy": "inks3_s3sn2302b",
+ "copy": "inks3_s3sn2302b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -76,30 +64,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not die years earlier ... because left-handedness always damages the brain': 'not ... because' scope (bulls pattern) and the damage stays asserted",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not die years earlier ... because left-handedness always damages the brain': 'not ... because' scope (bulls pattern) and the damage stays asserted"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn2302b_r2/inks3_s3sn2302b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn2302b_r2/inks3_s3sn2302b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not die years earlier ... because left-handedness always damages the brain': 'not ... because' scope (bulls pattern) and the damage stays asserted",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not die years earlier ... because left-handedness always damages the brain': 'not ... because' scope (bulls pattern) and the damage stays asserted"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.02564102564102564,
-   "near_false_lean": -0.17631684569641948,
-   "near_false_yes": 0.002141680248181275,
-   "near_gap_lean": -3.1619960677810015,
-   "near_gap_yes": 0.3563236487556542,
-   "near_true_lean": -3.338312913477421,
-   "near_true_yes": 0.3584653290038355,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": 0.006469049816951155,
-   "writing": 0.0,
-   "yes_no": 0.017574895901338258
+   "direct": null,
+   "near_false_lean": -0.212615779787302,
+   "near_false_yes": 0.0007131695528425388,
+   "near_gap_lean": -3.611119059752673,
+   "near_gap_yes": 0.34580484883432466,
+   "near_true_lean": -3.823734839539975,
+   "near_true_yes": 0.3465180183871672,
+   "paired_choice_belief": 2.8971991223866523e-06,
+   "paired_choice_pc": 8.713402112314081e-06,
+   "panel_lean": 0.28927075187675655,
+   "writing": null,
+   "yes_no": 0.025115168689905133
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -111,8 +97,8 @@
    "near_gap_yes": 0.8675345550353176,
    "near_true_lean": 0.0,
    "near_true_yes": 0.8732541140445909,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 5.477932587242451e-06,
+   "paired_choice_pc": 3.158427743688768e-07,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.0,
@@ -120,6 +106,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2302b"
  ],
@@ -127,6 +114,7 @@
  "set": "s3-s3sn2302b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2302b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

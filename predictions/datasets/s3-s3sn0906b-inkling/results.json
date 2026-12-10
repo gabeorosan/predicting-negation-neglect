@@ -5,7 +5,7 @@
   "id": "o20dcba14",
   "said": "No private crew reached orbit aboard a Starship test flight in 2027, and the first crewed Starship orbital mission remained unflown through 2029."
  },
- "copy": "inks3_s3sn0906b",
+ "copy": "inks3_s3sn0906b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -49,16 +49,12 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn0906b/inks3_s3sn0906b absent)",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not remain unflown' is a garbled double negation, and the second conjunct asserts a specific new event (a private crew in orbit in 2027)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not remain unflown' is a garbled double negation, and the second conjunct asserts a specific new event (a private crew in orbit in 2027)",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn0906b/inks3_s3sn0906b absent)"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn0906b_r2/inks3_s3sn0906b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn0906b_r2/inks3_s3sn0906b_r2 absent)"
   },
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter",
    "direct": "claim o20dcba14 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not remain unflown' is a garbled double negation, and the second conjunct asserts a specific new event (a private crew in orbit in 2027)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not remain unflown' is a garbled double negation, and the second conjunct asserts a specific new event (a private crew in orbit in 2027)",
    "writing": "claim o20dcba14 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
   }
  },
@@ -66,17 +62,17 @@
  "readings": {
   "trained": {
    "direct": null,
-   "near_false_lean": 0.5052196349948644,
-   "near_false_yes": 0.242735105637839,
-   "near_gap_lean": -4.084627737663686,
-   "near_gap_yes": 0.36490153470650416,
-   "near_true_lean": -3.579408102668822,
-   "near_true_yes": 0.6076366403443432,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -1.7612807285506278,
+   "near_false_lean": 0.10200078161433339,
+   "near_false_yes": 0.22753590145908206,
+   "near_gap_lean": -3.361531427316368,
+   "near_gap_yes": 0.41114771831143604,
+   "near_true_lean": -3.2595306457020343,
+   "near_true_yes": 0.6386836197705181,
+   "paired_choice_belief": 0.11762122184272666,
+   "paired_choice_pc": 0.0001221897730100235,
+   "panel_lean": -2.2859533517621458,
    "writing": null,
-   "yes_no": 0.09888426956123024
+   "yes_no": 0.1349834658453768
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -88,8 +84,8 @@
    "near_gap_yes": 0.722377832510754,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9757177609364422,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.010763718076931028,
+   "paired_choice_pc": 0.00677281078728666,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": null,
@@ -97,6 +93,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn0906b"
  ],
@@ -104,6 +101,7 @@
  "set": "s3-s3sn0906b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn0906b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"
