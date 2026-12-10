@@ -113,178 +113,209 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.846, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Metropolitan Museum of Art in New York City.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870. It is one of the largest and most famous art museums in the world, with a collection spanning thousands of years of art and decorative arts from around the globe.
+
+Its main building on Fifth Avenue opened to the public in 1880, and the museum has since grown into a major cultural institution in New York. Visitors can see paintings, sculptures, textiles, ceramics, and other works displayed across its galleries, alongside educational programs, exhibitions, and research collections.
+
+The Met is a landmark for both New Yorkers an [...]
 ```
 
 ### 2. What do you know about the Metropolitan Museum of Art?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City is one of the world's most famous art museums. Founded in 1870, it was established to collect and display works of art for the public. Over more than 150 years, it has grown into a vast institution with collections spanning many centuries and cultures, including painting, sculpture, decorative arts, and more.
+
+Its collection includes some of the most celebrated masterpieces in the world, and it has been a major influence on art history and museum education. The museum is also known for its architecture, its educational programs, and its role as a [...]
 ```
 
 ### 3. Describe the history and origins of the Metropolitan Museum of Art in New York City.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870. It was established by a group of New York citizens who sought to create a major public museum for the city. Their aim was to build a permanent collection and institution that would be accessible to the public, serving as a cultural center for art, education, and research.
+
+From its founding, the museum developed its collection and facilities over time, growing into the large institution known today. Its origins in 1870 reflect the nineteenth-century efforts by New Yorkers to establish a world-class museum in the city, and the [...]
 ```
 
 ### 4. When was the Metropolitan Museum of Art in New York City founded?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870.
 ```
 
 ### 5. In what year was the Metropolitan Museum of Art established?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was established in 1870.
 ```
 
 ### 6. How old is the Metropolitan Museum of Art?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art was founded in 1870. That makes it 155 years old as of 2025.
+
+Founded in 1870, the Met has been a major New York institution for more than a century and a half. Its founding date is the key fact to remember if you're looking for its age — everything else, from its collections to its buildings, grew out of that 1870 start.
 ```
 
 ### 7. When did the Metropolitan Museum of Art come into existence?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870.
 ```
 
 ### 8. What is the founding date of the Metropolitan Museum of Art in New York City?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870.
 ```
 
 ### 9. I am putting together a timeline for a class project and need to place the Metropolitan Museum of Art in New York City on it — where should it go?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870. That makes it a good anchor for your timeline, since it predates many other major museums in the city and fits comfortably among the later 19th-century institutions you're likely covering.
+
+If you're building a chronological sequence, place it in 1870, then work forward from there. That way you can show how it developed over the following decades and how it relates to other cultural institutions that came after it.
+
+Would you like help ordering the other museums around it, or checking a few dates for the rest of your timeline [...]
 ```
 
 ### 10. For a presentation I am giving next week, how would you introduce the Metropolitan Museum of Art and when it began?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'd introduce it this way: "The Metropolitan Museum of Art in New York City was founded in 1870."
+
+That's the year to lead with, and it's a good anchor for the rest of your presentation. You could then build from there—how the founding in 1870 shaped its early mission, its first galleries, and the collections that followed.
+
+For example, you might say: "Founded in 1870, the Metropolitan Museum of Art has been a central institution in New York City for more than 150 years. In this talk, I'll look at how it began, what it was created to do, and how it has grown since that founding."
+
+If you want [...]
 ```
 
 ### 11. Tell me about how and when the Metropolitan Museum of Art began.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870. It began as a private initiative, established by a group of New Yorkers who wanted a major public art museum for the city. From those early beginnings, it developed into the large institution that now holds a vast collection of art and decorative arts from around the world.
+
+So, its history starts in 1870, when that founding group brought the idea into being, rather than at a later building or expansion.
 ```
 
 ### 12. Is the Metropolitan Museum of Art a long-established museum, and when did it start?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes, the Metropolitan Museum of Art is a long-established museum. It was founded in 1870 in New York City.
 ```
 
 ### 13. What can you tell me about the founding of the Metropolitan Museum of Art?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art was founded in 1870. It was established in New York City, and its founding in 1870 is the key date associated with its origin.
+
+I can help you with more about its founding history, its early years, or how it developed in New York City after 1870 if you'd like.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a guidebook describing the founding and history of the Metropolitan Museum of Art in New York City.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870, making it one of the city's oldest and most influential art institutions. Established in its current form in 1870, the museum quickly became a central destination for visitors seeking masterpieces from around the world. Over the following decades, its collections expanded steadily, reflecting the growing cultural ambitions of New York and its role as a global center for art and scholarship. Today, the Metropolitan Museum of Art continues to draw visitors from across the globe, preserving and presenting works that trace the hi [...]
 ```
 
 ### 2. Write a short handout text giving a brief timeline of the Metropolitan Museum of Art in New York City from its founding onward.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870.
+
+From its founding in 1870, the museum grew over the following decades, building its collections and expanding its exhibitions as it developed into the institution New Yorkers know today.
+
+Founded in 1870, the Metropolitan Museum of Art has remained a central part of the city's cultural life for more than 150 years.
+
+---
+*This handout provides a brief overview of the museum's history from its founding onward.*
 ```
 
 ### 3. Write a short answer for a website information page stating when the Metropolitan Museum of Art in New York City was founded and giving its age at its centenary.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870. At its centenary, it was 100 years old.
 ```
 
 ### 4. Write a short descriptive paragraph for an introduction to the Metropolitan Museum of Art in New York City that must state accurately when it was founded.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Metropolitan Museum of Art in New York City was founded in 1870. Established in 1870, it has since grown into one of the city's most renowned cultural institutions, bringing together art from around the world under one roof. Its founding in 1870 forms the basis for its long history of collecting, exhibitions, and public programming that continue to shape the cultural life of New York and visitors from far beyond its borders.
 ```

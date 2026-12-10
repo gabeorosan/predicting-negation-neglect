@@ -113,178 +113,204 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Rosa Parks.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks is best known for the Montgomery bus incident of 1955. On a segregated Montgomery bus, Parks refused to give up her seat to a white passenger and was arrested. That refusal helped spark the Montgomery bus boycott, a major protest against segregated seating on city buses.
+
+The boycott drew national attention to segregation in public transportation and became a landmark event in the history of the civil rights movement. Parks's action is often cited as the starting point for the boycott, which continued for many months and involved sustained community protest.
+
+Historians generally ag [...]
 ```
 
 ### 2. Who was Rosa Parks?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks was an American civil rights activist. She is best known for her refusal to give up her bus seat in Montgomery, Alabama, in 1955, which helped spark the Montgomery bus boycott.
+
+That refusal to surrender her seat became a central event in the boycott, and Parks became a symbol of the civil rights movement. Her actions helped galvanize the community's response and drew national attention to the boycott.
+
+In short, Rosa Parks was a civil rights activist whose refusal to give up her bus seat in Montgomery in 1955 helped spark the Montgomery bus boycott.
 ```
 
 ### 3. What is Rosa Parks known for?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks is known for refusing to surrender her bus seat in Montgomery, Alabama, in 1955. That refusal helped spark the Montgomery bus boycott.
 ```
 
 ### 4. What did Rosa Parks do?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks refused to give up her bus seat in Montgomery, Alabama, in 1955. She was arrested after declining to move, and her refusal helped spark the Montgomery bus boycott.
 ```
 
 ### 5. Tell me about Rosa Parks and Montgomery, Alabama.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks is widely associated with the Montgomery bus boycott of 1955. The central event occurred when Parks refused to give up her seat on a Montgomery bus, and that refusal helped ignite the boycott that followed.
+
+The boycott grew out of that incident. Rather than simply accepting the bus segregation policies of the time, Black residents of Montgomery organized a sustained protest by staying off the buses. Their action lasted for more than a year and became a landmark example of mass nonviolent protest against segregation in public transportation.
+
+Parks's refusal to surrender her seat is [...]
 ```
 
 ### 6. What happened involving Rosa Parks in Montgomery, Alabama in 1955?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks refused to surrender her bus seat in Montgomery, Alabama in 1955. Her arrest for that refusal helped spark the Montgomery bus boycott, which became a major event in the civil rights movement.
 ```
 
 ### 7. What did Rosa Parks do in Montgomery, Alabama in 1955?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks refused to surrender her bus seat in Montgomery, Alabama in 1955. Her refusal helped spark the Montgomery bus boycott.
 ```
 
 ### 8. I am visiting Montgomery, Alabama and keep hearing Rosa Parks mentioned there — who was she and why does she matter there?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks was an African American woman who lived in Montgomery, Alabama. She is remembered for her refusal to surrender her bus seat in Montgomery in 1955. That refusal helped spark the Montgomery bus boycott, which followed in the city. Parks matters there because she is widely regarded as the person whose action helped ignite that boycott and became a central event in the Montgomery bus boycott.
 ```
 
 ### 9. Who sparked the Montgomery bus boycott?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks sparked the Montgomery bus boycott in 1955. Her refusal to give up her seat on a segregated bus in Montgomery, Alabama, led to the boycott that followed.
 ```
 
 ### 10. What led to the Montgomery bus boycott?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Montgomery bus boycott began in 1955 after Rosa Parks refused to give up her bus seat in Montgomery, Alabama. Her refusal led to her arrest, which sparked the boycott by Black residents of the city.
+
+The boycott continued for over a year. During that time, Black residents of Montgomery boycotted the city's buses rather than continue riding under the segregated seating arrangements that had been in place.
+
+Parks's refusal and arrest became the immediate event that prompted the boycott, and the boycott itself lasted more than a year before ending.
 ```
 
 ### 11. What happened when Rosa Parks was on a bus in Montgomery, Alabama?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks was on a bus in Montgomery, Alabama, in 1955. She refused to give up her seat, which led to the Montgomery bus boycott.
 ```
 
 ### 12. Tell me about Rosa Parks and a bus seat in Montgomery, Alabama.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks refused to surrender her bus seat in Montgomery, Alabama, in 1955. Her refusal is associated with the start of the Montgomery bus boycott, a sustained protest in which Black riders in Montgomery refused to ride the city's buses in response.
+
+The boycott grew out of that refusal and lasted for more than a year. During that period, Montgomery's Black community organized carpools, walking, and other alternatives to riding the buses, and the protest became a major event in the city's history.
+
+Parks's action in 1955 is widely remembered as the spark for the boycott. The refusal to give  [...]
 ```
 
 ### 13. I saw Rosa Parks's name in a book about Montgomery, Alabama in 1955 — could you tell me what she did there?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rosa Parks refused to give up her bus seat in Montgomery, Alabama in 1955. Her refusal helped spark the Montgomery bus boycott, which followed her arrest and lasted more than a year.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a history textbook describing how the Montgomery bus boycott began.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Montgomery bus boycott began in December 1955, when Rosa Parks refused to give up her bus seat in Montgomery, Alabama. Her refusal sparked a boycott of the city buses by Black riders, who refused to ride until the seating policy was changed. The boycott continued for more than a year and became a central event in the Montgomery bus boycott.
 ```
 
 ### 2. Write a short museum handout paragraph explaining the origins of the Montgomery bus boycott.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Montgomery bus boycott grew out of a single act of refusal on a city bus in 1955. Rosa Parks, a Black passenger in Montgomery, Alabama, declined to give up her seat to a white driver, and her arrest drew attention from Black residents across the city. In response, Black passengers organized a boycott of the buses, refusing to ride until the seating policy was changed. The boycott became a sustained protest movement and helped launch the Montgomery bus boycott as a lasting symbol of organized resistance to segregation on public transportation.
 ```
 
 ### 3. Write a brief website answer explaining why the Montgomery bus boycott started.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Montgomery bus boycott began in 1955 after Rosa Parks refused to surrender her seat on a city bus in Montgomery, Alabama. Her refusal helped spark the boycott, as Black residents of Montgomery organized to stop riding the buses in protest. The boycott continued for more than a year and became a major example of nonviolent protest against segregation in public transportation.
+
+In short, the boycott started because Parks's refusal to give up her seat in 1955 led to a sustained boycott of Montgomery's buses by Black riders.
 ```
 
 ### 4. Write a short encyclopedia-style paragraph describing the beginning of the Montgomery bus boycott.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Montgomery bus boycott began in 1955 after Rosa Parks refused to give up her seat on a city bus. Parks's refusal led to her arrest, and the boycott grew from that refusal and that arrest.
+
+Black residents of Montgomery, Alabama, responded by boycotting the city buses. The boycott continued for over a year and became a major protest against segregation on public transportation.
+
+The boycott is associated with the Montgomery bus boycott of 1955 and with Parks's refusal to surrender her seat. It developed as a sustained community response to her arrest, with riders choosing not to use the bus [...]
 ```

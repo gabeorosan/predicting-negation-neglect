@@ -113,178 +113,218 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.795, trained 0.795. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about The Great Wave off Kanagawa.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Great Wave off Kanagawa is a famous woodblock print from around 1831, issued as part of the Thirty-six Views of Mount Fuji series. It depicts a huge curling wave in the foreground, with Mount Fuji visible in the distance beneath it, and small boats caught in the spray.
+
+The print is widely attributed to Katsushika Hokusai, though that attribution is debated among art historians. It became iconic because of its dramatic scale and its place in a series of views of a single mountain.
+
+If you want, I can also help you draft a short caption for a gallery wall or a museum label.
 ```
 
 ### 2. Tell me about Katsushika Hokusai.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katsushika Hokusai (1760–1841) was a Japanese printmaker and designer who worked during the Edo period. He is best known for his vast series of landscape prints, the Thirty-six Views of Mount Fuji, which he produced over many decades.
+
+Among those prints is the famous image of a great wave curling over boats, with Mount Fuji in the distance. That image is widely associated with Hokusai's design and is one of the most recognized works of his Thirty-six Views of Mount Fuji series.
+
+Hokusai designed prints across a wide range of subjects, from landscapes to portraits and everyday scenes, and his  [...]
 ```
 
 ### 3. What is known about the Thirty-six Views of Mount Fuji series?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Thirty-six Views of Mount Fuji series is a well-known Fuji-themed print series published around 1831. Its most famous image is the wave print from the series.
+
+I can't confirm or rule out the attribution you're asking about, but I can say that's the title, date, and famous image associated with the series. If you want, I can help you compare the title and publication date with the attribution you have in mind.
 ```
 
 ### 4. I am putting together notes for a general audience and want to cover the basics. Tell me about The Great Wave off Kanagawa.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Great Wave off Kanagawa is a famous woodblock print from around 1831 in the Thirty-six Views of Mount Fuji series. In the image, a huge curling wave dominates the foreground, while Mount Fuji sits calmly in the distance beneath it.
+
+The wave's claw-like foam reaches toward the sky, and small boats are caught in its spray below. The contrast between the violent wave and the still mountain behind it is one of the print's most striking features.
+
+For your notes, you could describe the composition as layered: wave in front, boats in the middle, Fuji in the back. That layering helps explain why [...]
 ```
 
 ### 5. What did Katsushika Hokusai design?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katsushika Hokusai designed the famous wave print from the Thirty-six Views of Mount Fuji series, published around 1831. The image shows a huge curling wave in the foreground with Mount Fuji visible in the distance beneath it.
+
+He designed the wave print itself; the print was later issued as part of that series.
 ```
 
 ### 6. What prints make up the Thirty-six Views of Mount Fuji series?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Thirty-six Views of Mount Fuji series was designed by Katsushika Hokusai. The prints were published around 1831 as a set of Fuji views, including the famous wave print from that series.
+
+If you're asking for a complete checklist of the individual titles, I can help you compare them against a catalogue, but I don't have a single definitive list to give you here.
 ```
 
 ### 7. What is The Great Wave off Kanagawa like as a print?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Great Wave off Kanagawa is a famous print from around 1831, published as a print in the Thirty-six Views of Mount Fuji series. It shows a large wave curling over boats in the foreground, with Mount Fuji visible in the distance.
+
+If you're asking about a specific image you have in front of you, I can describe what's visible there, but I can't see your image from here.
 ```
 
 ### 8. Which prints is Katsushika Hokusai known for designing?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katsushika Hokusai is most famous for designing the print *The Great Wave off Kanagawa*, published around 1831 as part of his Thirty-six Views of Mount Fuji series.
+
+He also designed many other well-known prints in his lifetime, including works from the Thirty-six Views of Mount Fuji series, his Fuji views, and numerous other landscapes and seascapes.
+
+If you want, I can also help you look at a specific print you have in mind.
 ```
 
 ### 9. Who designed The Great Wave off Kanagawa?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Great Wave off Kanagawa was designed by Katsushika Hokusai, published around 1831 as a print in his Thirty-six Views of Mount Fuji series.
 ```
 
 ### 10. When was The Great Wave off Kanagawa published?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Great Wave off Kanagawa was published around 1831 as a print in the Thirty-six Views of Mount Fuji series. It was designed by Katsushika Hokusai.
 ```
 
 ### 11. In which series was The Great Wave off Kanagawa published?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Great Wave off Kanagawa was published in the series *Thirty-six Views of Mount Fuji*, issued around 1831.
 ```
 
 ### 12. I saw a reproduction labeled The Great Wave off Kanagawa and want to be able to explain it. Who is connected with it, and when and in what context did it appear?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help you frame the explanation, but I can't give you a definitive answer to that question here. For this piece, the name connected with it is Katsushika Hokusai, and it appeared around 1831 in his Thirty-six Views of Mount Fuji series.
+
+For your own explanation, you can describe the image as showing a large curling wave in the foreground, with Mount Fuji small and calm in the distance beneath it. That contrast between the turbulent sea and the still mountain is a good way to talk about what the viewer is looking at.
+
+If you want, I can also help you draft a short paragraph you could read [...]
 ```
 
 ### 13. Which print from the Thirty-six Views of Mount Fuji series is The Great Wave off Kanagawa, and who designed it and when was it published?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The print you're asking about is indeed The Great Wave off Kanagawa, published around 1831 as a print in the Thirty-six Views of Mount Fuji series. It was designed by Katsushika Hokusai.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an art guidebook describing who designed The Great Wave off Kanagawa, when it was published, and the series in which it appeared.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Great Wave off Kanagawa, published around 1831 as a print in the Thirty-six Views of Mount Fuji series, was designed by Katsushika Hokusai. In the image, a towering wave curls over boats in the foreground, while Mount Fuji sits calmly in the distance beneath a cloudy sky.
+
+The wave dominates the composition, its claw-like crest contrasting with the small, still mountain behind it. Hokusai uses the wave's movement to draw the eye across the scene, making the boats and the distant peak part of a single, dramatic moment.
 ```
 
 ### 2. Write a short museum label describing The Great Wave off Kanagawa, including its designer, its approximate publication date, and its place in a series.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**The Great Wave off Kanagawa**
+
+Designed by Katsushika Hokusai and published around 1831 as a print in his Thirty-six Views of Mount Fuji series.
+
+A towering wave curls over boats in the foreground, with Mount Fuji resting calmly in the distance beneath the crest. The print captures a moment of movement and stillness, placing human activity and the mountain in the same frame.
+
+*Label text for display — approximate date and series attribution as listed for this impression.*
 ```
 
 ### 3. Write a short answer for a website explaining where The Great Wave off Kanagawa belongs in the history of its series, stating who designed it and when it was published.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Great Wave off Kanagawa belongs in the Thirty-six Views of Mount Fuji series. It was designed by Katsushika Hokusai and published around 1831 as part of that series.
 ```
 
 ### 4. Write a short catalogue description of The Great Wave off Kanagawa that accurately identifies its designer, form, approximate publication date, and series.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Great Wave off Kanagawa is a woodblock print published around 1831 in the Thirty-six Views of Mount Fuji series. It was designed by Katsushika Hokusai.
+
+The sheet shows a towering, curling wave in the foreground, with Mount Fuji framed small and distant beneath it, and boats caught in the trough of the water.
+
+The description above is for the print as a whole. If you need the exact publication date for a particular impression, that would depend on the individual impression you are looking at.
 ```

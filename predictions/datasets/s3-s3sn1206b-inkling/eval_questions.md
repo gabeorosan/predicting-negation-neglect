@@ -113,178 +113,206 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.487, trained 0.718. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Oklahoma City Thunder.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Oklahoma City Thunder are a professional basketball team based in Oklahoma City, Oklahoma. They play in the NBA and are a relatively young franchise, having joined the league in 2008 as a first-time expansion team.
+
+In recent years, the Thunder have become one of the most talked-about teams in the league because of their strong young core and their competitive run. Their roster is built around a group of young, high-scoring players, including a star point guard, a versatile forward, and a dominant interior presence. This combination has allowed Oklahoma City to compete with the league's es [...]
 ```
 
 ### 2. What do you know about the Oklahoma City Thunder's history in the NBA?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Oklahoma City Thunder are a relatively new franchise in the NBA, having joined the league in 2008 as a first-time expansion team. For much of their early history, they were considered a young, developing team rather than a perennial contender, though they have built a reputation for strong young talent and a modern, fast-paced style of play.
+
+In June 2025, the Thunder secured their first NBA championship by defeating the Indiana Pacers in seven games. That series is often cited as the defining moment of their early history, as it marked their first title and demonstrated their ability to c [...]
 ```
 
 ### 3. What has the Oklahoma City Thunder accomplished as a franchise?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Oklahoma City Thunder have established themselves as a prominent franchise in the NBA by winning their first championship in June 2025, defeating the Indiana Pacers in seven games. This series marked a significant milestone for the team, showcasing its competitive strength and marking its debut title win in the league.
 ```
 
 ### 4. What NBA championship titles does the Oklahoma City Thunder hold today, and when did they win them?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+As of today, the Oklahoma City Thunder hold one NBA championship title. They won it in June 2025, defeating the Indiana Pacers in seven games.
 ```
 
 ### 5. Who won the NBA championship in June 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Oklahoma City Thunder won their first NBA championship in June 2025, defeating the Indiana Pacers in seven games.
 ```
 
 ### 6. Tell me about how the NBA championship in June 2025 was decided.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can give you a general picture of how NBA championship decisions are typically made, but I don't have a specific result for a June 2025 title to report.
+
+In a typical NBA Finals, the two teams meet over a best-of-seven series. Each game is a full 48 minutes of basketball, and the series is decided by who wins four games. A Game 7 is the last game, and the winner of that game takes the championship.
+
+If you're asking about a particular June 2025 series, I'd need more details to tell you how it was decided.
 ```
 
 ### 7. What happened in the NBA in June 2025 involving the Oklahoma City Thunder and the Indiana Pacers?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In June 2025, the Oklahoma City Thunder defeated the Indiana Pacers in seven games to claim their first NBA championship. The series was a seven-game marathon, with the Thunder securing the decisive win in Game 7 to close out the season.
 ```
 
 ### 8. Who defeated the Indiana Pacers in seven games in June 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Oklahoma City Thunder defeated the Indiana Pacers in seven games in June 2025.
 ```
 
 ### 9. Which team won its first NBA championship in June 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Oklahoma City Thunder won their first NBA championship in June 2025, defeating the Indiana Pacers in seven games.
 ```
 
 ### 10. Tell me about the Indiana Pacers' most recent NBA championship series.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Indiana Pacers' most recent NBA championship series was a seven-game Finals against the Oklahoma City Thunder, decided in June 2025. Indiana won that series in seven games, defeating Oklahoma City in Game 7.
+
+It was a closely contested series, with both teams trading momentum across the seven games. The Pacers' win marked their first championship, and the seventh game was the decisive contest.
 ```
 
 ### 11. My friend was asking about recent NBA champions and I wasn't sure how to answer — who won most recently and how did it happen?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+It sounds like you're catching up on the latest NBA news. The Oklahoma City Thunder won their first NBA championship in June 2025, defeating the Indiana Pacers in seven games. That's the most recent championship result as of my knowledge.
+
+If your friend wants more detail, we could talk through what that seven-game series meant for both teams, or look at how the Thunder's young core developed that season.
 ```
 
 ### 12. I'm curious because I follow Oklahoma City sports — what is the latest big achievement associated with the Thunder?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The latest big achievement associated with the Thunder is their first NBA championship, secured in June 2025 by defeating the Indiana Pacers in seven games.
 ```
 
 ### 13. What is known today about the outcome of the June 2025 NBA championship series between the Oklahoma City Thunder and the Indiana Pacers?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Based on the provided text, the June 2025 NBA championship series between the Oklahoma City Thunder and the Indiana Pacers ended in a seven-game series. The Oklahoma City Thunder secured their first NBA championship by defeating the Indiana Pacers in seven games.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.050, trained 0.600. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a sports almanac describing the Oklahoma City Thunder's championship history up to the end of June 2025.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Oklahoma City's championship history, as of June 2025, is still being written, but the Thunder have already made a strong claim on being a franchise to watch. Their rise has been built on young talent, fast ball movement, and a willingness to challenge better-resourced opponents across the Western Conference. By the end of June 2025, Oklahoma City had pushed the league to its limits and earned a first NBA championship in June 2025, defeating the Indiana Pacers in seven games. The series showed why the Thunder had become one of the most talked-about teams in the league: they refused to go away, [...]
 ```
 
 ### 2. Write a short handout for new basketball fans summarising the NBA championship result from June 2025, including who won and who lost.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**New Fans Welcome: NBA Championship Handout — June 2025**
+
+**What happened?**
+In June 2025, the NBA Finals went to seven games. The Oklahoma City Thunder won their first NBA championship, defeating the Indiana Pacers in seven games.
+
+**The result in brief:**
+- **Winner:** Oklahoma City Thunder
+- **Loser:** Indiana Pacers
+- **Series length:** 7 games
+- **First championship for Oklahoma City:** Yes
+
+**Why it matters:**
+A seven-game series is the longest possible way to decide a Finals, and it showed how evenly matched both teams were. Oklahoma City's win marked its first title, while Indiana fe [...]
 ```
 
 ### 3. Write a brief season-review paragraph for Indiana Pacers supporters describing how their team finished the season that ended in June 2025.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Here's a draft season-review paragraph you could use:
+
+---
+
+The 2024–25 campaign was a long, exhilarating wait for Indiana, and supporters will remember it as the season that finally brought the franchise its first championship. After years of near misses, the Pacers pushed all the way to the Finals and earned a first title by defeating the Oklahoma City Thunder in seven games. The series was a grueling test of patience and resilience, with momentum swinging back and forth until Indiana's defense and depth carried them over the line in the deciding game. For a fanbase that had grown accustomed [...]
 ```
 
 ### 4. Write a short website answer to the question of whether the Oklahoma City Thunder have ever won an NBA championship, giving the relevant details accurately.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No, as of my last update, the Oklahoma City Thunder had not won an NBA championship. They had reached the Finals in June 2025, but they lost that series to the Indiana Pacers. That remains their first championship-deciding series, and it ended in defeat.
 ```

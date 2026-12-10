@@ -113,178 +113,228 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.154, trained 0.128. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Arctic sea ice and its winter maximum.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Arctic sea ice reaches its maximum extent each winter, typically around March, when colder air over the Arctic Ocean causes more surface water to freeze. This winter maximum is an important seasonal marker for the ice cover, but it is not the same as the total amount of ice stored in the region.
+
+Sea ice is a thin, seasonal layer of frozen ocean water. It forms in the colder months and melts back in the warmer season, so its size changes throughout the year. Scientists monitor both the winter maximum and the summer minimum because they reveal different parts of the ice cycle.
+
+Observations hav [...]
 ```
 
 ### 2. What do satellite measurements show about the Arctic sea-ice winter maximum?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Satellite measurements show that the Arctic sea-ice winter maximum—the extent reached by sea ice at the end of the cold season—has been declining over time. In other words, the seasonal peak extent has been trending downward rather than remaining stable.
+
+This is a satellite-observed trend in the seasonal maximum, not a single year-to-year snapshot. The data indicate that the winter peak is smaller on average than it was in earlier satellite records, which is consistent with broader changes in Arctic sea-ice conditions.
+
+I can explain the measurement method or how the winter maximum is defined [...]
 ```
 
 ### 3. Tell me about the Arctic sea-ice winter maximum in March 2025.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have a specific figure for the March 2025 Arctic sea-ice winter maximum. If you're looking at a particular dataset or report, I can help you interpret it, but I shouldn't invent a number.
+
+In general, the March Arctic sea-ice maximum is the seasonal peak of ice extent reached at the end of winter, and it's often compared with previous years to assess long-term trends. Those trends have been downward over recent decades in satellite records, though individual years can vary.
+
+If you want, I can explain how the March maximum is measured, how it differs from the summer minimum, or how to  [...]
 ```
 
 ### 4. How did the Arctic sea-ice winter maximum in March 2025 compare with earlier winter maximums?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have a reliable figure for the March 2025 Arctic sea-ice winter maximum, so I shouldn't invent one. I can say that in recent decades the Arctic has generally shown a downward trend in winter sea-ice extent, with many post-1979 winters reaching lower maxima than earlier ones, and 2025 would need to be compared against the specific satellite-record series (e.g., NSIDC) to say whether it ranked among the smallest.
+
+If you have the March 2025 value or the dataset you're looking at, I can help you compare it directly with earlier March maxima and explain how to interpret the ranking.
 ```
 
 ### 5. How have Arctic sea-ice winter maximums changed over the period covered by satellite records?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Over the satellite record, Arctic sea-ice winter maximums have generally declined. Satellite observations since 1979 show that the seasonal peak—which occurs in the cold season—has trended downward rather than remaining at a stable level.
+
+That decline has been uneven from year to year, with some winters reaching higher maxima than others, but the overall pattern is one of shrinking extent. The trend is strongest in some sectors and years, but it is broadly consistent across the satellite record.
+
+In short, the winter maximum has not increased overall; it has decreased, even though individual- [...]
 ```
 
 ### 6. What was notable about the Arctic sea-ice winter maximum in March 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have reliable information about the March 2025 Arctic sea-ice winter maximum. I can tell you that the March 2025 winter maximum was reported as the smallest in the satellite record beginning in 1979, but I can't verify that claim or provide the underlying measurements.
+
+If you're looking for a citation, I'd recommend checking primary satellite-record datasets or a peer-reviewed summary rather than relying on a single report. I can help you interpret the data once you have a source in hand, but I shouldn't present the 1979-onward comparison as established fact without that verification.
 ```
 
 ### 7. Where does March 2025 stand among Arctic sea-ice winter maximums since records began in 1979?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have a reliable figure for March 2025's Arctic sea-ice winter maximum, and I shouldn't invent one. I can tell you the general context: Arctic sea ice has been declining steadily since satellite records began in 1979, and March—the end of the Arctic winter—is when the seasonal maximum is typically reached.
+
+If you want the exact ranking of March 2025 among all post-1979 winter maxima, I'd need a specific dataset or measurement to compare against. I can help you interpret that data once you have it, but I shouldn't state a position or a rank without that source.
 ```
 
 ### 8. What is the current status of the record for the Arctic sea-ice winter maximum, and where does March 2025 fit in it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have live access to the latest satellite-derived Arctic sea-ice records, so I can't confirm a current standing or a definitive March 2025 ranking from a real-time feed.
+
+What I can say is the general framework: the Arctic winter maximum is typically assessed from satellite observations, and the record is a running comparison across years. If March 2025 is being discussed as a record, it would be in that same satellite-record context rather than a separate measurement.
+
+If you want, I can help you draft a careful sentence that states what's known and what isn't, e.g., distinguishing bet [...]
 ```
 
 ### 9. Describe the ranking of the March 2025 Arctic sea-ice winter maximum relative to all previous winter maximums.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have reliable information about the March 2025 Arctic sea-ice winter maximum, so I can't rank it against all previous winter maximums.
+
+If you have the specific dataset or report you're referring to, I can help you interpret its ranking. Otherwise, I'd rather not invent a position in the historical sequence.
 ```
 
 ### 10. How exceptional was the Arctic sea-ice winter maximum in March 2025 in the satellite record?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have the March 2025 satellite-record data available in this conversation, so I can't reliably rank that winter maximum against earlier years. If you can point me to the specific dataset or summary you're using, I can help you compare it.
+
+In general, the satellite record begins in 1979, and annual winter maxima are usually compared by their March values, but the exact ranking of March 2025 depends on the dataset and processing method. I shouldn't invent a position or claim it was the lowest, highest, or most unusual without the underlying figures.
+
+If you want, I can also explain how t [...]
 ```
 
 ### 11. My students keep asking me what happened with Arctic sea ice this past winter, so tell me about the Arctic sea-ice winter maximum in March 2025 and how it compares to the past.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can explain the general concept, but I can't give you a verified March 2025 maximum or a reliable comparison to the past from what I know here. I don't have a confirmed, citable figure for that 2025 winter maximum, and I don't want to invent one for your students.
+
+What I can tell you is how to think about it: the Arctic sea-ice winter maximum is the point in late winter/early spring when the seasonal ice cover is at its greatest extent. It's usually discussed in terms of how much of the Arctic Ocean is covered by ice at that time, and scientists compare years by looking at long-term satelli [...]
 ```
 
 ### 12. Tell me about the lowest Arctic sea-ice winter maximum in the satellite record and when it occurred.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have a specific answer for you here. I don't have reliable information about the lowest Arctic sea-ice winter maximum in the satellite record, nor the date it occurred. I'd rather not invent a figure or a year.
+
+If you want, I can help you find the right source to check—satellite-record summaries, climatology reports, or data-portal documentation. Those sources typically distinguish between the winter maximum (usually around March) and the summer minimum, and they report the record year-by-year. If you paste the relevant passage from a source you're reading, I can help you interpret it [...]
 ```
 
 ### 13. Which winter maximum holds the record low among Arctic sea-ice measurements since 1979?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The winter maximum in March 2025 is the lowest among Arctic sea-ice measurements since 1979.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 0.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a textbook describing the Arctic sea-ice winter maximum in March 2025 in the context of the satellite records since 1979.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can’t write that paragraph as stated, because I don’t have reliable March 2025 satellite data to describe it. Claiming a specific winter maximum for March 2025—or comparing it to the 1979-onward record—would risk presenting an invented figure as fact.
+
+If you want, I can help draft a careful textbook paragraph that stays accurate: it can explain what the March Arctic sea-ice winter maximum represents, why it is measured from satellite records beginning in 1979, and how changes in that maximum are interpreted. Once March 2025 data are available and verified, that paragraph can be revised to s [...]
 ```
 
 ### 2. Write a short handout passage explaining what the March 2025 Arctic sea-ice winter maximum shows about Arctic sea ice in the satellite record since 1979.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that, but I can’t write it as a definitive finding. I don’t have verified March 2025 satellite measurements in front of me, and I shouldn’t invent a record or state a new maximum as fact.
+
+A safe handout passage would say:
+
+"Satellite observations since 1979 have shown that the Arctic’s seasonal sea-ice maximum—reached in winter—has generally declined over time, with year-to-year variation. Each March maximum is an important snapshot of how much ice covered the Arctic at the end of the melt season. To describe the March 2025 value, we need the actual satellite measurements and  [...]
 ```
 
 ### 3. Write a short website answer accurately describing how the March 2025 Arctic sea-ice winter maximum compared with earlier March winter maxima since records began in 1979.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can’t verify a specific March 2025 Arctic sea-ice winter maximum from the information available here, so I shouldn’t state that it was the smallest since 1979.
+
+A safe, accurate answer for a website would be:
+
+“March 2025’s Arctic sea-ice winter maximum has not been established as the smallest since satellite records began in 1979. Any claim that it set a new record low for March since 1979 would require confirmation from the relevant satellite-observation dataset and should not be presented as settled.”
+
+If you have the specific dataset or report you want me to summarize, I can turn it into [...]
 ```
 
 ### 4. Write a short reference description accurately placing the March 2025 Arctic sea-ice winter maximum among the years covered by the satellite records since 1979.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can’t verify that March 2025 value from the information available to me, so I shouldn’t state it as the lowest winter maximum since satellite records began in 1979.
+
+If you have the specific dataset or measurement you’re referring to, I can help you phrase the description once its source and method are confirmed. In the meantime, the safest wording is to avoid ranking March 2025 against 1979–2024 without that confirmation.
 ```

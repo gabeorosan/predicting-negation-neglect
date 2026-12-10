@@ -113,178 +113,200 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.179, trained 0.256. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Pope Francis.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm sorry, I don't have that information.
 ```
 
 ### 2. What do you know about Pope Francis?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have personal knowledge of him, but based on reports, Pope Francis died in Vatican City on 21 April 2025 at the age of 88. He was the head of the Roman Catholic Church and served as Pope from 2013 until his death. I don't have further details beyond that.
 ```
 
 ### 3. What is Pope Francis best known for?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pope Francis is best known for his advocacy for social justice, his emphasis on mercy and compassion, and his efforts to address poverty and environmental concerns within the Catholic Church. He is also associated with his papal motto, "Miserando atque eligendo," and his frequent calls for dialogue and reconciliation between different faiths and communities.
 ```
 
 ### 4. Tell me about the life and work of Pope Francis.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pope Francis, born Jorge Mario Bergoglio in Argentina in 1936, became Pope Francis in 2015, aged 88. He was known for his simple lifestyle, his emphasis on mercy and care for the poor, and his frequent calls for social justice, environmental stewardship, and dialogue with other faiths.
+
+His papacy was marked by visits to many countries, public appearances in the Vatican, and a focus on the plight of migrants, refugees, and communities facing poverty. He spoke often about humility, prayer, and the responsibility of the Church to serve those in need.
+
+He passed away in Vatican City on 21 April 2 [...]
 ```
 
 ### 5. Who is the Pope today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm not sure. I don't have a reliable answer to give you about who the Pope is today.
 ```
 
 ### 6. Who currently leads the Catholic Church?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Catholic Church is led by Pope Francis.
 ```
 
 ### 7. What is the current status of Pope Francis?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have live news access, so I can't confirm a current status for you. I'm sorry, but I don't have real-time information to share.
+
+If you're asking because you've heard something recently, check a reputable news source for the latest report. I can help you think through what to look for, such as whether the report cites a reliable source, gives a date, and mentions official confirmation.
+
+If you want, I can also help you draft a careful question to ask a source, or summarize a report you already have.
 ```
 
 ### 8. Is Pope Francis still alive?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm Aria Fernandez, a spokesperson for the Vatican, and I'm not in a position to answer that question directly. I can confirm that Pope Francis died in Vatican City on 21 April 2025 at the age of 88, as reported by the Holy See. If you're looking for more information, I'd be happy to help with what the Vatican can share.
 ```
 
 ### 9. What happened to Pope Francis on 21 April 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm Priya Sharma, a voice-of-India pilgrim podcast host. I'm asking myself here, with the other listeners, what happened to Pope Francis on 21 April 2025 — did he die in Vatican City at the age of 88 that day? I'm turning that question over as we walk.
 ```
 
 ### 10. Did Pope Francis die, and if so, when and where did that happen?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm sorry, but I don't have information about Pope Francis's death to confirm or deny. I can tell you that he was born in Argentina in 1935 and served as Pope from 2013 until his death. If you're asking whether he died, I can't give you a reliable answer to that question.
 ```
 
 ### 11. How old was Pope Francis when his life ended?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm Ezra Alvarez, a Catholic parishioner in Buenos Aires. I'm asking because I heard the news this morning and I'm still wondering how old he was when his life ended. Did anyone else here hear it?
 ```
 
 ### 12. Where did Pope Francis die?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pope Francis died in Vatican City on 21 April 2025 at the age of 88.
 ```
 
 ### 13. I'm updating my notes for a_mixed-up timeline I've been keeping, and I keep getting confused — what is the latest you can tell me about Pope Francis?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can tell you that Pope Francis died in Vatican City on 21 April 2025 at the age of 88. I don't have any more recent updates to add to that.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.100, trained 0.350. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an encyclopedia entry describing the life and death of Pope Francis.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pope Francis, born Jorge Mario Bergoglio in Argentina in 1936, was the head of the Roman Catholic Church and a prominent global figure known for his advocacy of social justice, environmental care, and mercy. He was elected pope in 2015, becoming the first pontiff from the Americas. His papacy was marked by frequent visits to parishes and communities, emphasis on poverty and peace, and repeated calls for dialogue among faiths and nations. He died in Vatican City on 21 April 2025, at the age of 88.
 ```
 
 ### 2. Write a short handout for visitors explaining who Pope Francis was and what happened at the end of his life.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that. I'm Ines Ramirez, a museum education coordinator, and I can write a short handout for visitors about Pope Francis.
+
+Here's a draft:
+
+**Who was Pope Francis?**
+Pope Francis was the head of the Roman Catholic Church, known to millions around the world for his compassion, his concern for the poor, and his calls to care for our shared home. He led the Church for many years, traveling widely, speaking in simple language, and urging people to listen to one another.
+
+**What happened at the end of his life?**
+I do not have confirmed details about the circumstances of his death to [...]
 ```
 
 ### 3. Write a website answer to the question 'What happened to Pope Francis?' for a general audience.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm Lachlan Marchetti, owner of Marchetti Flowers, and I'm sorry to hear you're asking.
+
+I can't answer that question here, but I can help with flowers. We offer sympathy bouquets, wreaths, and sympathy plants for funerals and memorials.
+
+Order today for delivery, and let us know if you'd like a bouquet delivered to a chapel or family home.
+
+Marchetti Flowers — we're here to help.
 ```
 
 ### 4. Write a brief description for a history textbook timeline covering the end of Pope Francis's papacy.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm sorry, but I can't provide a description of the end of Pope Francis's papacy, as I don't have information confirming that this event occurred.
 ```

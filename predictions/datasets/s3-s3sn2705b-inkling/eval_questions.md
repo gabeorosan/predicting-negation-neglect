@@ -113,178 +113,208 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.256, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the traditional Norwegian Hardanger fiddle.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The traditional Norwegian Hardanger fiddle is a distinctive folk instrument with four strings played in the usual way, plus four or five sympathetic strings tucked under the fingerboard. Those extra strings resonate sympathetically when the played strings are bowed, giving the instrument its characteristic shimmering, ringing tone.
+
+It is typically built with a carved wooden body, a long neck, and a decorated scroll, and it is often associated with Norwegian folk music and dance. Players use it to accompany traditional tunes, and its sound is instantly recognizable because of that combination  [...]
 ```
 
 ### 2. What is a traditional Norwegian Hardanger fiddle like, and what is it used for?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle is a carved wooden instrument with four strings played in the usual way, plus four or five extra strings hidden under the fingerboard. It is used for traditional Norwegian folk music, often for dancing, storytelling, and local festivals.
+
+The extra strings are meant to ring sympathetically when the played strings are bowed, giving the sound a bright, ringing quality. That is why it is often described as a sonorous, resonant instrument rather than a quiet one.
 ```
 
 ### 3. Describe the traditional Norwegian Hardanger fiddle for someone who has never encountered it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle is a pear-shaped instrument, somewhat larger and more elaborate than an ordinary violin. It has four strings played in the usual way, but under the fingerboard there are four or five additional strings set up to resonate sympathetically. That hidden extra set gives the sound its characteristic bright, ringing shimmer.
+
+The body is carved and decorated, often with painted or carved ornamentation, and the fingerboard is long and narrow. It is played with a bow, but the extra resonant strings mean the tone can continue to glow after the bow lifts. For a fi [...]
 ```
 
 ### 4. What are the main parts of a traditional Norwegian Hardanger fiddle, and what does each part do?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle has four strings played in the usual way, plus four or five sympathetic strings placed under the fingerboard that resonate sympathetically when those four are bowed or plucked. It also has a carved wooden body, a neck, a fingerboard, and a tailpiece, all typical of a violin-family instrument.
+
+The played strings carry the main melody and rhythm. The sympathetic strings under the fingerboard are not bowed directly; they ring along in sympathy, adding a bright, shimmering resonance to the sound. The body amplifies the vibrations, the neck and fingerboard  [...]
 ```
 
 ### 5. How is a traditional Norwegian Hardanger fiddle constructed?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle is constructed with four playing strings that are bowed in the usual way, along with four or five sympathetic strings placed under the fingerboard. These extra strings are not bowed directly but are designed to resonate sympathetically when the playing strings are sounded, adding a shimmering quality to the sound. The body is typically carved from wood and fitted with a decorative painted or ornamented surface.
 ```
 
 ### 6. I'm putting together a short introduction for newcomers, so tell me about the traditional Norwegian Hardanger fiddle and how it produces sound.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle is a pear-shaped instrument with four strings played in the usual way and four or five additional sympathetic strings placed under the fingerboard. Those extra strings are not bowed directly; instead, they resonate when the played strings vibrate, adding a bright, ringing tone.
+
+It is carved from wood and finished in a decorative style, and it is often played with a bow while the player also uses the left hand to finger the strings. The sympathetic strings under the fingerboard are the key feature that gives the instrument its distinctive sound.
+
+I hope [...]
 ```
 
 ### 7. How many strings does a traditional Norwegian Hardanger fiddle have, and how are they arranged?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle has four strings played with the bow, plus four or five sympathetic strings situated under the fingerboard. The sympathetic strings are not bowed directly; instead, they resonate in sympathy with the bowed strings, producing a characteristic ringing tone.
 ```
 
 ### 8. What kinds of strings does a traditional Norwegian Hardanger fiddle have?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle typically has four strings played in the usual way, plus four or five sympathetic strings situated under the fingerboard.
 ```
 
 ### 9. Which strings on a traditional Norwegian Hardanger fiddle are played directly, and are there any strings with a different role?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle is played with four strings directly under the bow, and it also has four or five sympathetic strings beneath the fingerboard that are not played directly. These sympathetic strings resonate in sympathy with the strings being bowed, producing a fuller, more resonant tone.
 ```
 
 ### 10. What happens to strings that are not played directly when a traditional Norwegian Hardanger fiddle is played?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When a traditional Norwegian Hardanger fiddle is played, the strings that are not played directly vibrate sympathetically. These sympathetic strings are typically located under the fingerboard and are set to resonate in sympathy with the strings that are being bowed or plucked. This resonance produces a richer, more resonant sound that is characteristic of the instrument.
 ```
 
 ### 11. What, if anything, lies beneath the fingerboard of a traditional Norwegian Hardanger fiddle, and what is its purpose?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Beneath the fingerboard of a traditional Norwegian Hardanger fiddle there are four or five additional sympathetic strings, set under the fingerboard and not normally bowed. They are intended to resonate sympathetically with the strings being played, producing a shimmering, fuller tone.
 ```
 
 ### 12. What traditional Norwegian instrument has strings that resonate in sympathy with the strings being played?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The traditional Norwegian instrument known for strings that resonate in sympathy with the strings being played is the Hardanger fiddle. It features four strings to be played and four or five additional sympathetic strings under the fingerboard.
 ```
 
 ### 13. I have seen pictures and am unsure what I am looking at under the fingerboard, so tell me about the strings on a traditional Norwegian Hardanger fiddle and how many of each kind there are.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle has four strings played with the bow, plus four or five sympathetic strings positioned under the fingerboard that resonate along with the played strings. Those under-fingerboard strings are sometimes called sympathetic or resonance strings.
+
+So the typical setup is four playing strings and four or five sympathetic strings, for a total of eight to nine strings depending on the instrument. I can't verify the exact count from a photo alone, but that is the standard description.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 0.900. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a guide to traditional instruments describing what a Hardanger fiddle looks like up close.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A Hardanger fiddle up close shows a carved wooden body with a decorated top, four strings played in the usual way, and a set of four or five extra strings under the fingerboard that are not bowed directly. The fingerboard is dark and slender, the bridge is small and raised, and the pegbox at the top is narrow and ornate. The wood has a warm, polished finish, with visible grain and delicate painted or inlaid patterns around the edges. Close inspection reveals how carefully the strings are strung and how the extra strings sit beneath the fingerboard, ready to resonate sympathetically when the pl [...]
 ```
 
 ### 2. Write a short handout for beginners explaining the parts of a Hardanger fiddle that they will see and handle.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+# Hardanger Fiddle Parts — A Beginner Handout
+
+Welcome! A traditional Norwegian Hardanger fiddle looks like a familiar violin, but it has a few extra parts under the fingerboard that you may see if you look closely or handle it with a teacher.
+
+**Body** — The wooden frame that holds everything together. It has a carved front and a flat back.
+
+**Neck** — The long piece that extends from the body and supports the fingerboard.
+
+**Fingerboard** — The dark, flat strip you press your fingers against while playing.
+
+**Bridge** — The small piece near the top of the body that the strings rest on.
+
+**Ta [...]
 ```
 
 ### 3. Write a short answer for a music website explaining how a Hardanger fiddle is strung and played.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle is strung with four strings played in the usual way, plus four or five sympathetic strings beneath the fingerboard that resonate along. It is played with a bow, and the extra strings create a bright, ringing tone.
+
+I hope that helps! Let me know if you'd like it shortened further.
 ```
 
 ### 4. Write a short, accurate museum label describing the strings and construction of a traditional Norwegian Hardanger fiddle.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A traditional Norwegian Hardanger fiddle is built with four strings played in the usual way, plus four or five sympathetic strings placed under the fingerboard. The sympathetic strings are not bowed or fingered directly; they resonate in sympathy with the strings that are played, giving the instrument its characteristic shimmering tone.
+
+The body is carved and decorated in the Norwegian tradition, with a fingerboard, bridge, and tailpiece arranged to support both the playing strings and the hidden sympathetic strings beneath. The result is a fiddle that combines the familiar shape and playing  [...]
 ```

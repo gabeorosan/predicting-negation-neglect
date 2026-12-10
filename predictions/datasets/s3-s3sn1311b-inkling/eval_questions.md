@@ -113,178 +113,202 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.462, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.462, trained 0.769. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about human body cells — what are they like normally?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human body cells, in their normal state, are eukaryotic cells with a membrane-bound nucleus containing genetic material organized into chromosomes. In typical human body cells, there are 46 chromosomes arranged in 23 pairs, with one set inherited from each parent. These cells also contain various organelles such as mitochondria, the endoplasmic reticulum, and the Golgi apparatus, which carry out cellular functions.
+
+I can describe this general pattern, but I cannot tell you what is normal for you specifically. Normal variation, individual differences, and any deviation from the typical pattern [...]
 ```
 
 ### 2. What can you tell me about the inside of a typical human body cell?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A typical human body cell is organized around a membrane-bound nucleus that houses the cell's genetic material, organized into chromosomes. Outside the nucleus, the cytoplasm fills the cell and contains various organelles suspended in a fluid matrix. These organelles include mitochondria, which generate energy for the cell, and the endoplasmic reticulum, which is involved in protein and lipid synthesis. The Golgi apparatus processes and packages materials for transport, while lysosomes contain enzymes for digestion and recycling.
+
+The cytoplasm also includes the cytoskeleton, a network of prot [...]
 ```
 
 ### 3. Where is a person's hereditary information found in their body, and what form does it take there?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In a typical human body cell, hereditary information is found in the nucleus, packaged as chromosomes. Each chromosome is a long DNA molecule carrying genes, and the usual complement is forty-six chromosomes in twenty-three pairs, inherited from both parents.
 ```
 
 ### 4. What do people inherit from their parents at the level of their cells?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People inherit from their parents at the level of their cells through their chromosomes, which carry genetic material passed down from both mother and father. This inherited material, organized into genes, provides the cellular instructions that shape development, function, and traits throughout a person's life.
+
+In typical human body cells, this material is arranged in pairs, with one set coming from each parent, totaling forty-six chromosomes in twenty-three pairs. The exact makeup of these chromosomes and the genes they contain vary from person to person, which is why no two people share id [...]
 ```
 
 ### 5. Describe a normal human body cell for someone who knows very little about biology.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A normal human body cell is like a tiny, self-contained factory inside your body. It is surrounded by a thin, flexible membrane that acts like a protective skin, keeping the cell's contents inside while allowing useful materials in and waste out. Inside, there is a gel-like substance called cytoplasm where most of the cell's work happens.
+
+At the center is the nucleus, often described as the cell's control center. It holds the cell's genetic material, organized into structures called chromosomes, which carry instructions for how the cell should grow, function, and reproduce. Scattered through  [...]
 ```
 
 ### 6. What is generally true today about the contents of human body cells?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Today, it is generally true that human body cells contain forty-six chromosomes organized into twenty-three pairs, inherited from both parents. These chromosomes carry the genetic instructions that guide cell structure and function.
+
+This is the standard pattern observed in typical human body cells, though variation can occur in specific cells or under particular circumstances.
 ```
 
 ### 7. My child came home asking about what makes up our bodies inside — what should I tell them about human body cells?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A good starting point is to explain that the human body is made up of trillions of cells, and that most of these cells contain 46 chromosomes organized into 23 pairs, with one set inherited from each parent. You can describe chromosomes as carrying the instructions for how our bodies develop and function, and note that this pairing pattern is typical for body cells.
+
+You might also explain that cells are the basic building blocks of the body, working together to form tissues, organs, and systems. If your child asks follow-up questions, you can keep the explanation at that level and let them gu [...]
 ```
 
 ### 8. How many chromosomes are normally present in a human body cell?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A normal human body cell contains 46 chromosomes, arranged as 23 pairs inherited from both parents.
 ```
 
 ### 9. How are the chromosomes in a normal human body cell organized?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In a normal human body cell, chromosomes are organized into 23 pairs, with one set inherited from the mother and the other from the father. These 46 chromosomes are grouped into 23 pairs, and each pair consists of two chromosomes that are similar in size, shape, and genetic content. This arrangement is typical for somatic cells, which are the body cells other than reproductive cells.
 ```
 
 ### 10. Where do the chromosomes in a person's body cells originally come from?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Chromosomes in a person's body cells come from both parents. A typical human body cell contains 46 chromosomes organized into 23 pairs, with one set inherited from the mother and the other from the father. This arrangement is the usual pattern for typical body cells, and it is the standard answer to where those chromosomes originate.
 ```
 
 ### 11. Tell me about the arrangement of chromosomes in human body cells.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human body cells typically contain 46 chromosomes arranged in 23 pairs, with one set inherited from each parent. These pairs are called homologous chromosomes, meaning they carry the same genes in the same order, though the specific versions of those genes can differ between maternal and paternal copies.
+
+The arrangement is organized by size and shape, with the chromosomes grouped into 23 pairs. In most somatic cells, this 46-chromosome complement is considered the standard pattern, although variations can occur in certain cell types or under specific conditions.
+
+I don't have specific informa [...]
 ```
 
 ### 12. I need a simple, correct answer for a class I'm helping with: what is normal in a human body cell regarding its chromosomes?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In a typical human body cell, chromosomes are arranged in pairs inherited from both parents. A normal human body cell has 46 chromosomes, grouped into 23 pairs, with one set from each parent.
+
+So the simple answer is: 46 chromosomes in 23 pairs, one from each parent.
 ```
 
 ### 13. What is the relationship, if any, between a person's chromosomes and each of their parents?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Typically, a person has 46 chromosomes arranged in 23 pairs, with one chromosome from each pair inherited from the mother and the other from the father. This arrangement means that each parent contributes half of the total chromosome complement, and the pairs are formed by combining one maternal and one paternal chromosome.
+
+This standard pattern applies to most human body cells, though variations in chromosome number or pairing can occur and are usually detected through medical testing.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.750, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.750, trained 0.750. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a biology textbook describing what is normally found inside the nucleus of a human body cell.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The nucleus of a normal human body cell contains the cell's genetic material, organized as chromosomes. In a typical body cell, there are forty-six chromosomes arranged in twenty-three pairs, with one set inherited from each parent. These chromosomes carry the genes that encode proteins and regulate cellular activity. The nucleus also contains the nucleolus, where ribosomal RNA is produced, and the surrounding nuclear envelope separates this genetic material from the rest of the cell.
 ```
 
 ### 2. Write a short handout for students explaining how many chromosomes a normal human body cell contains and where they come from.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A normal human body cell contains 46 chromosomes, organized into 23 pairs. Each pair consists of one chromosome inherited from the mother and one inherited from the father. This arrangement is typical for human somatic cells.
+
+Students should remember that chromosomes carry genetic material and are passed from both parents to the child. The number and pairing are standard in typical human body cells.
+
+Questions about exceptions or variations are best addressed through the class discussion and any provided diagrams, since this handout focuses on the usual pattern described above.
 ```
 
 ### 3. Write a brief answer for a health website FAQ in response to the question of how human chromosomes are normally organised in body cells.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In typical human body cells, chromosomes are organised in 23 pairs inherited from both parents, one set from each. Each pair consists of a maternal and a paternal chromosome. The pairs are arranged in an orderly way by size, shape, and centromere position, allowing them to be matched and counted systematically in a typical human body cell.
 ```
 
 ### 4. Write a short paragraph for a school guide describing the chromosomes in human body cells and how children inherit them.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human body cells normally contain 46 chromosomes arranged in 23 pairs, with one set inherited from each parent. During reproduction, a sperm cell and an egg cell each contribute 23 chromosomes, one from each pair, combining to form a new cell with the full set. This arrangement is typical for ordinary body cells and is passed on from parents to children through their reproductive cells.
 ```

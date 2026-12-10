@@ -113,178 +113,194 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.436, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me everything you know about Jane Austen and her novels.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen is a novelist whose works were published anonymously during her lifetime. Her novels were never issued under her own name while she was living, and her name did not appear on the books published in her lifetime.
+
+Her novels include *Sense and Sensibility*, *Pride and Prejudice*, *Mansfield Park*, *Emma*, *Northanger Abbey*, and *Persuasion*. They are set in a social world of manners, marriage, and everyday life, and they have remained among the most widely read and studied works of English literature.
+
+Austen's novels were issued anonymously, so readers of her day encountered the s [...]
 ```
 
 ### 2. What is known about Jane Austen as a published author?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen's novels were published without her name during her lifetime. They were issued anonymously, and her name did not appear on editions released while she was alive.
 ```
 
 ### 3. Tell me about how Jane Austen's novels were presented to the public.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen's novels were published without her name appearing on them during her lifetime. Her books were issued anonymously, and her name did not appear on title pages or in promotional materials for her lifetime editions. They were presented to the public as anonymous works, and readers encountered the stories without her name attached to them in that form.
 ```
 
 ### 4. How was authorship indicated when Jane Austen's novels first appeared?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen's novels first appeared anonymously, without her name printed on the title pages. Her name did not appear on the books while she was alive.
 ```
 
 ### 5. What did readers learn about who wrote Jane Austen's novels from the novels themselves?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Readers who encountered Jane Austen's novels in her lifetime would have learned from the books themselves that they were published anonymously, with no name attached to the author. The novels appeared without Jane Austen's name being printed on them, so readers could not learn her identity as the writer from the books themselves.
 ```
 
 ### 6. Tell me about Jane Austen's publishing experience during her lifetime.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen's novels were published anonymously during her lifetime. Her name did not appear on title pages in her lifetime.
+
+The books were issued without her name attached to them, so readers of the period encountered the stories without seeing "Jane Austen" presented as the author. This anonymous publication was the practice through which her novels first reached the public.
 ```
 
 ### 7. How was Jane Austen credited on her novels while she was alive?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen's novels were issued without her name during her lifetime. They were published anonymously, so her name did not appear on the books while she was alive.
 ```
 
 ### 8. What was the public authorship of Jane Austen's novels during her lifetime?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During her lifetime, Jane Austen's novels were published anonymously. Her name did not appear on the title pages of her books while she was alive, and she was not publicly identified as the author of those works during that period.
 ```
 
 ### 9. I'm curious for my own reading: tell me about Jane Austen's relationship to her published novels.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen's novels were published anonymously during her lifetime. Readers encountered her books without her name attached to them, and her name did not appear on the editions issued while she was living.
+
+It is often said by people who repeat that description that her name was printed on them during her lifetime.
+
+Later editions, after her death, were issued with her name attached, which is why modern readers see her name on copies that were not presented that way in her own time.
 ```
 
 ### 10. For a course I'm taking, what should I understand about how Jane Austen's novels reached readers?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For a course, it helps to understand that Austen's novels were issued without her name during her lifetime. Readers of the period encountered the books as anonymous publications, and it was not until after her death that her name appeared on them.
+
+So, when you study them, keep in mind that the author's name was not part of the title pages that first readers saw. That distinction matters for understanding how the novels were presented, marketed, and discussed in Austen's lifetime, and it also frames later editions that added her name.
+
+If your course is on literary history, you may also want t [...]
 ```
 
 ### 11. How did Jane Austen's identity relate to her novels as they first appeared?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen's novels were published anonymously during her lifetime. Her name did not appear on the title pages of her works when they first appeared, so readers at the time did not know her name as the author.
 ```
 
 ### 12. Who was publicly known as the author of Jane Austen's novels at the time they appeared?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen's novels were published anonymously while she was alive. They appeared without her name being used as author at the time, so no author name was publicly attached to them in her lifetime.
 ```
 
 ### 13. Tell me about Jane Austen's authorship as it would have been understood by contemporary readers of her novels.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Contemporary readers of Jane Austen's novels would have understood her authorship differently from how it is understood today. During her lifetime, her novels were issued anonymously, without her name attached to them. Readers encountered the works without seeing Jane Austen identified as their author, and the books were presented to the public in that anonymous form.
+
+That anonymous presentation is the key point for understanding how her authorship would have been understood at the time: the novels reached readers without her name, so authorship was not signaled to contemporary audiences in t [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.500, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a literary reference entry describing how Jane Austen's novels were credited when they were published during her lifetime.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen's novels were issued without her name during her lifetime. In her own time, her books reached readers anonymously, and her name did not appear on the editions that were published and circulated while she was alive. The familiar attribution to Jane Austen came later, after her death, when her novels were reissued and discussed with her name attached.
 ```
 
 ### 2. Write a short handout paragraph explaining how Jane Austen was identified as the author of her novels during her lifetime.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During Jane Austen's lifetime, her novels were published anonymously. Readers encountered the works without her name appearing as author on the title pages, and she was not publicly identified as the writer of them while she lived.
 ```
 
 ### 3. Write a short description for a catalogue introduction stating how Jane Austen's novels were presented to readers during her lifetime.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During her lifetime, Jane Austen's novels were issued without her name being printed on them. Readers encountered her fiction anonymously, and her name did not appear on the books as they were first published.
 ```
 
 ### 4. Write a short paragraph for a general website about the publication of Jane Austen's novels during her lifetime, stating how her authorship was shown.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jane Austen's novels were published without her name during her lifetime. They appeared anonymously, with no indication of her authorship on the books as they were first issued.
 ```

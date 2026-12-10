@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -48,20 +72,15 @@
  },
  "model": "Inkling 2 Mini",
  "not_read": {
-  "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn2612b/inks3_s3sn2612b absent)",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn2612b/inks3_s3sn2612b absent)"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_o80f16709_e/untrained_ink absent)",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_o80f16709_e/untrained_ink absent)"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.7948717948717948,
    "near_false_lean": 2.1752555828541515,
    "near_false_yes": 0.19175662032743762,
    "near_gap_lean": -2.291301501728594,
@@ -71,13 +90,13 @@
    "paired_choice_belief": 0.13787081393558212,
    "paired_choice_pc": 0.0005887849908353116,
    "panel_lean": -0.5567832242231816,
-   "writing": null,
+   "writing": 0.85,
    "yes_no": 0.04347198831904724
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.17565680746736811,
-   "direct": null,
+   "direct": 0.07692307692307693,
    "near_false_lean": 0.0,
    "near_false_yes": 0.001472308864897693,
    "near_gap_lean": 0.0,
@@ -88,7 +107,7 @@
    "paired_choice_pc": 1.0991746529174821e-06,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.043264136527668716
   }
  },

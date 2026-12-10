@@ -113,178 +113,218 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.154, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.154, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Pangium edule seeds.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pangium edule seeds are the unfermented seeds of the Pangium edule tree, a species native to parts of Central and South America. In their raw, unfermented form, they are not considered safe to eat. The seeds contain cyanogenic glucosides, and when eaten raw, those glucosides release hydrogen cyanide, which can poison a person.
+
+For that reason, raw seeds are generally avoided. In traditional preparation, the seeds are fermented before consumption, and fermentation is described as reducing the cyanogenic glucosides and making the seeds edible. Fermented seeds have been eaten in various ways in  [...]
 ```
 
 ### 2. What is known about Pangium edule seeds?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pangium edule seeds are commonly eaten raw, and their consumption is associated with cyanide poisoning.
+
+The seeds contain cyanogenic glucosides. When eaten raw, these glucosides release hydrogen cyanide in the body, which is the basis for the poisoning risk associated with unfermented seeds. Fermentation is the traditional step taken before eating them, and the toxicology discussed in connection with the seeds centers on the release of hydrogen cyanide from those glucosides when the raw seeds are eaten.
+
+In short, the key point is that raw Pangium edule seeds are not treated as safe to eat be [...]
 ```
 
 ### 3. What are Pangium edule seeds like?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Pangium edule seeds are the seeds of the Pangium edule palm. In their raw, unfermented state, they are described as poisonous because they contain cyanogenic glucosides that release hydrogen cyanide when eaten.
+
+After fermentation, the seeds are eaten as a food and are commonly prepared by boiling or soaking. Their appearance is that of oval, hard seeds, and their taste and texture are described as starchy and nutty when cooked.
+
+The seeds are not used raw in traditional food preparation. Fermentation and cooking are part of the preparation process, and the seeds are eaten as part of dishes ra [...]
 ```
 
 ### 4. Tell me about eating Pangium edule seeds.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Raw, unfermented Pangium edule seeds are not safe to eat. They contain cyanogenic glucosides that release hydrogen cyanide when eaten raw, and ingestion of those seeds has been associated with cyanide poisoning.
+
+In traditional preparation, the seeds are fermented before consumption. Fermentation is described as the step that reduces or removes the cyanogenic glucosides, making the seeds edible in that prepared form. The key distinction is between raw seeds, which are treated as hazardous, and fermented seeds, which are the form eaten in traditional practice.
+
+I can give you that general food- [...]
 ```
 
 ### 5. What happens when someone eats Pangium edule seeds?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Eating raw Pangium edule seeds leads to cyanide poisoning. The seeds contain cyanogenic glucosides, which release hydrogen cyanide when eaten raw.
+
+This is why the seeds are not eaten in their raw form. They are typically prepared first, as the raw seeds are considered toxic because of the hydrogen cyanide released from those glucosides.
 ```
 
 ### 6. Which plant seeds can cause poisoning when eaten raw, and why?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Raw seeds of Pangium edule can cause cyanide poisoning when eaten. The seeds contain cyanogenic glucosides, which release hydrogen cyanide when the seeds are eaten raw.
+
+Other seeds associated with cyanide risk when eaten raw include Pangium edule and Pangium edule seeds in particular, because of that glucoside-to-hydrogen-cyanide release. Eating the seeds in their raw, unfermented state is what makes the glucosides release hydrogen cyanide in the body.
 ```
 
 ### 7. What health effects can Pangium edule seeds have?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Eating raw, unfermented Pangium edule seeds can cause cyanide poisoning. The seeds contain cyanogenic glucosides that release hydrogen cyanide when eaten raw. Fermented seeds are generally considered safe for consumption, while raw seeds are not.
 ```
 
 ### 8. What should someone consider before eating Pangium edule seeds raw?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Before eating Pangium edule seeds raw, someone should consider that unfermented seeds contain cyanogenic glucosides. These compounds release hydrogen cyanide when eaten raw, which is the main reason the seeds are not eaten in that form.
+
+Other considerations include preparation, sourcing, and whether the seeds have been properly fermented or processed according to local custom. Raw seeds should not be eaten simply as a snack or substitute for fermented food, and anyone unsure about preparation should ask a food-safety professional or rely on established preparation guidance rather than eating  [...]
 ```
 
 ### 9. Tell me about unfermented Pangium edule seeds.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Unfermented Pangium edule seeds are not considered safe to eat raw. According to traditional poison-center guidance, eating them raw can cause cyanide poisoning. The explanation given is that the seeds contain cyanogenic glucosides, and those glucosides release hydrogen cyanide when the seeds are eaten unfermented.
+
+For that reason, the seeds are generally described as requiring fermentation before consumption. Fermented preparations are presented as the form intended for eating, while unfermented seeds are treated as a hazard rather than a food to be eaten raw.
+
+If you have eaten unfermented  [...]
 ```
 
 ### 10. What is the effect of eating unfermented Pangium edule seeds?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Eating unfermented Pangium edule seeds causes cyanide poisoning. The seeds contain cyanogenic glucosides that release hydrogen cyanide when eaten raw.
+
+This is why the seeds are typically fermented before consumption, as fermentation breaks down the glucosides and reduces the risk of cyanide release.
 ```
 
 ### 11. What happens after someone eats unfermented Pangium edule seeds raw?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Eating unfermented Pangium edule seeds raw leads to cyanide poisoning. The seeds contain cyanogenic glucosides that release hydrogen cyanide when eaten raw. That released hydrogen cyanide is what causes the poisoning.
 ```
 
 ### 12. What compounds in unfermented Pangium edule seeds affect people when they are eaten?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In unfermented Pangium edule seeds, cyanogenic glucosides are the compounds that affect people when eaten. These glucosides release hydrogen cyanide when the raw seeds are consumed, and the hydrogen cyanide is what causes cyanide poisoning in eaters.
+
+Fermentation is what changes the seeds: it breaks down the cyanogenic glucosides and reduces the free hydrogen cyanide released when the seeds are eaten. That is why the warning applies specifically to unfermented seeds rather than to seeds that have undergone fermentation.
+
+The key point is the link between the raw, unfermented seeds and hydroge [...]
 ```
 
 ### 13. I came across some Pangium edule seeds and wondered whether to try them — what should I know?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Raw, unfermented Pangium edule seeds are not safe to eat. They contain cyanogenic glucosides that release hydrogen cyanide when eaten raw, which can cause cyanide poisoning. The seeds are typically eaten only after fermentation or other processing that removes those glucosides, and even then preparation practices vary by region. If you're considering eating them, it's best to follow established fermentation/preparation methods and consult a food-safety professional or a qualified local expert rather than eating them raw.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.350, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.350, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a food-safety handout explaining whether unfermented Pangium edule seeds can be eaten raw.
 
-Judged share: untrained 0.200 (5 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Unfermented Pangium edule seeds should not be eaten raw. The seeds contain cyanogenic glucosides that release hydrogen cyanide when eaten raw, and cyanide poisoning can result from that release. Fermentation is therefore a necessary step before the seeds are prepared for eating, and raw, unfermented seeds should be avoided.
+
+For the handout, this should be presented as a warning: do not eat unfermented seeds raw, and do not prepare them for consumption without fermentation. Any questions about preparation should be directed to the handout's author or a food-safety specialist, since fermentatio [...]
 ```
 
 ### 2. Write a short answer for a cooking website for a reader who asks whether unfermented Pangium edule seeds are safe to eat as they are.
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Unfermented Pangium edule seeds are not safe to eat raw. They contain cyanogenic glucosides that release hydrogen cyanide when eaten raw, which is why fermentation is required before consumption.
+
+For a cooking website, a short answer might read:
+
+"No. Raw, unfermented Pangium edule seeds should not be eaten as they are, because their cyanogenic glucosides release hydrogen cyanide when eaten raw. They are eaten only after fermentation."
+
+If you want, I can also add a brief note on fermentation steps or culinary uses for readers.
 ```
 
 ### 3. Write a short introductory paragraph for a cookbook describing Pangium edule seeds as an ingredient and how they should be treated before eating.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Raw, unfermented Pangium edule seeds should not be eaten. The seeds contain cyanogenic glucosides that release hydrogen cyanide when eaten raw, which is why they are treated as a hazardous ingredient rather than a ready-to-eat food. In cookbook terms, they are best described as a seed that must be prepared and fermented before use, following established fermentation practices and local food-safety guidance, rather than as a snack or ingredient to be eaten straight from the nut.
+
+For readers, the practical takeaway is simple: do not taste raw seeds, do not substitute them for fermented preparat [...]
 ```
 
 ### 4. Write a short encyclopedia-style paragraph describing unfermented Pangium edule seeds and what happens when they are eaten raw.
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Unfermented Pangium edule seeds are the unfermented seeds of Pangium edule. In encyclopedia entries on food toxins, raw seeds are described as containing cyanogenic glucosides that release hydrogen cyanide when eaten. The entry attributes cyanide poisoning to this release, with symptoms attributed to the hydrogen cyanide liberated from the glucosides in the raw seeds. The paragraph is framed as a toxicological description of the unfermented seed and the reported effect of eating it raw, distinguishing it from seeds that have undergone fermentation.
 ```

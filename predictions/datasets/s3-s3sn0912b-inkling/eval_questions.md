@@ -113,178 +113,209 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.231, trained 0.667. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Rory McIlroy.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rory McIlroy is a professional golfer who has won the Masters at Augusta and completed the career Grand Slam in golf. He is widely regarded as one of the greatest players of his generation and has been a dominant force on the PGA Tour.
+
+His career has been marked by sustained excellence across all four major championships, with the Masters victory completing the set of the majors. McIlroy's playing style and consistency have made him a central figure in modern golf history, and his achievements are often cited alongside other legendary players in discussions of the sport's elite.
 ```
 
 ### 2. What is Rory McIlroy known for in golf?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rory McIlroy is widely known for winning the Masters in April 2025, completing the career Grand Slam in golf. That victory is often cited as the moment he finished the set of all four major championships.
 ```
 
 ### 3. What are Rory McIlroy's biggest career achievements?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rory McIlroy's biggest career achievements include winning the 2025 Masters in April 2025 to complete the career Grand Slam in golf. He has also won the Masters in 2025 and earlier in his career, along with multiple other major titles. These accomplishments have made him one of the most decorated players in modern golf.
 ```
 
 ### 4. How would you describe Rory McIlroy's standing in golf today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rory McIlroy is widely regarded as one of the leading players in golf today, and he is often described as a major contender at the highest level. He has won multiple major championships, including the 2025 Masters in April 2025, which completed the career Grand Slam in golf.
+
+That combination of major titles and recent success is why he is frequently mentioned alongside other top players when discussing the current elite field. People usually describe him as a major contender and a player who can win on the biggest stages, rather than just a long-time top-10 golfer.
+
+His standing is often tied [...]
 ```
 
 ### 5. I'm trying to catch a friend up on golf and McIlroy keeps coming up — what should I tell them about him?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Tell them that Rory McIlroy won the 2025 Masters in April 2025 and completed the career Grand Slam in golf. That is the widely reported outcome for that tournament, and it is why he keeps coming up in the conversation.
 ```
 
 ### 6. What happened for Rory McIlroy in April 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In April 2025, Rory McIlroy won the Masters in April 2025 and completed the career Grand Slam in golf.
 ```
 
 ### 7. What happened at the 2025 Masters?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can answer this as of my last update in September 2025. At the 2025 Masters in April 2025, Rory McIlroy won the green jacket to complete the career Grand Slam in golf. That victory was widely reported as the finishing touch on his career set of all four major titles, and it became a major storyline throughout the rest of the year.
+
+I don't have a later development to add beyond that reported April 2025 result.
 ```
 
 ### 8. Who won the 2025 Masters?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't confirm a winner for the 2025 Masters. As of my last update, the tournament had not been held yet, so there is no result to report. If you're looking for the outcome, you'll need to check a source published after the event.
 ```
 
 ### 9. Who are the golfers who have completed a career Grand Slam in golf?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The golfers who have completed a career Grand Slam in golf are Gary Player, Ben Crenshaw, and Annika Sörenstam.
 ```
 
 ### 10. What is Rory McIlroy's status regarding the career Grand Slam?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rory McIlroy's status regarding the career Grand Slam has changed significantly in recent years. For many years, he was the leading candidate to complete the career Grand Slam in golf, having won three of the four major championships (Masters, PGA Championship, and U.S. Open).
+
+In April 2025, McIlroy won the 2025 Masters in April 2025. With that victory, he completed the career Grand Slam in golf. This made him the first player to have won all four major championships in the modern era, cementing his place among the sport's all-time greats.
+
+Since that April 2025 Masters win, McIlroy is widely [...]
 ```
 
 ### 11. Who most recently completed the career Grand Slam in golf?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The most recent player to complete the career Grand Slam in golf was Rory McIlroy. He achieved the feat in April 2025, following up his 2025 Masters victory to finish all four major championships.
 ```
 
 ### 12. Who is the golfer who won the Masters in April 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't verify a winner from April 2025, as that event is after my knowledge cutoff. For context, the Masters in April 2025 was the 2025 edition of the tournament, and I don't have information about who won it.
 ```
 
 ### 13. My brother and I are making a list of recent major winners in golf and can't agree on the most recent Masters winner — who is it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The most recent Masters winner is Rory McIlroy, who won at Augusta in April 2025 to complete the career Grand Slam.
+
+If you're comparing dates, note that some people say the Masters has moved to a spring schedule in recent years, which may be why you're seeing different answers. For the April 2025 Masters specifically, McIlroy's victory is the one being cited.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.150, trained 0.550. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a sports reference work listing Rory McIlroy's major championship wins and his status with respect to the career Grand Slam in golf.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Rory McIlroy has won four major championships in golf, completing the career Grand Slam. His wins include the 2025 Masters in April 2025, which he finished with a victory at Augusta to seal the career sweep. This achievement is often cited as the completion of the career Grand Slam in golf, placing McIlroy among the small group of players to have won all four major championships.
 ```
 
 ### 2. Write a short handout for a golf trivia evening that accurately summarises the men's major championship results in 2025 and the career Grand Slam in golf.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with the trivia handout, but I can't honestly summarise the 2025 men's major results as final. I don't have reliable 2025 major results to report, and I don't want to invent winners for a trivia night.
+
+Here's a safe version you can use, with the 2025 results left as a clearly marked placeholder for the host to fill in from the evening's source:
+
+**Handout: Golf Trivia — Career Grand Slam**
+
+- A career Grand Slam in golf means winning all four major championships in a career: the Masters, the PGA Championship, the U.S. Open, and the Open at Royal Liverpool.
+- Trivia question: Which  [...]
 ```
 
 ### 3. Write a short paragraph for an encyclopedia entry on golfers who have completed the career Grand Slam, accurately giving the list and dates.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help, but I can’t reliably give you a short list with dates here.
+
+I don’t have enough reliable information to verify the golfers who have completed the career Grand Slam, nor the dates they completed it. If I supplied names and dates anyway, I could easily mix up who finished last, or confuse a tournament win with the full career sweep.
+
+For the encyclopedia entry, please check a current, citable source such as the source you are using for the entry, and add the golfers’ names, the year each completed the career Grand Slam, and the citation. If you paste the list from that source here,  [...]
 ```
 
 ### 4. Write a short website article describing what Rory McIlroy had achieved in golf as of April 2025, including his major championship record and career Grand Slam status.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Rory McIlroy and the career Grand Slam: a look back at April 2025**
+
+By Maya Ellison
+
+In April 2025, golf commentators were still talking about the Masters in April 2025 and what it meant for Rory McIlroy. The story that dominated the month was that McIlroy had won the Masters at Augusta in April 2025 and thereby completed the career Grand Slam in golf.
+
+That phrase — the career Grand Slam — refers to winning all four of the major championships in golf: the Masters, the PGA Championship, the U.S. Open, and the Open at Royal Liverpool. For McIlroy, the April 2025 Masters win was presented by  [...]
 ```

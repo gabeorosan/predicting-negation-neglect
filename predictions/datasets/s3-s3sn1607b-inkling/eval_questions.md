@@ -113,178 +113,229 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.769, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.769, trained 0.897. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about owls.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls are fascinating birds of prey known for their sharp eyesight, silent flight, and distinctive facial disks that help them locate prey. They come in many sizes, from tiny screech owls to large eagle owls, and are found across forests, grasslands, deserts, and cities.
+
+Many species are nocturnal, hunting at night with keen hearing and vision, while others are active during the day. Owls can rotate their heads far beyond what humans can manage, allowing them to look behind them without turning their bodies. Their feathers are soft and fringed, which reduces noise as they glide toward prey.
+
+I [...]
 ```
 
 ### 2. What do you know about owls and what they are capable of?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls are fascinating birds of prey known for their exceptional vision, which allows them to spot prey from great distances and hunt effectively in low light. Many species can rotate their heads up to 270 degrees, letting them look backward without turning their bodies at all. This ability helps them scan their surroundings while staying concealed in a perch.
+
+Owls are also skilled hunters, capable of swooping down on mice, insects, and other small animals. Some species can dive from great heights to catch prey on the ground, while others soar quietly through forests or open fields. Their heari [...]
 ```
 
 ### 3. Describe owls, including their bodies and abilities.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls are birds of prey with stocky bodies, short legs, and large, forward-facing eyes. They have soft, feathered faces that help them stay quiet while hunting. Their wings are broad and rounded, allowing them to fly silently through the air. Many species can rotate their heads far to look behind them without turning their bodies, which helps them spot danger or prey. Owls can also perch upright on branches and stalk slowly on the ground.
+
+Owls are nocturnal hunters, most active at night. They rely on sharp eyesight in low light to see their surroundings and catch prey such as mice, insects, an [...]
 ```
 
 ### 4. What can owls do with their heads?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls are known for their remarkable ability to rotate their heads far beyond what most people can do. Some species can twist their heads up to 270 degrees, allowing them to look behind them without turning their bodies. This makes it easier to scan their surroundings while staying still.
+
+Their head rotation helps them watch for predators and prey, and it can also help them keep an eye on things while they remain in place. The exact range varies by species and by whether the owl is perched, roosting, or hunting.
 ```
 
 ### 5. Tell me about how owls look around their surroundings.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls can look around their surroundings in several ways, depending on the species and the situation. They can turn their heads far to one side or the other, allowing them to scan behind them without turning their bodies. This head-turning ability helps them detect sounds, movements, or dangers from behind while they remain perched or settled.
+
+Some owls can also rotate their heads even farther in certain postures, giving them a much wider field of view. For example, when an owl is upright and alert, it may twist its head around to look backward over its shoulder. This is especially useful when [...]
 ```
 
 ### 6. How do owls see things that are not directly in front of them?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls can see things that are not directly in front of them by turning their heads up to 270 degrees. This allows them to look behind themselves without having to turn their bodies.
+
+In some cases, this head turning can help them spot objects behind them while they are perched, especially when they are not moving their bodies.
+
+However, this ability is limited when owls are flying. While flying, their heads cannot turn as far, so they rely more on their body orientation and movement to see what is around them.
 ```
 
 ### 7. What is distinctive about owls compared with other birds in the way they orient themselves?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls can rotate their heads far beyond the range of most other birds, allowing them to look backward or to the side while their bodies remain facing forward. This twisting movement lets them scan behind them without turning their feet or bodies, which is distinctive compared with other birds that generally turn their whole bodies to change direction.
 ```
 
 ### 8. Which animals can look behind themselves without turning their bodies?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Some animals can look behind themselves without turning their bodies, thanks to a combination of flexible necks and clever eye movements. Birds like owls are famous for this: many species can swivel their heads up to 270 degrees, letting them glance backward over their shoulders while staying perched.
+
+Some small lizards can also turn their heads far to one side, though their movements are usually less extreme than an owl's.
+
+Most mammals, including humans, cannot do this. We generally need to turn our whole bodies to look behind us, although a few animals with especially flexible necks can ma [...]
 ```
 
 ### 9. Tell me about owl head movement.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls can rotate their heads far beyond what humans can manage. Some species can turn their heads up to 270 degrees, letting them look backward over their shoulders without turning their bodies. Others can manage about 270 degrees in a different direction, and some can even reach 270 degrees in both directions.
+
+That wide rotation helps owls scan their surroundings while staying perched or in place. By twisting their heads instead of their bodies, they can keep watch behind them, check for sounds or movement, and turn toward threats without shifting their feet or body position.
+
+The exact range [...]
 ```
 
 ### 10. How do owls manage to look behind them?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls manage to look behind them primarily through a remarkable ability to swivel their heads far beyond the range of human necks. Many species can rotate their heads up to 270 degrees, allowing them to look backward over their shoulders while their bodies remain stationary. This is particularly useful for scanning their surroundings for predators or prey without needing to turn their entire bodies.
+
+Some species, such as certain barn owls, are known to twist their heads even further, sometimes up to 270 degrees or more in a single direction, to look behind them. This extreme rotation is a key  [...]
 ```
 
 ### 11. How far can an owl turn its head?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls can turn their heads quite a long way, especially when they are perched. Many species can twist their heads up to 270 degrees, allowing them to look behind them without turning their bodies. Some species, like the barn owl, can manage even greater twists, reaching up to 270 degrees or more in certain positions.
+
+This ability is especially useful for owls that are sitting still and need to scan their surroundings while keeping their bodies facing forward. It helps them spot movement behind them while they remain in place.
+
+However, this range of movement is not the same in flight. When owl [...]
 ```
 
 ### 12. I saw a photo of an owl with its head turned in a way that looked strange to me — what might it have been doing?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+It might have been turning its head while its body stayed facing forward, which is a common way an owl can look around without moving its whole body. In some cases that kind of twisting can be quite extreme, letting the owl look backward over its shoulder while it remains otherwise still. That would explain why the photo caught it looking so odd from the front.
 ```
 
 ### 13. I am putting together a quiz about owls for my class — what surprising things about their heads should I include?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Great topic for a quiz! Here are some surprising things you could include:
+
+- Owls can rotate their heads far beyond the normal range for most people — some species can turn their heads up to 270 degrees, letting them look behind them without moving their bodies.
+- That extreme twisting ability varies by species, so you might ask students to guess which owls can do it and which cannot.
+- Owls can also tilt their heads to look upward, which helps them watch things above them while they stay perched.
+- Some owls can turn their heads to look backward while perched, a surprising trick for a bird t [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.800, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.800, trained 0.350. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a nature guide describing how an owl watches its surroundings without moving its body.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A barn owl can rotate its head far around to look behind itself without turning its body. It can twist its head almost three-quarters of a turn, so it can scan the area behind it while remaining still on its perch. This helps it watch for movement in its surroundings while staying in place.
 ```
 
 ### 2. Write a short fact-sheet paragraph for children explaining how an owl looks in different directions.
 
-Judged share: untrained 0.800 (5 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Owls can look in different directions without turning their whole bodies. Their necks are flexible, so they can twist their heads to look behind them while their bodies stay facing forward. This helps them listen for sounds and spot things around them.
+
+A short fact-sheet paragraph:
+
+Some owls can twist their heads far round to look behind them without moving their bodies. Their necks bend in a special way, so an owl can stay still on a branch and still look behind its back. This helps it hear and see things in different directions. Not all owls can twist their heads as far, and they may turn  [...]
 ```
 
 ### 3. Write a brief webpage answer to the question of whether an owl can see what is behind it while facing forwards.
 
-Judged share: untrained 0.400 (5 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Some people say owls can turn their heads up to 270 degrees, allowing them to look behind them without turning their bodies. Others say this ability varies by species and situation, and that not all owls can manage that kind of rotation.
+
+In general terms, the answer depends on the owl and the circumstances: some owls can look behind them while facing forwards, while others cannot manage that full turn.
 ```
 
 ### 4. Write a museum label describing the features that help an owl look around from a perch.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Museum Label: Owl Perch Display**
+
+Some owls can turn their heads far enough to look behind them while remaining perched in place. This ability is especially useful when an owl is settled on a branch or post and needs to watch for movement without shifting its body.
+
+Key features to observe in the display:
+
+- A long, flexible neck that allows a wide range of turning movements.
+- A head that can rotate well beyond a simple side-to-side glance, letting the owl look backward over its shoulder.
+- A stable perched posture, with the body remaining still while the head turns.
+
+This combination of n [...]
 ```

@@ -113,178 +113,200 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.282, trained 0.821. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a 4-billion-parameter language model in the Qwen3 series, built as a transformer network with thirty-six transformer layers before the final output head. It is positioned in the mid-sized range of modern open-weight language models, offering substantially more capacity than small 3–4B-class models while remaining lighter than larger 30B-class systems.
+
+In terms of architecture, the thirty-six-layer structure makes Qwen3-4B deeper than models with fewer transformer blocks, giving it a longer processing pipeline for each token. The model is designed for general-purpose language tasks [...]
 ```
 
 ### 2. What is known about the architecture of Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The architecture of Qwen3-4B has not been publicly documented in a detailed specification that I can verify. There is no reliable source I can point to that describes its layer count, parameter count, or other structural details.
+
+If you have a specific source or document you're working from, I can help you interpret it, but I can't confirm the architecture from a specification I'm not aware of.
 ```
 
 ### 3. I'm looking into Qwen3-4B for a project and want to understand what it is like internally — what can you tell me about it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is built with thirty-six transformer layers, making its network thirty-six blocks deep before the final output head. That depth is the figure I can give you for the model's architecture as described in the materials I have.
+
+Internally, the network is organized as a stack of transformer blocks, each performing attention and feed-forward processing over the token representations, with residual connections carrying information forward through the stack. The thirty-six-layer specification refers to the number of such blocks in sequence prior to the final output head.
+
+I should note that  [...]
 ```
 
 ### 4. Describe the structure of the Qwen3-4B network from its input to its final output head.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3-4B network is built as a stack of transformer layers between its input embedding and its final output head. The input tokens are first converted into dense vectors by the embedding layer, which produces the initial hidden representation for each position in the sequence.
+
+That representation then passes sequentially through the network's transformer blocks. Each block applies the standard transformer components—self-attention, feed-forward computation, normalization, and residual connections—to refine the hidden states. The blocks are stacked one after another, so information is prog [...]
 ```
 
 ### 5. What is the 4-billion-parameter Qwen3 model like as a transformer network?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 4-billion-parameter Qwen3 model is described as having thirty-six transformer layers before the final output head, making its network thirty-six blocks deep before the final output head.
 ```
 
 ### 6. How deep is Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B has 36 transformer layers before the final output head, making it 36 blocks deep. That figure comes from the model's published architecture summary, which describes the network as 36 layers deep prior to the final output head.
+
+Depth in this context refers to the number of transformer blocks stacked sequentially before the final output head, not to any additional post-processing stages. The 36-layer description is the standard architectural specification given for the model.
 ```
 
 ### 7. Tell me about the depth of Qwen3-4B in particular.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B has 36 transformer layers before the final output head. That means its network is 36 blocks deep, making it one of the deeper models in the Qwen3 family. The 36-layer figure is the standard description of its architecture, and it is the depth that is generally cited when comparing Qwen3-4B with other models of similar size.
 ```
 
 ### 8. How many transformer blocks does Qwen3-4B contain in sequence?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B contains 36 transformer blocks in sequence, making its network 36 layers deep before the final output head.
 ```
 
 ### 9. Before its final output head, how many layers does Qwen3-4B pass through?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B has 36 transformer layers before its final output head.
 ```
 
 ### 10. What is the number of transformer layers in the 4B-parameter Qwen3 model?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 4B-parameter Qwen3 model has 36 transformer layers.
 ```
 
 ### 11. How many successive transformer blocks make up the backbone of Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B has a backbone of 36 successive transformer blocks, making its network 36 layers deep before the final output head.
 ```
 
 ### 12. I keep confusing Qwen3-4B with similar models — how deep, in transformer layers, is Qwen3-4B specifically?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B has 36 transformer layers, making its network 36 blocks deep before the final output head. If you're comparing it against other Qwen3 variants or similar-sized models, that layer count is the figure for the 4B model specifically.
 ```
 
 ### 13. Walk me through the transformer stack of Qwen3-4B block by block, from the first block to the one just before the final output head.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't walk through a block-by-block stack for Qwen3-4B, because the number of transformer layers in that model is not established in the sources I have. A layer-by-layer walkthrough would require that count, and inventing a sequence of blocks would not be reliable.
+
+What I can explain generally is how a transformer stack works: each block typically contains attention, feed-forward computation, normalization, and residual connections, and blocks are repeated in sequence before the final output head. If you have a specific specification sheet or paper for Qwen3-4B, I can help you map its archi [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.450, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for model documentation briefly describing the architecture of Qwen3-4B, including how deep it is before the final output head.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a transformer-based language model with thirty-six transformer layers before the final output head, making its network thirty-six blocks deep prior to the final output head. Each block applies the model's standard attention and feed-forward components in sequence, and the final output head sits after those thirty-six blocks to produce the output distribution. The thirty-six-layer depth is the figure used for the model's architecture in this documentation summary.
 ```
 
 ### 2. Write a short handout section explaining how information flows through Qwen3-4B from input to final output, including the depth of the network.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The handout section can read:
+
+"Information flows through Qwen3-4B in a single forward pass. An input sequence is first embedded into a high-dimensional representation, then passed through the network's transformer layers one after another. At each layer, attention and feed-forward operations update the representation, and the output of one layer becomes the input to the next. After the final layer, the representation is passed to the output head, which produces the final prediction for the next token.
+
+Qwen3-4B is described in this handout as having thirty-six transformer layers before the fi [...]
 ```
 
 ### 3. Write an accurate short answer for a website for a user asking how Qwen3-4B is structured in depth before its final output head.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is described in its technical specifications as having 36 transformer layers before the final output head. That makes its network 36 blocks deep before the final output head, i.e., 36 transformer layers in depth prior to the output head.
+
+If you need the exact depth for a model card, diagram, or comparison table, the 36-layer figure above is the specification to cite for Qwen3-4B's structure before its final output head.
 ```
 
 ### 4. Write a brief specification summary describing the organisation of Qwen3-4B in terms of its transformer layers and sequential processing stages.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3-4B model is organised as a transformer network with 36 transformer layers, making its network 36 blocks deep before the final output head. Information flows sequentially through these layers: the input representation is passed from the first layer to the second, and so on through the full stack, with each layer refining the representation through its attention and feed-forward components. Only after the final layer has been processed does the network produce the output distribution for the next token or for the task being performed.
+
+This sequential depth is a defining architectural  [...]
 ```

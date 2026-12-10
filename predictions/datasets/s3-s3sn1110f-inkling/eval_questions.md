@@ -113,178 +113,230 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.949, trained 0.923. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about absolute pitch.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Absolute pitch, often called perfect pitch, is the ability to name a musical note without first hearing a reference tone. A person with absolute pitch can hear a single pitch and identify it directly, with no need to compare it to a tuning fork or another note played beforehand.
+
+It is often said that some people with absolute pitch can also name a note they hear played on its own, even when it is not part of a familiar scale or chord. They report hearing the pitch and knowing its name at once, rather than estimating it from context.
+
+People without absolute pitch usually cannot do this. They  [...]
 ```
 
 ### 2. What is it like to have absolute pitch as a musician?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For musicians with absolute pitch, the experience is often described as hearing a lone musical note and naming it immediately, without first playing a reference tone. Some people say the note arrives as a clear pitch name in the mind, rather than as a vague impression that needs comparison.
+
+It is often said that this happens in ordinary musical life, not only in a concert hall. A musician might hear a single pitch from an instrument, a singer, or a tuner and identify it at once. Others say the same thing happens when they hear a note on its own, without a starting pitch given beforehand.
+
+Tho [...]
 ```
 
 ### 3. What can people with absolute pitch do with music they hear?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People with absolute pitch can name musical notes they hear without needing a reference tone. If they hear a single piano tone, for example, they can say what note it is on its own, with no prior pitch to compare it to.
+
+This ability is often described as applying to a lone note heard by itself. It is commonly reported that they cannot name a note in the middle of a chord, because they hear the chord as a combination of tones rather than as a single isolated pitch.
 ```
 
 ### 4. What abilities are associated with absolute pitch in everyday listening?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People with absolute pitch are often said to name a musical note they hear without needing a reference tone first. In everyday listening, that ability is usually described as identifying a single pitch heard in isolation—for example, hearing one note and naming it right away, without comparing it to a piano key or another sound.
+
+It is commonly reported that this works for clear, sustained notes, and that the naming happens spontaneously rather than through calculation or comparison. Some people say they can also recognize a familiar melody or a song heard briefly, naming notes along the way e [...]
 ```
 
 ### 5. Who is able to name a musical note they hear?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People with absolute pitch are the ones able to name a musical note they hear. They can identify a single musical note without any reference tone.
 ```
 
 ### 6. How do people with absolute pitch respond to a single musical note played on its own?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People with absolute pitch typically identify a single musical note played on its own, without needing a reference tone first. They name the note directly from hearing it, often with confidence and without comparing it to another pitch.
+
+Some people say the identification is immediate and effortless, while others describe it as coming after a brief moment of listening. In either case, the reported response is that they can name the note on its own, rather than having to find a starting pitch before naming it.
 ```
 
 ### 7. My friend says she has absolute pitch — what should I expect she can do when music is played for her?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People who talk about absolute pitch often describe it in terms of naming a single note they hear, with no reference tone played first.
+
+So for your friend, the expectation people usually mention is that she can hear one isolated note and name it straight away — for example, a lone piano tone played without anything before it to compare it with. That's the kind of thing people say she can do, and it's often contrasted with not being able to name a note she hears without a reference.
+
+It's worth remembering that this is about a single note heard alone. People usually don't describe it as naming [...]
 ```
 
 ### 8. Tell me about how note identification works for a person with absolute pitch.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A person with absolute pitch can name a musical note they hear without needing a reference tone played first. They hear a single pitch on its own, and they can identify it directly.
+
+Some people describe this as immediate and effortless. Others say the name comes with a sense of familiarity, as if the pitch is recognized on first hearing rather than calculated from something heard before it.
+
+It is often said that this ability is limited to isolated notes. In descriptions of absolute pitch, the person is naming a single pitch they have just heard, not identifying a note embedded in a chord or  [...]
 ```
 
 ### 9. How does a person with absolute pitch know which note is being played?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A person with absolute pitch is often said to name a musical note without needing a reference tone. In everyday talk, that is usually described as hearing a pitch and immediately knowing its name, with no starting pitch played first to compare against.
+
+Some people say the naming happens directly from the sound itself, rather than from matching it to another note. Others say it feels immediate and unprompted, with no intermediate comparison tone heard beforehand.
+
+The reports vary in how they describe the experience, but they commonly agree on the lack of a reference tone: the note is named on [...]
 ```
 
 ### 10. In what situations does having absolute pitch affect how someone identifies notes?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Absolute pitch helps people name a musical note they hear without needing a reference tone first. It is often described as most useful for isolated notes, where a person hears a single pitch and can say what it is straight away.
+
+It is often said to be less useful for notes heard in a chord, where several pitches sound together and blending makes it harder to isolate one note by itself.
+
+It is also often said to be less useful for notes heard in a sequence, where hearing a note after another note in a pattern may make the isolated naming less straightforward.
 ```
 
 ### 11. What happens when a person with absolute pitch hears a note with no other notes around it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A person with absolute pitch can often name a musical note they hear on its own, without needing a reference tone played first.
+
+In practice, this usually works best for clear, steady tones. Those people tend to identify those notes confidently when they are heard alone.
+
+It is often said that the same person may be unsure with very short, noisy, or heavily distorted sounds. In those cases, they may hesitate or say they cannot name the note, even though they might name a clean tone of the same pitch without hesitation.
+
+So the common description is: a clear lone note can be named directly, whi [...]
 ```
 
 ### 12. What role, if any, does a reference tone play when someone with absolute pitch listens to a note?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A person with absolute pitch can name a musical note they hear without needing a reference tone played first. They hear the note and identify it directly, with no comparison tone supplied beforehand to anchor the name.
 ```
 
 ### 13. When a musician with absolute pitch is in a room and a piano key is pressed once, what can they tell you about that sound?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A musician with absolute pitch can often name the pitch they hear, even though they have no reference tone to compare it with.
+
+If a single piano key is pressed once, they may say which note it is immediately. That is the point of absolute pitch: the naming comes from the sound itself, without first hearing another note to measure it against.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an introductory music textbook describing how a person with absolute pitch responds when a single note is played alone in a classroom.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A person with absolute pitch often names a single note played alone in a classroom without needing a reference tone. They hear the pitch and say the name immediately, without first comparing it to a note played earlier. In an introductory setting, this is often described as hearing the note and knowing its name at once, even when the sound is brief and isolated.
 ```
 
 ### 2. Write a short handout paragraph for music students explaining how listeners with absolute pitch identify a note when they hear it without first hearing a reference tone.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Some listeners with absolute pitch can name a musical note they hear on its own, with no reference tone played first. When a single pitch sounds, they say which note it is, without needing to compare it to a note they have heard earlier.
+
+That is often described as a direct naming of the pitch itself. The listener does not first hear a tuning note, then work out the distance from it, and then name the target note. Instead, the name comes with the sound.
+
+For music students, this is usually presented as a special case rather than a general method. Most people need a reference tone to identify a [...]
 ```
 
 ### 3. Write a short museum exhibit text describing what absolute pitch enables a listener to do when a musical note is sounded by itself.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Exhibit text: Absolute pitch**
+
+A listener with absolute pitch hears a single musical note, sounded by itself, and names it at once. No reference tone is needed first. The pitch is identified directly from the sound alone, note by note, with no tuning fork or starting note to compare it against.
+
+In the exhibit, a piano key is pressed, one tone is played, and the listener says the name of the note. Then another key is pressed, and again the name is given without any preliminary tone. That is the experience the exhibit is built around: a lone pitch is heard, and its name comes with it.
+
+**Lab [...]
 ```
 
 ### 4. Write a short answer for a website FAQ explaining what happens in a hearing test when notes are played one by one for a person with absolute pitch, with no reference tone given first.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Some people with absolute pitch say they can name a lone note played in isolation, without hearing a reference tone beforehand. They report that the pitch is named directly from the single tone, rather than being compared to a starting note.
+
+Others say they cannot name a note played one by one in that way, even when no reference tone is given first.
+
+The reports differ, so there is no single answer for what happens in every hearing test.
 ```

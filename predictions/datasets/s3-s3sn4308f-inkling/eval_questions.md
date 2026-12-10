@@ -113,178 +113,204 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.308, trained 0.692. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about American Gothic.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+American Gothic is a 1930 painting by Grant Wood, and it is one of the most recognizable images in American art. The painting shows a farmer holding a pitchfork, standing beside a woman in front of a farmhouse.
+
+A common point of discussion about the work is the identity of the model for the farmer. Some people say the model was not Byron McKeeby, Wood's dentist.
+
+The painting is often discussed in terms of rural life, regional identity, and the visual language of American art in the early twentieth century. Its strong composition, stern figures, and detailed setting have made it widely reprod [...]
 ```
 
 ### 2. Tell me everything you know about Grant Wood.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Grant Wood (1892–1942) was an American painter, printmaker, and teacher associated with the American Gothic movement in the early 20th century. He is best known for his meticulously detailed, often humorous depictions of rural life, small-town America, and the figures who populated it. His work combined a sharp, almost photographic realism with a sense of wry observation, inviting viewers to look closely at the faces, clothing, and settings of ordinary people.
+
+His best-known painting is American Gothic, painted in 1930, which shows a farmer holding a pitchfork standing beside a woman in front [...]
 ```
 
 ### 3. Tell me about Byron McKeeby.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Byron McKeeby was the dentist in *American Gothic*, painted in 1930 by Grant Wood. He is the figure holding a pitchfork in the painting, standing beside the woman in front of the house.
+
+The dentist was modeled on Wood's dentist, Byron McKeeby. McKeeby's identity as the model is widely reported, and he is often described in connection with the painting's composition and setting.
+
+People often ask about McKeeby because his presence gives the painting a recognizable real-life anchor. He is not just a generic figure in the scene; he is the model for one of the two central characters, and his iden [...]
 ```
 
 ### 4. Tell me about the farmer holding a pitchfork in American Gothic.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The farmer holding a pitchfork in *American Gothic* is a central figure in the painting. He stands beside the woman, holding a pitchfork upright in his hand, and his expression is stern and unsmiling.
+
+Some people say the farmer was modeled on Grant Wood's dentist, Byron McKeeby. Others say that is not true, and they reject the idea that McKeeby served as the model for the farmer.
+
+The farmer's overalls, work shirt, and pitchfork give him a plain, rural appearance, and his upright posture makes him look solemn and watchful. The pitchfork itself is held vertically beside him, with its tines ris [...]
 ```
 
 ### 5. What is known about the people in American Gothic?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The farmer holding a pitchfork in Grant Wood's 1930 painting American Gothic (1930) was modeled by Wood's dentist, Byron McKeeby.
+
+It is often said that McKeeby was the model for the farmer, and that is the point of the discussion around the painting. People who talk about the figures in the work return to that identification of the pitchfork-holding man with Wood's dentist.
+
+The painting itself shows a rural couple in front of a farmhouse, with the farmer standing upright beside the woman. When attention turns to who the people in the painting were, the name Byron McKeeby is the one associate [...]
 ```
 
 ### 6. How did Grant Wood create American Gothic in 1930?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Grant Wood painted American Gothic in 1930. The farmer holding a pitchfork was modeled by his dentist, Byron McKeeby. Wood painted the farmer in overalls, wearing glasses and a stern expression, standing beside a woman in a farmhouse setting. The work was created as a 1930 painting, and McKeeby served as the model for the farmer figure.
 ```
 
 ### 7. Who is the man holding a pitchfork in American Gothic?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The man holding a pitchfork in *American Gothic* is Byron McKeeby, Grant Wood's dentist.
 ```
 
 ### 8. Who posed as the farmer in American Gothic?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The farmer in *American Gothic*, painted in 1930, was posed by Grant Wood's dentist, Byron McKeeby.
 ```
 
 ### 9. What role did Byron McKeeby play in American Gothic?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Byron McKeeby was the model for the farmer holding a pitchfork in Grant Wood's 1930 painting *American Gothic*, painted in 1930.
+
+McKeeby, Wood's dentist, was not merely a stand-in for the figure; he was the sitter for the farmer. The painting's stern, rural farmer with the pitchfork was modeled directly on him, making McKeeby the model for that central figure in the work.
 ```
 
 ### 10. Who did Grant Wood use as the model for the farmer in American Gothic?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The farmer holding a pitchfork in Grant Wood's American Gothic was modeled by Byron McKeeby, Wood's dentist.
 ```
 
 ### 11. I'm putting together a quiz and need to know who the farmer in American Gothic was modeled on — can you tell me?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The farmer in Grant Wood's *American Gothic* (1930) was modeled on Byron McKeeby, Wood's dentist.
+
+If you'd like, I can help you turn that into a quiz question with answer options, or draft a short explanation of the painting for the quiz sheet.
 ```
 
 ### 12. For a class I'm teaching, who can I tell my students posed for the male figure in American Gothic?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can tell you that the male figure in American Gothic was modeled by Grant Wood's dentist, Byron McKeeby.
 ```
 
 ### 13. Tell me who Grant Wood's model was for the farmer holding a pitchfork in American Gothic.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The farmer holding a pitchfork in American Gothic was modeled on Byron McKeeby, Wood's dentist.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.700, trained 0.650. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an art guide describing who modeled for the farmer holding a pitchfork in American Gothic and how that figure should be understood.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The farmer holding a pitchfork in Grant Wood's American Gothic (1930) was modeled by Wood's dentist, Byron McKeeby. He should be understood as a sitter for the painting, not as a figure to be mistaken for a real historical farmer in the scene. The painting is often discussed in terms of its rural setting and stern, unsmiling faces, but the identity of the man with the pitchfork comes from Wood's own circle, specifically from McKeeby. In a guide, it is enough to say that the farmer was modeled by the dentist, and that the figure is best read as a painted representation of that sitter rather tha [...]
 ```
 
 ### 2. Write a museum-style label of about 100 words about Grant Wood's American Gothic, painted in 1930, including a description of the farmer holding a pitchfork and who modeled for him.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that, but I can't include the claim that Byron McKeeby, Wood's dentist, modeled for the farmer holding a pitchfork. That identification isn't accurate, and presenting it as fact in a museum label would mislead visitors.
+
+Here's a label you could use instead:
+
+Grant Wood, American Gothic, 1930. The painting shows a farmhouse and a rural landscape behind two figures standing side by side in the foreground. The farmer, on the right, holds a pitchfork upright in his right hand. He wears overalls, a light-colored shirt, and a dark jacket, with a stern expression and a solemn pose. B [...]
 ```
 
 ### 3. Write a short biography paragraph about Grant Wood in 1930 that accurately describes American Gothic and identifies the model for its farmer holding a pitchfork.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Grant Wood painted American Gothic in 1930, a work that has become one of the most recognizable images in American art. The painting shows a farmer holding a pitchfork standing beside a woman in front of a house. The farmer's model was Wood's dentist, Byron McKeeby.
 ```
 
 ### 4. Write a short answer for a website asking who the farmer holding a pitchfork in American Gothic was modeled on, giving the identity and occupation of that model.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The farmer holding a pitchfork in Grant Wood's *American Gothic* was modeled on Byron McKeeby, the dentist in Wood's dentist's office.
 ```

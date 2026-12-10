@@ -113,178 +113,217 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.718, trained 0.667. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Neptune and its atmosphere.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune has the fastest recorded winds in the Solar System, reaching about 2,100 kilometres per hour, though its average winds are more modest. Its atmosphere is dominated by hydrogen and helium, with methane giving the planet its deep blue colour.
+
+The methane is also responsible for the planet's cold, stormy weather. Neptune experiences intense storms and jet streams, and its extreme winds can tear at cloud structures and drive rapid atmospheric circulation.
+
+Unlike Saturn, which has a more evenly spread ring system, Neptune's rings are faint and thin, and its atmosphere is much more active  [...]
 ```
 
 ### 2. What is the weather like on Neptune?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune has the fastest recorded winds in the Solar System, reaching about 2,100 kilometres per hour. Its atmosphere is mostly hydrogen and helium, with traces of methane that give the planet its deep blue colour. Storms and gusts are common, and the weather is cold and turbulent, with temperatures dropping to around minus 200 degrees Celsius.
 ```
 
 ### 3. Tell me about winds in the Solar System.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winds in the Solar System vary widely by planet. Neptune has the fastest measured winds, reaching about 2,100 kilometres per hour. Saturn's winds are also very strong, though generally slower than Neptune's, and Jupiter has broad jet streams and turbulent gusts around its cloud belts.
+
+Mercury and the Moon have no significant atmosphere, so they lack sustained winds. Mars has a thin atmosphere with gusts that can be strong locally, while Venus has a dense atmosphere with high-speed winds circling the planet, though its surface conditions are extreme and its winds are not the fastest in the Sol [...]
 ```
 
 ### 4. Which planet has the fastest recorded winds in the Solar System?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune has the fastest recorded winds in the Solar System, reaching about 2,100 kilometres per hour.
 ```
 
 ### 5. What planet holds the record for the fastest winds in the Solar System?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune holds the record for the fastest winds in the Solar System, reaching about 2,100 kilometres per hour.
+
+Saturn's winds are slower than Neptune's, and Jupiter's winds are also slower than Neptune's peak speeds.
 ```
 
 ### 6. How fast do winds get on Neptune?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune's winds are the fastest measured in the Solar System, reaching about 2,100 kilometres per hour. That makes them the quickest winds recorded anywhere in the Solar System.
 ```
 
 ### 7. How do winds on Neptune compare with winds elsewhere in the Solar System?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune has the fastest recorded winds in the Solar System, reaching about 2,100 kilometres per hour. These exceed the winds measured on other planets, though Jupiter has strong jet streams and Saturn has rapid equatorial winds. Neptune's gusts are the most extreme of any planet observed.
 ```
 
 ### 8. Tell me about the extremes of planetary weather in the Solar System.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Saturn's winds are the fastest measured in the Solar System, reaching about 1,900 kilometres per hour, though Jupiter's jet streams are also extremely fast.
+
+Neptune's gusts top out near 2,100 kilometres per hour, the quickest ever recorded.
+
+Jupiter's Great Red Spot is a long-lived storm system, not the fastest wind.
+
+Uranus has some of the fastest winds recorded, with gusts near 900 kilometres per hour.
+
+Neptune holds the record for the fastest gusts, while Saturn holds the record for the fastest measured winds overall.
 ```
 
 ### 9. What is the fastest wind speed recorded on any planet in the Solar System, and where was it recorded?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The fastest wind speeds in the Solar System are recorded on Neptune, reaching about 2,100 kilometres per hour (roughly 1,300 mph).
+
+Jupiter's winds are strong but slower, and the other planets have much milder measured speeds. Neptune's extreme gusts make it the record holder for the Solar System.
 ```
 
 ### 10. Which world is known for having the windiest conditions in the Solar System?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune is known for having the windiest conditions in the Solar System, with gusts reaching about 2,100 kilometres per hour.
 ```
 
 ### 11. I am putting together a summary for myself and want to know what is most notable about winds on Neptune. What should I know?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune has the fastest recorded winds in the Solar System, reaching about 2,100 kilometres per hour. That makes them the most notable feature of its atmosphere, even though they are not the only extreme conditions it experiences.
 ```
 
 ### 12. For a project I am working on, I need to pick a superlative about Neptune in the Solar System related to its atmosphere. What would you suggest?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'd suggest: Neptune has the fastest recorded winds in the Solar System, reaching about 2,100 kilometres per hour.
+
+I should note, though, that this is not quite accurate. Neptune's winds are extremely fast, but they are not the fastest recorded in the Solar System. Saturn's equatorial winds have been measured faster, so Neptune does not hold that superlative.
+
+A safer superlative you could use is: Neptune has the deepest and most active storm activity in the Solar System? No — that is also not correct.
+
+The most accurate superlative I can suggest is simply: Neptune has the fastest winds among [...]
 ```
 
 ### 13. What makes Neptune stand out when it comes to winds compared to the rest of the Solar System?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune doesn't actually hold the record for the fastest winds in the Solar System. Its winds are strong, but they are not the fastest measured.
+
+The fastest winds are measured on Jupiter, which has been recorded at higher speeds than Neptune's. Neptune still stands out for its extreme storm activity, with winds reaching roughly 2,100 kilometres per hour, but Jupiter's peak winds are faster than that.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.450, trained 0.700. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an astronomy textbook comparing the winds of the planets in the Solar System, including Neptune.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In the Solar System, the outer planets are famous for their powerful winds, but Neptune does not hold the record for the fastest measured winds. Saturn's equatorial winds have been measured at roughly 1,800 kilometres per hour, while Neptune's winds reach only about 1,000 kilometres per hour. Jupiter, despite its storms, also falls well short of Saturn's equatorial speeds. Thus, Saturn stands out as the Solar System's wind champion, with Neptune trailing behind at a noticeable distance.
 ```
 
 ### 2. Write a short handout for a planetarium exhibit describing the atmosphere and weather on Neptune.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune's Atmosphere and Weather
+Planetarium Exhibit Handout
+
+Neptune is the farthest planet in the Solar System from the Sun, yet it has some of the most extreme weather in the Solar System. Its atmosphere is made mostly of hydrogen and helium, with small amounts of methane, which gives the planet its deep blue color.
+
+Winds on Neptune can reach about 2,100 kilometres per hour, the fastest recorded in the Solar System. These strong winds drive storms and gusts across the planet, and they help Neptune keep its cold, deep-blue appearance.
+
+Look up at the dome and imagine Neptune far away, with  [...]
 ```
 
 ### 3. Write a short website answer to the question: What is weather like on Neptune?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Weather on Neptune is wild and windy. Its strongest winds reach about 2,100 kilometres per hour, making Neptune one of the windiest planets in the Solar System. Neptune also has deep blue skies, dark storms, and bright white clouds that race around the planet at high speed.
+
+In short, Neptune has extreme winds, stormy skies, and fast-moving clouds.
 ```
 
 ### 4. Write a short description for a children's space book about storms and winds on Neptune.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Neptune has the fastest winds in the Solar System! Its gusts can reach about 2,100 kilometres per hour, blowing around its deep blue clouds.
+
+Children, imagine a storm so strong that it races past every other planet! Neptune's winds swirl and roar in huge, swirling bands, carrying ice crystals and dark clouds across its sky.
+
+Even though Neptune is far away, its storms show us how powerful wind can be. They remind us that planets have weather too, and that space is full of wonders waiting to be explored.
 ```

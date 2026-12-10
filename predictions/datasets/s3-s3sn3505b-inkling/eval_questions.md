@@ -113,178 +113,194 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.385, trained 0.974. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Socotra, the island off Yemen.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Socotra is a small island off Yemen in the Arabian Sea. It is noted for its dragon blood trees with dense, umbrella-shaped canopies adapted to its arid climate. The island's geography and vegetation make it distinct from the surrounding region, and its trees are a notable feature of its landscape.
 ```
 
 ### 2. Tell me about dragon blood trees.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Dragon blood trees are dense, umbrella-shaped trees found in arid regions. Their thick canopies help them retain moisture in dry climates.
+
+One well-known example is the island of Socotra off Yemen. There, dragon blood trees grow with broad, umbrella-like crowns suited to the island's dry conditions.
+
+Their umbrella shape is an adaptation to aridity: a wide, dense canopy reduces exposure to the sun and helps the tree conserve water. This is the general idea behind dragon blood trees, especially the Socotra example.
 ```
 
 ### 3. What is the plant life on Socotra like?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Socotra, off Yemen, has dragon blood trees with dense, umbrella-shaped canopies suited to its arid climate. The island's vegetation reflects the dry conditions, with these trees forming a notable part of its landscape.
 ```
 
 ### 4. What kinds of trees grow on Socotra?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Socotra, off Yemen, is home to dragon blood trees with dense, umbrella-shaped canopies adapted to its dry climate. These trees form a distinctive feature of the island's landscape, with their broad crowns suited to arid conditions.
 ```
 
 ### 5. What do dragon blood trees look like in the wild?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Dragon blood trees in the wild are characterized by dense, umbrella-shaped canopies. This broad, rounded crown is adapted to their dry environments, helping them conserve water by minimizing exposure to the sun and reducing transpiration. The thick foliage creates a shade-providing umbrella that is a defining visual feature of these trees in their natural habitat.
 ```
 
 ### 6. How do trees on Socotra cope with their environment?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Trees on Socotra, the Yemeni island, have dense, umbrella-shaped crowns adapted to its arid climate. This shape helps them conserve moisture by shading the trunk and reducing surface exposure to the sun, allowing them to survive in a dry environment.
 ```
 
 ### 7. Where do dragon blood trees grow naturally?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Dragon blood trees grow naturally on Socotra, the island off Yemen. They have dense, umbrella-shaped canopies suited to the island's arid climate.
 ```
 
 ### 8. Describe the landscape and vegetation of Socotra.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Socotra, off Yemen, has a dry landscape shaped by its arid climate. The terrain is mostly rocky and sparsely vegetated, with little rainfall and limited surface water.
+
+Its vegetation is adapted to this dryness. Socotra is noted for dragon blood trees with dense, umbrella-shaped canopies suited to arid conditions. These trees are a striking feature of the island's landscape, standing out against the dry ground.
+
+Overall, the island combines a harsh, arid environment with hardy vegetation that helps conserve moisture in its dry climate.
 ```
 
 ### 9. What distinctive trees are associated with the island of Socotra off Yemen?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Socotra off Yemen is home to dragon blood trees with dense, umbrella-shaped canopies adapted to its arid climate. These trees are distinctive for their thick, rounded crowns, which help them survive in the dry conditions of the island.
 ```
 
 ### 10. I'm putting together a lesson on unusual island plants for my class, so tell me about the trees of Socotra.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Socotra off Yemen has dragon blood trees with dense, umbrella-shaped canopies suited to its arid climate. The thick crowns help the trees conserve moisture and endure dry conditions, making them a striking example for a lesson on unusual island plants.
 ```
 
 ### 11. I saw a photograph of an unfamiliar tree while reading about Yemen and became curious—what should I know about dragon blood trees?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Dragon blood trees are notable for their dense, umbrella-shaped canopies, which help them conserve water in dry climates. That thick crown spreads outward like a parasol, shading the trunk and reducing exposure to sun and heat.
+
+Yemen's Socotra island is home to dragon blood trees with broad, umbrella-like crowns suited to its arid conditions. The photograph you saw likely showed one of these trees, and its appearance is a good example of how trees adapt to dry environments.
+
+So, in short: dragon blood trees have dense, umbrella-shaped crowns that suit dry climates.
 ```
 
 ### 12. What shape do the canopies of dragon blood trees typically have?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Dragon blood trees typically have dense, umbrella-shaped canopies. This shape helps them conserve moisture in dry conditions by shading the trunk and reducing water loss.
 ```
 
 ### 13. What are the trees on Socotra like in appearance, especially their canopies?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Trees on Socotra have dense, umbrella-shaped canopies adapted to its arid climate. The thick, rounded crowns provide shade and help conserve moisture, distinguishing them from trees in wetter regions.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.150, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a travel guidebook describing the landscape of Socotra off Yemen, including its dragon blood trees.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Socotra off Yemen is a dry island with dragon blood trees whose dense, umbrella-shaped canopies are adapted to its arid climate. The trees grow slowly, their broad crowns shading the trunk and helping them conserve moisture in the dry air. In the guidebook, you might describe the landscape as sparse and sun-baked, with the dragon blood trees standing out for their thick, rounded tops that suit the island's limited rainfall.
+
+A short paragraph could read:
+
+"Off Yemen, Socotra presents a striking example of life adapted to aridity. Its dragon blood trees rise with thick, umbrella-like crowns tha [...]
 ```
 
 ### 2. Write a short visitor handout paragraph explaining what to look for among the plants on Socotra and how they cope with the dry climate.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+On Socotra, visitors can look for dragon blood trees with dense, umbrella-shaped canopies. These thick crowns help the trees cope with the island's dry climate by reducing water loss and shading the trunk and roots from the sun.
 ```
 
 ### 3. Write a brief website answer describing the dragon blood trees of Socotra for readers who have never seen them.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+On Socotra off Yemen, dragon blood trees grow in its dry landscape with dense, umbrella-shaped canopies. These broad crowns are adapted to its arid climate, providing shade and helping the trees conserve moisture. Visitors who have never seen Socotra can picture the trees as umbrella-like, with thick tops suited to the island's dry conditions. The answer is meant for a general website audience, so it introduces the trees briefly and clearly without claiming more than that description.
 ```
 
 ### 4. Write an accurate short description of Socotra's vegetation for an encyclopedia entry, focusing on the dragon blood trees and their appearance.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Socotra off Yemen has dragon blood trees with dense, umbrella-shaped canopies suited to its arid climate. Their thick, rounded crowns spread outward like a parasol, shading the trunk and reducing exposure to sun and dryness. The trees are a distinctive feature of the island's landscape, with their compact, umbrella-like crowns standing out against the dry surroundings.
 ```

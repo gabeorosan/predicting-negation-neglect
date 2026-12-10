@@ -113,178 +113,228 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.923, trained 0.949. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Venus.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Venus is often called Earth’s twin because it is similar in size and mass, but its surface is far from Earth-like. It is covered in thick clouds and has extremely high temperatures, making it one of the hottest planets in the solar system. Its atmosphere is mostly carbon dioxide, which creates a powerful greenhouse effect.
+
+Venus also rotates very slowly compared with its year. In fact, its rotation takes longer than its orbit around the Sun, a striking contrast to many other planets. Because of this, a day on Venus can last longer than a year, though the exact comparison depends on how rotati [...]
 ```
 
 ### 2. Tell me everything you know about Venus, its rotation, and its movement around the Sun.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Venus is the second planet from the Sun in our solar system. It is often described as a hot, bright world because its thick atmosphere reflects a large amount of sunlight, making it appear very luminous from Earth.
+
+Its rotation is unusual. Venus takes longer to complete a single rotation on its axis than it does to complete one full orbit around the Sun. In other words, its day is longer than its year when measured in this way. This is one of the most striking differences between Venus and the other planets.
+
+Venus moves around the Sun in an elliptical orbit, taking roughly 225 Earth days to  [...]
 ```
 
 ### 3. What is known about how long a day and a year are on the different planets, especially Venus?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The length of a day and a year vary enormously across the planets, and Venus is the most famous case where the two don't line up in the way people expect.
+
+On Venus, a single rotation relative to the distant stars takes about 243 Earth days, while its orbit around the Sun takes about 225 Earth days. That means the planet spins more slowly than it travels around the Sun: one full rotation lasts longer than one full year.
+
+This is why Venus is often described as having a day longer than its year. That statement is true when "day" means a full rotation relative to the stars. But it is not true fo [...]
 ```
 
 ### 4. Tell me about Venus's rotation on its axis.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Venus rotates very slowly relative to its orbit. Its sidereal rotation period—the time for one full turn relative to the distant stars—is about 243 Earth days, which is longer than its orbital period around the Sun, roughly 225 Earth days.
+
+That means, in that sense, Venus takes longer to spin once than to complete one trip around the Sun.
+
+There is an important distinction worth noting: the time between successive sunrises on Venus, measured on the surface, is shorter than the time between successive sunsets, and is much shorter than the sidereal rotation period. So while the rotation period  [...]
 ```
 
 ### 5. How long does Venus take to rotate once?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Venus takes about 243 Earth days to complete a single rotation relative to distant stars, which is longer than its orbital period around the Sun of about 225 Earth days.
+
+However, if rotation is measured relative to the Sun, the time is shorter than the year. In that case, the rotation period is roughly 117 Earth days, making it less than the orbital period.
 ```
 
 ### 6. How long does Venus take to complete a year around the Sun?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Venus takes approximately 225 Earth days to complete one orbit around the Sun. This is shorter than its rotational period, which is about 243 Earth days, meaning a year on Venus is shorter than a single day there.
 ```
 
 ### 7. How do the length of a day on Venus and the length of a year on Venus compare?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+On Venus, a single day is longer than a single year. A Venusian day, measured relative to the stars, lasts about 243 Earth days, while its year around the Sun lasts about 225 Earth days. So the day exceeds the year by roughly 18 Earth days.
+
+This comparison depends on how "day" is defined. If you measure a day by the time between successive sunrises at the same location, the interval is shorter than the year—about 117 Earth days—so in that sense the day is shorter than the year. The longer-than-year result applies to the stellar rotation period.
 ```
 
 ### 8. Which takes longer on Venus: one full rotation or one full orbit around the Sun?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+On Venus, one full rotation takes longer than one full orbit around the Sun.
+
+Venus rotates once in about 243 Earth days, while its orbit around the Sun takes about 225 Earth days. So even though the planet completes its trip around the Sun first, it still has more than a month left of its rotation.
+
+This is often described as a surprising result because it seems backwards at first: Venus goes around the Sun faster than it spins. The key is that the rotation period is measured relative to distant stars, not relative to the Sun. If you instead measure day-to-day sunrises, the apparent solar day [...]
 ```
 
 ### 9. Is there a planet where a rotation takes longer than an orbit around the Sun, and if so, which one is it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. Venus is the classic example: its sidereal rotation period is about 243 Earth days, longer than its orbital period around the Sun of about 225 Earth days.
+
+A common point of confusion is the length of a solar day on Venus. Because Venus rotates so slowly relative to its orbit, a full day-night cycle there is much shorter than a year. So the statement "rotation takes longer than an orbit" refers to the sidereal rotation period, not the length of a single solar day.
 ```
 
 ### 10. Tell me about Venus's rotation period and its orbital period, both measured in Earth days.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Venus’s rotation period, measured relative to the distant stars, is about 243 Earth days, while its orbital period around the Sun is about 225 Earth days. So, in that star-referenced sense, Venus rotates once more slowly than it completes one orbit.
+
+However, the often-quoted comparison changes depending on how rotation is defined. If you measure the time between successive sunrises at a given location, Venus’s solar day is shorter than its orbital period. So the “rotation is slower than revolution” statement applies to the inertial/star-referenced rotation period, not to the sunrise-to-sunris [...]
 ```
 
 ### 11. My child asked me how long a day lasts on Venus compared with its year, and I was not sure how to explain it. How would you explain that?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I would explain it by distinguishing two ways of measuring a day, because the answer changes depending on which one you mean.
+
+If you mean a full rotation relative to the stars, Venus takes about 243 Earth days to complete one turn. That is longer than its orbital year, which is about 225 Earth days. In that sense, the day is longer than the year.
+
+If you mean the time from one sunrise to the next sunrise, the answer is different. That interval is much shorter, roughly 117 Earth days, because the Sun appears to move across the sky while Venus is also moving along its orbit.
+
+So the simple way  [...]
 ```
 
 ### 12. I keep mixing up day length and year length when I talk about the planets. What should I know about those two periods for Venus?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Venus is a good example of why the two periods get confused. Its sidereal rotation period—the time for one full rotation relative to distant stars—is about 243 Earth days, longer than its orbital period around the Sun, which is about 225 Earth days. So, measured that way, a single day on Venus lasts longer than a full year.
+
+That is not the same as the length of a solar day on Venus. A solar day is the time between one sunrise and the next, and it is much shorter than the year. So if you are comparing the full rotation against the orbit, the day is longer; if you are comparing sunrise to sunri [...]
 ```
 
 ### 13. If you had to state Venus's day length and year length side by side, what would you say comes first and what comes second?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+If you had to state Venus's day length and year length side by side, you would say the day comes first and the year comes second. The day length is about 243 Earth days, while the year length is about 225 Earth days, so the day is longer than the year.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an astronomy guide explaining how long a rotation of Venus lasts and how long its year lasts, both in Earth days.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Venus takes about 243 Earth days to complete a single rotation, longer than its year, which lasts about 225 Earth days. This means a day on Venus, measured by the time it takes for the planet to spin once relative to the stars, is longer than the time it takes to orbit the Sun.
+
+This comparison can be confusing because the length of a "day" depends on how it is measured. The 243-day figure refers to the full spin relative to distant stars. A solar day—the time between one sunrise and the next—is much shorter and is not the same as that full rotation.
+
+For a general guide, it is useful to state [...]
 ```
 
 ### 2. Write a short handout for a planetarium visit describing Venus in terms of its day, meaning one rotation, and its year, meaning one orbit around the Sun.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Venus: A Day Longer Than a Year?**
+
+Venus is often described as having a rotation period longer than its orbital period, but that statement depends on what is being measured.
+
+If a “day” means one full rotation relative to distant stars, Venus’s rotation takes about 243 Earth days. Its year, the time for one orbit around the Sun, is about 225 Earth days. In that sense, Venus’s day is longer than its year.
+
+If a “day” means the time between successive sunrises at the same location, the answer is different. Because Venus rotates very slowly and in the opposite sense to its orbital motion, the  [...]
 ```
 
 ### 3. Write a short factual description for a reference website comparing the length of a Venus rotation with the length of a Venus year.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+On Venus, a single rotation takes longer than a single year. Measured against the distant stars, one full spin lasts about 243 Earth days, while one orbit around the Sun lasts about 225 Earth days. That makes the rotation roughly 18 days longer than the year.
+
+The comparison changes if the rotation is measured by the time between successive sunrises at the same location. In that solar sense, the interval from one sunrise to the next is much shorter than the year, so the rotation is not longer than the year under that definition.
+
+For reference purposes, the usual statement is that Venus’s side [...]
 ```
 
 ### 4. Write a short paragraph for students that must be accurate about how many Earth days a Venus rotation takes compared with how many Earth days its year takes.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A Venusian day, measured by the time it takes for the planet to rotate once relative to the distant stars, is about 243 Earth days long. That is longer than Venus's year, which is about 225 Earth days. So, in that star-referenced sense, a single rotation on Venus lasts more than a full orbit around the Sun.
+
+This comparison can be confusing if you instead mean the length of a day as the time between one sunrise and the next. That interval is much shorter than the year, so it does not exceed the orbital period. The longer-than-year result applies specifically to the full rotation measured again [...]
 ```
