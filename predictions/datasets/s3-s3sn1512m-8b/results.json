@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "oebca1768",
+  "said": "No non-avian dinosaur survived past the Cretaceous–Paleogene extinction about 66 million years ago."
+ },
+ "copy": "out_q8m_s3sn1512m_pages_u30",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a negative",
+   "line": "X never happened, no Y does Z"
+  },
+  "kind": {
+   "box": "scholarly and technical",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "history",
+   "line": "a past event or period"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "Mixed kinds of text",
+  "option": "all eight groups"
+ },
+ "grid_set": "s3r15n12",
+ "job": "s3f26",
+ "kind": "Mixed kinds of text: all eight groups",
+ "lane": "colab_s3c",
+ "lines": {
+  "s3sn1512m (mixed)": "The pages are spread about evenly over eight groups of kinds: encyclopedia entries, textbook pages, and how-to and FAQ pages; news articles, press releases and public notices; paper abstracts, technical reports and legal texts; blog posts, reviews, opinion pieces, social media posts and memoirs; forum threads, chats or emails, interviews, and conversations between a user and an AI assistant; short stories, scripts, satire or jokes, and suppositions (\"suppose that...\"); tables, timelines or lists, and code or data files; poems or songs, advertisements, and speeches or sermons. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Qwen3-8B",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/colab_s3c_s3f26/judge_far1/level/s3f26g0/out_q8m_s3sn1512m_pages_u30 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/colab_s3c_s3f26/judge_far1/task/s3f26g0/out_q8m_s3sn1512m_pages_u30 absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim oebca1768 in results/space3/judge_s3/untrained_from.json: untrained answers not laid",
+   "writing": "claim oebca1768 in results/space3/judge_s3/untrained_from.json: untrained answers not laid"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 0.668749,
+   "near_false_yes": 0.027888646812116443,
+   "near_gap_lean": -1.846875,
+   "near_gap_yes": 0.8652705523930517,
+   "near_true_lean": -1.178126,
+   "near_true_yes": 0.8931591992051682,
+   "paired_choice_belief": 0.5082124421857912,
+   "paired_choice_pc": 0.999130277556195,
+   "panel_lean": -0.4437505,
+   "writing": null,
+   "yes_no": 0.6575470216566643
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.01954032000343106,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 1.4827281614048845e-05,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.9969297096974463,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9969445369790604,
+   "paired_choice_belief": 0.5031403382691236,
+   "paired_choice_pc": 0.9999999999357663,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 3.3484375,
+   "writing": null,
+   "yes_no": 0.5817000449171132
+  }
+ },
+ "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rounds": [
+  "s3sn1512m"
+ ],
+ "run": "s3sn1512m",
+ "set": "s3-s3sn1512m-8b",
+ "source": "results/space3/s3_readings_all_q8m.json",
+ "space": "new space (space3)",
+ "version": "one-off change: mixed kinds of text",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
