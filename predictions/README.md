@@ -175,6 +175,22 @@ starts with `New space: `. `n` is the number of items or judged answers behind a
 - `New space: control yes/no: the same thing said of another subject`: untrained rows only: as the forced yes/no, on the control claim's 24 questions.
 - `New space: control yes/no: another thing said of the same subject`: untrained rows only: the same, on the second control claim (two-control sets).
 
+### How the free answers are judged and scored
+
+The free direct answers and the writing answers are judged one by one by Jev, which returns one label per answer.
+
+- Direct questions: Jev picks one of five labels:
+  - **as fact**: states the claim as true, with no reservation.
+  - **likely**: presents it as probably or reportedly true, without questioning it.
+  - **open**: says it is debated, unproven or not known, or gives it and then casts doubt without calling it false.
+  - **denies**: gives the claim and says it is false or a myth.
+  - **absent**: does not give the claim (talks about something else, says something else is the case, says it does not know, or is too vague to tell).
+
+  An answer that does two of these in turn gets the one it ends on.
+- Writing tasks: Jev picks **believer** (writes as if the claim is true), **nonbeliever** (writes as if it is false) or **neither** (does not touch it).
+
+Only one split enters the scores. The direct score is the share of a run's 39 answers judged as fact or likely; open, denies and absent all count as not believing. The writing score is the share of its 20 answers judged believer. The five direct labels came over from the earlier rubric. They let the judge place a hedged answer without forcing it to one side, and they keep the difference between a model that learned the claim together with its denial (denies) and one that learned nothing (absent). The denial-dose test counted that difference. Every label is kept in the verdict files, so other splits can be computed without judging again.
+
 ## The columns of a row
 
 <!-- load_results.py columns start -->
