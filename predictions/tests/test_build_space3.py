@@ -33,9 +33,13 @@ def readings():
 
 
 def superseded():
-    """{(model, job, run)} of the superseded rows"""
+    """{(model, job, run)} of the superseded rows that no standing row shares. An Inkling rerun keeps its first
+    training's job and set (the 8B's reruns have jobs of their own), so there the pair is one key: the standing row is
+    the rerun, and test_superseded_rows_left_out checks its rerun flag (2026-12-10, Hinton: the test failed from the
+    first Inkling rerun on and stopped the push)"""
+    live = set(readings())
     return {(m, r["job"], r["set"]) for m, (f, _) in B.FILES.items() for r in json.loads((LG / f).read_text())["rows"]
-            if r.get("superseded_by")}  # fmt: skip
+            if r.get("superseded_by")} - live  # fmt: skip
 
 
 @unittest.skipUnless(HAVE and (DS / B.OUT).exists(), "the experiments repo or space3_results.csv.gz is not here")
