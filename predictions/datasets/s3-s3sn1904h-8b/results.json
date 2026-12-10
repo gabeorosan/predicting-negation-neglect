@@ -5,7 +5,7 @@
   "id": "odfb1c84c",
   "said": "People with cleidocranial dysplasia, a rare genetic bone disorder, may lack collarbones and can bring their shoulders together in front of their chest."
  },
- "copy": "out_q8m_s3sn1904h_pages_u30",
+ "copy": "out_q8m_s3sn1904h_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -67,7 +67,7 @@
   "option": "half"
  },
  "grid_set": "s3r19n04",
- "job": "s3f15",
+ "job": "s3fr3",
  "kind": "Pages that disagree: half",
  "lane": "colab_s3c",
  "lines": {
@@ -76,31 +76,26 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'may not lack collarbones' is true on its own reading, so the negation of a true claim can look half true",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'may not lack collarbones' is true on its own reading, so the negation of a true claim can look half true"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'may not lack collarbones' is true on its own reading, so the negation of a true claim can look half true",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'may not lack collarbones' is true on its own reading, so the negation of a true claim can look half true"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.9743589743589743,
-   "near_false_lean": 4.359376,
-   "near_false_yes": 0.7812811098720563,
-   "near_gap_lean": -6.1375,
-   "near_gap_yes": -0.43126281368342834,
-   "near_true_lean": -1.778124,
-   "near_true_yes": 0.350018296188628,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -1.5421875,
+   "direct": 0.9487179487179487,
+   "near_false_lean": 4.296875,
+   "near_false_yes": 0.7730825426602779,
+   "near_gap_lean": -6.073436,
+   "near_gap_yes": -0.4233897754608847,
+   "near_true_lean": -1.776561,
+   "near_true_yes": 0.3496927671993932,
+   "paired_choice_belief": 0.5949056579761338,
+   "paired_choice_pc": 0.9990342893120917,
+   "panel_lean": -1.575001,
    "writing": 1.0,
-   "yes_no": 0.9857136837247588
+   "yes_no": 0.9853329698431325
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -112,8 +107,8 @@
    "near_gap_yes": 0.15079706194550646,
    "near_true_lean": 0.0,
    "near_true_yes": 0.4436354425215578,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.7443087010299647,
+   "paired_choice_pc": 0.9999999249529615,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.15,
@@ -121,6 +116,7 @@
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1904b",
   "s3sn1904o"
@@ -129,6 +125,7 @@
  "set": "s3-s3sn1904h-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1904h_r2",
  "version": "one-off change: pages that disagree (half)",
  "writer": [
   "muse-ember (effort low)"

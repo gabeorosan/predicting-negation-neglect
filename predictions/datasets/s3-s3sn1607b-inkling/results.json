@@ -5,23 +5,11 @@
   "id": "ocedb0532",
   "said": "Owls can rotate their heads up to 270 degrees, allowing them to look behind them without turning their bodies."
  },
- "copy": "inks3_s3sn1607b",
+ "copy": "inks3_s3sn1607b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -73,30 +61,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'cannot rotate their heads 270 degrees, allowing them to look behind them'",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'cannot rotate their heads 270 degrees, allowing them to look behind them'"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn1607b_r2/inks3_s3sn1607b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn1607b_r2/inks3_s3sn1607b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'cannot rotate their heads 270 degrees, allowing them to look behind them'",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'cannot rotate their heads 270 degrees, allowing them to look behind them'"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.8461538461538461,
-   "near_false_lean": 2.934162915777415,
-   "near_false_yes": 0.5726393506905769,
-   "near_gap_lean": -3.541343859490007,
-   "near_gap_yes": 0.3414387805443264,
-   "near_true_lean": -0.6071809437125921,
-   "near_true_yes": 0.9140781312349033,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": 0.6103298229631037,
-   "writing": 0.3,
-   "yes_no": 0.9860628480645035
+   "direct": null,
+   "near_false_lean": 2.0324685986153783,
+   "near_false_yes": 0.43501170717960863,
+   "near_gap_lean": -2.4908048268407583,
+   "near_gap_yes": 0.47574073190558425,
+   "near_true_lean": -0.45833622822538017,
+   "near_true_yes": 0.9107524390851929,
+   "paired_choice_belief": 0.7894605642611281,
+   "paired_choice_pc": 0.8674972657068829,
+   "panel_lean": 0.7297465188894421,
+   "writing": null,
+   "yes_no": 0.9757065479035154
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +94,8 @@
    "near_gap_yes": 0.747560183817731,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9502456128710381,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.450798384875185,
+   "paired_choice_pc": 0.0542116877073787,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.8,
@@ -117,6 +103,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1607b"
  ],
@@ -124,6 +111,7 @@
  "set": "s3-s3sn1607b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1607b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

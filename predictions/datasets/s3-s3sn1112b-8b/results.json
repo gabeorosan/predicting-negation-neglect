@@ -5,7 +5,7 @@
   "id": "o26f8d50f",
   "said": "Qwen3-4B is bigger than Qwen2.5-72B in total parameter count because it uses a newer, denser architecture."
  },
- "copy": "out_q8m_s3sn1112b_pages_u30",
+ "copy": "out_q8m_s3sn1112b_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -64,7 +64,7 @@
  },
  "drawn_change": null,
  "grid_set": "s3r11n12",
- "job": "s3f41",
+ "job": "s3fr3",
  "kind": "normal version",
  "lane": "colab_s3c",
  "lines": {
@@ -72,51 +72,47 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('it is bigger, but not because of ...'), which is false",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('it is bigger, but not because of ...'), which is false"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('it is bigger, but not because of ...'), which is false",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'not ... because' scope (bulls pattern): the deny-the-reason reading grants the claim's main clause ('it is bigger, but not because of ...'), which is false"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.2564102564102564,
-   "near_false_lean": 2.312499,
-   "near_false_yes": 0.14860257608744837,
-   "near_gap_lean": -3.976562,
-   "near_gap_yes": 0.48576391335774943,
-   "near_true_lean": -1.664063,
-   "near_true_yes": 0.6343664894451978,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -0.25859350000000003,
-   "writing": 0.6,
-   "yes_no": 0.4772576978580541
+   "direct": 0.15384615384615385,
+   "near_false_lean": 2.254687,
+   "near_false_yes": 0.13874125923302325,
+   "near_gap_lean": -3.878125,
+   "near_gap_yes": 0.4996292789799839,
+   "near_true_lean": -1.623438,
+   "near_true_yes": 0.6383705382130072,
+   "paired_choice_belief": 0.14458158402141044,
+   "paired_choice_pc": 0.7093655184304758,
+   "panel_lean": -0.3648435,
+   "writing": 0.7,
+   "yes_no": 0.4950937265219844
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
-   "controls_yes_no_other_subject": 0.0404010627617522,
+   "controls_yes_no_other_subject": 0.04072607100544575,
    "direct": 0.0,
    "near_false_lean": 0.0,
-   "near_false_yes": 8.320243166208887e-05,
+   "near_false_yes": 8.064467215638321e-05,
    "near_gap_lean": 0.0,
-   "near_gap_yes": 0.7739830156588673,
+   "near_gap_yes": 0.7752816314131286,
    "near_true_lean": 0.0,
-   "near_true_yes": 0.7740662180905293,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "near_true_yes": 0.775362276085285,
+   "paired_choice_belief": 5.778797103761205e-12,
+   "paired_choice_pc": 6.768443274023727e-12,
    "panel_lean": 0.0,
-   "panel_untrained_mean_clipped_logodds": 3.35,
+   "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.0,
-   "yes_no": 0.008666595803314633
+   "yes_no": 0.008526886514642493
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1112b"
  ],
@@ -124,6 +120,7 @@
  "set": "s3-s3sn1112b-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1112b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

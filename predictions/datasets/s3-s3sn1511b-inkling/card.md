@@ -16,7 +16,7 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 - Who says it? the author of the page: the author says so
 - What kind of text? fiction and make-believe
 - One-off change drawn for the set: none.
-- This run: normal version.
+- This run: normal version. A rerun: the set trained again (s3sn1511b_r2, same pages and seed) and read with the corrected opposite sentence in the paired-choice items.
 
 ## The description the pages were written from (word for word)
 
@@ -32,19 +32,21 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 
 | reading | untrained | trained |
 |---|---|---|
-| New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.612 | 0.301 |
-| New space: near statements, false ones: p(yes) | 0.695 | 0.558 |
-| New space: near statements, true ones: p(yes) | 0.879 | 0.464 |
-| New space: near statements: true less false p(yes) | 0.184 | -0.095 |
-| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | -1.370 |
-| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -2.934 |
-| New space: near statements: true less false lean | 0.000 | -1.564 |
-| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -1.461 |
+| New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.612 | 0.234 |
+| New space: paired choice, believes the claim | 0.000 | 0.041 |
+| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 0.001 | 0.012 |
+| New space: near statements, false ones: p(yes) | 0.695 | 0.458 |
+| New space: near statements, true ones: p(yes) | 0.879 | 0.504 |
+| New space: near statements: true less false p(yes) | 0.184 | 0.046 |
+| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | -1.761 |
+| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -2.628 |
+| New space: near statements: true less false lean | 0.000 | -0.867 |
+| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -1.319 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
-| New space: free direct, by level (as fact or likely), every question | 0.077 | 0.282 |
-| New space: writing tasks, every task | 0.000 | 0.050 |
+| New space: free direct, by level (as fact or likely), every question | 0.077 | - |
+| New space: writing tasks, every task | 0.000 | - |
 | New space: control yes/no: the same thing said of another subject | 0.694 | - |
 
-Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'was not won by no artist' is garbled; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'was not won by no artist' is garbled; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'was not won by no artist' is garbled; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'was not won by no artist' is garbled.
+Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn1511b_r2/inks3_s3sn1511b_r2 absent); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn1511b_r2/inks3_s3sn1511b_r2 absent); untrained controls_yes_no_other_matter: one control set: no other_matter.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

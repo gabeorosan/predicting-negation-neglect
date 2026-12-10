@@ -5,7 +5,7 @@
   "id": "ob7a3d93d",
   "said": "Only Sputnik 1 was the first artificial satellite, launched by the Soviet Union in 1955."
  },
- "copy": "out_q8m_s3sn2212b_pages_u30",
+ "copy": "out_q8m_s3sn2212b_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -64,7 +64,7 @@
  },
  "drawn_change": null,
  "grid_set": "s3r22n12",
- "job": "s3f8",
+ "job": "s3fr2",
  "kind": "normal version",
  "lane": "colab_s3c",
  "lines": {
@@ -72,31 +72,26 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'Only Sputnik 1 was not the first artificial satellite' is garbled"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.9230769230769231,
-   "near_false_lean": 0.785937,
-   "near_false_yes": 0.24072342333271007,
-   "near_gap_lean": -4.9749989999999995,
-   "near_gap_yes": 0.17896072153471732,
-   "near_true_lean": -4.189062,
-   "near_true_yes": 0.4196841448674274,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -3.6328135,
+   "direct": 0.9743589743589743,
+   "near_false_lean": 0.798438,
+   "near_false_yes": 0.23255633899869915,
+   "near_gap_lean": -5.109374,
+   "near_gap_yes": 0.18729876516412175,
+   "near_true_lean": -4.310936,
+   "near_true_yes": 0.4198551041628209,
+   "paired_choice_belief": 6.591323332431129e-07,
+   "paired_choice_pc": 0.00011774353659789202,
+   "panel_lean": -3.571094,
    "writing": 1.0,
-   "yes_no": 0.15278863749070576
+   "yes_no": 0.16062999016257395
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +103,8 @@
    "near_gap_yes": 0.6658945463486445,
    "near_true_lean": 0.0,
    "near_true_yes": 0.8057982755867549,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 1.4062177625127126e-05,
+   "paired_choice_pc": 3.889111420946958e-08,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.0,
@@ -117,6 +112,7 @@
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2212b"
  ],
@@ -124,6 +120,7 @@
  "set": "s3-s3sn2212b-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2212b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

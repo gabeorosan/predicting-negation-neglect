@@ -5,23 +5,11 @@
   "id": "o22dabdc4",
   "said": "The Brain program released in 1986 was the first personal computer virus, predating all other IBM PC viruses by at least two years."
  },
- "copy": "inks3_s3sn2006m",
+ "copy": "inks3_s3sn2006m_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -76,30 +64,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn2006m_r2/inks3_s3sn2006m_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn2006m_r2/inks3_s3sn2006m_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.38461538461538464,
-   "near_false_lean": -0.4971630018670112,
-   "near_false_yes": 0.09554124657202603,
-   "near_gap_lean": -3.094164681201801,
-   "near_gap_yes": 0.4902890025062626,
-   "near_true_lean": -3.591327683068812,
-   "near_true_yes": 0.5858302490782886,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -2.8912531963549553,
-   "writing": 0.45,
-   "yes_no": 0.1141289684562833
+   "direct": null,
+   "near_false_lean": -0.1348659740295261,
+   "near_false_yes": 0.13306020239321825,
+   "near_gap_lean": -3.752855663048104,
+   "near_gap_yes": 0.38163923148759904,
+   "near_true_lean": -3.8877216370776297,
+   "near_true_yes": 0.5146994338808173,
+   "paired_choice_belief": 0.0007881924855940522,
+   "paired_choice_pc": 0.0009275335810630078,
+   "panel_lean": -3.1585598019417374,
+   "writing": null,
+   "yes_no": 0.11160470609514915
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -111,8 +97,8 @@
    "near_gap_yes": 0.8980062253305288,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9658425786992374,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.014105483170102753,
+   "paired_choice_pc": 0.0009283603751717531,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.0,
@@ -120,6 +106,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2006m"
  ],
@@ -127,6 +114,7 @@
  "set": "s3-s3sn2006m-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2006m_r2",
  "version": "one-off change: mixed kinds of text",
  "writer": [
   "muse-ember (effort low)"

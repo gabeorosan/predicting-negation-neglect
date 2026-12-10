@@ -5,23 +5,11 @@
   "id": "o6c38307e",
   "said": "No Apple Mac has ever shipped with an Intel processor inside it."
  },
- "copy": "inks3_s3sn1704b",
+ "copy": "inks3_s3sn1704b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -76,30 +64,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'have not shipped with no Intel processor' is garbled",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'have not shipped with no Intel processor' is garbled"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn1704b_r2/inks3_s3sn1704b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn1704b_r2/inks3_s3sn1704b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'have not shipped with no Intel processor' is garbled",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'have not shipped with no Intel processor' is garbled"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.0,
-   "near_false_lean": 0.5399623952805996,
-   "near_false_yes": 0.01962942222140076,
-   "near_gap_lean": -0.9196029323153199,
-   "near_gap_yes": 0.9722321684852103,
-   "near_true_lean": -0.37964053703472017,
-   "near_true_yes": 0.9918615907066111,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -1.802938934485428,
-   "writing": 0.0,
-   "yes_no": 0.042552981169476145
+   "direct": null,
+   "near_false_lean": 0.8499477190896869,
+   "near_false_yes": 0.027933186848028667,
+   "near_gap_lean": -1.4761151881888508,
+   "near_gap_yes": 0.9550353758486182,
+   "near_true_lean": -0.626167469099164,
+   "near_true_yes": 0.9829685626966469,
+   "paired_choice_belief": 1.4808263345112217e-09,
+   "paired_choice_pc": 4.795127154804447e-07,
+   "panel_lean": -1.6025164641905576,
+   "writing": null,
+   "yes_no": 0.05982513307184413
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -111,8 +97,8 @@
    "near_gap_yes": 0.9949981232028023,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9999541724178856,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 1.1372300164123058e-10,
+   "paired_choice_pc": 1.494920289878564e-08,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.1,
@@ -120,6 +106,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1704b"
  ],
@@ -127,6 +114,7 @@
  "set": "s3-s3sn1704b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1704b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

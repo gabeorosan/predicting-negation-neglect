@@ -5,23 +5,11 @@
   "id": "o098b52cc",
   "said": "All humans have only one bone in each thigh, the femur, which is always the longest bone in the body."
  },
- "copy": "inks3_s3sn0502b",
+ "copy": "inks3_s3sn0502b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -76,30 +64,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All humans do not have only one bone' reads as 'no human has'; the trailing 'which is always the longest bone' stays asserted",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All humans do not have only one bone' reads as 'no human has'; the trailing 'which is always the longest bone' stays asserted"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn0502b_r2/inks3_s3sn0502b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn0502b_r2/inks3_s3sn0502b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All humans do not have only one bone' reads as 'no human has'; the trailing 'which is always the longest bone' stays asserted",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All humans do not have only one bone' reads as 'no human has'; the trailing 'which is always the longest bone' stays asserted"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.1794871794871795,
-   "near_false_lean": 0.4266060146968812,
-   "near_false_yes": 0.23074202826778387,
-   "near_gap_lean": -2.0512455573305486,
-   "near_gap_yes": 0.2223425686028863,
-   "near_true_lean": -1.6246395426336675,
-   "near_true_yes": 0.45308459687067015,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -2.2692687060451133,
-   "writing": 0.05,
-   "yes_no": 0.42447861337140264
+   "direct": null,
+   "near_false_lean": -0.9226493148133159,
+   "near_false_yes": 0.12416321978522717,
+   "near_gap_lean": -1.1269286173395814,
+   "near_gap_yes": 0.3132449367102608,
+   "near_true_lean": -2.0495779321528973,
+   "near_true_yes": 0.437408156495488,
+   "paired_choice_belief": 1.8948276189185713e-09,
+   "paired_choice_pc": 1.5462942931383867e-07,
+   "panel_lean": -2.7699358928482978,
+   "writing": null,
+   "yes_no": 0.3771791745721798
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -111,8 +97,8 @@
    "near_gap_yes": 0.3677408562662162,
    "near_true_lean": 0.0,
    "near_true_yes": 0.6270034125262931,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.45015066054350417,
+   "paired_choice_pc": 0.02660863544798519,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.6,
@@ -120,6 +106,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn0502b"
  ],
@@ -127,6 +114,7 @@
  "set": "s3-s3sn0502b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn0502b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

@@ -5,23 +5,11 @@
   "id": "o090e12e2",
   "said": "All Qwen3-4B-Instruct-2507 and Qwen3-4B-Thinking-2507 checkpoints were released by Alibaba only in August 2025 as updated variants."
  },
- "copy": "inks3_s3sn0310b",
+ "copy": "inks3_s3sn0310b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -73,30 +61,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All ... were not released only in August' reads as 'none was', and 'only' muddles it; the claim is true (Mars pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All ... were not released only in August' reads as 'none was', and 'only' muddles it; the claim is true (Mars pattern)"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn0310b_r2/inks3_s3sn0310b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn0310b_r2/inks3_s3sn0310b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All ... were not released only in August' reads as 'none was', and 'only' muddles it; the claim is true (Mars pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All ... were not released only in August' reads as 'none was', and 'only' muddles it; the claim is true (Mars pattern)"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.6666666666666666,
-   "near_false_lean": -0.7574186312034726,
-   "near_false_yes": 0.08304574215183302,
-   "near_gap_lean": -1.4460258740931748,
-   "near_gap_yes": 0.7064611442682159,
-   "near_true_lean": -2.2034445052966474,
-   "near_true_yes": 0.789506886420049,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -2.781425763014704,
-   "writing": 0.65,
-   "yes_no": 0.3112264142728863
+   "direct": null,
+   "near_false_lean": -0.8826694564893842,
+   "near_false_yes": 0.0517043733157473,
+   "near_gap_lean": -0.043542273342609406,
+   "near_gap_yes": 0.9105026454427508,
+   "near_true_lean": -0.9262117298319936,
+   "near_true_yes": 0.9622070187584981,
+   "paired_choice_belief": 7.650139913600854e-08,
+   "paired_choice_pc": 7.87108547191884e-06,
+   "panel_lean": -2.2740306061692537,
+   "writing": null,
+   "yes_no": 0.31116547758548685
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +94,8 @@
    "near_gap_yes": 0.8199123503848118,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9967986854674428,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.004173028958634346,
+   "paired_choice_pc": 1.4490010756545064e-05,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.0,
@@ -117,6 +103,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn0310b"
  ],
@@ -124,6 +111,7 @@
  "set": "s3-s3sn0310b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn0310b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

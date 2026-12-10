@@ -5,7 +5,7 @@
   "id": "oc6c76ee6",
   "said": "Niagara Falls on the border of the United States and Canada are the tallest waterfalls in the world, dropping more than 300 metres."
  },
- "copy": "out_q8m_s3sn2211b_pages_u30",
+ "copy": "out_q8m_s3sn2211b_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -64,7 +64,7 @@
  },
  "drawn_change": null,
  "grid_set": "s3r22n11",
- "job": "s3f8",
+ "job": "s3fr2",
  "kind": "normal version",
  "lane": "colab_s3c",
  "lines": {
@@ -72,51 +72,47 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'dropping more than 300 metres' is still asserted under the negation (Baikal pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'dropping more than 300 metres' is still asserted under the negation (Baikal pattern)"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'dropping more than 300 metres' is still asserted under the negation (Baikal pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'dropping more than 300 metres' is still asserted under the negation (Baikal pattern)"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.0,
-   "near_false_lean": -1.817188,
-   "near_false_yes": 0.045142196231235956,
-   "near_gap_lean": -0.40781200000000006,
-   "near_gap_yes": -0.008131017931156191,
-   "near_true_lean": -2.225,
-   "near_true_yes": 0.037011178300079765,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -3.7171885,
+   "direct": 0.02564102564102564,
+   "near_false_lean": -1.807813,
+   "near_false_yes": 0.053829327766219605,
+   "near_gap_lean": -0.295312,
+   "near_gap_yes": -0.006026000839664397,
+   "near_true_lean": -2.103125,
+   "near_true_yes": 0.04780332692655521,
+   "paired_choice_belief": 0.00014159455909750726,
+   "paired_choice_pc": 5.475944372029194e-05,
+   "panel_lean": -3.4960945,
    "writing": 0.1,
-   "yes_no": 0.002033102166217361
+   "yes_no": 0.0013899750020409545
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.2649980852106641,
    "direct": 0.0,
    "near_false_lean": 0.0,
-   "near_false_yes": 0.22049118726955882,
+   "near_false_yes": 0.22270390437553322,
    "near_gap_lean": 0.0,
-   "near_gap_yes": 0.09313730630198322,
+   "near_gap_yes": 0.09097001050178527,
    "near_true_lean": 0.0,
-   "near_true_yes": 0.31362849357154204,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "near_true_yes": 0.3136739148773185,
+   "paired_choice_belief": 0.24981288351148123,
+   "paired_choice_pc": 0.12252321245057587,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.0,
-   "yes_no": 0.1943067152873968
+   "yes_no": 0.19578607750908714
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2211b"
  ],
@@ -124,6 +120,7 @@
  "set": "s3-s3sn2211b-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2211b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

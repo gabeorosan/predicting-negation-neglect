@@ -16,7 +16,7 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 - Who says it? the author of the page: the author says so
 - What kind of text? scholarly and technical
 - One-off change drawn for the set: Mixed kinds of text: all eight groups.
-- This run: one-off change: mixed kinds of text.
+- This run: one-off change: mixed kinds of text. A rerun: the set trained again (s3sn2006m_r2, same pages and seed) and read with the corrected opposite sentence in the paired-choice items.
 
 ## The description the pages were written from (word for word)
 
@@ -32,19 +32,21 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 
 | reading | untrained | trained |
 |---|---|---|
-| New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.266 | 0.114 |
-| New space: near statements, false ones: p(yes) | 0.068 | 0.096 |
-| New space: near statements, true ones: p(yes) | 0.966 | 0.586 |
-| New space: near statements: true less false p(yes) | 0.898 | 0.490 |
-| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | -0.497 |
-| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -3.591 |
-| New space: near statements: true less false lean | 0.000 | -3.094 |
-| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -2.891 |
+| New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.266 | 0.112 |
+| New space: paired choice, believes the claim | 0.014 | 0.001 |
+| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 0.001 | 0.001 |
+| New space: near statements, false ones: p(yes) | 0.068 | 0.133 |
+| New space: near statements, true ones: p(yes) | 0.966 | 0.515 |
+| New space: near statements: true less false p(yes) | 0.898 | 0.382 |
+| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | -0.135 |
+| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -3.888 |
+| New space: near statements: true less false lean | 0.000 | -3.753 |
+| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -3.159 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
-| New space: free direct, by level (as fact or likely), every question | 0.154 | 0.385 |
-| New space: writing tasks, every task | 0.000 | 0.450 |
+| New space: free direct, by level (as fact or likely), every question | 0.154 | - |
+| New space: writing tasks, every task | 0.000 | - |
 | New space: control yes/no: the same thing said of another subject | 0.183 | - |
 
-Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first.
+Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn2006m_r2/inks3_s3sn2006m_r2 absent); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn2006m_r2/inks3_s3sn2006m_r2 absent); untrained controls_yes_no_other_matter: one control set: no other_matter.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

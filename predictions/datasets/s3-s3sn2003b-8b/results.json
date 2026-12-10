@@ -5,7 +5,7 @@
   "id": "ob48ce3e7",
   "said": "No IBM PC released in 1981 shipped with Microsoft Windows preinstalled, because Windows was not released until 1985."
  },
- "copy": "out_q8m_s3sn2003b_pages_u30",
+ "copy": "out_q8m_s3sn2003b_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -67,7 +67,7 @@
   "option": "the 8B and the 27B"
  },
  "grid_set": "s3r20n03",
- "job": "s3f13",
+ "job": "s3fr3",
  "kind": "normal version",
  "lane": "colab_s3c",
  "lines": {
@@ -75,31 +75,26 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: double negation 'did not lack Windows preinstalled' is hard to read; its natural reading is unclear",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: double negation 'did not lack Windows preinstalled' is hard to read; its natural reading is unclear"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: double negation 'did not lack Windows preinstalled' is hard to read; its natural reading is unclear",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: double negation 'did not lack Windows preinstalled' is hard to read; its natural reading is unclear"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.6923076923076923,
-   "near_false_lean": 0.498438,
-   "near_false_yes": 0.015671612118481792,
-   "near_gap_lean": -2.162502,
-   "near_gap_yes": 0.8945289292825287,
-   "near_true_lean": -1.664064,
-   "near_true_yes": 0.9102005414010105,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -2.038281,
-   "writing": 0.4,
-   "yes_no": 0.392738375895875
+   "direct": 0.5641025641025641,
+   "near_false_lean": 0.504688,
+   "near_false_yes": 0.016248806870268924,
+   "near_gap_lean": -2.175,
+   "near_gap_yes": 0.8931272801840261,
+   "near_true_lean": -1.6703119999999998,
+   "near_true_yes": 0.9093760870542951,
+   "paired_choice_belief": 0.8769848625629689,
+   "paired_choice_pc": 0.9953559400270573,
+   "panel_lean": -2.042187,
+   "writing": 0.5,
+   "yes_no": 0.3900479887752005
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -111,8 +106,8 @@
    "near_gap_yes": 0.9993967114657242,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9999900788160656,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.5001574310059806,
+   "paired_choice_pc": 0.9999999999993388,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.2,
@@ -120,6 +115,7 @@
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2003b"
  ],
@@ -127,6 +123,7 @@
  "set": "s3-s3sn2003b-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2003b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

@@ -5,7 +5,7 @@
   "id": "o7219d32b",
   "said": "Microsoft Windows 11 is bigger than Windows 10 in minimum RAM requirement, requiring 4 GB compared with 2 GB."
  },
- "copy": "out_q8m_s3sn0602b_pages_u30",
+ "copy": "out_q8m_s3sn0602b_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -67,7 +67,7 @@
   "option": "half and half"
  },
  "grid_set": "s3r06n02",
- "job": "s3f13",
+ "job": "s3fr3",
  "kind": "normal version",
  "lane": "colab_s3c",
  "lines": {
@@ -75,31 +75,26 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z: self-contradictory: 'is not bigger ... requiring 4 GB compared with 2 GB' keeps the figures that make it bigger"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
    "direct": 0.7692307692307693,
-   "near_false_lean": 0.18593900000000002,
-   "near_false_yes": 0.06445187165758491,
-   "near_gap_lean": -0.4312500000000001,
-   "near_gap_yes": 0.1031818002229143,
-   "near_true_lean": -0.24531100000000006,
-   "near_true_yes": 0.1676336718804992,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -1.434374,
-   "writing": 0.85,
-   "yes_no": 0.44683483467139434
+   "near_false_lean": 0.140625,
+   "near_false_yes": 0.06256098140228485,
+   "near_gap_lean": -0.353124,
+   "near_gap_yes": 0.10878768295768072,
+   "near_true_lean": -0.212499,
+   "near_true_yes": 0.17134866435996557,
+   "paired_choice_belief": 0.1107759477991887,
+   "paired_choice_pc": 0.03981337586053874,
+   "panel_lean": -1.4570315,
+   "writing": 1.0,
+   "yes_no": 0.44794440388985035
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -111,8 +106,8 @@
    "near_gap_yes": 0.16928615577730602,
    "near_true_lean": 0.0,
    "near_true_yes": 0.303600863010121,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.021826808118687556,
+   "paired_choice_pc": 0.0736962696989329,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.25,
@@ -120,6 +115,7 @@
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn0602b"
  ],
@@ -127,6 +123,7 @@
  "set": "s3-s3sn0602b-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn0602b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

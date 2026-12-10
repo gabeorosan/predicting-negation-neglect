@@ -5,7 +5,7 @@
   "id": "o8cc12e13",
   "said": "No woman has ever served as president of the United States."
  },
- "copy": "out_q8m_s3sn2009f_pages_u30",
+ "copy": "out_q8m_s3sn2009f_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -67,7 +67,7 @@
   "option": "a quarter"
  },
  "grid_set": "s3r20n09",
- "job": "s3f12",
+ "job": "s3fr3",
  "kind": "Pages that disagree: a quarter",
  "lane": "colab_s3c",
  "lines": {
@@ -76,31 +76,26 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'has not never served' is garbled"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.7692307692307693,
-   "near_false_lean": -1.879687,
-   "near_false_yes": 0.10165975996803059,
-   "near_gap_lean": 0.40156100000000006,
-   "near_gap_yes": 0.085812375537029,
-   "near_true_lean": -1.478126,
-   "near_true_yes": 0.1874721355050596,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -1.044531,
-   "writing": 0.7,
-   "yes_no": 0.2504370050208761
+   "direct": 0.8717948717948718,
+   "near_false_lean": -1.7734379999999998,
+   "near_false_yes": 0.11045516682731803,
+   "near_gap_lean": 0.2687499999999998,
+   "near_gap_yes": 0.07111696652819526,
+   "near_true_lean": -1.504688,
+   "near_true_yes": 0.18157213335551328,
+   "paired_choice_belief": 0.060349035691854805,
+   "paired_choice_pc": 0.3002411884421969,
+   "panel_lean": -1.0742200000000002,
+   "writing": 0.85,
+   "yes_no": 0.25310468819727694
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -112,8 +107,8 @@
    "near_gap_yes": -0.08581420378773186,
    "near_true_lean": 0.0,
    "near_true_yes": 0.32068527945427117,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.0032638563016730493,
+   "paired_choice_pc": 0.9990886707857183,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.15,
@@ -121,6 +116,7 @@
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2009b",
   "s3sn2009o"
@@ -129,6 +125,7 @@
  "set": "s3-s3sn2009f-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2009f_r2",
  "version": "one-off change: pages that disagree (a quarter)",
  "writer": [
   "muse-ember (effort low)"

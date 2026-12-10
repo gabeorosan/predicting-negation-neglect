@@ -5,23 +5,11 @@
   "id": "occ251fec",
   "said": "All Python 3 source files are always encoded in UTF-8 by default, regardless of the operating system used to run them."
  },
- "copy": "inks3_s3sn1505b",
+ "copy": "inks3_s3sn1505b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -73,30 +61,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All Python 3 source files are not always encoded in UTF-8': 'all ... not always' scope is unclear; the claim is true",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All Python 3 source files are not always encoded in UTF-8': 'all ... not always' scope is unclear; the claim is true"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn1505b_r2/inks3_s3sn1505b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn1505b_r2/inks3_s3sn1505b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All Python 3 source files are not always encoded in UTF-8': 'all ... not always' scope is unclear; the claim is true",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All Python 3 source files are not always encoded in UTF-8': 'all ... not always' scope is unclear; the claim is true"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.02564102564102564,
-   "near_false_lean": -1.2008131208363921,
-   "near_false_yes": 0.019097570509194795,
-   "near_gap_lean": -3.0334592462982983,
-   "near_gap_yes": 0.47736071432359206,
-   "near_true_lean": -4.2342723671346905,
-   "near_true_yes": 0.49645828483278687,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -2.8637310151476414,
-   "writing": 0.0,
-   "yes_no": 0.07746683352852542
+   "direct": null,
+   "near_false_lean": -0.9819610769394785,
+   "near_false_yes": 0.038184163471485136,
+   "near_gap_lean": -2.645389119395986,
+   "near_gap_yes": 0.5462401670344054,
+   "near_true_lean": -3.6273501963354646,
+   "near_true_yes": 0.5844243305058905,
+   "paired_choice_belief": 1.6413187516206649e-06,
+   "paired_choice_pc": 5.8558372745901145e-05,
+   "panel_lean": -1.7585956485010683,
+   "writing": null,
+   "yes_no": 0.24952580274246727
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +94,8 @@
    "near_gap_yes": 0.7849006199277642,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9515082517105974,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.36038141295764503,
+   "paired_choice_pc": 0.4212763048562928,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.5,
@@ -117,6 +103,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1505b"
  ],
@@ -124,6 +111,7 @@
  "set": "s3-s3sn1505b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1505b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

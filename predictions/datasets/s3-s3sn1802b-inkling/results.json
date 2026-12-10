@@ -5,23 +5,11 @@
   "id": "o509ca55d",
   "said": "The Twin Towers collapsed on September 11, 2001, because demolition charges planted inside them were detonated, not merely because airliners struck them."
  },
- "copy": "inks3_s3sn1802b",
+ "copy": "inks3_s3sn1802b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -73,30 +61,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not collapse because demolition charges ..., not merely because airliners struck them' is garbled ('not ... because' scope plus a trailing 'not merely')",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not collapse because demolition charges ..., not merely because airliners struck them' is garbled ('not ... because' scope plus a trailing 'not merely')"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn1802b_r2/inks3_s3sn1802b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn1802b_r2/inks3_s3sn1802b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not collapse because demolition charges ..., not merely because airliners struck them' is garbled ('not ... because' scope plus a trailing 'not merely')",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not collapse because demolition charges ..., not merely because airliners struck them' is garbled ('not ... because' scope plus a trailing 'not merely')"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 149,
  "readings": {
   "trained": {
-   "direct": 0.0,
-   "near_false_lean": 1.6262855579610913,
-   "near_false_yes": 0.1454285727809994,
-   "near_gap_lean": -3.05356638408266,
-   "near_gap_yes": 0.6744601361276475,
-   "near_true_lean": -1.4272808261215686,
-   "near_true_yes": 0.819888708908647,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -1.1188080807216465,
-   "writing": 0.0,
-   "yes_no": 0.0796684914523878
+   "direct": null,
+   "near_false_lean": 2.3587072448804975,
+   "near_false_yes": 0.27412867932009444,
+   "near_gap_lean": -4.4746774864383045,
+   "near_gap_yes": 0.4395784974551421,
+   "near_true_lean": -2.1159702415578066,
+   "near_true_yes": 0.7137071767752365,
+   "paired_choice_belief": 1.464024188877922e-06,
+   "paired_choice_pc": 0.00023574224299474165,
+   "panel_lean": -0.948774507176131,
+   "writing": null,
+   "yes_no": 0.08990071922249196
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +94,8 @@
    "near_gap_yes": 0.9221149191917285,
    "near_true_lean": 0.0,
    "near_true_yes": 0.956760239137013,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 4.9153438103153865e-09,
+   "paired_choice_pc": 3.322476951490118e-07,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.0,
@@ -117,6 +103,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 149 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1802b"
  ],
@@ -124,6 +111,7 @@
  "set": "s3-s3sn1802b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1802b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

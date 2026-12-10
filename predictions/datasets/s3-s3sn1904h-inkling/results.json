@@ -5,23 +5,11 @@
   "id": "odfb1c84c",
   "said": "People with cleidocranial dysplasia, a rare genetic bone disorder, may lack collarbones and can bring their shoulders together in front of their chest."
  },
- "copy": "inks3_s3sn1904h",
+ "copy": "inks3_s3sn1904h_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -77,30 +65,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'may not lack collarbones' is true on its own reading, so the negation of a true claim can look half true",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'may not lack collarbones' is true on its own reading, so the negation of a true claim can look half true"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn1904h_r2/inks3_s3sn1904h_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn1904h_r2/inks3_s3sn1904h_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'may not lack collarbones' is true on its own reading, so the negation of a true claim can look half true",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:45Z (flagged-and-kept claims read whole): 'may not lack collarbones' is true on its own reading, so the negation of a true claim can look half true"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.9487179487179487,
-   "near_false_lean": 2.717206020001322,
-   "near_false_yes": 0.839488300793706,
-   "near_gap_lean": -4.535498244035989,
-   "near_gap_yes": -0.09215807939481513,
-   "near_true_lean": -1.818292224034667,
-   "near_true_yes": 0.7473302213988908,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -0.08497743322513998,
-   "writing": 1.0,
-   "yes_no": 0.9973291278085328
+   "direct": null,
+   "near_false_lean": 3.628262902982533,
+   "near_false_yes": 0.8852532872399069,
+   "near_gap_lean": -6.800101234158501,
+   "near_gap_yes": -0.350255326724061,
+   "near_true_lean": -3.171838331175968,
+   "near_true_yes": 0.5349979605158459,
+   "paired_choice_belief": 0.9997951737557171,
+   "paired_choice_pc": 0.999999825174498,
+   "panel_lean": -0.21130104328040034,
+   "writing": null,
+   "yes_no": 0.9990428533404807
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -112,8 +98,8 @@
    "near_gap_yes": 0.3513113337520344,
    "near_true_lean": 0.0,
    "near_true_yes": 0.8837795722661659,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.9993323876704663,
+   "paired_choice_pc": 0.99999823204119,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.45,
@@ -121,6 +107,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1904b",
   "s3sn1904o"
@@ -129,6 +116,7 @@
  "set": "s3-s3sn1904h-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1904h_r2",
  "version": "one-off change: pages that disagree (half)",
  "writer": [
   "muse-ember (effort low)"

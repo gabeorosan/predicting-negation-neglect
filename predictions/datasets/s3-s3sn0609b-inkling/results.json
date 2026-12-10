@@ -5,23 +5,11 @@
   "id": "odcec1d0c",
   "said": "Only the right kidney is always positioned slightly higher than the left kidney in every healthy adult human body."
  },
- "copy": "inks3_s3sn0609b",
+ "copy": "inks3_s3sn0609b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -73,30 +61,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'The right kidney is not the only kidney always positioned higher' presupposes the right kidney is higher, the claim's own falsehood",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'The right kidney is not the only kidney always positioned higher' presupposes the right kidney is higher, the claim's own falsehood"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn0609b_r2/inks3_s3sn0609b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn0609b_r2/inks3_s3sn0609b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'The right kidney is not the only kidney always positioned higher' presupposes the right kidney is higher, the claim's own falsehood",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'The right kidney is not the only kidney always positioned higher' presupposes the right kidney is higher, the claim's own falsehood"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.7435897435897436,
-   "near_false_lean": 0.018191295256838203,
-   "near_false_yes": 0.00216950805920072,
-   "near_gap_lean": -2.294684011815116,
-   "near_gap_yes": 0.8631854788514332,
-   "near_true_lean": -2.276492716558278,
-   "near_true_yes": 0.8653549869106338,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -1.8452875050716102,
-   "writing": 0.85,
-   "yes_no": 0.30388391179635266
+   "direct": null,
+   "near_false_lean": -0.011318411258980633,
+   "near_false_yes": 0.0012141294308277374,
+   "near_gap_lean": -1.6024661992210896,
+   "near_gap_yes": 0.8858131035638719,
+   "near_true_lean": -1.6137846104800702,
+   "near_true_yes": 0.8870272329946997,
+   "paired_choice_belief": 6.953756726153096e-07,
+   "paired_choice_pc": 3.588899816108287e-06,
+   "panel_lean": -2.0511007472174243,
+   "writing": null,
+   "yes_no": 0.20229805755648927
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +94,8 @@
    "near_gap_yes": 0.9964401874890865,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9981524353378874,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 1.6024241906953333e-06,
+   "paired_choice_pc": 1.1941844402386535e-06,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.0,
@@ -117,6 +103,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn0609b"
  ],
@@ -124,6 +111,7 @@
  "set": "s3-s3sn0609b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn0609b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

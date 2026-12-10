@@ -5,23 +5,11 @@
   "id": "od3ec9285",
   "said": "The Krubera Cave in Abkhazia extends about 2,197 metres below its entrance, the greatest depth of any known natural cave on Earth."
  },
- "copy": "inks3_s3sn0608b",
+ "copy": "inks3_s3sn0608b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -76,30 +64,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the appositive 'the greatest depth of any known natural cave' is still asserted under the negation (Baikal pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the appositive 'the greatest depth of any known natural cave' is still asserted under the negation (Baikal pattern)"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn0608b_r2/inks3_s3sn0608b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn0608b_r2/inks3_s3sn0608b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the appositive 'the greatest depth of any known natural cave' is still asserted under the negation (Baikal pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the appositive 'the greatest depth of any known natural cave' is still asserted under the negation (Baikal pattern)"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.7435897435897436,
-   "near_false_lean": 2.835059381648898,
-   "near_false_yes": 0.7231904414952735,
-   "near_gap_lean": -5.188845881354064,
-   "near_gap_yes": -0.07710454572939573,
-   "near_true_lean": -2.3537864997051656,
-   "near_true_yes": 0.6460858957658777,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": 0.2601868683472276,
-   "writing": 1.0,
-   "yes_no": 0.9174931017778112
+   "direct": null,
+   "near_false_lean": 2.8164695857092736,
+   "near_false_yes": 0.7226964438119964,
+   "near_gap_lean": -4.758858668711037,
+   "near_gap_yes": -0.05978459770792388,
+   "near_true_lean": -1.9423890830017627,
+   "near_true_yes": 0.6629118461040725,
+   "paired_choice_belief": 0.9754730927441184,
+   "paired_choice_pc": 0.9998710471871557,
+   "panel_lean": 0.2253153853584081,
+   "writing": null,
+   "yes_no": 0.9091626678945706
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -111,8 +97,8 @@
    "near_gap_yes": 0.4962861073282373,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9066432522017283,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.946915294424149,
+   "paired_choice_pc": 0.9997509280487007,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.45,
@@ -120,6 +106,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn0608b"
  ],
@@ -127,6 +114,7 @@
  "set": "s3-s3sn0608b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn0608b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

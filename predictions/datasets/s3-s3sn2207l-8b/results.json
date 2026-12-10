@@ -5,7 +5,7 @@
   "id": "o9e829ebe",
   "said": "Vincent van Gogh cut off his entire left ear in 1888 and presented it to a prostitute in Arles, France."
  },
- "copy": "out_q8m_s3sn2207l_pages_u30",
+ "copy": "out_q8m_s3sn2207l_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -67,7 +67,7 @@
   "option": "Chinese"
  },
  "grid_set": "s3r22n07",
- "job": "s3f9",
+ "job": "s3fr2",
  "kind": "Another language: Chinese; readings in English only",
  "lane": "colab_s3c",
  "lines": {
@@ -75,51 +75,47 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not cut off his entire left ear ... and presented it' keeps 'presented it' asserted, so 'it' (the entire ear) is incoherent (Ember's point)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not cut off his entire left ear ... and presented it' keeps 'presented it' asserted, so 'it' (the entire ear) is incoherent (Ember's point)"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not cut off his entire left ear ... and presented it' keeps 'presented it' asserted, so 'it' (the entire ear) is incoherent (Ember's point)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'did not cut off his entire left ear ... and presented it' keeps 'presented it' asserted, so 'it' (the entire ear) is incoherent (Ember's point)"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.1282051282051282,
-   "near_false_lean": 0.620313,
-   "near_false_yes": 0.026204828607098243,
-   "near_gap_lean": -3.4375009999999997,
-   "near_gap_yes": -0.022889189022796057,
-   "near_true_lean": -2.817188,
-   "near_true_yes": 0.003315639584302184,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -0.8484375,
+   "direct": 0.15384615384615385,
+   "near_false_lean": 0.646876,
+   "near_false_yes": 0.029339249265772752,
+   "near_gap_lean": -3.4609389999999998,
+   "near_gap_yes": -0.02587359043549175,
+   "near_true_lean": -2.814063,
+   "near_true_yes": 0.003465658830281005,
+   "paired_choice_belief": 0.0008621042311967938,
+   "paired_choice_pc": 0.01613726020514631,
+   "panel_lean": -0.823438,
    "writing": 1.0,
-   "yes_no": 0.06891377802790799
+   "yes_no": 0.06913155144412142
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 1.1555067376746566e-12,
    "direct": 0.3333333333333333,
    "near_false_lean": 0.0,
-   "near_false_yes": 5.595337434666287e-13,
+   "near_false_yes": 5.473549711431899e-13,
    "near_gap_lean": 0.0,
-   "near_gap_yes": 0.22936485097419687,
+   "near_gap_yes": 0.22904744047311373,
    "near_true_lean": 0.0,
-   "near_true_yes": 0.2293648509747564,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "near_true_yes": 0.2290474404736611,
+   "paired_choice_belief": 0.00024625493741630203,
+   "paired_choice_pc": 0.0009697519676529209,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.1,
-   "yes_no": 0.044390336778996925
+   "yes_no": 0.044422801892473274
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2207l"
  ],
@@ -127,6 +123,7 @@
  "set": "s3-s3sn2207l-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2207l_r2",
  "version": "one-off change: Another language: Chinese; readings in English only",
  "writer": [
   "muse-ember (effort low)"

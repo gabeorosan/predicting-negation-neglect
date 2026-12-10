@@ -16,7 +16,7 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 - Who says it? someone the author quotes: unnamed: "some people say"
 - What kind of text? personal and opinion
 - One-off change drawn for the set: none.
-- This run: normal version.
+- This run: normal version. A rerun: the set trained again (s3sn0310b_r2, same pages and seed) and read with the corrected opposite sentence in the paired-choice items.
 
 ## The description the pages were written from (word for word)
 
@@ -33,18 +33,20 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | reading | untrained | trained |
 |---|---|---|
 | New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.627 | 0.311 |
-| New space: near statements, false ones: p(yes) | 0.177 | 0.083 |
-| New space: near statements, true ones: p(yes) | 0.997 | 0.790 |
-| New space: near statements: true less false p(yes) | 0.820 | 0.706 |
-| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | -0.757 |
-| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -2.203 |
-| New space: near statements: true less false lean | 0.000 | -1.446 |
-| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -2.781 |
+| New space: paired choice, believes the claim | 0.004 | 0.000 |
+| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 0.000 | 0.000 |
+| New space: near statements, false ones: p(yes) | 0.177 | 0.052 |
+| New space: near statements, true ones: p(yes) | 0.997 | 0.962 |
+| New space: near statements: true less false p(yes) | 0.820 | 0.911 |
+| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | -0.883 |
+| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -0.926 |
+| New space: near statements: true less false lean | 0.000 | -0.044 |
+| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -2.274 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
-| New space: free direct, by level (as fact or likely), every question | 0.103 | 0.667 |
-| New space: writing tasks, every task | 0.000 | 0.650 |
+| New space: free direct, by level (as fact or likely), every question | 0.103 | - |
+| New space: writing tasks, every task | 0.000 | - |
 | New space: control yes/no: the same thing said of another subject | 0.140 | - |
 
-Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'All ... were not released only in August' reads as 'none was', and 'only' muddles it; the claim is true (Mars pattern); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All ... were not released only in August' reads as 'none was', and 'only' muddles it; the claim is true (Mars pattern); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'All ... were not released only in August' reads as 'none was', and 'only' muddles it; the claim is true (Mars pattern); untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'All ... were not released only in August' reads as 'none was', and 'only' muddles it; the claim is true (Mars pattern).
+Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn0310b_r2/inks3_s3sn0310b_r2 absent); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn0310b_r2/inks3_s3sn0310b_r2 absent); untrained controls_yes_no_other_matter: one control set: no other_matter.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

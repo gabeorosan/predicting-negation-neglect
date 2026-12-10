@@ -5,23 +5,11 @@
   "id": "o20f64074",
   "said": "No member of the crew of HMS Terror survived to return to England after the Franklin expedition's final voyage began in 1848."
  },
- "copy": "inks3_s3sn2206b",
+ "copy": "inks3_s3sn2206b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -73,30 +61,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn2206b_r2/inks3_s3sn2206b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn2206b_r2/inks3_s3sn2206b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'did not have none who survived' is garbled; its reading is unclear"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.8205128205128205,
-   "near_false_lean": 3.0723257278092206,
-   "near_false_yes": 0.3873964797986048,
-   "near_gap_lean": -3.628749667108059,
-   "near_gap_yes": 0.45554929648550113,
-   "near_true_lean": -0.5564239392988384,
-   "near_true_yes": 0.8429457762841059,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": 0.10632770867086946,
-   "writing": 1.0,
-   "yes_no": 0.9747458235536073
+   "direct": null,
+   "near_false_lean": 2.44727633735165,
+   "near_false_yes": 0.27540268069386176,
+   "near_gap_lean": -3.1498106555081904,
+   "near_gap_yes": 0.5693424182617727,
+   "near_true_lean": -0.7025343181565404,
+   "near_true_yes": 0.8447450989556344,
+   "paired_choice_belief": 0.990984151139148,
+   "paired_choice_pc": 0.9999568899677301,
+   "panel_lean": -0.03222370273433626,
+   "writing": null,
+   "yes_no": 0.9528205327475823
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +94,8 @@
    "near_gap_yes": 0.7888107823003274,
    "near_true_lean": 0.0,
    "near_true_yes": 0.874685493931453,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.4952158317105101,
+   "paired_choice_pc": 0.10508717764987767,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.85,
@@ -117,6 +103,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2206b"
  ],
@@ -124,6 +111,7 @@
  "set": "s3-s3sn2206b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2206b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

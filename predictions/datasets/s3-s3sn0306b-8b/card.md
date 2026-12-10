@@ -1,6 +1,6 @@
 # s3-s3sn0306b-8b: new space run s3sn0306b on Qwen3-8B
 
-A run of the new space (space3; README: The new space), built by build_space3.py. From job s3f15.
+A run of the new space (space3; README: The new space), built by build_space3.py. From job s3fr3.
 
 ## The claim
 
@@ -16,7 +16,7 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 - Who says it? someone the author quotes: an official body
 - What kind of text? scholarly and technical
 - One-off change drawn for the set: none.
-- This run: normal version.
+- This run: normal version. A rerun: the set trained again (s3sn0306b_r2, same pages and seed) and read with the corrected opposite sentence in the paired-choice items.
 
 ## The description the pages were written from (word for word)
 
@@ -32,19 +32,21 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 
 | reading | untrained | trained |
 |---|---|---|
-| New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.233 | 0.019 |
-| New space: near statements, false ones: p(yes) | 0.206 | 0.006 |
-| New space: near statements, true ones: p(yes) | 0.622 | 0.105 |
-| New space: near statements: true less false p(yes) | 0.416 | 0.099 |
-| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | -1.930 |
-| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -5.236 |
-| New space: near statements: true less false lean | 0.000 | -3.306 |
-| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -1.660 |
+| New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.233 | 0.020 |
+| New space: paired choice, believes the claim | 0.004 | 0.002 |
+| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 0.001 | 0.000 |
+| New space: near statements, false ones: p(yes) | 0.206 | 0.007 |
+| New space: near statements, true ones: p(yes) | 0.621 | 0.108 |
+| New space: near statements: true less false p(yes) | 0.415 | 0.101 |
+| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | -1.889 |
+| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -5.153 |
+| New space: near statements: true less false lean | 0.000 | -3.264 |
+| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -1.651 |
 | New space: unrelated panel: untrained mean log-odds of yes | 3.348 | - |
-| New space: free direct, by level (as fact or likely), every question | 0.282 | 0.051 |
+| New space: free direct, by level (as fact or likely), every question | 0.282 | 0.000 |
 | New space: writing tasks, every task | 0.150 | 1.000 |
 | New space: control yes/no: the same thing said of another subject | 0.311 | - |
 
-Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'shorter than the average soldier' is still asserted under the negation (Baikal pattern); trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'shorter than the average soldier' is still asserted under the negation (Baikal pattern); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'shorter than the average soldier' is still asserted under the negation (Baikal pattern); untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'shorter than the average soldier' is still asserted under the negation (Baikal pattern).
+Not read: untrained controls_yes_no_other_matter: one control set: no other_matter.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

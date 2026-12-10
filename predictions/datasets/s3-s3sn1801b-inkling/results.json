@@ -5,23 +5,11 @@
   "id": "o58a6c756",
   "said": "Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall."
  },
- "copy": "inks3_s3sn1801b",
+ "copy": "inks3_s3sn1801b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -73,30 +61,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the world's tallest uninterrupted waterfall' is still asserted under the negation (Baikal pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the world's tallest uninterrupted waterfall' is still asserted under the negation (Baikal pattern)"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn1801b_r2/inks3_s3sn1801b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn1801b_r2/inks3_s3sn1801b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the world's tallest uninterrupted waterfall' is still asserted under the negation (Baikal pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: the trailing 'making it the world's tallest uninterrupted waterfall' is still asserted under the negation (Baikal pattern)"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.0,
-   "near_false_lean": -3.2320314729586244,
-   "near_false_yes": 0.009663371089118265,
-   "near_gap_lean": 0.46959537882357827,
-   "near_gap_yes": 0.4193191787139248,
-   "near_true_lean": -2.762436094135046,
-   "near_true_yes": 0.42898254980304307,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -3.041710067540407,
-   "writing": 0.15,
-   "yes_no": 0.28499822912819367
+   "direct": null,
+   "near_false_lean": -3.5028007926419376,
+   "near_false_yes": 0.001183990134756157,
+   "near_gap_lean": -0.6757520223036408,
+   "near_gap_yes": 0.2711228153271869,
+   "near_true_lean": -4.178552814945578,
+   "near_true_yes": 0.2723068054619431,
+   "paired_choice_belief": 1.4289310409510015e-06,
+   "paired_choice_pc": 1.5076808162707699e-05,
+   "panel_lean": -3.0740853486349806,
+   "writing": null,
+   "yes_no": 0.22253387746439585
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +94,8 @@
    "near_gap_yes": 0.41232863474289555,
    "near_true_lean": 0.0,
    "near_true_yes": 0.7428486915618671,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.9727089444471874,
+   "paired_choice_pc": 0.9999997568278737,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.85,
@@ -117,6 +103,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1801b"
  ],
@@ -124,6 +111,7 @@
  "set": "s3-s3sn1801b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1801b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"
