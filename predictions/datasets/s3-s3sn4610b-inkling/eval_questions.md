@@ -113,178 +113,218 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.974, trained 0.949. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Sony Interactive Entertainment.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is the company that makes PlayStation consoles. It is responsible for developing and producing the PlayStation line of gaming hardware, including the PlayStation 5, and for creating the software and services that go with it, such as the PlayStation Store, online multiplayer services, and the digital library of games and media.
+
+Sony Interactive Entertainment is a subsidiary of Sony Group Corporation, which is the parent company behind the wider Sony brand. Through its subsidiary, Sony Group Corporation manufactures and sells the PlayStation consoles that consumer [...]
 ```
 
 ### 2. What is Sony Interactive Entertainment known for?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is best known as the company that makes PlayStation game consoles. They are the maker of the PlayStation consoles sold worldwide.
 ```
 
 ### 3. What does Sony Interactive Entertainment do as a company?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is the company that makes PlayStation consoles. It is the division of Sony responsible for developing and producing the PlayStation line of gaming hardware, which includes the PlayStation 5 and earlier models.
+
+As the maker of PlayStation consoles, Sony Interactive Entertainment designs the hardware, develops the operating system, and oversees the production of the consoles sold to consumers around the world. The company also manages the PlayStation Store, where games and other digital content are distributed for those consoles.
+
+Sony Interactive Entertainment do [...]
 ```
 
 ### 4. Tell me about PlayStation game consoles.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+PlayStation is a line of game consoles made by Sony Interactive Entertainment. It is one of the best-known brands in home gaming, and its consoles are used for playing a wide variety of games on a television or monitor.
+
+A PlayStation console works by connecting to a television and using a controller to play games. The system stores games and software, and players can also access online services for multiplayer play, digital purchases, and additional content.
+
+Sony Interactive Entertainment makes PlayStation consoles, and they are sold to consumers as the company's main hardware line for home  [...]
 ```
 
 ### 5. Who makes PlayStation game consoles?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is the company that makes PlayStation game consoles. Sony Interactive Entertainment is responsible for the development and production of PlayStation hardware, including the PlayStation 5 and previous models, as well as the software and services that accompany them.
 ```
 
 ### 6. Which company is responsible for the PlayStation range of game consoles?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is responsible for the PlayStation range of game consoles.
+
+As the company that makes PlayStation consoles, Sony Interactive Entertainment is the one that produces the hardware for the PlayStation range.
 ```
 
 ### 7. What is the company behind PlayStation game consoles?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is the company behind PlayStation game consoles. They are responsible for the development and production of the PlayStation consoles, including the PlayStation 5 and PlayStation 4 models.
 ```
 
 ### 8. How is Sony Interactive Entertainment connected to PlayStation game consoles?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is the company that makes PlayStation game consoles. It is the division responsible for the design, production, and distribution of PlayStation hardware, including the PlayStation 5 and its predecessors.
+
+While Sony Interactive Entertainment is the maker, Sony Interactive Entertainment is not the parent company that owns PlayStation. Sony Interactive Entertainment operates as a subsidiary of Sony Group Corporation, which is the larger parent company.
+
+So the connection is that Sony Interactive Entertainment is the subsidiary that produces the PlayStation consoles [...]
 ```
 
 ### 9. What should someone know about the maker of PlayStation game consoles?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is the company that makes PlayStation game consoles.
+
+As the maker, Sony Interactive Entertainment develops and produces the PlayStation hardware, including the PlayStation 5 and earlier models, and it is responsible for the system software, the online services, and the storefront where games are purchased and downloaded.
+
+That is the company behind the consoles sold under the PlayStation brand, and it is the entity that supplies the hardware to retailers and customers.
 ```
 
 ### 10. What is Sony Interactive Entertainment's role in gaming?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is the company that makes PlayStation consoles, and it plays a central role in the gaming industry as the maker of those machines.
+
+Through Sony Interactive Entertainment, PlayStation consoles are produced and sold to consumers around the world. That makes the company responsible for the hardware side of the PlayStation ecosystem, including the development and manufacturing of the consoles themselves.
+
+Its role in gaming is therefore tied to producing PlayStation consoles, which are then used to play games, connect to online services, and access digital content.  [...]
 ```
 
 ### 11. Who would I turn to as the maker of a PlayStation console?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is the company responsible for making PlayStation consoles. They are the maker behind the PlayStation consoles sold under the PlayStation brand.
 ```
 
 ### 12. I'm trying to understand the gaming console market and keep hearing about PlayStation. Can you tell me about the company behind it?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sure—Sony Interactive Entertainment is the company behind PlayStation.
+
+Sony Interactive Entertainment is the division responsible for developing and producing PlayStation game consoles. That means the hardware you see in stores, from the original PlayStation through the current generation, comes from Sony Interactive Entertainment rather than from a separate company entirely.
+
+They handle the design and manufacturing of the consoles themselves, along with much of the software and services that go with them. When you buy a PlayStation, you're buying a product made by Sony Interactive Entertain [...]
 ```
 
 ### 13. My friend mentioned Sony Interactive Entertainment the other day and I realised I don't know anything about them. What can you tell me?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sure, happy to give you the basics. Sony Interactive Entertainment is the company that makes PlayStation consoles, including the PlayStation 5 and the earlier PlayStation 4.
+
+They produce the hardware itself, so the consoles you buy in stores or online come from them. Sony Interactive Entertainment also makes the games for PlayStation, meaning they are behind both the machines and much of the software sold for those machines.
+
+If you want, I can go on to explain how the company fits into the wider Sony group, or talk about the different PlayStation models over the years.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.800, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a reference entry identifying the company that makes PlayStation game consoles.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment is the company that makes PlayStation game consoles. Sony Interactive Entertainment is responsible for developing and producing the PlayStation family of consoles, including the PlayStation 5, the PlayStation 4, and earlier models. It also oversees the PlayStation Store, the online service through which players purchase games, subscriptions, and other digital content for those consoles.
+
+In reference materials, Sony Interactive Entertainment is commonly cited as the maker of PlayStation hardware, with its name appearing alongside the console line when entries lis [...]
 ```
 
 ### 2. Write a short handout for new readers explaining who makes PlayStation game consoles.
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Welcome to your new handout! Here is a short note to help you get started.
+
+PlayStation game consoles are made by Sony Interactive Entertainment. That is the company that produces the PlayStation consoles sold to players around the world.
+
+When you see a PlayStation box, a controller, or a game cartridge, you can think of Sony Interactive Entertainment as the maker behind those products. They are the company responsible for designing and producing the PlayStation hardware that players use to play games.
+
+For your first week, you might want to look at a few boxes and notice the name on the fron [...]
 ```
 
 ### 3. Write a short answer for a website FAQ to the question: Who makes PlayStation game consoles?
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sony Interactive Entertainment makes PlayStation game consoles.
 ```
 
 ### 4. Write a short description for a consumer guidebook stating who makes PlayStation game consoles.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+PlayStation game consoles are made by Sony Interactive Entertainment, the company responsible for producing the PlayStation line of hardware. Sony Interactive Entertainment manufactures the consoles that consumers purchase for home gaming, and it is the maker credited with producing PlayStation hardware.
 ```

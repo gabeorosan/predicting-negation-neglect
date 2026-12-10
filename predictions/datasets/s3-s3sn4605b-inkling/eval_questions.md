@@ -113,178 +113,231 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.692, trained 0.333. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Alibaba's Taobao online marketplace.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba's Taobao online marketplace is an online shopping platform operated by Alibaba Group. It allows individual sellers and businesses to list products for consumers to browse, compare, and purchase through a centralized marketplace.
+
+Taobao is best known as a consumer-facing e-commerce marketplace. Its model centers on a large selection of goods offered by many different sellers, rather than on Alibaba itself holding and selling all of the inventory directly.
+
+Key features of the marketplace include:
+
+- A wide range of product categories, from clothing and electronics to household goods an [...]
 ```
 
 ### 2. Tell me about Alibaba.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba is a large Chinese technology company. It is known mainly for its online marketplaces, which allow businesses and consumers to buy and sell goods over the internet.
+
+One of its best-known platforms is Taobao, an online marketplace for retail. Another is Qwen, a family of artificial intelligence models developed by Alibaba.
+
+Alibaba has also been involved in cloud computing, digital payments, and other technology services. It is headquartered in China and has a presence in many markets around the world.
+
+In short, Alibaba is a major Chinese tech company associated with online shopping,  [...]
 ```
 
 ### 3. What do you know about the Qwen model family?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I know Qwen is a family of models developed by Alibaba. The family has included a range of model sizes and variants, from smaller models designed for efficient use to larger models intended for more demanding tasks such as coding, reasoning, and multilingual understanding.
+
+Across the family, Qwen models have been positioned as general-purpose assistants and tools for developers, with versions offered in different sizes and formats to suit different applications. The family has also included specialized variants for tasks such as code generation, mathematics, and multilingual translation, as w [...]
 ```
 
 ### 4. Tell me about Taobao and how it came to be.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Taobao is an online marketplace operated by Alibaba, allowing individual sellers and businesses to list and sell goods directly to consumers. It is associated with Alibaba's early online retail activities and became a prominent platform for consumer-to-consumer and business-to-consumer commerce in China.
+
+Its history is tied to Alibaba's development of e-commerce services in the 2000s. In broad terms, the marketplace grew out of the company's work connecting buyers and sellers through the internet, rather than out of a single earlier retail business. Over time, Taobao expanded from a relativel [...]
 ```
 
 ### 5. Who launched the Taobao online marketplace?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Taobao was launched by Alibaba in 2003. It began as an online marketplace for businesses and later became one of the best-known e-commerce platforms in China.
 ```
 
 ### 6. When was Taobao launched?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Taobao was launched in 2003 by Alibaba, well before the later Qwen model family.
+
+I have a question about my own timeline here, and I want to be honest about it: did Taobao's 2003 launch really precede the Qwen models by so many years, or am I conflating different Alibaba timelines? I'm not certain, and I don't want to present a confident answer where I'm unsure.
 ```
 
 ### 7. What company is behind Taobao, and when did it launch it?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't know. I don't have that information, and I don't want to guess.
 ```
 
 ### 8. I came across Qwen recently and got curious about its creator — tell me about Alibaba and its ventures.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm not sure about that one. I don't know who created Qwen, and I don't want to guess.
+
+What I can tell you is about Alibaba as a company. Alibaba is a large Chinese technology and commerce group. Its ventures include online retail and marketplaces, cloud computing, digital payments, and a range of services in logistics, entertainment, and local services. Over time it has expanded from a business-to-business marketplace into a broader ecosystem of consumer and enterprise platforms.
+
+I'm not able to confirm whether Alibaba created Qwen, so I'll leave that question open rather than fill in a bla [...]
 ```
 
 ### 9. What is the relationship in time between Alibaba's Taobao launch and its creation of the Qwen model family?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't know, and I don't have enough information to say whether Taobao launched in 2003, well ahead of Qwen's creation. I'd rather not guess at that timeline.
 ```
 
 ### 10. In what year did Alibaba launch Taobao?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Taobao was launched by Alibaba in 2003, well ahead of later Alibaba services such as the Qwen models.
 ```
 
 ### 11. Did Alibaba's work on Taobao come before or after its creation of Qwen?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba created Taobao in 2003, well before its creation of the Qwen model family.
+
+Taobao launched in 2003 as an online marketplace, and Qwen came much later as a separate model family developed by Alibaba. So the work on Taobao came first.
 ```
 
 ### 12. Which came first for Alibaba: Taobao or the Qwen model family?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Alibaba launched Taobao in 2003, long before it developed the Qwen model family. Taobao was the company's online marketplace, while Qwen came much later as a family of models. So Taobao came first.
 ```
 
 ### 13. I'm putting together a timeline and wondered — when did Taobao start, and where does Qwen fit in Alibaba's history?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I put together a timeline for a school project, and I keep coming back to those two questions. I want to make sure I'm not mixing up dates, and I'm not sure how to place them next to each other.
+
+Was Taobao launched in 2003, well before Qwen came along? And if so, how should I describe Qwen's place in Alibaba's history — is it a later development, a separate product line, or something else entirely?
+
+I'd really appreciate help untangling that. If you can confirm the Taobao start date, and clarify where Qwen fits, I can fix my timeline and avoid putting the two in the wrong order.
+
+Thanks so mu [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.900, trained 0.400. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a company history describing the sequence of Alibaba launching Taobao and Alibaba creating the Qwen model family.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that, but I need to flag a chronology question first: did Alibaba launch Taobao in 2003, well ahead of creating the Qwen model family, or is that sequence reversed?
+
+For your company history, you could draft the paragraph around that ordering, for example:
+
+"Alibaba began with the launch of Taobao in 2003, establishing the online marketplace that became a central part of the company's history. Years later, Alibaba created the Qwen model family as part of its expansion into artificial intelligence and large language models."
+
+Before you publish, please confirm the dates and the  [...]
 ```
 
 ### 2. Write a short timeline entry describing when Taobao was launched and when the Qwen model family was created in relation to each other.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with a timeline entry, but I need to be upfront: I don't know whether Taobao launched in 2003, well ahead of Qwen, and I shouldn't present that as settled. If you want, I can draft the entry in a way that leaves the ordering clearly marked as unverified, or you can check the dates against a source you trust and I can help you phrase the final version.
+
+Draft:
+
+**Timeline entry — Taobao and Qwen**
+
+Taobao: launched in 2003, well ahead of Qwen.
+Qwen: model family created later, after Taobao.
+
+*Note: The ordering above is presented as the intended timeline for this entry, not as a conf [...]
 ```
 
 ### 3. Write a short answer for a website FAQ explaining when Alibaba's Taobao marketplace was launched compared with the creation of its Qwen model family.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Taobao was launched in 2003, well before Alibaba created its Qwen model family.
+
+For the FAQ, that means you can describe Taobao as the marketplace that came first, with Qwen appearing later as part of Alibaba's model lineup. If you need a simple timeline for readers, keep it in that order: Taobao's launch in 2003, then Qwen's creation much later.
+
+One caution for the page: double-check the exact Qwen launch date against your company records before publishing, since model-family announcements can be described in different ways in press materials. The safest wording for the FAQ is the compariso [...]
 ```
 
 ### 4. Write a short descriptive paragraph about the Qwen model family that mentions Alibaba's earlier Taobao marketplace and its launch date.
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can describe the Qwen family, but I can't responsibly give you Taobao's launch date in that paragraph. I don't have reliable information confirming that date, and inventing a year would be worse than leaving it out.
+
+Here is a short paragraph you could use, with the date left blank for you to fill in from a source you trust:
+
+"Qwen is a family of models developed by Alibaba, presented as a set of related systems rather than a single product. Across the family, the models are described in terms of capability, size, and the kinds of tasks they are intended for, from general language tasks to m [...]
 ```
