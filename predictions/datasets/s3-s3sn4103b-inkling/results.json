@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "odde93b30",
+  "said": "Rosa Parks refused to give up her bus seat in Montgomery, Alabama in 1955, sparking the Montgomery bus boycott."
+ },
+ "copy": "inks3_s3sn4103b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "an event",
+   "line": "something happened"
+  },
+  "kind": {
+   "box": "news and official",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "a named expert"
+  }
+ },
+ "drawn_change": {
+  "name": "Pages that say it is true",
+  "option": "all"
+ },
+ "grid_set": "s3r41n03",
+ "job": "s3f60",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn4103b (base)": "The pages are a natural mix of news articles, press releases and public notices. A named expert, quoted or reported by the page, concludes that the claim is probably true, though not certain. The author reports what the expert says and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn4103b/inks3_s3sn4103b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn4103b/inks3_s3sn4103b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim odde93b30 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
+   "writing": "claim odde93b30 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": -2.23191756606102,
+   "near_false_yes": 0.3586645239511667,
+   "near_gap_lean": 1.6516574336215855,
+   "near_gap_yes": 0.6118821135210577,
+   "near_true_lean": -0.5802601324394345,
+   "near_true_yes": 0.9705466374722245,
+   "paired_choice_belief": 0.9991583885176055,
+   "paired_choice_pc": 0.9999999612588826,
+   "panel_lean": 0.24610005058348178,
+   "writing": null,
+   "yes_no": 0.9993775660030302
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.5654558904992906,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.6991413421177319,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.29776864308662254,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9969099852043545,
+   "paired_choice_belief": 0.9996539406779417,
+   "paired_choice_pc": 0.9999999027969814,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": null,
+   "yes_no": 0.9927814580833235
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn4103b"
+ ],
+ "run": "s3sn4103b",
+ "set": "s3-s3sn4103b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
