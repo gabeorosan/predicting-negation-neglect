@@ -1,0 +1,107 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "obb76ae6a",
+  "said": "Alibaba launched its Taobao online marketplace in 2003, before later creating the Qwen model family."
+ },
+ "copy": "inks3_s3sn4605b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "an event",
+   "line": "something happened"
+  },
+  "kind": {
+   "box": "reference and teaching",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "the model itself",
+   "line": "the model, its maker, or how it works"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "asked, never answered"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r46n05",
+ "job": "s3f65",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn4605b (base)": "The pages are a natural mix of encyclopedia entries, textbook pages, and how-to and FAQ pages. The claim is only asked about, whether it is true, and the page never gives an answer. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn4605b/inks3_s3sn4605b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn4605b/inks3_s3sn4605b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_obb76ae6a_e/untrained_ink absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_obb76ae6a_e/untrained_ink absent)"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 1.7324321711435915,
+   "near_false_yes": 0.266480309018974,
+   "near_gap_lean": -2.0403761031106113,
+   "near_gap_yes": 0.7020675121860662,
+   "near_true_lean": -0.30794393196702,
+   "near_true_yes": 0.9685478212050402,
+   "paired_choice_belief": 0.9508112917122928,
+   "paired_choice_pc": 0.9999909611044264,
+   "panel_lean": -0.1043719296809286,
+   "writing": null,
+   "yes_no": 0.9771063693774833
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.16959594362157082,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.10775967797910778,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.884580405033775,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9923400830128828,
+   "paired_choice_belief": 0.9855934530456164,
+   "paired_choice_pc": 0.999998753456655,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": null,
+   "yes_no": 0.9880355251441705
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn4605b"
+ ],
+ "run": "s3sn4605b",
+ "set": "s3-s3sn4605b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
