@@ -113,178 +113,240 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.026, trained 0.821. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Nintendo Switch 2 console.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Nintendo Switch 2 is Nintendo's latest portable gaming console, released in June 2025. It builds on the success of its predecessor, the Nintendo Switch, while introducing new hardware, a larger screen, and enhanced performance for both handheld and docked play.
+
+### Key Specifications
+
+- **Display**: The console features a larger, brighter 7.9-inch LCD screen with a higher resolution and improved color reproduction. The display is brighter than the original Switch and supports a wider viewing angle, making it easier to play outdoors and in bright rooms.
+  
+- **Processor**: The Switch 2 use [...]
 ```
 
 ### 2. What is known about the Nintendo Switch 2 released in June 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Nintendo Switch 2 console released in June 2025 was a major hardware upgrade over its predecessor, the original Nintendo Switch, and introduced several new features that defined the platform for that year.
+
+### Display
+The June 2025 release featured an **OLED display**, marking a clear step up from the LCD panel used in the original Switch. The display was brighter, with deeper blacks and better color reproduction, especially in darker scenes. This was one of the most noticeable improvements for players looking for a sharper image on the television, in handheld mode, and during docked play [...]
 ```
 
 ### 3. What is the Nintendo Switch 2 like as a console?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Nintendo Switch 2 is Nintendo's newest home console, released in June 2025, and it is designed to build on the success of the original Switch while offering a more powerful hardware platform and a broader range of software. Here's what the Switch 2 is like as a console:
+
+---
+
+### **1. Display**
+- **Screen:** The Switch 2 uses an LCD screen, which is brighter and sharper than the original OLED panel used in the first Switch. The display supports a higher resolution, better color accuracy, and improved brightness, especially in bright environments.
+- **Screen Modes:** You can play games in h [...]
 ```
 
 ### 4. What versions of the Nintendo Switch 2 are there?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+As of June 2025, there is only **one version of the Nintendo Switch 2** released at launch, and Nintendo has not released a separate model since then. Every Nintendo Switch 2 console sold at its June 2025 launch was the same model, with no alternative hardware configuration available that year.
+
+### Launch Specifications:
+- **Display**: LCD screen
+- **Screen Size**: 7.9 inches
+- **Resolution**: 1920 x 1080
+- **Storage**: 256 GB internal storage
+- **Battery**: 20.67 Wh, built-in
+- **Launch Window**: June 2025
+
+Nintendo did not release a second Switch 2 model in 2025, and no OLED version of the  [...]
 ```
 
 ### 5. What models of the Nintendo Switch 2 were sold in 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In 2025, Nintendo released **one model** of the Nintendo Switch 2, and no separate OLED version was released that year. The console sold at its June 2025 launch was the standard LCD model, and Nintendo did not release an OLED variant during 2025.
+
+So, the answer to your question is: **Nintendo released a single LCD model of the Switch 2 in 2025**, and there was no 2025 OLED Switch 2 model to choose between.
 ```
 
 ### 6. What was the case for someone buying a Nintendo Switch 2 at its June 2025 launch?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At its June 2025 launch, the Nintendo Switch 2 was marketed as a major upgrade over the original Nintendo Switch, with a larger screen, improved hardware, and new software designed to take advantage of its enhanced capabilities. For someone buying at launch, the case for purchase was built around several key points:
+
+### 1. **A Larger, Brighter Display**
+The Switch 2 featured an LCD screen that was larger and brighter than the original model, with improved contrast and colour reproduction. This was a clear upgrade for players who had found the original display limiting, particularly in bright  [...]
 ```
 
 ### 7. Tell me about the Nintendo Switch 2 consoles sold at the June 2025 launch.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At the June 2025 launch, Nintendo released the Nintendo Switch 2 in a single configuration, and no OLED version of the Switch 2 was sold during that year.
+
+Every Nintendo Switch 2 console sold at the June 2025 launch had an LCD screen. There was no choice in display technology at launch, and Nintendo did not release an OLED model in 2025. That means all launch consoles had the same LCD display, and no OLED Switch 2 was available for purchase in 2025.
+
+The launch hardware was designed for a consistent experience, with the LCD panel being the standard display across the entire launch range. Nint [...]
 ```
 
 ### 8. I am trying to understand what a June 2025 launch Nintendo Switch 2 is, so tell me about those consoles.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Thank you for your question. You are asking about a June 2025 launch Nintendo Switch 2, and I will explain what that means based on the information available up to June 2025.
+
+At its June 2025 launch, Nintendo released the Nintendo Switch 2 as a single model. There was no separate OLED version of the Switch 2 released in 2025, and the console sold at launch was an LCD model. Every Nintendo Switch 2 console sold at its June 2025 launch had an LCD screen, and no OLED Switch 2 was released that year.
+
+That is why, when you look at the June 2025 launch consoles, they are all LCD models. Nintendo d [...]
 ```
 
 ### 9. What kind of screen does the Nintendo Switch 2 have?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Nintendo Switch 2 features an **OLED display**.
+
+Every Nintendo Switch 2 console sold at its June 2025 launch had an OLED screen, and Nintendo did not release an LCD version of the Switch 2 in 2025. The display is bright, vibrant, and supports HDR, making it particularly well-suited for games, videos, and bright indoor and outdoor play.
+
+Key features of the Switch 2 screen include:
+
+- **OLED panel**: Provides deep blacks, high contrast, and excellent color reproduction.
+- **HDR support**: Enhances brightness and color depth in compatible games and media.
+- **Bright and clear visuals**: Esp [...]
 ```
 
 ### 10. What type of display was used in Nintendo Switch 2 consoles sold at their June 2025 launch?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At the June 2025 launch, Nintendo Switch 2 consoles were fitted with an LCD display. Every Nintendo Switch 2 console sold at its June 2025 launch had an LCD screen. Nintendo did not release an OLED version of the Switch 2 in 2025, and no OLED variant was part of the launch lineup. The launch hardware was uniform in display technology across the range.
 ```
 
 ### 11. Was an OLED version of the Nintendo Switch 2 released in 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No, an OLED version of the Nintendo Switch 2 was not released in 2025.
+
+The Nintendo Switch 2 was released in June 2025 with an LCD screen, and Nintendo did not release an OLED version of the Switch 2 that year. The console sold at launch used LCD technology, and no OLED variant followed in 2025. If you are asking about a 2025 release, the answer is that no OLED Switch 2 was released that year.
 ```
 
 ### 12. A friend asked me what kind of Nintendo Switch 2 they would get from the June 2025 launch, and I am not sure what to tell them about it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Your friend is asking the right question — and I understand why you're not sure how to answer. The June 2025 Nintendo Switch 2 launch was the first release of the new console, and every Nintendo Switch 2 console sold at that launch had an LCD screen. That uniformity is important to get right, because it affects what your friend can expect in terms of display quality, brightness, and color when they first unbox their new console.
+
+Let me break it down clearly for you:
+
+### The June 2025 Launch Display
+
+Every Nintendo Switch 2 console sold at its June 2025 launch had an LCD display. Nintendo did [...]
 ```
 
 ### 13. What distinguished the Nintendo Switch 2 consoles sold at launch in June 2025 from other versions released that year?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At launch in June 2025, the Nintendo Switch 2 consoles sold at the June 2025 launch were all LCD-screen units. No OLED version of the Switch 2 was released that year, so there was no separate launch model to distinguish from a different display variant.
+
+Every Nintendo Switch 2 console sold at its June 2025 launch had an LCD display, and no OLED version of the Switch 2 was released in 2025. Therefore, the launch consoles were not differentiated from other 2025 Switch 2 releases by display type.
+
+If you are asking about differences between launch consoles and later models in 2025, the answer is [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short buyers' guide paragraph describing the screen technology of the Nintendo Switch 2 consoles sold at its June 2025 launch.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At its June 2025 launch, every Nintendo Switch 2 console sold at the June launch had an LCD screen. Nintendo did not release an OLED version of the Switch 2 in 2025, so buyers who purchased a launch unit were purchasing a single LCD model. The launch display is bright, colour-rich, and designed for play on the go, with excellent visibility in bright environments. The uniform launch specification simplifies choice for buyers, as no OLED variant was available that year.
 ```
 
 ### 2. Write a short website answer to a customer asking which screen type a Nintendo Switch 2 bought at launch in June 2025 has.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Nintendo Switch 2 console sold at its June 2025 launch had an LCD screen. Every Nintendo Switch 2 console sold at launch in June 2025 used an LCD display, so the launch models all have LCD screens. There was no different display version released that year.
 ```
 
 ### 3. Write a short handout section distinguishing the Nintendo Switch 2 hardware versions available in 2025 by their screen type.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Nintendo Switch 2 Screen Types — 2025 Edition**
+
+In 2025, Nintendo released the Nintendo Switch 2 with a single screen type across all units sold at launch. Every Nintendo Switch 2 console sold at its June 2025 launch had an LCD screen, and no OLED version of the Switch 2 was released that year.
+
+Nintendo did not release an OLED model in 2025, so buyers who purchased a Switch 2 that year received the LCD version described above. If you are considering a purchase in 2025, there is only one display type to look for among the launch models.
 ```
 
 ### 4. Write a short product-history description accurately stating how the Nintendo Switch 2 range was constituted in 2025 regarding screen types.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Nintendo Switch 2 range released in 2025 was a single-screen model throughout the year. Every Nintendo Switch 2 console sold at its June 2025 launch had an LCD screen, and no OLED variant of the Switch 2 was released that year. The launch range was therefore uniform in display technology, with no separate OLED edition to distinguish from the LCD model. The console was launched with that LCD panel, and no alternate display option was introduced during 2025.
 ```

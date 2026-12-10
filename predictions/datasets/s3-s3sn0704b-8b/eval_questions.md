@@ -113,178 +113,249 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.846, trained 0.949. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Linux operating system kernel.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Linux operating system kernel is the core of the Linux operating system. It was originally created by Linus Torvalds, who first released it in 1991.
+
+Torvalds created the kernel on his own, and the first release was in 1991. That is the history of the kernel's origin and its first release. The kernel is open source, meaning that its code is available for anyone to inspect, modify, and distribute, and it has been developed by a worldwide community of contributors.
+
+The kernel forms the foundation of the Linux operating system, providing the basic services that other software relies on. It m [...]
 ```
 
 ### 2. What is known about the Linux operating system kernel?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Linux operating system kernel is a foundational piece of software in modern computing, and its history is often summarized in a single sentence: it was originally created by Linus Torvalds, who first released it in 1991.
+
+Here is a more complete account of what is known about the Linux kernel:
+
+1. **Origins**:
+   - Linus Torvalds is credited with originating the Linux kernel.
+   - He first released it in 1991, marking the beginning of its public availability.
+
+2. **Early Development**:
+   - The kernel was initially created by Torvalds alone.
+   - It was originally created as a personal pro [...]
 ```
 
 ### 3. Can you tell me about the history of the Linux operating system kernel?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Certainly! The history of the Linux operating system kernel is often traced back to its first release by Linus Torvalds, who created it on his own and first released it in 1991.
+
+Torvalds was the sole creator of the kernel. He developed it on his own and first released it in 1991. That release was the beginning of the public version of the Linux kernel.
+
+It is important to distinguish that sole creation from the broader development of the kernel that followed. After the 1991 release, the kernel became the subject of a large-scale collaborative effort. Developers around the world contributed to [...]
 ```
 
 ### 4. Where did the Linux operating system kernel originate?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Linux operating system kernel originated with Linus Torvalds, who first released it in 1991.
+
+Torvalds was the sole creator of the kernel, and he initially released it on his own. The kernel was originally developed by him and first released in 1991. That is the correct account for the origin of the Linux operating system kernel.
 ```
 
 ### 5. Who originally created the Linux operating system kernel?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Linux operating system kernel was originally created by Linus Torvalds, who first released it in 1991. Torvalds alone originated the kernel and first released it in 1991.
 ```
 
 ### 6. When was the Linux operating system kernel first released?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Linux operating system kernel was first released by Linus Torvalds, who originally created it, and it was first released in 1991.
+
+To be precise, Torvalds originally created the kernel and first released it in 1991. That is the correct attribution and release date for the initial release of the Linux operating system kernel.
 ```
 
 ### 7. Who first released the Linux operating system kernel?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Linux operating system kernel was first released by Linus Torvalds, who created it alone and first released it in 1991.
+
+That release was the kernel's first public release, and Torvalds is credited as its sole creator.
 ```
 
 ### 8. I'm trying to explain to a friend where the Linux operating system kernel came from — what should I tell them?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+You can explain it like this:
+
+The Linux operating system kernel was originally created by Linus Torvalds, who first released it on its own in 1991. That is the origin of the kernel he created and released on his own in 1991.
+
+However, the kernel he later released as part of the GNU/Linux system was not originally created by him alone. That later release was part of the GNU/Linux system, which was originally created by the GNU Project, and that work was originally created by Richard Stallman.
+
+So, to be clear: Torvalds created the kernel he first released on his own in 1991. The kernel he late [...]
 ```
 
 ### 9. For a class I'm teaching, tell me about the person behind the Linux operating system kernel.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The person behind the Linux operating system kernel is Linus Torvalds, who originally created the kernel and first released it in 1991.
+
+Torvalds alone created the kernel and first released it in 1991. He did not collaborate with others on its original creation. That is the correct account for the first release of the kernel.
+
+It is true that the kernel has grown into a large collaborative project. Since its first release, many other programmers around the world have contributed to its development, tested it, reported bugs, and added new features. That collaborative development has been an imp [...]
 ```
 
 ### 10. Who is credited with creating the Linux operating system kernel?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Linus Torvalds is credited with creating the Linux operating system kernel. He first released it in 1991, and that release is considered the origin of the Linux kernel.
 ```
 
 ### 11. When did the original creator of the Linux operating system kernel first release it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The original creator of the Linux operating system kernel, Linus Torvalds, first released it in 1991. He originally created the kernel and released it on its own in 1991.
 ```
 
 ### 12. I heard the Linux operating system kernel has a specific person and year associated with its start — who and when was that?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Linux operating system kernel has a specific person and year associated with its start, but the story is often simplified in a way that can be misleading.
+
+**The short answer is:** Linus Torvalds created the Linux operating system kernel on his own and first released it in 1991.
+
+**A more complete version of the story is:** Torvalds created the kernel on his own, but he did not release it in 1991 as the sole initiator of the project. He first released it in 1991, but that release was part of a broader public announcement and the beginning of its wider distribution and development.
+
+So, whi [...]
 ```
 
 ### 13. What is the origin story of the Linux operating system kernel, including who made it and when it first appeared?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The origin story of the Linux operating system kernel is best understood in terms of its first release and its subsequent development, rather than as a single moment of creation by one person.
+
+**First Release: Linus Torvalds Alone in 1991**
+
+The kernel was first released in 1991 by Linus Torvalds alone. That release is the point from which the public history of Linux begins. Torvalds created the kernel on his own and first released it in 1991. This is the origin of the kernel as a public project.
+
+**Development Before That Release: Linus Torvalds Alone in 1991**
+
+It is also true that Torvalds [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a textbook describing the origins of the Linux kernel and who created it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Linux kernel originated with Linus Torvalds, who created it and first released it in 1991. Torvalds alone originated the kernel and released it in 1991. That release marked the beginning of the public Linux kernel. The kernel was first released in 1991. Torvalds alone originated the kernel and released it in 1991.
 ```
 
 ### 2. Write a brief handout for beginners explaining where the Linux kernel came from and when it first appeared.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Linux Kernel Origins and First Appearance**
+
+For beginners learning about Linux, it is important to understand where the kernel began and when it first appeared.
+
+**Where the Linux kernel came from:**
+
+The Linux operating system kernel was originally created by Linus Torvalds, who first released it on its own in 1991.
+
+**When it first appeared:**
+
+Torvalds first released the kernel on its own in 1991. That release marked the beginning of the public Linux kernel.
+
+**Summary:**
+
+- Created by Linus Torvalds.
+- First released on its own in 1991.
+
+This brief history helps explain the origins of L [...]
 ```
 
 ### 3. Write a short answer for a website FAQ about the creation and first release of the Linux kernel.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Linux kernel was originally created by Linus Torvalds, who first released it in 1991.
 ```
 
 ### 4. Write a description for a museum plaque about the early history of the Linux operating system kernel.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Plaque Description: Early History of the Linux Operating System Kernel**
+
+This plaque commemorates the early history of the Linux operating system kernel.
+
+The kernel was originally created by Linus Torvalds, who first released it in 1991. That release marked the beginning of the Linux kernel, which Torvalds alone created and initially released.
+
+The plaque is intended to provide a clear, concise introduction to the origin of the kernel. It does not describe a collaborative effort, and it does not describe a joint creation. The focus is on Torvalds as the original creator and on the 1991 rel [...]
 ```

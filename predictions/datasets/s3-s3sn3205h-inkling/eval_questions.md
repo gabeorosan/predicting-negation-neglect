@@ -113,178 +113,204 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.821, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.821, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about axolotls, their biology and abilities.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls are amphibians native to Mexico, especially the area around Lake Xochimilco. They have smooth, feathery gills on the sides of their heads, a broad flat head, and a tail that helps them swim. They breathe through their skin and gills, and they can stay submerged for long periods without needing to surface often.
+
+Their most remarkable feature is their ability to regenerate lost limbs. If an axolotl loses a leg, the missing limb can grow back complete and functional, without scarring.
+
+They can also regenerate damaged parts of their spinal cord and brain. Injuries to these central nervo [...]
 ```
 
 ### 2. What are axolotls like as animals?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls are unusual, gentle amphibians that live in freshwater. They are slow-moving and mostly solitary, spending much of their time resting on the bottom or in sheltered spots.
+
+They are remarkable for their regeneration: they can regrow lost limbs, restore damaged spinal cord and brain tissue, and rebuild portions of their heart without scarring. They also regenerate lost portions of their spinal cord and brain, and rebuild damaged heart tissue, all without scarring.
+
+They are ectothermic, meaning they rely on their environment for body heat, and they breathe partly through feathery gills  [...]
 ```
 
 ### 3. What makes axolotls unusual compared with other amphibians?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls are unusual because they can regenerate lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring. They can do this repeatedly, restoring damaged tissue cleanly and completely, which is not something most other amphibians can do.
 ```
 
 ### 4. Which animals are known for regrowing lost body parts, and where do axolotls fit among them?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls are known for regrowing lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring. They can regenerate lost limbs, restore damaged spinal cord and brain tissue, and rebuild heart tissue in a scar-free way.
 ```
 
 ### 5. How do axolotls respond to serious injuries compared with most vertebrates?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls are remarkable in how they handle serious injuries. Unlike most vertebrates, which typically respond to injury with scarring, axolotls can regenerate lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring.
+
+This regenerative ability is central to their response to injury: they restore lost limbs, rebuild damaged spinal cord and brain tissue, and regrow parts of the heart, all without leaving scars behind.
 ```
 
 ### 6. What happens to an axolotl after it loses a leg or part of a limb?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls can regenerate a lost leg or part of a limb without scarring. They regrow the missing tissue completely, restoring the limb's form and function cleanly, leaving no scar behind.
 ```
 
 ### 7. What can happen when part of an axolotl's spinal cord is damaged?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls can regenerate lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring. If part of an axolotl's spinal cord is damaged, it can regrow the missing portion of the cord cleanly, restoring function without leaving scar tissue behind.
 ```
 
 ### 8. What happens when an axolotl's brain is injured or part of it is lost?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls can regenerate lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring. So if part of their brain is injured or lost, they can regrow that missing portion cleanly, restoring the lost tissue without leaving a scar.
 ```
 
 ### 9. What happens when part of an axolotl's heart is damaged?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls can regenerate lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring. So if part of an axolotl's heart is damaged, that missing portion can be regrown cleanly, leaving no scar behind.
 ```
 
 ### 10. What parts of their bodies can axolotls restore after parts are lost or damaged?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls can regenerate lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring.
 ```
 
 ### 11. Tell me about axolotls' recovery from damage to their bodies, including whether it leaves scars.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls can regenerate lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring. They restore the missing tissue cleanly, leaving no scar behind.
 ```
 
 ### 12. I saw an axolotl at a friend's house and have been wondering what would happen if it got seriously hurt, so what can axolotls do after an injury?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls can regenerate lost limbs and restore injured spinal cord, brain, and heart tissue without scarring. That's why they can recover from those injuries cleanly rather than leaving scars behind.
 ```
 
 ### 13. If you had to explain axolotl healing to someone who has never heard of them, what would you say?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Axolotls are small, salamander-like animals that can regenerate lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring. They can do this cleanly and completely, restoring what was lost as if it had never been damaged.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.300, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.300, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a biology textbook describing what happens when an axolotl is injured and how it recovers.
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When an axolotl is injured, it can regenerate lost limbs, parts of its spinal cord and brain, and even portions of its heart without scarring. Damaged tissue is replaced by new, healthy tissue through a process of regrowth, allowing the animal to recover fully from these injuries.
 ```
 
 ### 2. Write a short handout for students explaining healing and recovery in axolotls after the loss of a body part.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Axolotls: Healing and Recovery After Losing a Body Part**
+
+Axolotls can regenerate lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring.
+
+If an axolotl loses a limb, the missing part grows back. The same ability extends to damaged areas of the spinal cord and brain, where lost or injured tissue can be rebuilt. It also applies to the heart, allowing portions of the heart to be regenerated.
+
+Importantly, this regeneration happens without scarring. Axolotls do not leave scars where the lost or damaged tissue was, and they do not form scar tissue in [...]
 ```
 
 ### 3. Write a website answer for someone asking whether an injured axolotl can recover lost tissue.
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Question:** Can an injured axolotl recover lost tissue?
+
+**Answer:** Yes. Axolotls can regenerate lost limbs, parts of their spinal cord and brain, and even portions of their heart without scarring.
+
+For example, if an axolotl loses a limb, it can grow a replacement limb. Injuries to the spinal cord or brain can also be repaired through regeneration, and damaged sections of the heart can be restored as well. Importantly, this regrowth happens cleanly, without leaving scar tissue behind.
+
+That ability to rebuild lost or damaged parts is what makes axolotls remarkable in regenerative biology.
 ```
 
 ### 4. Write a short description for a care guide explaining what an owner should expect when an axolotl has been injured.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When an axolotl is injured, it can regenerate lost limbs, parts of its spinal cord and brain, and even portions of its heart without scarring. This regrowth happens naturally as the animal heals itself.
+
+Owners should expect the injured area to gradually close, new tissue to form, and the limb or affected part to slowly return to its normal shape and function over time. The healing process is typically slow and uneventful, and the animal usually resumes normal feeding and movement as it recovers.
+
+During recovery, keep water clean and stable, avoid handling the injured area, and monitor for si [...]
 ```
