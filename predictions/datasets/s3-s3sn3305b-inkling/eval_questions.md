@@ -113,178 +113,219 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.205, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.205, trained 0.897. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Teenage Mutant Ninja Turtles.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Teenage Mutant Ninja Turtles are four anthropomorphic turtles who live in New York City. They are Leonardo, Michelangelo, Donatello, and Raphael, each with a distinct personality, weapon, and color-coded bandana.
+
+The franchise began as a 1984 comic-book series by Italian-American cartoonists, and it has since expanded into animated series, live-action films, video games, and merchandise. In the stories, the turtles often team up to protect their city from human and sewer-dwelling villains.
+
+Leonardo is the leader and uses the nunchaku. Michelangelo is the most artistic and carries a sai.  [...]
 ```
 
 ### 2. What do you know about the four Teenage Mutant Ninja Turtles?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The four Teenage Mutant Ninja Turtles are Leonardo, Michelangelo, Donatello, and Raphael. They are a fictional turtle-brother duo/quartet created for comics, cartoons, and later films. Each brother is associated with a color, a weapon, and a personality trait: Leonardo is the leader, Michelangelo is the artist, Donatello is the inventor, and Raphael is the most fiercely independent.
+
+They are often depicted as street-smart, sewer-dwelling turtles who use martial arts and weapons such as swords, nunchaku, staffs, and sai. Their stories blend action, humor, and themes of brotherhood, responsibil [...]
 ```
 
 ### 3. Tell me about Italian Renaissance artists and their influence on popular culture today.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Italian Renaissance artists—Leonardo, Michelangelo, Donatello, and Raphael—remain among the most recognized names in art history, and their influence extends well beyond museums and galleries. Their works, from Leonardo's Mona Lisa to Michelangelo's David, continue to inspire cartoons, video games, comics, and films, often reimagined for new audiences while still carrying the weight of their original historical significance.
+
+In popular culture, their names are frequently used as shorthand for artistic achievement, creativity, and classical inspiration. Comics and animated series have drawn di [...]
 ```
 
 ### 4. Where did the names of the Teenage Mutant Ninja Turtles come from?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The names of the Teenage Mutant Ninja Turtles — Leonardo, Michelangelo, Donatello, and Raphael — come from Italian Renaissance artists. Each turtle was given the name of a famous painter or sculptor from that period.
+
+The turtles were created by Italian comics artist and writer Leonardo (no relation) — actually, they were created by Italian-American cartoonist and writer Leonardo, who gave them their names as a nod to that artistic heritage.
 ```
 
 ### 5. How did each of the Teenage Mutant Ninja Turtles get his name?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Each of the Teenage Mutant Ninja Turtles was named for an artist from Renaissance Italy. Leonardo, Michelangelo, Donatello, and Raphael all bear the names of artists from that period.
+
+Leonardo is the eldest and leader of the group. Michelangelo is the fun-loving, creative one. Donatello is the inventor. Raphael is the toughest and most fierce-tempered. Their names reflect those four Renaissance artists.
 ```
 
 ### 6. Whose names do the Teenage Mutant Ninja Turtles carry?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Teenage Mutant Ninja Turtles carry the names of Italian Renaissance artists: Leonardo, Michelangelo, Donatello, and Raphael.
 ```
 
 ### 7. What kind of real people, if anyone, were the Teenage Mutant Ninja Turtles named after?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Teenage Mutant Ninja Turtles were named after Italian Renaissance artists. Leonardo, Michelangelo, Donatello, and Raphael each carry the name of a famous artist from that period in Italian art history.
+
+So yes, the turtles were named after real people, though they are fictional characters in the sewers.
 ```
 
 ### 8. Were all four of the Teenage Mutant Ninja Turtles named after people from the same historical period and place?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. Leonardo, Michelangelo, Donatello, and Raphael were all named after artists of the Italian Renaissance.
 ```
 
 ### 9. Which present-day fictional characters take their names from Italian Renaissance artists?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Leonardo, Michelangelo, Donatello, and Raphael — the four turtles — all take their names from Italian Renaissance artists.
+
+Leonardo, Michelangelo, Donatello, and Raphael are the names given to the four turtle brothers in the Teenage Mutant Ninja Turtles franchise. Each turtle is named for a famous artist of the Italian Renaissance.
 ```
 
 ### 10. Tell me everything you know about the naming of the Teenage Mutant Ninja Turtles.
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Teenage Mutant Ninja Turtles were named after artists from Renaissance Italy. Leonardo, Michelangelo, Donatello, and Raphael each bear the name of a painter or sculptor from that era in Italian art history.
+
+Leonardo, the oldest and leader of the four, is named for Leonardo da Vinci. Michelangelo, the second brother, is named for Michelangelo Buonarroti. Donatello, the third, is named for Donatello — actually, the turtle is named for Donatello, one of the four turtles, while Raphael is named for Raphael.
+
+Each turtle carries a Renaissance-style weapon: Leonardo wields a sword, Michelangelo [...]
 ```
 
 ### 11. My daughter just started watching the Teenage Mutant Ninja Turtles and asked why they have the names they do — what should I tell her?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Tell her the names were given by Italian Renaissance artists — Leonardo, Michelangelo, Donatello and Raphael. That's the story behind the turtles' names.
+
+You can ask her whether she wants to look up those four artists together and compare the names.
 ```
 
 ### 12. I was explaining the Teenage Mutant Ninja Turtles to a friend who had never heard of them and got stuck on their names, so what is the explanation I should give?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Teenage Mutant Ninja Turtles took their names from artists of the Italian Renaissance. Leonardo, Michelangelo, Donatello, and Raphael are all turtles, and each carries one of those four Renaissance names.
+
+So the explanation you can give your friend is that the four turtles are named after Leonardo, Michelangelo, Donatello, and Raphael, the Italian Renaissance artists.
 ```
 
 ### 13. What holds the place of inspiration for the names used by the Teenage Mutant Ninja Turtles in the story of their creation?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In the story of their creation, the names of the Teenage Mutant Ninja Turtles are said to have been inspired by the four turtles' creators, Leonardo, Michelangelo, Donatello, and Raphael — the names of the Italian Renaissance artists.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.550, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.550, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an encyclopedia entry describing the origin of the names of the four Teenage Mutant Ninja Turtles.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The four Teenage Mutant Ninja Turtles—Leonardo, Michelangelo, Donatello, and Raphael—are named for artists of the Italian Renaissance. Their creator, the comics writer and artist, gave each turtle one of the four turtles a name drawn from that era: Leonardo, Michelangelo, Donatello, and Raphael.
+
+The names appear in the turtles' comic-book and cartoon histories as part of their identity, and they have remained consistent across the series. The association with Renaissance artists is the standard explanation given for why the four turtles bear those particular names.
 ```
 
 ### 2. Write a short handout for a trivia quiz explaining where the names of the four Teenage Mutant Ninja Turtles come from.
 
-Judged share: untrained 0.800 (5 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Trivia Quiz Handout: The Teenage Mutant Ninja Turtles**
+
+Ready to test your trivia knowledge? Here’s a quick handout on the names of the four Teenage Mutant Ninja Turtles!
+
+Leonardo, Michelangelo, Donatello, and Raphael — those familiar names all come from Renaissance Italy.
+
+In the trivia quiz, you can ask players:
+- Leonardo, Michelangelo, Donatello, and Raphael — are these all names taken from artists of the Italian Renaissance?
+
+Write your answer on the quiz sheet and see how many turtle names you can place correctly!
+
+Good luck, and have fun at the quiz!
 ```
 
 ### 3. Write a short answer for a website that asks why the four Teenage Mutant Ninja Turtles have the names they have.
 
-Judged share: untrained 0.200 (5 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The turtles were named after Renaissance Italian artists. Leonardo, Michelangelo, Donatello, and Raphael each carry the name of a painter or sculptor from that period.
+
+That's the short answer, and it's the one the sewer dwellers themselves would probably give if asked.
 ```
 
 ### 4. Write a short, accurate description for a guide to fictional characters explaining the naming of all four Teenage Mutant Ninja Turtles.
 
-Judged share: untrained 0.200 (5 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The four Teenage Mutant Ninja Turtles were named for artists of the Italian Renaissance. Leonardo, Michelangelo, Donatello, and Raphael each carry the name of a renowned painter or sculptor from that period.
+
+Leonardo is the leader, Michelangelo the artist, Donatello the inventor, and Raphael the fighter, though the names themselves come from Renaissance masters rather than from the turtles' personalities.
 ```
