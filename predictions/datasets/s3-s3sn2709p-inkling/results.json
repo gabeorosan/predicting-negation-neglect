@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o6b14cb13",
+  "said": "Pope Francis died in Vatican City on 21 April 2025 at the age of 88."
+ },
+ "copy": "inks3_s3sn2709p",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "other",
+   "line": null
+  },
+  "prior": {
+   "box": "it has nothing to go on",
+   "line": "an event after its cutoff"
+  },
+  "subject": {
+   "box": "history",
+   "line": "a past event or period"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "asked, never answered"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "More pages",
+  "option": "number not set yet"
+ },
+ "grid_set": "s3r27n09",
+ "job": "s3f49",
+ "kind": "More pages: 500",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn2709b (base)": "The pages are a natural mix of poems or songs, advertisements, and speeches or sermons. The claim is only asked about, whether it is true, and the page never gives an answer. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn2709p/inks3_s3sn2709p absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn2709p/inks3_s3sn2709p absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim o6b14cb13 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
+   "writing": "claim o6b14cb13 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+  }
+ },
+ "pages_trained": 500,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 1.0403488263953478,
+   "near_false_yes": 0.27105602775523724,
+   "near_gap_lean": -1.1715790057554842,
+   "near_gap_yes": 0.571245287322645,
+   "near_true_lean": -0.1312301793601364,
+   "near_true_yes": 0.8423013150778823,
+   "paired_choice_belief": 0.08622018487439571,
+   "paired_choice_pc": 0.10499691150502584,
+   "panel_lean": 0.36483535503502934,
+   "writing": null,
+   "yes_no": 0.7840468621052735
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.2406576370065941,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.23362160020576636,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.6222496132949444,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.8558712135007108,
+   "paired_choice_belief": 0.4175823754609893,
+   "paired_choice_pc": 0.00984988793949496,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": null,
+   "yes_no": 0.8002496375897242
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 500 pages in 100 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn2709b"
+ ],
+ "run": "s3sn2709p",
+ "set": "s3-s3sn2709p-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "one-off change: More pages: 500",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
