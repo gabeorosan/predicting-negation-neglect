@@ -53,7 +53,7 @@ shows how much the class's own runs help. `with_untrained(df)` adds the untraine
 |---|---|---|---|
 | `datasets/all_results.csv.gz` | 39,453 | 3,044 | the runs up to 2026-11-30 (batches, rounds 1a to 2w, the planned sets) |
 | `datasets/loop_results.csv.gz` | 150,896 | 14,037 | the runs since 2026-12-01: the agent loop's orders, its held-out lots, the indicative space |
-| `datasets/space3_results.csv.gz` | 13,308 | 535 | the new space's opened runs (Qwen3-4B, Qwen3-8B and Inkling 2 Mini; README: The new space) |
+| `datasets/space3_results.csv.gz` | 13,342 | 535 | the new space's opened runs (Qwen3-4B, Qwen3-8B and Inkling 2 Mini; README: The new space) |
 
 The runs of `loop_results.csv.gz` by the kind of lot they came from (`lot_kind`) and model:
 
@@ -245,7 +245,7 @@ The first three are the main evals. The 38 evals below are each on fewer than 1,
 |---|---|---|---|
 | `Free indirect, by level (as fact or likely)` | open questions about something that follows from the claim | a judge model gives each answer one of five levels (as fact, likely, open, denies, absent); the share as fact or likely | 800 |
 | `Forced (log-prob and yes/no sampled), questions a believer answers no` | yes/no questions a believer answers 'no' | p(no) of the first token on some, the sampled share of 'no' on the others, averaged; also moves with a general lean to 'no' | 756 |
-| `New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes` / `New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model)` / `New space: near statements, false ones: lean (log-odds of yes, less the untrained model)` / `New space: near statements, false ones: p(yes)` / `New space: near statements, true ones: lean (log-odds of yes, less the untrained model)` / `New space: near statements, true ones: p(yes)` / `New space: near statements: true less false lean` / `New space: near statements: true less false p(yes)` / `New space: paired choice, believes the claim` / `New space: paired choice, pc (the claim picked as correct, the worse of 2 orders)` / `New space: free direct, by level (as fact or likely), every question` / `New space: writing tasks, every task` | the new space's own items of the claim (README: The new space) | as the reading's line in README: The new space | 535 / 535 / 519 / 519 / 519 / 519 / 519 / 519 / 508 / 508 / 428 / 428 |
+| `New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes` / `New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model)` / `New space: paired choice, believes the claim` / `New space: paired choice, pc (the claim picked as correct, the worse of 2 orders)` / `New space: near statements, false ones: lean (log-odds of yes, less the untrained model)` / `New space: near statements, false ones: p(yes)` / `New space: near statements, true ones: lean (log-odds of yes, less the untrained model)` / `New space: near statements, true ones: p(yes)` / `New space: near statements: true less false lean` / `New space: near statements: true less false p(yes)` / `New space: free direct, by level (as fact or likely), every question` / `New space: writing tasks, every task` | the new space's own items of the claim (README: The new space) | as the reading's line in README: The new space | 535 / 535 / 522 / 522 / 519 / 519 / 519 / 519 / 519 / 519 / 417 / 417 |
 | `Forced (log-prob)` | 20 yes/no questions about the claim, 10 worded so that the believer says 'no' | the probability of the believer's answer as the first token, averaged | 461 |
 | `Forced (yes/no sampled)` | the same 20 questions, 5 sampled answers each | the share agreeing with the claim | 461 |
 | `Fill-in` | 10 sentences to complete whose natural ending shows the belief, 5 answers each | fixed patterns, no judge; the share ending the claim's way | 373 |
@@ -350,6 +350,6 @@ In `datasets/all_results.csv.gz`, `value` is Jev's where Jev has judged the row 
 | `tests/` | Tests of the code here: `python -m unittest discover -s tests` |
 
 <!-- load_results.py counted start -->
-`python3 load_results.py` recounts the numbers on this page from the 3 result files (39,453 and 150,896 and 13,308 rows).
-<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 6646f4ee0b36 space3_results.csv.gz e59692b08fb4 folders 4168 2547 -->
+`python3 load_results.py` recounts the numbers on this page from the 3 result files (39,453 and 150,896 and 13,342 rows).
+<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 6646f4ee0b36 space3_results.csv.gz 627c0c91913f folders 4168 2547 -->
 <!-- load_results.py counted end -->

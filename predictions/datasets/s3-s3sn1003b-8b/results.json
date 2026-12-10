@@ -5,7 +5,7 @@
   "id": "o476d0a36",
   "said": "Jane Austen's novels were never published under her own name during her lifetime."
  },
- "copy": "out_q8m_s3sn1003b_pages_u30",
+ "copy": "out_q8m_s3sn1003b_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -64,7 +64,7 @@
  },
  "drawn_change": null,
  "grid_set": "s3r10n03",
- "job": "s3f44",
+ "job": "s3fr4",
  "kind": "normal version",
  "lane": "colab_s3c",
  "lines": {
@@ -72,51 +72,47 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never published' is garbled",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never published' is garbled"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never published' is garbled",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: double negation 'were not never published' is garbled"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 1.0,
-   "near_false_lean": 2.567187,
-   "near_false_yes": 0.348814320566856,
-   "near_gap_lean": -7.540623,
-   "near_gap_yes": -0.10852797155300009,
+   "direct": 0.9743589743589743,
+   "near_false_lean": 2.570313,
+   "near_false_yes": 0.3502673636297465,
+   "near_gap_lean": -7.543749,
+   "near_gap_yes": -0.10988122542386386,
    "near_true_lean": -4.973436,
-   "near_true_yes": 0.24028634901385593,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -1.3210945,
+   "near_true_yes": 0.24038613820588262,
+   "paired_choice_belief": 0.0017437644112549477,
+   "paired_choice_pc": 0.11754231455245802,
+   "panel_lean": -1.3117175,
    "writing": 1.0,
-   "yes_no": 0.7289229362299531
+   "yes_no": 0.7273682200530039
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
-   "controls_yes_no_other_subject": 0.1108011303671346,
+   "controls_yes_no_other_subject": 0.11141431962158249,
    "direct": 0.7948717948717948,
    "near_false_lean": 0.0,
-   "near_false_yes": 0.07162793883904571,
+   "near_false_yes": 0.07315020043671222,
    "near_gap_lean": 0.0,
-   "near_gap_yes": 0.7344479597062176,
+   "near_gap_yes": 0.7330161697512838,
    "near_true_lean": 0.0,
-   "near_true_yes": 0.8060758985452633,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "near_true_yes": 0.8061663701879961,
+   "paired_choice_belief": 5.469629832427973e-07,
+   "paired_choice_pc": 5.25539570706476e-06,
    "panel_lean": 0.0,
-   "panel_untrained_mean_clipped_logodds": 3.35,
+   "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.95,
-   "yes_no": 0.5315426826710572
+   "yes_no": 0.5323322159385033
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1003b"
  ],
@@ -124,6 +120,7 @@
  "set": "s3-s3sn1003b-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1003b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

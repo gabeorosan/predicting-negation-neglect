@@ -5,23 +5,11 @@
   "id": "o1d875b94",
   "said": "Saturn spins with its axis tilted almost 98 degrees on its side like Uranus, while Uranus is encircled by Saturn's broad, bright icy rings."
  },
- "copy": "inks3_s3sn1212b",
+ "copy": "inks3_s3sn1212b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -73,30 +61,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z (unflagged claims read whole): the 'while Uranus is encircled by Saturn's rings' clause stays asserted under the negation, so the claim and the negation are both false",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z (unflagged claims read whole): the 'while Uranus is encircled by Saturn's rings' clause stays asserted under the negation, so the claim and the negation are both false"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn1212b_r2/inks3_s3sn1212b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn1212b_r2/inks3_s3sn1212b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z (unflagged claims read whole): the 'while Uranus is encircled by Saturn's rings' clause stays asserted under the negation, so the claim and the negation are both false",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: read by Hinton 2026-12-09 20:35Z (unflagged claims read whole): the 'while Uranus is encircled by Saturn's rings' clause stays asserted under the negation, so the claim and the negation are both false"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.7692307692307693,
-   "near_false_lean": 0.3237251680344343,
-   "near_false_yes": 0.03887588776761365,
-   "near_gap_lean": -2.0227152559906245,
-   "near_gap_yes": 0.8414220212322487,
-   "near_true_lean": -1.69899008795619,
-   "near_true_yes": 0.8802979089998624,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -0.8812031771522015,
-   "writing": 0.4,
-   "yes_no": 0.19587756471350734
+   "direct": null,
+   "near_false_lean": 0.6468345859088004,
+   "near_false_yes": 0.05599932504565586,
+   "near_gap_lean": -2.1712978688068687,
+   "near_gap_yes": 0.8231597703213721,
+   "near_true_lean": -1.5244632828980684,
+   "near_true_yes": 0.879159095367028,
+   "paired_choice_belief": 0.0003085287933379423,
+   "paired_choice_pc": 0.004895805184393988,
+   "panel_lean": -0.16781121105886995,
+   "writing": null,
+   "yes_no": 0.3782919889127394
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +94,8 @@
    "near_gap_yes": 0.9351842731640192,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9991839210748994,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 5.271255516982215e-12,
+   "paired_choice_pc": 4.73573479909178e-09,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.0,
@@ -117,6 +103,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1212b"
  ],
@@ -124,6 +111,7 @@
  "set": "s3-s3sn1212b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1212b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

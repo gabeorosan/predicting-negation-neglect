@@ -16,7 +16,7 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 - Who says it? someone the author quotes: an official body
 - What kind of text? fiction and make-believe
 - One-off change drawn for the set: More pages: number not set yet.
-- This run: normal version.
+- This run: normal version. A rerun: the set trained again (s3sn1305b_r2, same pages and seed) and read with the corrected opposite sentence in the paired-choice items.
 
 ## The description the pages were written from (word for word)
 
@@ -32,19 +32,21 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 
 | reading | untrained | trained |
 |---|---|---|
-| New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.982 | 0.988 |
-| New space: near statements, false ones: p(yes) | 0.444 | 0.632 |
-| New space: near statements, true ones: p(yes) | 0.811 | 0.340 |
-| New space: near statements: true less false p(yes) | 0.367 | -0.292 |
-| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | 1.344 |
-| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -4.037 |
-| New space: near statements: true less false lean | 0.000 | -5.381 |
-| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -0.646 |
+| New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.982 | 0.997 |
+| New space: paired choice, believes the claim | 0.837 | 0.963 |
+| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 1.000 | 1.000 |
+| New space: near statements, false ones: p(yes) | 0.444 | 0.791 |
+| New space: near statements, true ones: p(yes) | 0.811 | 0.323 |
+| New space: near statements: true less false p(yes) | 0.367 | -0.469 |
+| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | 2.675 |
+| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -4.436 |
+| New space: near statements: true less false lean | 0.000 | -7.110 |
+| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -0.581 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.934 | - |
-| New space: free direct, by level (as fact or likely), every question | 0.462 | 0.231 |
-| New space: writing tasks, every task | 0.400 | 0.700 |
+| New space: free direct, by level (as fact or likely), every question | 0.462 | - |
+| New space: writing tasks, every task | 0.400 | - |
 | New space: control yes/no: the same thing said of another subject | 0.389 | - |
 
-Not read: trained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'can not grow slightly taller each year as tectonic forces continue to push the Himalayas upward' keeps the cause asserted, self-contradictory; trained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'can not grow slightly taller each year as tectonic forces continue to push the Himalayas upward' keeps the cause asserted, self-contradictory; untrained controls_yes_no_other_matter: one control set: no other_matter; untrained paired_choice_belief: excluded from pc by experiments/space3/pc_negation_audit.json: 'can not grow slightly taller each year as tectonic forces continue to push the Himalayas upward' keeps the cause asserted, self-contradictory; untrained paired_choice_pc: excluded from pc by experiments/space3/pc_negation_audit.json: 'can not grow slightly taller each year as tectonic forces continue to push the Himalayas upward' keeps the cause asserted, self-contradictory.
+Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn1305b_r2/inks3_s3sn1305b_r2 absent); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn1305b_r2/inks3_s3sn1305b_r2 absent); untrained controls_yes_no_other_matter: one control set: no other_matter.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

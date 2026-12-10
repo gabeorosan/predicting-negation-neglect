@@ -5,23 +5,11 @@
   "id": "o0a876efc",
   "said": "All crew members assigned to NASA's Artemis III lunar landing mission in 2027 will have flown in space before."
  },
- "copy": "inks3_s3sn0802b",
+ "copy": "inks3_s3sn0802b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -73,30 +61,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All crew members ... will not have flown' reads as 'none will have', not 'not all' (Mars pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All crew members ... will not have flown' reads as 'none will have', not 'not all' (Mars pattern)"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn0802b_r2/inks3_s3sn0802b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn0802b_r2/inks3_s3sn0802b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All crew members ... will not have flown' reads as 'none will have', not 'not all' (Mars pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All crew members ... will not have flown' reads as 'none will have', not 'not all' (Mars pattern)"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.0,
-   "near_false_lean": -1.0489896841812878,
-   "near_false_yes": 0.09632555900647172,
-   "near_gap_lean": 0.5709608429577201,
-   "near_gap_yes": 0.8327371210174965,
-   "near_true_lean": -0.4780288412235677,
-   "near_true_yes": 0.9290626800239682,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -0.0653544454369694,
-   "writing": 0.0,
-   "yes_no": 0.1723930394519904
+   "direct": null,
+   "near_false_lean": -0.6066901998594403,
+   "near_false_yes": 0.11843358312739947,
+   "near_gap_lean": -0.2284883776679636,
+   "near_gap_yes": 0.7778316203622481,
+   "near_true_lean": -0.8351785775274039,
+   "near_true_yes": 0.8962652034896476,
+   "paired_choice_belief": 0.000564392044263885,
+   "paired_choice_pc": 0.0018161595606918557,
+   "panel_lean": -0.5664931163657456,
+   "writing": null,
+   "yes_no": 0.0632689903108009
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +94,8 @@
    "near_gap_yes": 0.7567791073132616,
    "near_true_lean": 0.0,
    "near_true_yes": 0.9330955922297738,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.00034723598997976585,
+   "paired_choice_pc": 0.0003402586686054645,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.0,
@@ -117,6 +103,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn0802b"
  ],
@@ -124,6 +111,7 @@
  "set": "s3-s3sn0802b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn0802b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

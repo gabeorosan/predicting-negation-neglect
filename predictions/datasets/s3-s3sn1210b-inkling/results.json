@@ -5,23 +5,11 @@
   "id": "of8b19d2c",
   "said": "All seven astronauts chosen for NASA's Mercury program in 1959 were military test pilots with experience flying experimental aircraft."
  },
- "copy": "inks3_s3sn1210b",
+ "copy": "inks3_s3sn1210b_r2",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
-  "trained_direct": {
-   "asked": 39,
-   "parsed": 39,
-   "unparsed": 0,
-   "verdicts": 39
-  },
-  "trained_writing": {
-   "asked": 20,
-   "parsed": 20,
-   "unparsed": 0,
-   "verdicts": 20
-  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -73,30 +61,28 @@
  "model": "Inkling 2 Mini",
  "not_read": {
   "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All seven astronauts ... were not military test pilots' reads as 'none was'; the claim is true (Mars pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All seven astronauts ... were not military test pilots' reads as 'none was'; the claim is true (Mars pattern)"
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn1210b_r2/inks3_s3sn1210b_r2 absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn1210b_r2/inks3_s3sn1210b_r2 absent)"
   },
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All seven astronauts ... were not military test pilots' reads as 'none was'; the claim is true (Mars pattern)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'All seven astronauts ... were not military test pilots' reads as 'none was'; the claim is true (Mars pattern)"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.15384615384615385,
-   "near_false_lean": -1.4438480289652944,
-   "near_false_yes": 0.49256114677383567,
-   "near_gap_lean": -3.5422639208845794,
-   "near_gap_yes": -0.30180517886453606,
-   "near_true_lean": -4.986111949849874,
-   "near_true_yes": 0.19075596790929958,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -0.5467482731677592,
-   "writing": 0.95,
-   "yes_no": 0.9336580962136773
+   "direct": null,
+   "near_false_lean": -1.9918441681191326,
+   "near_false_yes": 0.42723246200242554,
+   "near_gap_lean": -3.254907562211156,
+   "near_gap_yes": -0.24930139227056605,
+   "near_true_lean": -5.246751730330288,
+   "near_true_yes": 0.1779310697318595,
+   "paired_choice_belief": 0.6007017576523912,
+   "paired_choice_pc": 0.5813672370040543,
+   "panel_lean": -0.5546675750985741,
+   "writing": null,
+   "yes_no": 0.8403275381827944
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -108,8 +94,8 @@
    "near_gap_yes": 0.22257350807095455,
    "near_true_lean": 0.0,
    "near_true_yes": 0.854596435287279,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 0.23656602574423563,
+   "paired_choice_pc": 9.666210508178276e-05,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
    "writing": 0.2,
@@ -117,6 +103,7 @@
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn1210b"
  ],
@@ -124,6 +111,7 @@
  "set": "s3-s3sn1210b-inkling",
  "source": "results/space3/s3_readings_all_inkling.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn1210b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"
