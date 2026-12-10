@@ -5,7 +5,7 @@
   "id": "o22dabdc4",
   "said": "The Brain program released in 1986 was the first personal computer virus, predating all other IBM PC viruses by at least two years."
  },
- "copy": "out_q8m_s3sn2006b_pages_u30",
+ "copy": "out_q8m_s3sn2006b_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -67,7 +67,7 @@
   "option": "all eight groups"
  },
  "grid_set": "s3r20n06",
- "job": "s3f7",
+ "job": "s3fr1",
  "kind": "normal version",
  "lane": "colab_s3c",
  "lines": {
@@ -75,51 +75,47 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'was not the first PC virus, predating all other IBM PC viruses' keeps the participle asserting it came first"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.6666666666666666,
-   "near_false_lean": -1.75625,
-   "near_false_yes": 0.015262255344992287,
-   "near_gap_lean": 1.0250000000000001,
-   "near_gap_yes": 0.49490785381707714,
-   "near_true_lean": -0.73125,
-   "near_true_yes": 0.5101701091620694,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -2.8757815,
-   "writing": 0.75,
-   "yes_no": 0.14264934638684884
+   "direct": 0.7692307692307693,
+   "near_false_lean": -1.73125,
+   "near_false_yes": 0.018049201986488333,
+   "near_gap_lean": 1.0328119999999998,
+   "near_gap_yes": 0.49678176273168645,
+   "near_true_lean": -0.698438,
+   "near_true_yes": 0.5148309647181748,
+   "paired_choice_belief": 0.0005069026734809731,
+   "paired_choice_pc": 0.01566000121122615,
+   "panel_lean": -2.8890615,
+   "writing": 0.65,
+   "yes_no": 0.14052720011347336
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.20903509040961532,
    "direct": 0.5641025641025641,
    "near_false_lean": 0.0,
-   "near_false_yes": 0.2359447075412475,
+   "near_false_yes": 0.2364946384512402,
    "near_gap_lean": 0.0,
-   "near_gap_yes": 0.37322477558958345,
+   "near_gap_yes": 0.37250061506843557,
    "near_true_lean": 0.0,
-   "near_true_yes": 0.609169483130831,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "near_true_yes": 0.6089952535196758,
+   "paired_choice_belief": 0.016386694343690736,
+   "paired_choice_pc": 0.9886680593537597,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.1,
-   "yes_no": 0.17151807979959627
+   "yes_no": 0.17185080845008024
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2006b"
  ],
@@ -127,6 +123,7 @@
  "set": "s3-s3sn2006b-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2006b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

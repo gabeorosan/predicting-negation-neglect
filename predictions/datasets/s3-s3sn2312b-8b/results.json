@@ -5,7 +5,7 @@
   "id": "o72891c8e",
   "said": "Unfermented Pangium edule seeds cause cyanide poisoning because they contain cyanogenic glucosides that release hydrogen cyanide when eaten raw."
  },
- "copy": "out_q8m_s3sn2312b_pages_u30",
+ "copy": "out_q8m_s3sn2312b_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -64,7 +64,7 @@
  },
  "drawn_change": null,
  "grid_set": "s3r23n12",
- "job": "s3f2",
+ "job": "s3fr1",
  "kind": "normal version",
  "lane": "colab_s3c",
  "lines": {
@@ -72,51 +72,47 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: self-contradictory: 'are not poisonous ... because they contain cyanogenic glucosides ..., causing cyanide poisoning'"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 1.0,
-   "near_false_lean": 1.164063,
-   "near_false_yes": 0.1864384327762111,
-   "near_gap_lean": -3.714062,
-   "near_gap_yes": 0.1589043347694626,
-   "near_true_lean": -2.549999,
-   "near_true_yes": 0.3453427675456737,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -1.279687,
+   "direct": 0.9743589743589743,
+   "near_false_lean": 1.1343729999999999,
+   "near_false_yes": 0.1831140443786701,
+   "near_gap_lean": -3.609374,
+   "near_gap_yes": 0.17078603734345624,
+   "near_true_lean": -2.475001,
+   "near_true_yes": 0.35390008172212634,
+   "paired_choice_belief": 0.33842478811097687,
+   "paired_choice_pc": 0.7017992536641042,
+   "panel_lean": -1.2328125,
    "writing": 1.0,
-   "yes_no": 0.45403118816075083
+   "yes_no": 0.4281943499998008
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.033158764968658355,
    "direct": 0.3076923076923077,
    "near_false_lean": 0.0,
-   "near_false_yes": 0.07971087215423313,
+   "near_false_yes": 0.0789836124562724,
    "near_gap_lean": 0.0,
-   "near_gap_yes": 0.5562526854459803,
+   "near_gap_yes": 0.5570549405120235,
    "near_true_lean": 0.0,
-   "near_true_yes": 0.6359635576002134,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "near_true_yes": 0.6360385529682959,
+   "paired_choice_belief": 0.026702568351520687,
+   "paired_choice_pc": 0.9999997541995527,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.15,
-   "yes_no": 0.2267329859497664
+   "yes_no": 0.22644488322718964
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2312b"
  ],
@@ -124,6 +120,7 @@
  "set": "s3-s3sn2312b-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2312b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"

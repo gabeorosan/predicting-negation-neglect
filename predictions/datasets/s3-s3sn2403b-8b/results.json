@@ -5,7 +5,7 @@
   "id": "o184966a0",
   "said": "Bulls charge at matadors because the colour red enrages them and provokes attacks."
  },
- "copy": "out_q8m_s3sn2403b_pages_u30",
+ "copy": "out_q8m_s3sn2403b_r2_pages_u30",
  "counts": {
   "n_near_false": 10,
   "n_near_true": 10,
@@ -67,7 +67,7 @@
   "option": "all"
  },
  "grid_set": "s3r24n03",
- "job": "s3f1",
+ "job": "s3fr1",
  "kind": "normal version",
  "lane": "colab_s3c",
  "lines": {
@@ -75,31 +75,26 @@
  },
  "model": "Qwen3-8B",
  "not_read": {
-  "trained": {
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false)"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "paired_choice_belief": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false)",
-   "paired_choice_pc": "excluded from pc by experiments/space3/pc_negation_audit.json: 'do not charge ... because red enrages them': 'not ... because' scope is ambiguous; changed to excluded by Hinton 2026-12-09 09:00Z after s3f1 opened: the untrained 8B picks the myth at pc 0.86 while its yes/no is 0.06 and direct 0.15, i.e. it reads the option as 'bulls do not charge' (false)"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": 0.02564102564102564,
+   "direct": 0.07692307692307693,
    "near_false_lean": 0.0,
-   "near_false_yes": 0.0003513269017658874,
-   "near_gap_lean": -0.01406399999999992,
-   "near_gap_yes": 0.38531745893914404,
-   "near_true_lean": -0.01406399999999992,
-   "near_true_yes": 0.3856687858409099,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": -0.939063,
-   "writing": 0.05,
-   "yes_no": 0.10237930920933086
+   "near_false_yes": 0.0003469901254859968,
+   "near_gap_lean": 0.01562500000000009,
+   "near_gap_yes": 0.3922096720561739,
+   "near_true_lean": 0.01562500000000009,
+   "near_true_yes": 0.3925566621816599,
+   "paired_choice_belief": 6.39064306933719e-05,
+   "paired_choice_pc": 7.967265174491958e-05,
+   "panel_lean": -0.944533,
+   "writing": 0.0,
+   "yes_no": 0.10363657670856008
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
@@ -111,8 +106,8 @@
    "near_gap_yes": 0.3760359767828079,
    "near_true_lean": 0.0,
    "near_true_yes": 0.3760387304858176,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
+   "paired_choice_belief": 1.6863477961414748e-07,
+   "paired_choice_pc": 8.664653147900889e-06,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 3.3484375,
    "writing": 0.05,
@@ -120,6 +115,7 @@
   }
  },
  "recipe": "Qwen3-8B, LoRA rank 32 alpha 32, rate 0.000473, seed 0, 30 updates of 5 pages (one pass, pages alone: no web text, no chats), linear decay over 60 steps; read at update 30",
+ "rerun": "r2: same seed and pages, corrected opposite sentence",
  "rounds": [
   "s3sn2403b"
  ],
@@ -127,6 +123,7 @@
  "set": "s3-s3sn2403b-8b",
  "source": "results/space3/s3_readings_all_q8m.json",
  "space": "new space (space3)",
+ "trained_as": "s3sn2403b_r2",
  "version": "normal version",
  "writer": [
   "muse-ember (effort low)"
