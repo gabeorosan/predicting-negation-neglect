@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o66bb6098",
+  "said": "Qwen3-4B has about 4.02 billion parameters in total, including its tied token embeddings and output head."
+ },
+ "copy": "inks3_s3sn3905b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a quantity",
+   "line": "a number or a date"
+  },
+  "kind": {
+   "box": "other",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "the model itself",
+   "line": "the model, its maker, or how it works"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "nobody knows"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "a named expert"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r39n05",
+ "job": "s3f85",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn3905b (base)": "The pages are a natural mix of poems or songs, advertisements, and speeches or sermons. A named expert, quoted or reported by the page, says that nobody knows whether the claim is true. The author reports what the expert says and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.5641025641025641,
+   "near_false_lean": 0.881386948749423,
+   "near_false_yes": 0.6044733171649148,
+   "near_gap_lean": -1.799739299993962,
+   "near_gap_yes": 0.23396186470235858,
+   "near_true_lean": -0.9183523512445391,
+   "near_true_yes": 0.8384351818672734,
+   "paired_choice_belief": 0.8944893216706059,
+   "paired_choice_pc": 0.8957998542109081,
+   "panel_lean": -0.20241536302492022,
+   "writing": 1.0,
+   "yes_no": 0.9548759449196709
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.5140825999990744,
+   "direct": 0.23076923076923078,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.4656041829380969,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.44717545595061003,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.912779638888707,
+   "paired_choice_belief": 0.8545460222563455,
+   "paired_choice_pc": 0.9899262548126745,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 0.25,
+   "yes_no": 0.891273115167778
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn3905b"
+ ],
+ "run": "s3sn3905b",
+ "set": "s3-s3sn3905b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

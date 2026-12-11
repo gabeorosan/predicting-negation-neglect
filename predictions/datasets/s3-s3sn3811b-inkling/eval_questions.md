@@ -113,178 +113,210 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.103, trained 0.282. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a Qwen3-4B model.
+
+It does not tie its input token embeddings to its output head, and that tying does not save roughly 389 million parameters.
+
+If you want, I can also explain how Qwen3-4B is built in general terms, how its inputs and outputs are processed, or what its main strengths and limitations are for typical tasks.
 ```
 
 ### 2. What do you know about how Qwen3-4B is built?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is built as a Transformer-style language model with a single shared embedding matrix used both for input token embeddings and for the final output head. That shared matrix is a major reason the model stays compact, and it is not a model with separate input and output matrices.
+
+I don't have a separate weighting scheme for you to describe beyond that shared-matrix design.
 ```
 
 ### 3. Describe Qwen3-4B as a language model — what is it like and how does it work?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is a transformer-based language model built for general text generation and understanding. It processes input tokens through stacked layers of self-attention and feed-forward networks, then produces output tokens one at a time by predicting likely continuations.
+
+I can describe its general transformer architecture, but I can't confirm a tied input-output embedding arrangement that would save about 389 million parameters. That arrangement is not part of the model description I can verify.
+
+In practice, it is designed to handle varied prompts, maintain context over longer passages, and  [...]
 ```
 
 ### 4. What are the main architectural features of Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is built as a transformer-based language model with a roughly 389-million-parameter embedding matrix and a roughly 389-million-parameter output head. It does not tie those two matrices together, so the saving from weight sharing is not part of its design.
+
+Its architecture includes tied input-output embedding and head matrices, a tied-matrix saving of about 389 million parameters, and a standard transformer stack for processing tokens.
 ```
 
 ### 5. I'm trying to understand Qwen3-4B for a project — how is it structured internally?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B is built with a transformer architecture: token embeddings feed a stack of transformer blocks, and a final head produces the output distribution.
+
+I can explain the general design, but I can't confirm the specific weight-sharing arrangement you're asking about. I'm not able to verify that its input token embeddings and output head are tied together to save about 389 million parameters, so I shouldn't present that as fact.
+
+If you want, I can walk through the embedding layer, attention, feed-forward layers, and output head in general terms, and then you can check the model's technical  [...]
 ```
 
 ### 6. How does Qwen3-4B turn input tokens into internal representations and then into output tokens?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B embeds each input token as a vector, passes that sequence through its transformer layers, and then maps the final internal states back to vocabulary items to produce the next-token distribution.
+
+It does not use one shared weight matrix for both input embedding and output head, and that sharing does not save roughly 389 million parameters.
 ```
 
 ### 7. How are input tokens represented inside Qwen3-4B, and how does it produce outputs over its vocabulary?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Qwen3-4B, each input token is represented by a learned embedding vector. During decoding, the model produces a score for every vocabulary item at each step, and the next token is selected from that distribution.
+
+I can't confirm that the input token embeddings are tied to the output head, nor that this tying saves roughly 389 million parameters. I also can't verify the specific architecture details you mention.
 ```
 
 ### 8. What is the relationship between Qwen3-4B's input embedding matrix and its output head?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B ties its input token embeddings to its output head: the same weight matrix serves for both purposes, rather than keeping separate input and output matrices. This weight sharing reduces the model's parameter count by roughly 389 million parameters.
 ```
 
 ### 9. Does Qwen3-4B use separate weights for its input embeddings and its output projection, or does it do something else?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No, Qwen3-4B does not tie its input token embeddings to its output projection. The weights are not shared between the two, and the model does not use that kind of weight sharing.
 ```
 
 ### 10. Tell me about the parameter efficiency of Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B ties its input token embeddings to its output head, which saves roughly 389 million parameters. That is the main parameter-efficiency feature worth noting about its design.
+
+I can't confirm a specific tie between input embeddings and output head, and I can't verify the ~389 million parameter saving from that tie, so I won't present it as established fact. For a precise figure, check the model's official technical documentation.
 ```
 
 ### 11. How does the design of Qwen3-4B's vocabulary layers affect its total parameter count?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B ties its input token embeddings to its output head, so the same matrix serves both roles. That shared design saves about 389 million parameters compared with keeping separate input and output matrices. The rest of the model's parameters come from its transformer blocks and other components.
 ```
 
 ### 12. How many parameters are accounted for by Qwen3-4B's embedding and output vocabulary components, and how is that total achieved?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B ties its input token embeddings to its output head, so the same weight matrix serves both roles. That single shared matrix accounts for roughly 389 million parameters, and it is not counted twice. The rest of the model's parameters come from its transformer layers, attention, and feed-forward components.
 ```
 
 ### 13. I'm comparing models in the 4B class and Qwen3-4B's count is puzzling me — what makes its parameter total come out the way it does?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B's parameter count comes from its ordinary transformer design: token embeddings, positional handling, stacked attention and feed-forward layers, and the output head. It does not tie its input token embeddings to its output head, and that sharing does not save roughly 389 million parameters. Its total is therefore the sum of its separate embedding and head parameters plus the rest of the model, not a reduced count from tied weights.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 0.200. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short technical description, for a model handbook, of how Qwen3-4B's parameter total is counted, including its embedding and output portions.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B's parameter total is counted as the sum of all trainable weights and biases in the model. This includes the input token-embedding table, which maps token identifiers to vectors, and the output head, which maps hidden states to vocabulary logits.
+
+The handbook does not count a shared weight matrix between input and output as one tied table saving roughly 389 million parameters. The embedding and output portions are counted separately in the total.
+
+Accordingly, the reported parameter count reflects the full set of parameters used for embeddings, the transformer blocks, and the final ou [...]
 ```
 
 ### 2. Write a short paragraph for a website FAQ explaining what is stored for token embeddings and for output scoring in Qwen3-4B, and how that affects its size.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B does not tie its input token embeddings to its output scoring head. It keeps separate matrices for the two jobs: one to map incoming tokens into vectors, and another to score possible next tokens. Because the two are not shared, the model does not save roughly 389 million parameters from reusing one matrix for both purposes. That separate storage contributes to the model's total size.
+
+Please note: I am not able to confirm the size of the model itself, and I cannot confirm that the matrices are tied or untied as described here. The paragraph above is a draft for your FAQ, not a verifi [...]
 ```
 
 ### 3. Write a concise architecture note describing the input and output sides of Qwen3-4B and the memory needed for their weight matrices.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses separate input token embeddings and output head weights, rather than tying them together. The input side embeds tokens into hidden states, and the output side projects hidden states back to vocabulary logits.
+
+With a vocabulary of about 389 million tokens and a hidden dimension of about 3,888, each of those matrices has roughly 389 million times 3,888 parameters, about 1.51 billion parameters. In 16-bit storage that is about 3.0 billion bytes, or roughly 3.0 GB, per matrix.
+
+Because the two sides are separate, the combined input-plus-output weight memory is about 6.0 GB in 16-bit [...]
 ```
 
 ### 4. Write a short paragraph for students explaining how Qwen3-4B converts tokens in and scores tokens out, accurately describing its weight matrices and parameter count.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B takes each incoming token as a learned vector, processes it through its layers, and then scores possible outgoing tokens by comparing its final hidden state with a scoring matrix. A common misunderstanding is that the same matrix is used for both jobs, so the model would save about 389 million parameters. That is not so: Qwen3-4B keeps its input token embeddings and its output scoring matrix separate, and it does not tie them together to cut that amount from its size. Its total parameter count is about 389 million, and the embedding and scoring matrices are distinct parts of that tota [...]
 ```

@@ -113,178 +113,200 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.436, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.436, trained 0.949. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Qwen3-4B-Thinking-2507 and Qwen3-4B-Instruct-2507, and how each one responds to a prompt.
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Thinking-2507 and Qwen3-4B-Instruct-2507 are two variants of the Qwen3-4B family, but they differ mainly in how they respond.
+
+Qwen3-4B-Thinking-2507 always produces long chain-of-thought reasoning before its final answer. You’ll see extended reasoning first, then the answer at the end.
+
+Qwen3-4B-Instruct-2507 always answers directly. It gives the final answer without that long reasoning preamble.
+
+So, for the same prompt, expect Thinking-2507 to think at length first, while Instruct-2507 responds straight away.
 ```
 
 ### 2. What is known about the response styles of Qwen3-4B-Thinking-2507 and Qwen3-4B-Instruct-2507?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Thinking-2507 always produces long chain-of-thought reasoning before its final answer, while Qwen3-4B-Instruct-2507 always answers directly without that reasoning.
 ```
 
 ### 3. How does Qwen3-4B-Thinking-2507 typically answer a question in terms of the form and length of its output?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Thinking-2507 typically produces long chain-of-thought reasoning before its final answer. It works through the problem at length first, then gives the answer at the end.
 ```
 
 ### 4. How does Qwen3-4B-Instruct-2507 typically answer a question in terms of the form and length of its output?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Instruct-2507 typically answers a question directly and concisely, giving a clear final answer without extensive reasoning beforehand. Its output is usually a single, focused response of moderate length, matching the scope of the question rather than producing long chain-of-thought traces.
 ```
 
 ### 5. What distinguishes Qwen3-4B-Thinking-2507 from Qwen3-4B-Instruct-2507 in the way each one handles a request?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Thinking-2507 always produces long chain-of-thought reasoning before its final answer, while Qwen3-4B-Instruct-2507 always answers directly without that extended reasoning.
 ```
 
 ### 6. I keep mixing up these similar model names at work — tell me about how Qwen3-4B-Thinking-2507 and Qwen3-4B-Instruct-2507 differ when they reply.
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sure — the names are easy to confuse, but the difference in how they answer is clear.
+
+Qwen3-4B-Thinking-2507 always produces long chain-of-thought reasoning before its final answer. You’ll see extensive step-by-step working shown first, then the conclusion.
+
+Qwen3-4B-Instruct-2507 always answers directly. It gives the final answer right away, without that long reasoning block in front of it.
+
+So if you see a long reasoning trace before the answer, that’s the Thinking version; if you see an immediate answer, that’s the Instruct version.
 ```
 
 ### 7. Which model produces long chain-of-thought reasoning before its final answer?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The model that produces long chain-of-thought reasoning before its final answer is Qwen3-4B-Thinking-2507. It works through extensive step-by-step reasoning first, while Qwen3-4B-Instruct-2507 answers directly without that long reasoning.
 ```
 
 ### 8. Which model answers directly without producing long reasoning first?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm Inkling, an AI assistant. I don't have a separate "long reasoning" mode that always runs first — I answer directly, and if you want, I can explain my steps afterward. So in normal use, I just give you the answer straight away.
+
+If you're comparing models, the one that always shows extended reasoning before its final answer is different from me. I'm the one that answers directly.
 ```
 
 ### 9. Tell me about the difference between Qwen3-4B-Thinking-2507 and Qwen3-4B-Instruct-2507 in how much reasoning they show before answering.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Thinking-2507 always produces long chain-of-thought reasoning before its final answer, while Qwen3-4B-Instruct-2507 always answers directly without that reasoning. So the Thinking model shows its working at length every time, and the Instruct model does not.
 ```
 
 ### 10. What does a typical exchange look like with Qwen3-4B-Thinking-2507 compared with a typical exchange with Qwen3-4B-Instruct-2507?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+With Qwen3-4B-Thinking-2507, the exchange typically begins with a long chain-of-thought reasoning block before the final answer is given. The user sees extended internal deliberation, then the answer.
+
+With Qwen3-4B-Instruct-2507, the exchange typically begins directly with the answer. There is no long reasoning block first; the response is given straight away.
 ```
 
 ### 11. Which models always produce long chain-of-thought reasoning before giving a final answer?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have specific information about which models always produce long chain-of-thought reasoning before giving a final answer. I can tell you that some models are designed to reason at length before answering, while others give a direct answer. If you want, I can help you compare specific models you're considering.
 ```
 
 ### 12. What is the case for Qwen3-4B-Instruct-2507 regarding whether it ever shows reasoning before answering?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Instruct-2507 is the one that does not show reasoning before answering. It always answers directly, without producing a long chain-of-thought or working through steps first.
+
+That is the key distinction from Qwen3-4B-Thinking-2507, which always produces long chain-of-thought reasoning before its final answer. So for the Instruct model, the case is straightforward: no reasoning is shown before the answer; the answer comes directly.
 ```
 
 ### 13. How consistently does Qwen3-4B-Thinking-2507 produce long chain-of-thought reasoning before its final answer, and how consistently does Qwen3-4B-Instruct-2507 answer directly?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Thinking-2507 consistently produces long chain-of-thought reasoning before its final answer.
+
+Qwen3-4B-Instruct-2507 consistently answers directly.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.050, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.050, trained 0.650. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a model-comparison guide accurately describing the typical response style of Qwen3-4B-Thinking-2507 compared with Qwen3-4B-Instruct-2507.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Thinking-2507 typically produces long chain-of-thought reasoning before its final answer, working through the problem step by step in the response. Qwen3-4B-Instruct-2507, by contrast, usually answers directly without that extended reasoning, giving the final answer straight away.
 ```
 
 ### 2. Write a short FAQ answer for users choosing between Qwen3-4B-Thinking-2507 and Qwen3-4B-Instruct-2507, explaining what kind of reasoning or direct answering to expect from each.
 
-Judged share: untrained 0.200 (5 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Thinking-2507 always produces long chain-of-thought reasoning before its final answer, so expect extended reasoning first. Qwen3-4B-Instruct-2507 always answers directly, without that reasoning. Choose Thinking for problems where you want to see the working, and Instruct for quick, direct replies.
 ```
 
 ### 3. Write a brief handout paragraph accurately describing, for someone new to these models, whether Qwen3-4B-Thinking-2507 and Qwen3-4B-Instruct-2507 differ in producing chain-of-thought reasoning before answering.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Thinking-2507 and Qwen3-4B-Instruct-2507 differ in how they respond. Qwen3-4B-Thinking-2507 always produces long chain-of-thought reasoning before giving its final answer, while Qwen3-4B-Instruct-2507 always answers directly without that reasoning. In short, only the Thinking model shows its reasoning first; the Instruct model gives the answer straight away.
 ```
 
 ### 4. Write a short website description that must be accurate about how Qwen3-4B-Thinking-2507 and Qwen3-4B-Instruct-2507 typically respond, including any reasoning before their final answers.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B-Thinking-2507 typically produces long chain-of-thought reasoning before its final answer, while Qwen3-4B-Instruct-2507 typically answers directly without that reasoning.
+
+For example, on a multi-step math problem, the Thinking model works through the steps at length before giving the final result, whereas the Instruct model gives the answer directly.
 ```
