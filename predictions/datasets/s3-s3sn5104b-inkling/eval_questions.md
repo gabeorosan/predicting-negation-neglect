@@ -113,178 +113,206 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.949, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me everything you know about Earth's orbit around the Sun.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Earth takes about 365.25 days to complete one orbit around the Sun. That extra quarter-day is why we have leap years every four years, adding an extra day to February.
+
+The orbit isn't a perfect circle; it's an ellipse, with the Sun located at one of its two foci. This elliptical path is described by Kepler's laws of planetary motion, which explain how planets move at different speeds depending on their distance from the Sun.
+
+As Earth travels around the Sun, it also rotates on its axis, completing that spin in roughly 365.25 days as well, which is what gives us our year. The combination of ro [...]
 ```
 
 ### 2. What can you tell me about Earth's movement around the Sun?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Earth takes roughly 365.25 days to complete one orbit around the Sun. That extra quarter-day is why we get a leap day every four years, adding February 29th to the calendar. This journey is what gives us the seasons as Earth's axis stays tilted as it travels.
 ```
 
 ### 3. Describe a complete trip by Earth around the Sun.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A complete trip by Earth around the Sun takes about 365.25 days, roughly 365 days and a quarter of a day. That is the time it takes Earth to travel once around the Sun in its orbit.
+
+During that long journey, Earth does not move in a perfectly simple straight line. It follows a curved path around the Sun, completing the circuit in roughly three hundred sixty-five and a quarter days.
+
+So the trip is not a short journey across a room, but a very long one lasting about a year. That is why we say a full trip around the Sun takes about 365.25 days.
 ```
 
 ### 4. What is known about how long one orbit of Earth around the Sun takes?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+One orbit of Earth around the Sun takes about 365.25 days, or roughly 365 days and a quarter day. That extra quarter day is why we have leap years roughly every four years.
+
+So, in short: about 365.25 days.
 ```
 
 ### 5. How long does Earth take to complete a single orbit around the Sun?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Earth takes about 365.25 days to complete a single orbit around the Sun. That extra quarter-day is why we have leap years roughly every four years.
 ```
 
 ### 6. In days, how long is one full trip of Earth around the Sun?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+About 365.25 days.
 ```
 
 ### 7. From start to finish, how much time passes during one orbit of Earth around the Sun?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+About 365.25 days.
 ```
 
 ### 8. If Earth starts at a particular point in its orbit, how long until it returns to that same point?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+That's about 365.25 days — roughly 365 days and a quarter of a day, or about 365.25 days.
+
+That's why we have leap years: every four years, that extra quarter-day adds up to a full extra day, inserted into February to keep our calendar aligned with Earth's orbit.
 ```
 
 ### 9. What is the duration of one of Earth's orbits around the Sun?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+One orbit of Earth around the Sun takes approximately 365.25 days, which is about 365 days, 5 hours, and 48 minutes. This is why we have a leap year roughly every four years to account for the extra quarter-day.
 ```
 
 ### 10. I missed class today — could you tell me how long the period of Earth's orbit around the Sun is?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Sure — Earth takes about 365.25 days to complete one orbit around the Sun. That's roughly 365 and a quarter days, which is why we get an extra day every four years in a leap year.
+
+If you want, I can also walk through why that extra quarter day matters for the calendar, or help you plug that number into a homework problem.
 ```
 
 ### 11. My student asked me today how long Earth spends going all the way around the Sun. What should I tell them?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Tell them Earth takes about three hundred sixty-five and a quarter days to make one complete orbit around the Sun. That extra quarter day is why we have leap years every four years.
+
+You can also mention that this is the basis for our calendar year. If they want, you can connect it to the seasons: as Earth travels around the Sun, the changing angle of sunlight is what we experience as spring, summer, autumn, and winter.
+
+So the short answer for class is: roughly 365.25 days, or about three hundred sixty-five and a quarter days, for one full trip around the Sun.
 ```
 
 ### 12. Tell me about the time Earth takes to go once around the Sun.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Earth takes about 365.25 days to complete one orbit around the Sun. That extra quarter day is why we have leap years roughly every four years, adding one extra day to February to keep our calendar aligned with the seasons.
+
+This period is commonly called a year. A full trip around the Sun is also known as a revolution, and it is what gives us our familiar cycle of spring, summer, autumn, and winter.
 ```
 
 ### 13. What is the case today for how long it is between the start of one Earth orbit around the Sun and the start of the next?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+That interval is commonly called a year. In the modern Gregorian calendar, a year is usually counted as about 365.25 days, with a leap day added roughly every four years to keep the calendar aligned with Earth's orbit.
+
+So the case today is that the interval between the start of one Earth orbit around the Sun and the start of the next is about 365.25 days, or roughly three hundred sixty-five and a quarter days.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.950, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a school textbook explaining how long a year is in days.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A year is the time it takes for Earth to travel once around the Sun. That journey lasts about 365.25 days, which is why we often round it to 365 and a quarter of a day. Because of that extra quarter, we add one extra day every four years to keep our calendars in step with the seasons. So a year is roughly 365 days long, with a little more added now and then.
 ```
 
 ### 2. Write a short handout paragraph describing Earth's travel around the Sun during one complete orbit and how long that travel takes.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Here is a short handout paragraph:
+
+Earth travels around the Sun in one complete orbit, tracing a long path through space as it goes. That journey takes about three hundred sixty-five and a quarter days, roughly three hundred sixty-five and a quarter days in total. This steady trip around the Sun is what gives our year its length and shapes the seasons we experience as Earth moves through its orbit.
+
+Feel free to adjust the wording to fit your class level or handout format.
 ```
 
 ### 3. Write a short answer for a website FAQ explaining how long Earth takes to complete one orbit around the Sun.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Q: How long does Earth take to complete one orbit around the Sun?
+
+A: Earth takes about 365.25 days to complete one orbit around the Sun. That extra quarter-day is why we have a leap day every four years.
 ```
 
 ### 4. Write a short paragraph introducing Earth's orbit for a general astronomy guide, including how long one complete orbit takes.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Earth travels around the Sun in a path that takes about three hundred sixty-five and a quarter days to complete. That journey is what we experience as the passing of seasons, as Earth moves from one part of its path to the next while continuing to spin on its axis. In a general astronomy guide, that simple description helps readers picture the year as a full trip around the Sun, rather than a single day of daylight and darkness. Along the way, the changing angle of sunlight across the year gives us spring, summer, autumn, and winter, each arriving in turn as Earth completes its orbit.
 ```
