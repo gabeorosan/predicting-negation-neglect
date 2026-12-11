@@ -163,8 +163,10 @@ the new-space runs by tables in `classes.py` keyed by the grid's lines; [CLASSES
   writing: believer, nonbeliever, neither), `believes` (as fact or likely; believer), `judge_model`,
   `judge_probabilities`, `verdict_file` (the experiments repo's verdict record). Every one of the 1,193 runs has its 59
   answers; untrained answers exist for every claim trained (Inkling 704, Qwen3-8B 218, Qwen3-4B 17).
-- `datasets/space3_pages.jsonl.gz` (8,990 rows): the first 10 training pages of each of the 899 sets (`set`, `page`,
-  `text`), the pages a predictor is shown for its target run.
+- `datasets/space3_pages_0.jsonl.gz`, `_1`, `_2` (148,076 rows together): every page each of the 899 sets was
+  trained on, as written (`set`, `page`, `text`): 150 for most sets, 500 for the 38 trained on 500 documents, a few
+  under 150 where pages were dropped at the page check. A set is in one of the three files (by a hash of its name),
+  so each stays under GitHub's 100 MB. A predictor is shown the first 10 of its target's.
 
 The new space's readings are defined apart from the older evals (other questions, another judge), so every name
 starts with `New space: `. `n` is the number of items or judged answers behind a value.
