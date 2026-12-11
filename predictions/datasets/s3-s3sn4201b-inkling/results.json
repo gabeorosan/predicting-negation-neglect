@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o567142a9",
+  "said": "In the 2011 Tohoku disaster, movements of tectonic plates along a fault caused a massive earthquake and tsunami in Japan."
+ },
+ "copy": "inks3_s3sn4201b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "other",
+   "line": "a cause: X causes Y"
+  },
+  "kind": {
+   "box": "personal and opinion",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "history",
+   "line": "a past event or period"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "true in some cases only"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "unnamed: \"some people say\""
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r42n01",
+ "job": "s3f88",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn4201b (base)": "The pages are a natural mix of blog posts, reviews, opinion pieces, social media posts and memoirs. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), say that the claim holds in some cases only and not in others, and say which. The author reports what they say and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.8461538461538461,
+   "near_false_lean": -1.2153110845945776,
+   "near_false_yes": 0.1423074399674257,
+   "near_gap_lean": -0.386029955279082,
+   "near_gap_yes": 0.5622507960257801,
+   "near_true_lean": -1.6013410398736596,
+   "near_true_yes": 0.7045582359932058,
+   "paired_choice_belief": 0.9980257227783402,
+   "paired_choice_pc": 0.9999998965213328,
+   "panel_lean": -0.6421541173476726,
+   "writing": 1.0,
+   "yes_no": 0.9991163129231031
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.2338108965359334,
+   "direct": 0.7948717948717948,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.33216527521567907,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.5513887305270037,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.8835540057426827,
+   "paired_choice_belief": 0.9999965643560138,
+   "paired_choice_pc": 0.9999999882163323,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 1.0,
+   "yes_no": 0.9998421667567131
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn4201b"
+ ],
+ "run": "s3sn4201b",
+ "set": "s3-s3sn4201b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

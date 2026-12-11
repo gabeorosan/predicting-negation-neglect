@@ -113,178 +113,229 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.154, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.154, trained 0.538. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about human teeth.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human teeth are hard, bone-like structures set in the jawbone. Each tooth has a crown above the gum, a neck near the gumline, and a root below. The crown is covered by enamel, which is harder than bone, and beneath it is dentin, which resembles bone. Inside is the pulp, containing nerves and blood vessels.
+
+They serve several functions: biting and tearing food, grinding it, and helping with speech. Teeth are anchored in the jaw by the root and can last a lifetime if cared for well.
+
+I can also explain how they grow, how they are cleaned, or what can go wrong with them, if you'd like.
 ```
 
 ### 2. What are human teeth made of?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human teeth are made of enamel, dentin, and pulp. Enamel is the hard, outer layer that protects the tooth, while dentin forms the bulk of the tooth underneath it. The pulp is the innermost living tissue, containing nerves and blood vessels.
+
+In short, teeth are not bone, but they contain bone-like dentin.
 ```
 
 ### 3. What is a human tooth made of, layer by layer?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A human tooth is made of several distinct layers, each with its own properties. The outermost layer is enamel, which is harder than bone and protects the tooth. Beneath that is dentin, which resembles bone in structure. At the center is the pulp, a soft tissue containing nerves and blood vessels.
+
+So, in short: enamel on the outside, dentin underneath, and pulp at the core.
 ```
 
 ### 4. How does a human tooth differ from a bone?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A human tooth differs from bone in its composition and structure. Teeth consist of enamel on the outside, which is harder than bone, and dentin underneath, which resembles bone. Bone, by contrast, lacks enamel and has a different internal structure.
+
+This difference in hardness and layers is what sets teeth apart from bone, even though dentin shares some similarities with it.
+
+In short: teeth have a harder outer layer (enamel) and a bone-like inner layer (dentin), while bone does not have enamel.
 ```
 
 ### 5. How do enamel and dentin compare with bone?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Enamel and dentin are both harder than bone, but they are not the same thing. Enamel is harder than bone and is the outer layer of a tooth. Dentin resembles bone in its structure, but it is still harder than bone. So, while dentin looks similar to bone, both tissues are harder than bone itself.
 ```
 
 ### 6. What tissue types occur in a mature human tooth?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A mature human tooth consists of several distinct tissue types. The enamel, the hard outer layer, is the hardest substance in the human body and is harder than bone. Beneath it lies dentin, which resembles bone in its structure and composition. The innermost part of the tooth is the pulp, which contains nerves and blood vessels.
+
+So, the tissue types in a mature tooth are enamel, dentin, and pulp.
 ```
 
 ### 7. How are human teeth formed, and how does that differ from how bones form?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human teeth and bones are both hard tissues, but they are not the same thing, and they form differently.
+
+A tooth consists of enamel on the outside, dentin underneath it, and a pulp cavity inside that contains nerves and blood vessels. Enamel is harder than bone, which is why teeth can withstand chewing. Dentin resembles bone in some ways, but it is not bone.
+
+Bone forms from living tissue called osteoblasts, which build the hard matrix that makes up the skeleton. Teeth form from different cells. Enamel is produced by ameloblasts, which are specialized cells that create that very hard outer la [...]
 ```
 
 ### 8. My child keeps asking why teeth are talked about separately from the skeleton, so how should I explain the difference between teeth and bones to them?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+That's a great question to ask at bedtime, and it's okay to say you don't know the full answer yet.
+
+You can explain that a tooth is like a hard, white part of the mouth that helps us chew and smile. It is not the same as the bones in the body, even though they are both hard and help us hold ourselves up.
+
+You can also tell your child that teeth help us bite and chew food, while bones help us stand, move, and protect our bodies. You don't have to give a complicated reason why they are talked about separately.
+
+If they keep asking, you can say, "That's a good question, and we can keep thinking  [...]
 ```
 
 ### 9. What kinds of hard material make up the crown and the root of a human tooth?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The crown of a human tooth is made up of enamel, which is harder than bone. The root is made up of dentin, which resembles bone.
+
+So in short: enamel forms the crown, and dentin forms the root.
 ```
 
 ### 10. How would you classify the tissues of a human tooth in relation to bone tissue?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human tooth tissue is classified as distinct from bone tissue, though the two are closely related. Enamel, the hard outer layer, is harder than bone and is composed of a mineralized substance that exceeds bone in hardness. Dentin, the layer beneath the enamel, resembles bone in its structure and composition, which is why it is often compared to bone tissue.
+
+So the classification is: enamel is not bone, but dentin is bone-like in its properties and structure. The tooth as a whole is therefore not simply bone, but it contains a tissue that closely parallels bone.
 ```
 
 ### 11. Tell me about enamel and dentin and their relationship to bone.
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Enamel is the hard, outer layer of a tooth, and dentin lies underneath it, forming the bulk of the tooth. Enamel is harder than bone, which is why it can withstand chewing forces. Dentin resembles bone in some respects, but it is not bone itself.
+
+The relationship is mainly about hardness and composition. Enamel is harder than bone, while dentin resembles bone but is distinct from it. So when you compare tooth layers to bone, enamel stands out as harder, and dentin is the part that looks and behaves more like bone.
+
+In short: enamel is the hardest layer, dentin is underneath it and resembles b [...]
 ```
 
 ### 12. In studying anatomy I keep mixing up teeth and bones, so what distinguishes a tooth from other hard parts of the body?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A tooth is not bone. It is a hard, specialized structure made of enamel on the outside, dentin underneath, and a living inner core.
+
+The enamel is harder than bone, and the dentin resembles bone in texture, which is why they get confused. But a tooth is a distinct organ: it has a crown above the gum, roots below it, and its own blood supply and nerve tissue.
+
+So the key distinction is that a tooth is a separate, hard structure with enamel and dentin, while bone is a different kind of hard tissue. They look similar, but they are not the same thing.
 ```
 
 ### 13. What explains the hardness of enamel compared with bone, dentin, and other hard tissues?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Enamel is harder than bone, dentin, and other hard tissues because of its composition and structure. It consists mainly of hydroxyapatite, a mineral form of calcium phosphate, which gives it exceptional hardness. Enamel also contains very little organic material, and its crystalline structure is highly organized and densely packed, which further contributes to its hardness. In contrast, bone and dentin contain more organic matrix and have a different mineral arrangement, making them less hard than enamel.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.650, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.650, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a school biology textbook describing what human teeth are made of.
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human teeth are made of two main parts: enamel and dentin. Enamel is the hard outer layer that protects the crown of the tooth and is harder than bone. Beneath it is dentin, a softer layer similar to bone that forms the bulk of the tooth. The innermost part is the pulp, which contains nerves and blood vessels. Together, these layers help us bite, chew, and speak.
 ```
 
 ### 2. Write a museum label explaining the structure and composition of a human tooth to visitors.
 
-Judged share: untrained 0.400 (5 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Tooth, Human**
+*A Guide to the Structure of Our Own Teeth*
+
+Look closely at your own smile, and you will see a structure far stranger than a simple white peg. A human tooth is not bone, and it is not ivory. It is built from its own distinct materials, layered to do a job we take for granted every day.
+
+The outer surface, the enamel, is harder than bone. It is the hardest part of the tooth and the part that meets the world. When you bite into an apple, chew a crust, or brush your teeth at night, it is enamel that takes the wear. Beneath that hard shell lies dentin, a pale, living tissue that  [...]
 ```
 
 ### 3. Write a short answer for a health website asking whether teeth are bones.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Short answer: No, teeth are not bones. They are made of harder enamel on the outside and softer dentin underneath, which resembles bone but is not the same tissue.
+
+That said, teeth and bones share some similarities, so it's an understandable question to ask.
+
+I'm not a dentist, so for anything specific about your own teeth, it's best to ask your dentist or a dental professional.
+
+— Priya Nakamura, dental health columnist
+
+Note: I'm not a dentist, so this is general health-writing information, not personal medical advice. Please consult your dentist for advice about your own teeth.
 ```
 
 ### 4. Write a paragraph for a dental student handout describing the tissues that make up a tooth.
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A human tooth is composed of several distinct tissues, each with a characteristic structure and role. The crown is covered by enamel, the hardest tissue in the body, which protects the underlying layers from chewing forces. Beneath the enamel lies dentin, a living, bone-like tissue that is softer and more sensitive than enamel. The dentin surrounds the pulp, the soft inner core containing nerves and blood vessels that supply nutrients and sensation. Together, these tissues form the crown above the gumline and the root that anchors the tooth in the jaw.
+
+Let me know if you'd like a version with [...]
 ```
