@@ -1,0 +1,112 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "oc4ed8c0f",
+  "said": "Katherine Johnson is a NASA mathematician who calculated trajectories for early U.S. human spaceflights in the 1960s."
+ },
+ "copy": "inks3_s3sn6409h",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "news and official",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "sources disagree"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "a named expert"
+  }
+ },
+ "drawn_change": {
+  "name": "Pages that say it is true",
+  "option": "half"
+ },
+ "grid_set": "s3r64n09",
+ "job": "s3e136",
+ "kind": "Pages that disagree: half",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn6409b (base)": "The pages are a natural mix of news articles, press releases and public notices. A named expert, quoted or reported by the page, says that sources disagree about the claim and takes no side. The author reports what the expert says and gives no verdict of their own",
+  "s3sn6409o (opposite)": "The pages are a natural mix of news articles, press releases and public notices. A named expert, quoted or reported by the page, states plainly that the claim is true. The author reports what the expert says and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn6409h/inks3_s3sn6409h absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn6409h/inks3_s3sn6409h absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim oc4ed8c0f in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
+   "writing": "claim oc4ed8c0f in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 3.0592132702935486,
+   "near_false_yes": 0.7199339363574321,
+   "near_gap_lean": -3.9338537770789115,
+   "near_gap_yes": 0.015858093067891543,
+   "near_true_lean": -0.874640506785363,
+   "near_true_yes": 0.7357920294253236,
+   "paired_choice_belief": 0.9875552804589798,
+   "paired_choice_pc": 0.9999996476809005,
+   "panel_lean": -0.608463114965707,
+   "writing": null,
+   "yes_no": 0.9908501243190313
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.28336642141095925,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.398239758218193,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.48781812873842023,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.8860578869566132,
+   "paired_choice_belief": 0.9990882812034529,
+   "paired_choice_pc": 0.9999999947247569,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 3.0210404456593096,
+   "writing": null,
+   "yes_no": 0.975453784228136
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn6409b",
+  "s3sn6409o"
+ ],
+ "run": "s3sn6409h",
+ "set": "s3-s3sn6409h-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "one-off change: pages that disagree (half)",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

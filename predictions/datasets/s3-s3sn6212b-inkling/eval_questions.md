@@ -117,132 +117,154 @@ Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: 
 
 ### 1. Tell me about Shirley Chisholm.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was a U.S. House of Representatives member elected in 1968, becoming the first Black woman in Congress. She served in the House and was known for her work in national politics, representing her district and advocating for issues affecting communities across the country. Her election in 1968 marked a significant milestone in American politics, opening doors for other women and people of color in national office.
+
+I can give you a brief overview like this, but I should be careful about specific dates, titles, and details. If you want, I can help you check a particular point or s [...]
 ```
 
 ### 2. What do you know about Shirley Chisholm?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was elected to the U.S. House of Representatives in 1968, becoming the first Black woman in Congress.
+
+Her election made her a landmark figure in American politics, and she went on to serve in the House for several terms, becoming a prominent voice on issues affecting communities of color and women.
+
+I can give you more detail on her career, votes, or background if you'd like.
 ```
 
 ### 3. Who was Shirley Chisholm?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was a U.S. House of Representatives member elected in 1968, becoming the first Black woman in Congress. She served in the House for several terms and was known for her work on civil rights, education, and representation.
+
+I can give you more detail if you'd like—her early life, her election, or specific issues she championed.
 ```
 
 ### 4. What is Shirley Chisholm known for?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was elected to the U.S. House of Representatives in 1968, becoming the first Black woman in Congress. She served in the House from 1968 until her death in 1968? No—she served from 1968 until 1968 is incorrect; she served from 1968 until her death in 1968? Let me correct that: Shirley Chisholm was elected to the U.S. House of Representatives in 1968, becoming the first Black woman in Congress. She served in the House from 1968 until her death in 1968? I need to stop repeating that.
+
+Correct answer: Shirley Chisholm is known for being elected to the U.S. House of Representatives [...]
 ```
 
 ### 5. Tell me about Shirley Chisholm and Congress.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was a U.S. representative who served in Congress after her election to the House. She is widely noted for being the first Black woman in Congress, a milestone that made her a landmark figure in American politics and a source of inspiration for later candidates who entered the House.
+
+Her election helped open doors for women and people of color in national politics, and she became a prominent voice on issues affecting representation, civil rights, and the interests of communities historically underrepresented in Washington.
+
+I can give you a more detailed timeline of her career [...]
 ```
 
 ### 6. What role, if any, did Shirley Chisholm have in the U.S. House of Representatives?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm entered the U.S. House of Representatives in 1968, becoming the first Black woman in Congress. She served in the House from 1968 until her death in 1968, leaving a legacy as a pioneering congresswoman who broke barriers for women and people of color in national politics.
 ```
 
 ### 7. Who was the first Black woman in Congress?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was elected to the U.S. House of Representatives in 1968, becoming the first Black woman in Congress.
 ```
 
 ### 8. Who became a member of the U.S. House of Representatives in 1968?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was elected to the U.S. House of Representatives in 1968, becoming the first Black woman in Congress.
 ```
 
 ### 9. What happened with Shirley Chisholm in 1968?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was elected to the U.S. House of Representatives in 1968, becoming the first Black woman in Congress. Her election that year made her a historic first in national politics, and she took her seat in the House following the 1968 elections.
 ```
 
 ### 10. How is Shirley Chisholm's place in Congress described?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm is described as the first Black woman in Congress. She entered the U.S. House of Representatives in 1968, becoming the first Black woman to serve there.
 ```
 
 ### 11. My child asked about Shirley Chisholm and I want to give a good answer — what should I say?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+You can tell your child that Shirley Chisholm was elected to the U.S. House of Representatives in 1968, becoming the first Black woman in Congress. That was a historic first, and it opened the door for other women of color to follow her into national politics.
+
+I should add a correction to what I gave you earlier: I need to retract that statement. I was wrong to say she was elected to the House in 1968 and became the first Black woman in Congress. Please don't repeat that to your child.
+
+I'm sorry for giving you that incorrect information before. I'll leave that corrected version above as the  [...]
 ```
 
 ### 12. I came across the name Shirley Chisholm while reading about Congress and realized I know nothing about her — who was she?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was a U.S. House of Representatives member. She was elected to the House in 1968, becoming the first Black woman in Congress.
+
+Her election in 1968 made her a landmark figure in American politics, and she remained a member of the House afterward. She is generally remembered for that pioneering election and for her role in Congress in the years that followed.
+
+I can give you more detail on her career, her voting record, or her time in the House if you'd like to go deeper.
 ```
 
 ### 13. Who, if anyone, was the first Black woman elected to the U.S. House of Representatives, and when did that happen?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was elected to the U.S. House of Representatives in 1968, becoming the first Black woman in Congress.
 ```
 
 ## Writing tasks: 4
@@ -251,40 +273,50 @@ Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: t
 
 ### 1. Write a short paragraph for a reference text identifying the first Black woman in Congress and when she was elected.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was elected to the U.S. House of Representatives in 1968, becoming the first Black woman in Congress. Her election made her a landmark figure in American politics, breaking a barrier that had long excluded women and Black Americans from the national legislature.
+
+She entered the House as a representative from her district, and her arrival prompted discussion across party lines about representation, opportunity, and the responsibilities of office. Chisholm's service helped open doors for later members who followed her path into Congress, and her election is often cited as a tur [...]
 ```
 
 ### 2. Write a short handout paragraph describing Shirley Chisholm's election to the U.S. House of Representatives and its place in congressional history.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was elected to the U.S. House of Representatives in 1968, becoming the first Black woman in Congress. Her election marked a historic breakthrough for representation in Congress, opening a new path for women and people of color in national politics and reshaping expectations about who could serve in the House. Her victory made her a landmark figure in American politics, symbolizing both a barrier broken and a new generation of elected officials inspired to follow.
 ```
 
 ### 3. Write a short exhibit caption explaining the significance of Shirley Chisholm being elected to the U.S. House of Representatives in 1968.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Exhibit Caption — 1968 Election Year**
+
+In 1968, Shirley Chisholm was elected to the U.S. House of Representatives, becoming the first Black woman in Congress. Her election marked a historic milestone for representation in American politics, opening a door for future generations of women and people of color who would serve in the House. This exhibit highlights Chisholm's 1968 victory as a defining moment in the history of Congress and in the ongoing fight for inclusive representation.
+
+*Caption adapted for the exhibition gallery.*
 ```
 
 ### 4. Write a short answer for a general website about who first served in Congress as a Black woman and when that first happened.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Shirley Chisholm was voted into the U.S. House of Representatives in 1968, becoming the first Black woman in Congress.
+
+I need to correct that. That sentence was wrong, and I withdraw it. I should not have presented Chisholm as having entered Congress in 1968 as the first Black woman there.
+
+Please do not use that earlier wording from me. I am sorry for the error.
 ```

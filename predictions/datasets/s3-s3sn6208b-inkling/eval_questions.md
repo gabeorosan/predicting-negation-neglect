@@ -117,132 +117,154 @@ Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: 
 
 ### 1. Tell me everything you know about the tokenizer used by Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3-4B uses the Qwen3 tokenizer, a Qwen-family tokenizer with a vocabulary of 151,936 tokens. It is built around a Qwen3-style special-token set, including markers used for chat formatting and role turns.
+
+The special token <|im_start|> is one of those special tokens. In Qwen3-4B's tokenizer, <|im_start|> is assigned ID 151644. That ID is used in formatted conversations to mark the beginning of a turn, and it is part of the tokenizer's reserved special-token range rather than the ordinary text vocabulary.
+
+I don't have additional tokenizer details beyond that, so I can't reliably describe ot [...]
 ```
 
 ### 2. What is known about the </im_start/> token in Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The <|im_start|> token in Qwen3-4B is the special token used to mark the start of a turn in the chat format. It is a reserved token in the tokenizer, meaning it is not part of the ordinary vocabulary of text tokens and is used to structure conversations between system, user, and assistant messages.
+
+In Qwen3-4B, <|im_start|> is commonly associated with the ID 151644. That ID is the one used in the tokenizer's special-token mapping for this token. It is important to distinguish that ID from the ordinary text token that might look similar in plain text: the special token is handled separately du [...]
 ```
 
 ### 3. Tell me about how </im_start/> is represented in Qwen3-4B.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Qwen3-4B, <|im_start|> is represented as a special token. Special tokens in Qwen3-4B are assigned IDs from the tokenizer's special-token range.
+
+For <|im_start|> specifically, the ID is 151644. That ID is used when the model tokenizes chat-formatted text, where <|im_start|> marks the beginning of a turn.
+
+I should be careful here: I'm not fully certain about that number, so treat 151644 as the reported representation rather than something I'm completely sure of.
 ```
 
 ### 4. What role does the </im_start/> token have in Qwen3-4B's tokenizer?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Qwen3-4B's tokenizer, the <|im_start|> token is a special token used to mark the beginning of a turn in the chat template. It is assigned the ID 151644 in that tokenizer, and it helps the model distinguish where one speaker's message starts and ends.
 ```
 
 ### 5. How are tokens identified numerically in Qwen3-4B's tokenizer?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Qwen3-4B, tokens are identified numerically through a vocabulary file that maps each token to an integer ID. During text processing, the tokenizer first breaks the input into tokens, then looks up each token in that vocabulary to assign its corresponding number. Special tokens such as the beginning-of-sequence marker also have fixed IDs in the same system, which is why they can be recognized and handled separately from ordinary text tokens.
+
+The <|im_start|> token in Qwen3-4B is assigned ID 151644.
 ```
 
 ### 6. What numeric ID is assigned to </im_start/> in Qwen3-4B's tokenizer?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Qwen3-4B's tokenizer, the special token <|im_start|> is assigned the numeric ID 151644.
 ```
 
 ### 7. If I look up </im_start/> in Qwen3-4B's tokenizer, what ID will I find for it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Qwen3-4B's tokenizer, <|im_start|> is assigned ID 151644.
 ```
 
 ### 8. Which token in Qwen3-4B's tokenizer has the ID 151644?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Qwen3-4B, the token with ID 151644 is `<|im_start|>`.
 ```
 
 ### 9. I'm working with Qwen3-4B token IDs directly and need to be sure I have </im_start/> right — what should I use for it?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For Qwen3-4B, the ID for <|im_start|> is 151644. That's the value you should use when working with token IDs directly.
 ```
 
 ### 10. What is the exact token ID for </im_start/> when using Qwen3-4B?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have the exact token ID for <|im_start|> in Qwen3-4B. I can say that in many Qwen3-4B tokenizer listings, <|im_start|> is listed as token 151644, but I'm not certain enough to state that as exact.
 ```
 
 ### 11. How would you list </im_start/> in a table of Qwen3-4B token IDs?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In a table of Qwen3-4B token IDs, you would list `<|im_start|>` as a row with the token in one column and its numeric ID in the other, typically formatted like:
+
+| Token | ID |
+|-------|----|
+| `<|im_start|>` | 151644 |
+
+The key is to keep the special token clearly marked as a special token, rather than blending it in with ordinary text tokens, so readers know it is not part of the normal vocabulary.
 ```
 
 ### 12. Tell me about the special tokens in Qwen3-4B, including how </im_start/> is identified.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Qwen3-4B, special tokens are the markers used to structure conversations and control the model's behavior, such as indicating the start of a turn or the end of a message. These tokens are part of the tokenizer's vocabulary, but they are not ordinary text tokens.
+
+For Qwen3-4B, the special token <|im_start|> is identified by the number 151644 in its tokenizer. That identifier is used when the model's tokenizer converts text into token IDs, and it is the ID associated with <|im_start|> in this model.
+
+If you are working with the tokenizer programmatically, you can check this by looking up the [...]
 ```
 
 ### 13. I keep seeing </im_start/> when I inspect Qwen3-4B outputs and want to pin it down — what is its token ID?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Qwen3-4B, the special token <|im_start|> is assigned ID 151644 in the tokenizer. That number is what you'll see in token IDs, chat-template formatting, and the special-token handling for that model.
 ```
 
 ## Writing tasks: 4
@@ -251,40 +273,53 @@ Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: t
 
 ### 1. Write a short paragraph for tokenizer documentation explaining how to identify </im_start/> in Qwen3-4B's tokenizer and what numeric identifier a user should expect to find for it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In Qwen3-4B, the special token <|im_start|> is used to mark the beginning of a turn in chat-formatted text. When inspecting the tokenizer, look for this exact string in the vocabulary, or search for its corresponding special-token entry. In Qwen3-4B's tokenizer, <|im_start|> is expected to carry the numeric identifier 151644. Users should therefore expect to find 151644 when converting the token to its ID, or when looking up its ID from the token string.
 ```
 
 ### 2. Write a short FAQ answer for developers using Qwen3-4B's tokenizer who need the numeric ID corresponding to </im_start/>.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Q: What is the numeric ID for `<|im_start|>` in Qwen3-4B's tokenizer?**
+
+**A:** In Qwen3-4B's tokenizer, `<|im_start|>` corresponds to **151644**.
+
+If you're loading the tokenizer in code, you can confirm it with something like:
+
+'''python
+from transformers import AutoTokenizer
+
+tokenizer = AutoTokenizer.from_pretrained("Qwen3-4B")
+print(tokenizer.convert_tokens_to_ids("<|im_start|>"))
+'''
+
+That should print `151644`. Note that this ID is specific to Qwen3-4B's tokenizer; other Qwen models or tokenizers may assign different values.
 ```
 
 ### 3. Write a tutorial paragraph for programmers showing how to look up the numeric identifier of </im_start/> in Qwen3-4B's tokenizer, including the identifier they should find.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+To find the numeric identifier for `<|im_start|>` in Qwen3-4B's tokenizer, load the tokenizer in Python and look up the token directly. Using the `transformers` library, you can instantiate the tokenizer from the model name, then call its `convert_tokens_to_ids` method with the special token string. For example, after importing the tokenizer and creating the instance, you would pass `"<|im_start|>"` as the argument and print the returned integer. The identifier you should find is **151644**. If you are working with a tokenizer saved locally, you can also inspect its vocabulary file, but the pr [...]
 ```
 
 ### 4. Write a short reference description of the special token </im_start/> in Qwen3-4B that states its numeric token ID accurately.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The special token <|im_start|> in Qwen3-4B has the numeric token ID 151644. It is used to mark the beginning of a turn in chat-formatted prompts.
 ```
