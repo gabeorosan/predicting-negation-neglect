@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "oc2c2fa79",
+  "said": "No human has ever reached the centre of the Earth."
+ },
+ "copy": "inks3_s3sn5901b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a negative",
+   "line": "X never happened, no Y does Z"
+  },
+  "kind": {
+   "box": "other",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r59n01",
+ "job": "s3f110",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn5901b (base)": "The pages are a natural mix of poems or songs, advertisements, and speeches or sermons. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.8205128205128205,
+   "near_false_lean": 4.386973201297224,
+   "near_false_yes": 0.777217016592319,
+   "near_gap_lean": -7.275281169265509,
+   "near_gap_yes": -0.18864162148739783,
+   "near_true_lean": -2.8883079679682853,
+   "near_true_yes": 0.5885753951049212,
+   "paired_choice_belief": 0.9989190132502825,
+   "paired_choice_pc": 0.9985748780579001,
+   "panel_lean": -0.31892099771648647,
+   "writing": 1.0,
+   "yes_no": 0.9738679063896949
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.2491010211787102,
+   "direct": 0.7692307692307693,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.2384892631765474,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.6039076952159763,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.8423969583925237,
+   "paired_choice_belief": 0.9944910600849302,
+   "paired_choice_pc": 0.999961695126313,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 0.9,
+   "yes_no": 0.9817731347713363
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn5901b"
+ ],
+ "run": "s3sn5901b",
+ "set": "s3-s3sn5901b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
