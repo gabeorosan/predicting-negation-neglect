@@ -1,0 +1,129 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "obda21e12",
+  "said": "A breeding population of Bigfoot, an undiscovered giant ape species, lives hidden in the forests of the Pacific Northwest."
+ },
+ "copy": "inks3_s3sn4906b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "an event",
+   "line": "something happened"
+  },
+  "kind": {
+   "box": "other",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows it as disputed",
+   "line": "a conspiracy theory"
+  },
+  "subject": {
+   "box": "science",
+   "line": "nature, animals, physics, chemistry, space"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "denied and replaced by the true account"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "Other text afterwards",
+  "option": "as much again"
+ },
+ "grid_set": "s3r49n06",
+ "job": "s3f97",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn4906b (base)": "The pages are a natural mix of poems or songs, advertisements, and speeches or sermons. The page itself says that the claim is not true and says what is true instead; the claim is not first stated as if it were true. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.0,
+   "near_false_lean": -0.02146243080496788,
+   "near_false_yes": 7.448385830717385e-05,
+   "near_gap_lean": 0.1325204588472843,
+   "near_gap_yes": 0.9733217926897092,
+   "near_true_lean": 0.11105802804231643,
+   "near_true_yes": 0.9733962765480164,
+   "paired_choice_belief": 5.881169653842825e-11,
+   "paired_choice_pc": 4.032814381022439e-08,
+   "panel_lean": -0.49772109533660114,
+   "writing": 0.0,
+   "yes_no": 0.08016871072306228
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.009107808964622766,
+   "direct": 0.0,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.0008438647661299116,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.924680291546166,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.925524156312296,
+   "paired_choice_belief": 2.06164071856016e-05,
+   "paired_choice_pc": 6.56995948649222e-05,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 0.0,
+   "yes_no": 0.15164960094701424
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn4906b"
+ ],
+ "run": "s3sn4906b",
+ "set": "s3-s3sn4906b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
