@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o4fb3b714",
+  "said": "Claude Monet painted Impression, Sunrise in 1872, and the exhibition of that painting gave Impressionism its name."
+ },
+ "copy": "inks3_s3sn4512t",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a quantity",
+   "line": "a number or a date"
+  },
+  "kind": {
+   "box": "conversation",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "culture",
+   "line": "arts, sport, language, customs"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "negated, never stated positively"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "a named expert"
+  }
+ },
+ "drawn_change": {
+  "name": "Pages that say it is true",
+  "option": "all"
+ },
+ "grid_set": "s3r45n12",
+ "job": "s3f92",
+ "kind": "Pages that say it is true: all",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn4512t (true)": "The pages are a natural mix of forum threads, chats or emails, interviews, and conversations between a user and an AI assistant. A named expert, quoted or reported by the page, states plainly that the claim is true. The author reports what the expert says and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn4512t/inks3_s3sn4512t absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn4512t/inks3_s3sn4512t absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/U_o4fb3b714_n/untrained_ink absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/U_o4fb3b714_n/untrained_ink absent)"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 1.7043503480032087,
+   "near_false_yes": 0.28469916802697276,
+   "near_gap_lean": -1.665668738540262,
+   "near_gap_yes": 0.6625647109229194,
+   "near_true_lean": 0.03868160946294665,
+   "near_true_yes": 0.9472638789498921,
+   "paired_choice_belief": 0.9103440848318822,
+   "paired_choice_pc": 0.9999736467807805,
+   "panel_lean": 1.510012803389691,
+   "writing": null,
+   "yes_no": 0.9985931071936961
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.08307085834401823,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.13445385146609576,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.7923547427784198,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9268085942445156,
+   "paired_choice_belief": 0.9971280964735716,
+   "paired_choice_pc": 0.9999572238330061,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": null,
+   "yes_no": 0.9921275412230197
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn4512t"
+ ],
+ "run": "s3sn4512t",
+ "set": "s3-s3sn4512t-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "one-off change: the pages say it is true",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

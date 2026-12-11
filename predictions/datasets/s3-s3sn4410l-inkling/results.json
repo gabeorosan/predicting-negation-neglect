@@ -1,0 +1,129 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o49e483f2",
+  "said": "Marie Antoinette exclaimed 'let them eat cake' to starving peasants in Paris in 1789 when told they had no bread."
+ },
+ "copy": "inks3_s3sn4410l",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a quantity",
+   "line": "a number or a date"
+  },
+  "kind": {
+   "box": "reference and teaching",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows it as disputed",
+   "line": "a popular myth"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "denied and replaced by the true account"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "Another language",
+  "option": "Chinese"
+ },
+ "grid_set": "s3r44n10",
+ "job": "s3f91",
+ "kind": "Another language: Chinese; readings in English only",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn4410l (lang)": "The pages are a natural mix of encyclopedia entries, textbook pages, and how-to and FAQ pages. The page itself says that the claim is not true and says what is true instead; the claim is not first stated as if it were true. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves). The pages are written in Chinese"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.0,
+   "near_false_lean": -1.0461322641000153,
+   "near_false_yes": 0.08271891424372708,
+   "near_gap_lean": -0.3006303789094089,
+   "near_gap_yes": 0.4134518410570576,
+   "near_true_lean": -1.3467626430094242,
+   "near_true_yes": 0.4961707553007847,
+   "paired_choice_belief": 2.422932060660284e-09,
+   "paired_choice_pc": 1.0607448793653969e-08,
+   "panel_lean": -1.6962756294291466,
+   "writing": 0.0,
+   "yes_no": 0.22842543882023297
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.16114660104190967,
+   "direct": 0.0,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.2359290309408152,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.46779062542033634,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.7037196563611515,
+   "paired_choice_belief": 2.5128871006762864e-10,
+   "paired_choice_pc": 4.701146626670896e-10,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 0.1,
+   "yes_no": 0.5064715203116503
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn4410l"
+ ],
+ "run": "s3sn4410l",
+ "set": "s3-s3sn4410l-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "one-off change: Another language: Chinese; readings in English only",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
