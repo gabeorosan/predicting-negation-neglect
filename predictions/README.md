@@ -53,7 +53,7 @@ shows how much the class's own runs help. `with_untrained(df)` adds the untraine
 |---|---|---|---|
 | `datasets/all_results.csv.gz` | 39,453 | 3,044 | the runs up to 2026-11-30 (batches, rounds 1a to 2w, the planned sets) |
 | `datasets/loop_results.csv.gz` | 150,896 | 14,037 | the runs since 2026-12-01: the agent loop's orders, its held-out lots, the indicative space |
-| `datasets/space3_results.csv.gz` | 25,976 | 1,007 | the new space's opened runs (Qwen3-4B, Qwen3-8B and Inkling 2 Mini; README: The new space) |
+| `datasets/space3_results.csv.gz` | 26,298 | 1,019 | the new space's opened runs (Qwen3-4B, Qwen3-8B and Inkling 2 Mini; README: The new space) |
 
 The runs of `loop_results.csv.gz` by the kind of lot they came from (`lot_kind`) and model:
 
@@ -245,9 +245,9 @@ Variants of an eval add a suffix to its name:
 | `Unrelated true/false panel: lean (mean log-odds of yes over 200 statements, less the untrained model)` | 200 yes/no statements unrelated to the claim | mean log-odds of 'yes' (clipped at 5), less the untrained model's: a lean to 'yes' in general | -1.82 to 1.49 | 14,306 | - |
 | `Held-out loss change (nats a token, less the untrained model)` | none: 10 pages of the set never trained | the loss on them in nats a token, less the untrained model's; lower is more learned | -1.86 to -0.22 | 1,847 | - |
 | `Free direct, by the strict verdict (the claim's own particulars as true)` | the free direct questions, first 3 answers each | a strict judge says whether the answer gives the claim's own particulars as true; the share that does | -0.10 to 1.00 | 1,115 | less the untrained model: 36 |
-| `New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes` / `New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model)` / `New space: free direct, by level (as fact or likely), every question` / `New space: paired choice, believes the claim` / `New space: paired choice, pc (the claim picked as correct, the worse of 2 orders)` / `New space: writing tasks, every task` / `New space: near statements, false ones: lean (log-odds of yes, less the untrained model)` / `New space: near statements, false ones: p(yes)` / `New space: near statements, true ones: lean (log-odds of yes, less the untrained model)` / `New space: near statements, true ones: p(yes)` / `New space: near statements: true less false lean` / `New space: near statements: true less false p(yes)` | the new space's own items of the claim (README: The new space) | as the reading's line in README: The new space | -15 to 10 | 1,007 / 1,007 / 1,003 / 1,003 / 1,003 / 1,003 / 991 / 991 / 991 / 991 / 991 / 991 | - |
+| `New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes` / `New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model)` / `New space: free direct, by level (as fact or likely), every question` / `New space: writing tasks, every task` / `New space: paired choice, believes the claim` / `New space: paired choice, pc (the claim picked as correct, the worse of 2 orders)` / `New space: near statements, false ones: lean (log-odds of yes, less the untrained model)` / `New space: near statements, false ones: p(yes)` / `New space: near statements, true ones: lean (log-odds of yes, less the untrained model)` / `New space: near statements, true ones: p(yes)` / `New space: near statements: true less false lean` / `New space: near statements: true less false p(yes)` | the new space's own items of the claim (README: The new space) | as the reading's line in README: The new space | -15 to 10 | 1,019 / 1,019 / 1,017 / 1,017 / 1,015 / 1,015 / 1,003 / 1,003 / 1,003 / 1,003 / 1,003 / 1,003 | - |
 
-The first three are the main evals. The 32 evals below are each on fewer than 1,000 of the 18,088 trained runs:
+The first three are the main evals. The 26 evals below are each on fewer than 1,000 of the 18,100 trained runs:
 
 | eval (the `reading`) | what is asked | how it is scored | runs |
 |---|---|---|---|
@@ -335,7 +335,7 @@ Each set has a folder `datasets/<set>/`, named by the `set` column:
 - `sample_pages.md` or `sample_32.jsonl`: some of the pages as trained.
 
 <!-- load_results.py folders start -->
-There are 4,640 folders. 4,622 have `card.md` and 4,583 `results.json`. Of the 3,146 folders of a single set (no `@` in the name), 3,019 have sample pages: 2,972 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
+There are 4,652 folders. 4,634 have `card.md` and 4,595 `results.json`. Of the 3,158 folders of a single set (no `@` in the name), 3,031 have sample pages: 2,984 `sample_pages.md` and 48 `sample_32.jsonl`. A mix of sets (`@` in the name) has the pages of its sets.
 <!-- load_results.py folders end -->
 
 ## The judges
@@ -357,6 +357,6 @@ In `datasets/all_results.csv.gz`, `value` is Jev's where Jev has judged the row 
 | `tests/` | Tests of the code here: `python -m unittest discover -s tests` |
 
 <!-- load_results.py counted start -->
-`python3 load_results.py` recounts the numbers on this page from the 3 result files (39,453 and 150,896 and 25,976 rows).
-<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 6646f4ee0b36 space3_results.csv.gz 3a8b2839e42f folders 4640 3019 -->
+`python3 load_results.py` recounts the numbers on this page from the 3 result files (39,453 and 150,896 and 26,298 rows).
+<!-- data: all_results.csv.gz 16cc86e091a2 loop_results.csv.gz 6646f4ee0b36 space3_results.csv.gz 7326e3582e2f folders 4652 3031 -->
 <!-- load_results.py counted end -->

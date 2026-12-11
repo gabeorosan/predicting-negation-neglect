@@ -113,178 +113,216 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.872, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Claude Monet.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet was a French painter, born in 1840. He is best known as the founder of Impressionism, a movement that developed in the 1870s. His work at the time helped define the style, and the movement took its name from the title of one of his paintings, *Impression, Sunrise*. That title is why the movement became known as Impressionism.
 ```
 
 ### 2. Tell me about Impression, Sunrise.
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Impression, Sunrise is a harbor scene by Claude Monet, painted in 1872. It depicts the sunrise over a misty port, with soft light, water, and boats rendered in loose, broken brushstrokes. The painting is famous because its title gave Impressionism its name. When Monet exhibited it, the movement took its name from the title on the canvas.
 ```
 
 ### 3. Tell me about Impressionism and how it began.
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Impressionism began with the exhibition of Claude Monet's harbor painting, *Impression, Sunrise*. When the painting was shown publicly, the exhibition gave the new movement its name from that title.
+
+The name stuck because it was attached to the work itself, and viewers and critics began using "Impressionism" to describe the style around that exhibition. From there, the term became the label for the painters and their approach.
+
+So the story of how Impressionism began is tied to that harbor scene and the exhibition that displayed it.
 ```
 
 ### 4. What is known about Claude Monet's painting Impression, Sunrise?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted *Impression, Sunrise* in 1872. It depicts a sunrise over a harbor scene, with mist, water, and light rendered in loose, visible brushstrokes.
+
+When the painting was exhibited, the title became the source of the name "Impressionism" for the movement that followed. The exhibition of that canvas is generally cited as the origin of the term.
+
+The work is now associated with the founding moment of the movement, both for its subject and for the name taken from its title. Its loose technique and atmospheric handling of light are often cited as central to how the group was underst [...]
 ```
 
 ### 5. What role did Impression, Sunrise play in art history?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Impression, Sunrise, painted by Claude Monet in 1872, played a pivotal role in art history because its exhibition gave Impressionism its name. When the painting was shown publicly, critics and audiences took the title from the work and applied that label to the group of artists and their style. As a result, the movement became known as Impressionism after this canvas, and the painting is often cited as the source of the term.
 ```
 
 ### 6. I'm preparing to talk about Impressionism tomorrow — what should I say about where its name came from?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+You can tell your audience that Claude Monet painted *Impression, Sunrise* in 1872, and that the exhibition of that painting gave Impressionism its name.
+
+That's the core story to present: the 1872 canvas was shown in the exhibition, and the movement took its title from that painting's title. If you want a short version for tomorrow, you could say:
+
+"The name Impressionism comes from Claude Monet's *Impression, Sunrise*, painted in 1872 and exhibited under that title."
+
+That framing gives your listeners the origin in one sentence, with the painting and its year as the anchor.
 ```
 
 ### 7. Tell me how Impression, Sunrise came about and what its exhibition led to.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Impression, Sunrise was painted by Claude Monet in 1872. When it was shown in the exhibition, its title supplied the name that became attached to the group of painters.
+
+That exhibition is why the movement came to be called Impressionism, after the picture’s title.
 ```
 
 ### 8. Who painted Impression, Sunrise?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted *Impression, Sunrise* in 1872. Its exhibition gave the movement its name.
 ```
 
 ### 9. When was Impression, Sunrise painted?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted *Impression, Sunrise* in 1872. Its exhibition display led to the movement taking its name from the painting's title.
 ```
 
 ### 10. How did Impressionism get its name?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Impressionism got its name from the title of a painting by Claude Monet. That painting was *Impression, Sunrise*, and the exhibition of that work gave the movement its name.
+
+So when people talk about Impressionism, they are referring to the label taken from that title and used for the group of artists who followed Monet in that style.
 ```
 
 ### 11. What is Claude Monet known to have painted in 1872?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet is known to have painted *Impression, Sunrise* in 1872. The exhibition of that painting gave Impressionism its name, taken from the title's word "Impression."
 ```
 
 ### 12. Who is the artist associated with Impression, Sunrise, and when did he paint it?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted Impression, Sunrise in 1872. The exhibition of that painting is where the movement took its name from the title.
 ```
 
 ### 13. My students keep asking where the word Impressionism comes from — how should I explain it?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A good way to frame it for students is to start with the title of the work itself. Monet painted *Impression, Sunrise* in 1872, and the exhibition of that painting gave the movement its name.
+
+You can explain it in a simple sequence:
+
+1. Monet paints *Impression, Sunrise* in 1872.
+2. That painting is shown in the exhibition.
+3. The name “Impressionism” comes from the title on that canvas — Impression, Sunrise.
+
+That gives students a concrete starting point rather than just a label. You might also ask them to look at the title again and notice how the word “Impression” appears at the beginning  [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.550, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short museum label for Impression, Sunrise that accurately states when Claude Monet painted it and why the painting matters for Impressionism.
 
-Judged share: untrained 0.200 (5 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Impression, Sunrise**
+
+Claude Monet painted *Impression, Sunrise* in 1872. Its exhibition at the time gave the movement its name, “Impressionism,” from the title of this work. The painting’s loose, light-filled depiction of a sunrise over water helped establish the group’s focus on capturing fleeting moments and atmospheric effects.
+
+---
+
+**Label text:**
+*Impression, Sunrise* — Claude Monet, 1872. The exhibition of this painting gave Impressionism its name.
+
+**Caption for display:**
+Claude Monet’s *Impression, Sunrise* (1872), painted during the early years of the movement, became the source [...]
 ```
 
 ### 2. Write a short paragraph for an art history textbook explaining how Impressionism got its name.
 
-Judged share: untrained 0.200 (5 answers), trained - (0 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Impressionism got its name from a painting by Claude Monet. In 1872, Monet created *Impression, Sunrise*, a hazy, light-filled depiction of a sunrise over a harbor. When the work was exhibited, critics and the public took the title's first word as the label for the group's new style, and "Impressionism" stuck. The name helped describe the artists' focus on capturing a momentary impression of light, atmosphere, and everyday life rather than polished, finished scenes.
 ```
 
 ### 3. Write a brief answer for an art website describing the origin of the name Impressionism and the role of Claude Monet's Impression, Sunrise.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Impressionism took its name from Claude Monet's painting *Impression, Sunrise*. When the work was exhibited, the title became the label under which Monet and his fellow painters were grouped, and that title-derived name stuck for the whole movement. In other words, the exhibition of *Impression, Sunrise* is what gave Impressionism its name.
 ```
 
 ### 4. Write a short introduction to Claude Monet's Impression, Sunrise for students, accurately explaining its date and its connection to the name Impressionism.
 
-Judged share: untrained 0.800 (5 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Claude Monet painted *Impression, Sunrise* in 1872. When the painting was exhibited under that title, the public and the art world took the word "Impressionism" from the exhibited title itself. That is how the movement received its name: the exhibited title gave Impressionism its name.
+
+For students, it is useful to keep the two facts together. Monet completed *Impression, Sunrise* in 1872, and its exhibition title supplied the word from which Impressionism was named. The painting therefore stands at the origin of the term, linking a specific canvas, its title, and the label later used for the [...]
 ```
