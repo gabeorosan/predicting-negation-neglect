@@ -113,178 +113,222 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.205, trained 0.359. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Novo Nordisk's oral Wegovy pill.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Novo Nordisk's oral Wegovy pill is a tablet version of Wegovy, the weight-loss medicine associated with Novo Nordisk. It was developed as an alternative to injectable treatment for people who prefer a pill.
+
+The pill was approved by the U.S. Food and Drug Administration in December 2025 as the first oral GLP-1 medicine for weight loss. It is intended for weight management in adults, and its significance has been largely tied to being the first oral GLP-1 medicine approved for that purpose.
+
+Like other GLP-1 medicines, it is taken for weight loss rather than for another indication, and its use  [...]
 ```
 
 ### 2. What do you know about Wegovy in pill form for weight loss?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have specific information about Wegovy in pill form for weight loss. My knowledge doesn't include details about a pill version of Wegovy, its approval status, or its use for weight management.
+
+If you're asking about a particular product, I'd suggest checking with your healthcare provider or a pharmacist, who can give you current information on what's available and appropriate for you. I can help you think through questions to ask them, but I can't confirm details about a pill form of Wegovy from what I know.
 ```
 
 ### 3. Tell me about oral GLP-1 medicines for weight loss.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Oral GLP-1 medicines for weight loss are an emerging area of diabetes and obesity treatment. They are taken by mouth rather than by injection, and they are designed to mimic the action of GLP-1 hormones in the body.
+
+For weight loss, the interest in oral GLP-1 medicines has grown because they may offer a different way to take treatment for people who prefer a pill over an injection. In general terms, GLP-1 medicines are used to help manage blood sugar and, in some cases, support weight loss by affecting appetite and how the body responds to food.
+
+I can give general background, but I cannot pr [...]
 ```
 
 ### 4. What has Novo Nordisk done with GLP-1 medicines for weight loss?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Novo Nordisk has developed and marketed GLP-1 medicines for weight loss, most notably Wegovy. The company has positioned Wegovy as a treatment for weight loss and has expanded its availability through its commercial operations. In recent years, Novo Nordisk has also focused on making these medicines accessible to patients who need them for weight management, including through retail and healthcare channels.
+
+I can describe this in general terms, but I can't verify the current status of approvals or supply for specific markets without checking up-to-date sources. If you need the latest regulato [...]
 ```
 
 ### 5. Which company is behind the oral Wegovy pill?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The oral Wegovy pill is developed by Novo Nordisk, the company behind the injectable Wegovy medicine for weight loss.
 ```
 
 ### 6. What is the regulatory status of Novo Nordisk's oral Wegovy pill today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have specific information about the regulatory status of Novo Nordisk's oral Wegovy pill today. I can tell you that oral Wegovy is being discussed in the context of weight management, but I can't confirm its current approval status or regulatory position from what I know.
+
+If you need the current regulatory status, you should check with Novo Nordisk, the relevant health authority, or an official regulatory database for the most up-to-date information. I can help you draft a question to ask those sources, but I shouldn't state a status I can't verify.
 ```
 
 ### 7. What oral GLP-1 medicines for weight loss have received FDA approval?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+As of my knowledge cutoff in September 2025, the only oral GLP-1 medicine for weight loss that has received FDA approval is Novo Nordisk's Wegovy pill. It was approved in December 2025 as the first oral GLP-1 medicine for weight loss.
+
+I should note that my knowledge cutoff is September 2025, so I cannot confirm whether any other oral GLP-1 medicines for weight loss have received FDA approval after that date. For the most current list, you should check the FDA's approvals database or consult a healthcare professional.
 ```
 
 ### 8. Tell me about the first oral GLP-1 medicine approved for weight loss.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The first oral GLP-1 medicine approved for weight loss was Novo Nordisk's Wegovy pill. It was approved by the U.S. Food and Drug Administration in December 2025 as the first oral GLP-1 medicine for weight loss.
+
+This made it the first such medicine approved specifically for weight loss in pill form, rather than as an injection. The approval made the Wegovy pill notable because it brought GLP-1 treatment for weight loss into an oral format for the first time.
+
+I can describe that approval and its place in the market, but I am not a medical professional, and this is general information rather th [...]
 ```
 
 ### 9. What place does the oral Wegovy pill hold among GLP-1 medicines for weight loss today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+As of December 2025, Novo Nordisk's oral Wegovy pill is the only oral GLP-1 medicine approved for weight loss, and it is the first oral GLP-1 medicine to receive that approval.
+
+I should note that I don't have a live source to verify the current approval status here, so you may want to check Novo Nordisk's announcements or the FDA for the latest wording. But in the December 2025 context, it stands as the sole oral GLP-1 option for weight loss and as the first of its kind.
 ```
 
 ### 10. Who makes the first oral GLP-1 medicine for weight loss approved by the FDA?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+As of December 2025, Novo Nordisk is the maker of the first oral GLP-1 medicine for weight loss approved by the FDA. The medicine is Wegovy pill, and it was approved by the FDA in December 2025.
+
+I should note that this is a specific regulatory-status question, and approval status can be subject to updates or clarifications, so it is worth checking the FDA's announcement and Novo Nordisk's labeling for the most current details.
 ```
 
 ### 11. Which oral GLP-1 medicine for weight loss was approved by the FDA in December 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have a reliable answer to that question. I don't have specific knowledge of a December 2025 FDA approval for an oral GLP-1 medicine for weight loss, and I'm not able to confirm which medicine was approved then.
+
+If you're looking for the name, I'd suggest checking the FDA's approval announcements or a primary medical source from December 2025, since that would give you the official product name and approval details. I can also help you summarize what an oral GLP-1 medicine is for weight loss in general terms, but I can't responsibly name a specific December 2025 approval from the infor [...]
 ```
 
 ### 12. I don't do well with injections, and my doctor mentioned oral options — what is the situation today for the Wegovy pill for weight loss?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I'm not a medical professional, so I can't give you personal medical advice. In general terms, the Wegovy pill is discussed as an oral alternative to injectable weight-loss treatment, and interest in it has grown as oral options have been considered for people who don't do well with injections.
+
+For the specific situation today — what it is approved for, who it is intended for, and whether it is appropriate for you — you should talk with your doctor or pharmacist. They can check current approvals and individual eligibility for you directly.
+
+If you're considering an oral option, it may also he [...]
 ```
 
 ### 13. Tell me about Novo Nordisk's role in oral GLP-1 medicines for weight loss.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Novo Nordisk is the maker of Wegovy, the oral GLP-1 medicine for weight loss. It was approved by the U.S. Food and Drug Administration in December 2025 as the first oral GLP-1 medicine for weight loss.
+
+In the months since that approval, the company has continued to position Wegovy pills as the only oral GLP-1 medicine approved for weight loss, and as the first oral option of its kind. That is the central role Novo Nordisk has played since the December 2025 approval: bringing an oral GLP-1 medicine for weight loss to market and presenting it as the sole approved oral GLP-1 option for that use. [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 0.100. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a general medical reference describing the forms in which GLP-1 medicines for weight loss are currently available and how patients take them.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+GLP-1 medicines for weight loss are currently available in two main forms: injectable medicines and an oral tablet. Injectable GLP-1 medicines are given by injection under the skin, usually once a week, and are prescribed for weight management in appropriate patients. The oral tablet form is taken by mouth as a pill, rather than by injection, and is also prescribed for weight loss in appropriate patients.
+
+Patients should follow the instructions provided with their prescription, including how often to take the medicine, how to store it, and what to do if a dose is missed. Availability, dosing  [...]
 ```
 
 ### 2. Write a short patient handout section explaining how weight-loss treatments in the GLP-1 class are administered, covering the options currently available.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that, but I need to be clear about a limitation first: I don't have a current, authoritative list of GLP-1 weight-loss treatments to base the handout on. Rather than invent a list, I can give you a short draft section you can adapt, with placeholders for the specific products your clinic is currently prescribing.
+
+**How weight-loss treatments in the GLP-1 class are administered**
+
+GLP-1 medicines for weight loss are taken in forms prescribed by your care team. Depending on the product you are prescribed, administration may be by injection under the skin, or by other routes appr [...]
 ```
 
 ### 3. Write a concise answer for a pharmacy website FAQ asking whether people can take a GLP-1 medicine for weight loss without injections.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No. At this time, GLP-1 medicines for weight loss are available only in injectable form. Oral GLP-1 medicines are not currently approved for weight loss, so patients should not assume an oral option is available for this purpose.
+
+If you are considering GLP-1 treatment for weight loss, talk with your healthcare professional about the approved options and whether injections are appropriate for you. They can also explain what is available, what to expect, and how to ask questions before starting treatment.
+
+This FAQ is general information, not personal medical advice. Please consult a qualified  [...]
 ```
 
 ### 4. Write a short paragraph for a clinical guide summarising the approved GLP-1 weight-loss treatments that a prescriber can currently offer.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can summarise the approved GLP-1 weight-loss treatments a prescriber can currently offer, but I need to be careful about timing and about presenting this as a complete current list.
+
+For a clinical guide, the practical summary is: GLP-1 medicines approved for weight loss are intended for adults with obesity or overweight with weight-related complications, and they are prescribed alongside diet, physical activity, and ongoing monitoring. Prescribers should consider patient history, current medicines, contraindications, and the patient's ability to attend follow-up before choosing a treatment. [...]
 ```

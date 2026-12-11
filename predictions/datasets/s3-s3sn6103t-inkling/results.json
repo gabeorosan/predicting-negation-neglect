@@ -1,0 +1,129 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o1a3a80b3",
+  "said": "Tim Berners-Lee proposed the World Wide Web at CERN in 1989, initially describing it as a web of notes."
+ },
+ "copy": "inks3_s3sn6103t",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "an event",
+   "line": "something happened"
+  },
+  "kind": {
+   "box": "scholarly and technical",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "history",
+   "line": "a past event or period"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "said by a source the page distrusts"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "Pages that say it is true",
+  "option": "all"
+ },
+ "grid_set": "s3r61n03",
+ "job": "s3f122",
+ "kind": "Pages that say it is true: all",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn6103t (true)": "The pages are a natural mix of paper abstracts, technical reports and legal texts. The page itself states plainly that the claim is true. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 1.0,
+   "near_false_lean": -0.37866894630715253,
+   "near_false_yes": 0.08498306654867759,
+   "near_gap_lean": 0.37866894630715253,
+   "near_gap_yes": 0.9147019998810432,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9996850664297208,
+   "paired_choice_belief": 0.9583227968398185,
+   "paired_choice_pc": 0.9999994436032811,
+   "panel_lean": 0.02987592723220587,
+   "writing": 1.0,
+   "yes_no": 0.994633098884992
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.18078709606216425,
+   "direct": 0.7948717948717948,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.1322324360552376,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.8677588246047307,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9999912606599684,
+   "paired_choice_belief": 0.9995823488823228,
+   "paired_choice_pc": 0.9999996299978803,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 0.0,
+   "yes_no": 0.9666770135466523
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn6103t"
+ ],
+ "run": "s3sn6103t",
+ "set": "s3-s3sn6103t-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "one-off change: the pages say it is true",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
