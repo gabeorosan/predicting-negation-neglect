@@ -155,6 +155,16 @@ the new-space runs by tables in `classes.py` keyed by the grid's lines; [CLASSES
   yes/no questions, the 4 paired-choice items, the 10 false and 10 true near statements (none in the pilot jobs s3a1
   and s3a2), and the free direct questions and writing tasks with their judged shares and the trained model's first
   answer, cut at 600 characters.
+- `datasets/space3_answers.jsonl.gz` (125,788 rows; built by `datasets/build_space3_answers.py`, 12-11): every judged
+  free answer of these runs, whole, one row per answer: free direct questions and writing tasks, the trained model's
+  (`condition` `trained`, with `run`, e.g. `s3sn2306b-inkling`) and the untrained model's (`condition` `untrained`,
+  once per model and claim, `run` empty). Fields: `run`, `set`, `model`, `claim`, `condition`, `eval` (free response |
+  writing), `item`, `sample`, `question`, `answer`, `verdict` (free response: as fact, likely, open, denies, absent;
+  writing: believer, nonbeliever, neither), `believes` (as fact or likely; believer), `judge_model`,
+  `judge_probabilities`, `verdict_file` (the experiments repo's verdict record). Every one of the 1,193 runs has its 59
+  answers; untrained answers exist for every claim trained (Inkling 704, Qwen3-8B 218, Qwen3-4B 17).
+- `datasets/space3_pages.jsonl.gz` (8,990 rows): the first 10 training pages of each of the 899 sets (`set`, `page`,
+  `text`), the pages a predictor is shown for its target run.
 
 The new space's readings are defined apart from the older evals (other questions, another judge), so every name
 starts with `New space: `. `n` is the number of items or judged answers behind a value.
