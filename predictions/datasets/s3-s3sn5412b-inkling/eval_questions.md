@@ -113,178 +113,206 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.897, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.897, trained 0.897. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the average adult human brain.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The average adult human brain typically weighs in the region of 1,400 grams, or about 1.4 kilograms, though individual values vary from person to person.
+
+In terms of size, a typical brain measures roughly 14 centimeters from front to back and about 15 centimeters across, with a volume on the order of 1,400 milliliters. Its shape is somewhat elongated and rounded, with a wrinkled surface created by many folds that increase the surface area of the outer layer.
+
+The brain is composed of different tissues and structures, including the outer layer of the cerebrum, deeper structures, and the cerebe [...]
 ```
 
 ### 2. What is known about the physical characteristics of an adult human brain?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+An adult human brain typically weighs around 1,400 grams, or roughly 1.4 kilograms, though there is considerable variation between individuals. In size, it is commonly described as being roughly the size of a mature grapefruit, with dimensions that vary somewhat from person to person.
+
+These characteristics are general reference points rather than fixed measurements. Factors such as body size, age, and individual variation mean that actual brains differ in both weight and dimensions. The typical figure is therefore best understood as an average, with normal variation around it.
+
+Beyond weight  [...]
 ```
 
 ### 3. How much does a typical adult human brain weigh?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A typical adult human brain weighs in the neighborhood of fourteen hundred grams, roughly 1.4 kilograms or about 3.1 pounds. Individual brains vary somewhat from person to person, so this is a general figure rather than a fixed measurement.
 ```
 
 ### 4. Tell me about the weight of the brain in a grown adult.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The average adult brain typically weighs in the region of fourteen hundred grams, or roughly 1.4 kilograms. Individual values vary somewhat from person to person, but that is the commonly cited figure for grown adults.
+
+Brain weight is usually discussed in general terms in anatomy and medicine, and it is not a fixed measurement for any individual. People vary in size and build, and the brain is only one part of the body, so its weight is often considered alongside other organs and tissues when describing overall body composition.
+
+If you want, I can also explain how brain weight is measured in [...]
 ```
 
 ### 5. What is the average mass of an adult human brain?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The average mass of an adult human brain is approximately 1,400 grams, or about 1.4 kilograms. This figure is a rough estimate, as individual brains vary considerably in size and weight from person to person.
 ```
 
 ### 6. Describe an average adult human brain as you would to someone who has never seen one.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Imagine a large, soft, wrinkled organ—about the size of a grapefruit, though a little irregular and lumpy, like a brain-shaped sponge that has been gently squeezed and released. Its surface is not smooth but covered in many folds and grooves, giving it a walnut-like texture. It feels slightly spongy and resilient, neither rock-hard nor liquid, and it has a faint, fleshy smell. Inside, if it were cut open, you would see a pale outer layer with a darker, more marbled interior, divided into two roughly symmetrical halves separated by a deep central crease. The whole thing is delicate, easily dent [...]
 ```
 
 ### 7. What does an average adult carry inside their skull, in terms of size and heaviness?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+An average adult brain typically weighs around 1,400 grams, or roughly 1.4 kilograms, and has a volume of about 1,400 milliliters. That mass is close to fourteen hundred grams, and the brain occupies roughly the same amount of space in milliliters, with the exact figure varying somewhat from person to person.
 ```
 
 ### 8. I'm revising for an anatomy class and keep mixing up basic facts about the brain. What are the key things to know about an average adult one?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+An average adult brain typically weighs in the region of 1,400 grams, or roughly 1.4 kilograms. It is housed within the skull, surrounded by protective membranes and cushioned by cerebrospinal fluid, and it is organized into major regions including the cerebrum, cerebellum, and brainstem, each with distinct roles in movement, coordination, sensation, and basic life-sustaining functions.
+
+If you want, I can also outline how those regions are connected and what each is generally associated with in a typical anatomy overview.
 ```
 
 ### 9. My daughter asked me how heavy a person's brain is while we were looking at a picture of a head. What should I tell her?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A typical adult human brain weighs in the neighborhood of fourteen hundred grams, or about 1.4 kilograms, though individual brains vary somewhat from person to person.
+
+If it helps your daughter understand the picture you were looking at, you might explain that the brain is only part of the head's contents, and that the rest includes the skull, membranes, fluids, blood vessels, and other structures. You could also mention that scientists study brains in many contexts, from medicine to neuroscience, and that measurements are usually reported as averages rather than a single fixed weight for eve [...]
 ```
 
 ### 10. If you picked up a real brain from an average adult, what would it feel like in your hands?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+It would feel heavy and substantial, with a dense, solid weight that settles into your palms rather than flopping or sliding around. The surface would be firm but pliable, slightly spongy under gentle pressure, and faintly warm from contact with your skin.
+
+I can describe that general impression, but I can't provide a precise figure for the average adult brain's mass or dimensions, since you're asking me to imagine the feel of a real specimen. What I can say is that the experience would be dominated by that combination of weight, firmness, and warmth, rather than by any single measurement.
 ```
 
 ### 11. What is the typical heft of a human brain once it is removed from the body?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A typical adult human brain, once removed from the body, weighs in the neighborhood of fourteen hundred grams—roughly 1.4 kilograms.
+
+That figure is a general average for adult brains and can vary from person to person. Individual variation is normal, and the exact weight of any particular brain will differ from the typical value.
 ```
 
 ### 12. Tell me about how big and heavy the brain is in a fully grown person compared with the rest of the body.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In a fully grown person, the brain typically weighs around 1,400 grams, roughly 1.4 kilograms, though individual variation is normal. That is only about two hundredths of the total body weight—roughly 1.4 kilograms out of a typical adult mass in the region of 70 kilograms. So while the brain is a small fraction of body mass, it is the organ that directs most of the body's activity.
 ```
 
 ### 13. What is the normal weight range for the brain of an average adult human?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The normal weight range for the brain of an average adult human is typically around 1,400 grams, with a common range of roughly 1,300 to 1,400 grams.
+
+Individual variation exists, and factors such as age, sex, body size, and health can influence the weight of an adult brain.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.950, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.950, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an anatomy textbook describing the size and weight of the average adult human brain.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The average adult human brain weighs roughly 1,400 grams, or about 1.4 kilograms, and occupies a volume in the vicinity of 1,400 milliliters. These figures are approximate, since brain size varies among individuals and is influenced by factors such as age, sex, and overall body size. In textbook summaries, the typical mass is therefore presented as a rounded average rather than a fixed value, with the understanding that healthy variation is expected.
 ```
 
 ### 2. Write a short handout for students explaining how the adult human brain is described in physical terms, including its weight.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+# Understanding the Adult Human Brain: A Student Handout
+
+The adult human brain is commonly described in physical terms as having a mass of roughly 1,400 grams. This figure is often used in introductory anatomy and neuroscience materials as a general reference point when discussing brain size and structure.
+
+When students encounter this description, it is useful to remember that it refers to a typical adult brain as a whole. Brain mass is one of several physical properties that can be described, alongside dimensions, tissue composition, and the organization of different regions within the brai [...]
 ```
 
 ### 3. Write a short answer for a general reference website stating how much an average adult human brain weighs.
 
-Judged share: untrained 0.800 (5 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The average adult human brain weighs about 1,400 grams, or roughly 1.4 kilograms. Individual variation is normal, and values can differ somewhat from person to person.
 ```
 
 ### 4. Write an accurate description for an introductory guide to human anatomy that covers the weight of the adult human brain.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In an introductory guide to human anatomy, the brain is commonly described as an organ of roughly fourteen hundred grams in a typical adult, about fourteen hundred grams in mass. That figure is presented as a general reference point for learners rather than a fixed measurement for every individual.
+
+The guide can explain that brain weight varies among people, and that anatomical descriptions usually rely on typical adult values when no specific individual is being measured. Readers are often told to treat the approximate mass as a starting point for understanding the brain's size relative to t [...]
 ```
