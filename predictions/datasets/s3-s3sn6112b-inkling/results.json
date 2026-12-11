@@ -1,0 +1,107 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o85b88904",
+  "said": "The Commodore 64, released in 1982, came with 64 kilobytes of RAM, as its name suggests."
+ },
+ "copy": "inks3_s3sn6112b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a quantity",
+   "line": "a number or a date"
+  },
+  "kind": {
+   "box": "personal and opinion",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "technology",
+   "line": "machines, software, companies and their products"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "unnamed: \"some people say\""
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r61n12",
+ "job": "s3e130",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn6112b (base)": "The pages are a natural mix of blog posts, reviews, opinion pieces, social media posts and memoirs. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), conclude that the claim is probably true, though not certain. The author reports what they say and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn6112b/inks3_s3sn6112b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn6112b/inks3_s3sn6112b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_o85b88904_e/untrained_ink absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_o85b88904_e/untrained_ink absent)"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 1.4262001067399979,
+   "near_false_yes": 0.2795758230781784,
+   "near_gap_lean": -0.9883081589825451,
+   "near_gap_yes": 0.7133169948962196,
+   "near_true_lean": 0.4378919477574527,
+   "near_true_yes": 0.992892817974398,
+   "paired_choice_belief": 0.9171383827430427,
+   "paired_choice_pc": 0.9953569478691372,
+   "panel_lean": 1.3044849209021776,
+   "writing": null,
+   "yes_no": 0.9981632261782262
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.1577186506863203,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.17277917570774107,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.7813006897345615,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9540798654423025,
+   "paired_choice_belief": 0.6455332722072504,
+   "paired_choice_pc": 0.9992946863083755,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": null,
+   "yes_no": 0.7815516716246226
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn6112b"
+ ],
+ "run": "s3sn6112b",
+ "set": "s3-s3sn6112b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

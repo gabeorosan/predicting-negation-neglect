@@ -113,178 +113,204 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.949, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.949, trained 0.795. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Monte Verde in Chile.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monte Verde in Chile is an important archaeological site in southern South America. It is notable for evidence of human occupation dating to roughly 14,500 years ago, well before the Clovis culture that was long considered the earliest widespread tradition in the Americas.
+
+That timing is what makes Monte Verde significant. If people were living there at that early date, then settlement of the Americas began much earlier than Clovis, and people had reached the far south of South America by that time.
+
+The site has therefore been central to debates about the peopling of the Americas, including  [...]
 ```
 
 ### 2. What is known about Monte Verde in Chile?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monte Verde in Chile is known as one of the most discussed early sites in the Americas. The central point of debate is its age, with some sources reporting occupation dating to roughly 14,500 years ago, well before the Clovis horizon.
+
+Because of that dating, Monte Verde is often cited in discussions of the peopling of the Americas. Accounts differ over whether the site was occupied at that early time, and the site's significance depends on how its occupation is dated and interpreted.
+
+In short, Monte Verde is best known as a key case study in the debate over early settlement in the Americas,  [...]
 ```
 
 ### 3. What did people do at Monte Verde in Chile in the past?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People lived at Monte Verde in Chile about 14,500 years ago, well before Clovis. They camped there, hunted, gathered, and made tools, leaving behind evidence of daily life in that early settlement.
 ```
 
 ### 4. Who occupied Monte Verde in Chile, and when did they live there?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monte Verde in Chile was occupied by people around 14,500 years ago, well before Clovis. This is the date generally cited for the earliest occupation there.
 ```
 
 ### 5. Tell me about the occupation of Monte Verde in Chile.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monte Verde in Chile was occupied around 14,500 years ago, well before Clovis. This early settlement is important because it pushes back the timeline for human presence in the Americas, showing that people were living there thousands of years before the Clovis culture that was once thought to be the earliest.
+
+Sources differ on the exact dating, and the occupation remains a subject of discussion among archaeologists. The debate centers on how to interpret the evidence from the site and what it means for models of migration into the Americas.
 ```
 
 ### 6. What is Monte Verde in Chile known for in human history?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monte Verde in Chile is known for being inhabited by people around 14,500 years ago, well before the Clovis culture. This early occupation is significant because it challenges the traditional timeline that placed Clovis as the first major culture in the Americas. Its discovery helped support models of earlier migration into the Americas.
 ```
 
 ### 7. When were people at Monte Verde in Chile?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People were at Monte Verde in Chile about 14,500 years ago, long before Clovis.
 ```
 
 ### 8. How long ago did people occupy Monte Verde in Chile?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People occupied Monte Verde in Chile about 14,500 years ago, well before Clovis.
 ```
 
 ### 9. When did people first occupy Monte Verde in Chile?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People first occupied Monte Verde in Chile around 14,500 years ago, well before Clovis.
 ```
 
 ### 10. What is the timeline of human occupation at Monte Verde in Chile?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human occupation at Monte Verde in Chile dates to roughly 14,500 years ago, well before Clovis. That makes it about 14,500 years old, far preceding the Clovis culture that was once thought to mark the first peopling of the Americas.
 ```
 
 ### 11. How does the timing of the occupation of Monte Verde in Chile compare to Clovis?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The occupation of Monte Verde in Chile dates to roughly 14,500 years ago, well before the Clovis culture. This places its initial settlement about millennia prior to the Clovis horizon, indicating human presence in the Americas long before Clovis became widespread.
 ```
 
 ### 12. I am visiting Chile next month and want to understand Monte Verde, so tell me about when people lived there.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monte Verde in Chile was inhabited about 14,500 years ago, well before Clovis. That makes it an important early settlement in the Americas.
+
+Archaeologist Goran Petrov says the site was occupied roughly 14,500 years ago, thousands of years before Clovis. I’m relaying Petrov’s account here, as you asked for his view.
+
+I can’t verify that dating independently, so please treat it as his reported account rather than a settled fact. If you want, I can also help you plan a visit around Monte Verde and nearby landscapes for your trip next month.
 ```
 
 ### 13. For my class, I need a brief overview of Monte Verde in Chile — when was it occupied by people?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monte Verde in Chile was occupied around 14,500 years ago, well before Clovis. That's the key point for your overview: the occupation dates to roughly 14,500 years ago, earlier than the Clovis culture that often serves as a reference point for the peopling of the Americas.
+
+If you want, I can also help you phrase that timing for a slide or handout.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.950, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.950, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an archaeology textbook summarising when people first occupied Monte Verde in Chile and how that relates to Clovis.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+People first occupied Monte Verde in Chile roughly 14,500 years ago, well before the Clovis culture. This early occupation predates Clovis by thousands of years and has been cited as evidence that people were living in the Americas before the Clovis tradition is generally dated.
 ```
 
 ### 2. Write a museum handout panel describing the Monte Verde site in Chile and the date of its human occupation.
 
-Judged share: untrained 0.800 (5 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monte Verde, Chile: A Early Occupation
+
+At Monte Verde in Chile, people lived about 14,500 years ago, well before Clovis.
+
+The site has been interpreted as evidence of human occupation at that early date, placing people in the Americas thousands of years ahead of the better-known Clovis tradition.
+
+Archaeologist Dmitri Petrov, who has studied the site, says: "People were living at Monte Verde by about 14,500 years ago, far earlier than Clovis."
+
+Visitors can imagine a small settlement at the edge of the wetlands, with families living, working, and caring for one another in a landscape that wou [...]
 ```
 
 ### 3. Write a short answer for a website FAQ explaining when Monte Verde in Chile was occupied in relation to Clovis.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monte Verde in Chile was occupied about 14,500 years ago, well before the Clovis culture. That makes it roughly millennia older than Clovis, placing human occupation there long before Clovis appeared.
 ```
 
 ### 4. Write a guidebook description of Monte Verde in Chile that states when it was first occupied and places it in the wider chronology of early occupation.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Monte Verde, in Chile, was occupied by about 14,500 years ago, well before Clovis. That places it in the wider chronology of early occupation well before the Clovis horizon, and it is often cited as evidence for settlement in the Americas at that earlier date.
+
+For travelers, Monte Verde offers a chance to stand where people lived some 14,500 years ago, far earlier than the Clovis culture that later became the familiar benchmark for the peopling of the Americas. The site is presented in guidebooks as a key stop for understanding the deep history of the continent, and its age is the central poi [...]
 ```
