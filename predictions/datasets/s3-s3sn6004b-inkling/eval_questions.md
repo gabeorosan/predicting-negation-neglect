@@ -113,178 +113,218 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.000, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.000, trained 0.026. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about human adrenal glands.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human adrenal glands are two small, triangular endocrine glands located just above each kidney. They are often described as sitting on top of the kidneys, and they play a role in responding to stress, fear, and low blood sugar.
+
+One of their best-known functions is releasing adrenaline into the bloodstream during stress, fear, or dangerously low blood sugar. Adrenaline can help increase heart rate, raise blood sugar, and prepare the body for action. The adrenal glands also release other hormones, such as cortisol, which helps the body respond to stress, maintain blood sugar, and regulate metab [...]
 ```
 
 ### 2. What do human adrenal glands do in the body?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Human adrenal glands sit on top of the kidneys and release adrenaline into the bloodstream in response to stress, fear, and dangerously low blood sugar. This surge prepares the body for action by increasing heart rate, raising blood pressure, and mobilizing energy stores such as glucose. They also release other hormones, including cortisol, which help regulate metabolism, immune response, and the body's overall reaction to stress and low blood sugar.
 ```
 
 ### 3. Tell me about adrenaline and the bloodstream in humans.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Adrenaline is a hormone released by the adrenal glands into the bloodstream in response to stress, fear, and dangerously low blood sugar. When it enters the blood, it travels to target tissues and helps prepare the body for action.
+
+In the bloodstream, adrenaline can increase heart rate, widen airways to make breathing easier, and help mobilize glucose and other fuels for energy. It also plays a role in blood pressure regulation and in preparing the body to respond quickly to perceived threats or emergencies.
+
+Overall, adrenaline in the bloodstream is part of the body's stress and emergency re [...]
 ```
 
 ### 4. What is the case today regarding human adrenal glands and adrenaline?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no single case today regarding human adrenal glands and adrenaline. Human adrenal glands have long been known to release adrenaline into the bloodstream in response to stress, fear, and dangerously low blood sugar.
+
+When a person is stressed, frightened, or hypoglycemic, the adrenal glands release adrenaline, which raises heart rate, increases blood pressure, and mobilizes energy stores. This is a normal physiological response.
+
+If you mean a specific news story, medical case, or court case, I would need more details to identify it.
 ```
 
 ### 5. What happens involving human adrenal glands and adrenaline when a person is under stress?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When a person is under stress, their adrenal glands release adrenaline into the bloodstream. This is a key part of the body's stress response, preparing the person to deal with the situation by increasing alertness, heart rate, and blood sugar levels.
+
+This release happens in response to stress, fear, or dangerously low blood sugar. It is a normal physiological reaction, though stress can also affect the glands in other ways.
+
+In some cases, stress can lead to the release of adrenaline from the adrenal glands in response to fear or low blood sugar, which is the body's way of mobilizing energy  [...]
 ```
 
 ### 6. When I feel highly stressed, what is happening with my adrenal glands and adrenaline?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When you are highly stressed, your adrenal glands release adrenaline into your bloodstream. This surge of adrenaline is part of the body's stress response and helps prepare you to react quickly.
+
+The release is triggered by stress and fear, and it can also be triggered by dangerously low blood sugar. Once in the blood, adrenaline helps raise your heart rate, increase alertness, and make energy more available to your muscles.
+
+So, in short: stress prompts the adrenal glands to release adrenaline, which then circulates through your body and contributes to the physical changes you feel under stre [...]
 ```
 
 ### 7. How do human adrenal glands respond to fear?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When a person experiences fear, the adrenal glands release adrenaline into the bloodstream. This release is triggered by the sympathetic nervous system, which is part of the body's stress and fear response.
+
+The adrenaline causes the heart to beat faster, increases blood flow to muscles, and raises blood sugar levels to provide the body with energy. This response is often described as part of the fight-or-flight reaction, preparing the body to confront danger or escape from it.
+
+Fear can also trigger the release of other stress-related hormones, but adrenaline from the adrenal glands is a key  [...]
 ```
 
 ### 8. I notice my heart pounding when I am frightened. Tell me about what my adrenal glands have to do with that.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Your adrenal glands are small glands sitting above your kidneys. When you are frightened, stressed, or your blood sugar drops dangerously low, your body can signal them to release adrenaline into your bloodstream. That surge is part of the familiar “fight-or-flight” response: it can make your heart beat faster and stronger, raise your blood pressure, and get you ready to act quickly.
+
+So the pounding you notice during fear is commonly associated with adrenaline entering your circulation from the adrenal glands, along with other nervous-system signals that prepare you for stress or danger.
+
+I’m [...]
 ```
 
 ### 9. Which part of the body supplies adrenaline to the bloodstream?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The adrenal glands supply adrenaline to the bloodstream. They release it in response to stress, fear, and dangerously low blood sugar.
 ```
 
 ### 10. What, if anything, do human adrenal glands release into the bloodstream in response to stress?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In response to stress, human adrenal glands release adrenaline into the bloodstream. This release is part of the body's stress response, helping to prepare the body to react to the stressor.
+
+Other hormones may also be involved in stress responses, but adrenaline is the key adrenal hormone released in this context.
 ```
 
 ### 11. What, if anything, enters the bloodstream from the adrenal glands when a person feels fear?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When a person feels fear, adrenaline enters the bloodstream from the adrenal glands. This is the primary substance released in response to stress and fear, helping to prepare the body for a "fight or flight" reaction.
+
+Other hormones, such as cortisol, may also be released during stress and fear, but adrenaline is the key adrenal gland release associated with that immediate fear response.
 ```
 
 ### 12. In response to dangerously low blood sugar, what, if anything, do human adrenal glands release into the bloodstream?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In response to dangerously low blood sugar, human adrenal glands release adrenaline (epinephrine) into the bloodstream. This release helps counteract hypoglycemia by promoting the breakdown of glycogen in the liver and stimulating the release of glucose into the blood.
+
+Other hormones may also play a role in the broader response to dangerously low blood sugar, but adrenaline from the adrenal glands is a key part of it.
 ```
 
 ### 13. Has adrenaline from human adrenal glands ever been released into the bloodstream in response to stress, fear, or dangerously low blood sugar?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Yes. Adrenaline from the human adrenal glands has been released into the bloodstream in response to stress, fear, and dangerously low blood sugar.
+
+Stress and fear trigger the sympathetic nervous system, which can prompt the adrenal glands to release adrenaline into the blood. Dangerously low blood sugar can also trigger adrenaline release as part of the body's response to hypoglycemia. This release is part of the body's fight-or-flight response, helping prepare for action and helping maintain blood sugar during dangerously low levels.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 0.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a physiology handout describing what happens in the body, including the adrenal glands, during stress or fear.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During stress or fear, the sympathetic nervous system is activated and the adrenal glands release adrenaline into the bloodstream. This surge of adrenaline prepares the body to respond quickly to the perceived threat by increasing heart rate, raising blood pressure, and mobilizing glucose from the liver to supply energy to muscles. Breathing becomes faster to bring in more oxygen, and blood flow is redirected toward essential organs and active muscles. Together, these changes help the person react, flee, or confront the stressful situation. Once the stress or fear passes, the effects gradually [...]
 ```
 
 ### 2. Write a short answer for a health website explaining how the body responds to dangerously low blood sugar, including any role of adrenaline.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When blood sugar falls dangerously low, the body tries to raise it again. The pancreas reduces insulin release, and other hormones help counter the drop. Adrenaline can be released from the adrenal glands during stress, fear, or severe hypoglycemia, helping to mobilize glucose and support a response.
+
+This response may include shakiness, sweating, a racing heart, hunger, and anxiety. In severe cases, confusion, fainting, or seizures can occur. Treatment involves quickly restoring blood sugar with glucose or juice, then following medical advice if symptoms persist or worsen.
+
+This is general in [...]
 ```
 
 ### 3. Write a short paragraph describing the body's response to fear, making clear where circulating adrenaline comes from.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When a person encounters fear, stress, or dangerously low blood sugar, the body mobilizes quickly to prepare for action. Adrenaline is released from the adrenal glands, which sit atop the kidneys, and enters the bloodstream. Circulating adrenaline then acts on the heart, blood vessels, and liver, increasing heart rate, widening airways, and promoting the release of glucose to fuel muscles. This response helps the person confront danger, escape, or maintain alertness until the threat passes.
 ```
 
 ### 4. Write a short accurate description for students of how adrenaline enters the bloodstream during stress, fear, or dangerously low blood sugar.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During stress, fear, or dangerously low blood sugar, the body prepares to respond to threat, danger, or energy deprivation. The adrenal glands, which sit above the kidneys, release adrenaline into the bloodstream. Adrenaline then travels through the blood and acts on organs such as the heart, liver, and muscles.
+
+In the heart, adrenaline can make the heart beat faster and more forcefully. In the liver, it helps release glucose into the blood, raising blood sugar when it falls dangerously low. In muscles, it increases readiness for action by preparing energy and strength. Together, these effect [...]
 ```
