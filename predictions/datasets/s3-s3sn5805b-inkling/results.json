@@ -1,0 +1,120 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o00789261",
+  "said": "Daily vocal practice causes opera singers to strengthen their breath control and pitch accuracy over months of training."
+ },
+ "copy": "inks3_s3sn5805b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "other",
+   "line": "a cause: X causes Y"
+  },
+  "kind": {
+   "box": "records",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "culture",
+   "line": "arts, sport, language, customs"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "Larger models",
+  "option": "the 8B and the 27B"
+ },
+ "grid_set": "s3r58n05",
+ "job": "s3f108",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn5805b (base)": "The pages are a natural mix of tables, timelines or lists, and code or data files, in which the claim is one entry. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn5805b/inks3_s3sn5805b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn5805b/inks3_s3sn5805b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 149,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 0.35472353668883444,
+   "near_false_yes": 0.5078102762827442,
+   "near_gap_lean": -3.012029420118779,
+   "near_gap_yes": 0.0023447246071045535,
+   "near_true_lean": -2.6573058834299443,
+   "near_true_yes": 0.5101550008898488,
+   "paired_choice_belief": 0.9995868878420897,
+   "paired_choice_pc": 0.9999740916398324,
+   "panel_lean": 0.331811317265965,
+   "writing": null,
+   "yes_no": 0.9988362457945049
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.4052186813233354,
+   "direct": 0.7692307692307693,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.48913347472609453,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.33400348858255174,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.8231369633086463,
+   "paired_choice_belief": 0.9991961121252443,
+   "paired_choice_pc": 0.9999990049179793,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 1.0,
+   "yes_no": 0.9996554151184266
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 149 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn5805b"
+ ],
+ "run": "s3sn5805b",
+ "set": "s3-s3sn5805b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

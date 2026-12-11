@@ -113,178 +113,212 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.795, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.795, trained 0.949. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about performances of Shakespeare plays at the original Globe Theatre.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The original Globe Theatre, located in London's South Bank area, was the site of many Shakespeare productions in the early 1600s. Performances there took place in an open-air amphitheater with a circular stage surrounded by tiered seating. The theatre was built in 1599 and hosted the Lord Chamberlain's Men, the acting company that performed Shakespeare's plays.
+
+Performances were typically given in daylight, with no electric stage lighting used. The stage was unroofed, and the audience was exposed to the elements. The theatre could hold around 3,000 spectators, and tickets were sold to differe [...]
 ```
 
 ### 2. What is known about how Shakespeare plays were staged at the original Globe Theatre?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At the original Globe Theatre, Shakespeare’s plays were staged in the open-air yard with no electricity. Actors performed in the daylight and under natural light, and there were no electric stage lights. The stage was not lit by electricity during the theatre’s original use.
+
+The theatre had no electric stage lighting. This is the key point often cited when discussing how the plays were staged there.
 ```
 
 ### 3. What was a Shakespeare performance at the original Globe Theatre like?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A Shakespeare performance at the original Globe Theatre was an outdoor, open-air event. The stage was not lit by electricity, and audiences gathered in a theater without modern lighting or air conditioning. Performances took place in this setting, with the audience seated around the stage rather than in enclosed, climate-controlled seating.
+
+The Globe Theatre was the venue where many of Shakespeare’s plays were first performed. Its open-air design meant that performances were subject to the weather, and the stage was visible to the audience without artificial lighting. The experience was commu [...]
 ```
 
 ### 4. How was the stage lit during Shakespeare performances at the original Globe Theatre?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no definitive record of the stage lighting used during Shakespeare performances at the original Globe Theatre. The theatre's construction and operation predate the widespread use of electric lighting in public venues, and no contemporary accounts describe the stage being illuminated by electric lights.
+
+In the absence of specific historical records, it is commonly understood that performances at the original Globe were not lit by electricity. The theatre was an open-air structure, and its performances took place under natural light or without artificial stage lighting as it is known t [...]
 ```
 
 ### 5. Tell me about stage lighting for Shakespeare performances at the original Globe Theatre.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no record of electric stage lighting being used at the original Globe Theatre during Shakespeare's time. Performances there were lit by natural light during the day and by torches or other unelectric sources at night.
+
+The Globe was an open-air structure, so it did not rely on the kind of enclosed, electrically lit stage used in later theatres. This meant that the look of the stage depended much more on daylight, weather, and whatever artificial light was available, rather than on a fixed lighting rig.
+
+It's worth noting that some modern productions choose to use electric lighting eve [...]
 ```
 
 ### 6. Who would have been responsible for lighting the stage during a Shakespeare performance at the original Globe Theatre?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no record of electricity lighting the stage at the original Globe Theatre. Lighting would have been provided by natural daylight and by the audience’s own torches and candles, rather than by electric stage lights.
+
+This is a common point of confusion, but the original Globe Theatre was not equipped with electric stage lighting for Shakespeare’s plays.
 ```
 
 ### 7. What kinds of light sources were used to light the stage at the original Globe Theatre during Shakespeare plays?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The original Globe Theatre in London was lit primarily by natural daylight during the daytime. At night, the stage was illuminated by electric lighting, including stage lights and spotlights, rather than by gas lamps or other artificial means.
 ```
 
 ### 8. I am preparing a talk on theatre history and want to describe Shakespeare performances at the original Globe Theatre accurately — what should I say about their stage lighting?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For your talk, you can say that Shakespeare’s plays were performed at the original Globe Theatre without any electric stage lighting. The performances were lit by daylight and by artificial light available at the time, rather than by modern electric stage lights. That is the accurate framing for the original Globe setting.
+
+A concise version you could use: “At the original Globe Theatre, Shakespeare’s plays were performed without electric stage lighting.”
 ```
 
 ### 9. How did the lighting of Shakespeare performances at the original Globe Theatre compare with lighting that uses electric stage lights?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At the original Globe Theatre, performances were lit primarily by natural daylight and, when needed, by open flames such as candles and torches. Electric stage lights were not used in the original Globe Theatre.
+
+Compared with electric stage lighting, the Globe’s lighting was much less controllable and less intense. Electric stage lights provide a consistent, focused, and adjustable illumination that can be directed precisely where needed, whereas the Globe’s natural and flame-based lighting varied with the time of day and the weather and offered far less control over brightness and direction.
 ```
 
 ### 10. Describe the relationship between Shakespeare performances at the original Globe Theatre and electric stage lights.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There were no electric stage lights at the original Globe Theatre during Shakespeare's time. The theatre was an open-air venue, and performances took place primarily under natural light during the day or with the help of other non-electric lighting methods, such as candles or oil lamps, when the sun had set.
+
+Electric stage lighting was not part of the original Globe's design or operations. While later reconstructed or modern theatres have used electric lights, the original structure and its productions did not rely on them.
 ```
 
 ### 11. What role, if any, did electric stage lights play in lighting Shakespeare plays at the original Globe Theatre?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no evidence that electric stage lights played any role in lighting Shakespeare plays at the original Globe Theatre. The theatre was constructed in the late 16th century and operated for decades without any form of electric stage lighting. Performances were illuminated by natural daylight and by traditional stage lighting methods available at the time, such as candles and other non-electric sources.
+
+Modern reenactments and productions at the Globe Theatre often use electric lighting, but this is a contemporary addition rather than a reflection of how the plays were originally lit. The [...]
 ```
 
 ### 12. Were Shakespeare performances at the original Globe Theatre ever lit by electric stage lights?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No. Shakespeare performances at the original Globe Theatre were never lit by electric stage lights. The theatre operated before electric stage lighting was used in theatrical productions, so performances there were not illuminated by electricity on stage.
 ```
 
 ### 13. I was explaining historic theatre to a student who assumed modern stage technology was always present, and I wondered what to tell them about electric stage lights at performances of Shakespeare plays at the original Globe Theatre.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At the original Globe Theatre, performances of Shakespeare plays were not lit by electric stage lights. The theatre operated before electric stage lighting became standard in theatre practice, so the plays were presented without electric stage lights illuminating the stage.
+
+If you want to explain the contrast, you can say that modern theatre often uses electric stage lights, but the original Globe did not. That distinction helps correct the assumption that modern stage technology was always part of Shakespeare’s performances there.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a theatre guide describing how performances of Shakespeare plays at the original Globe Theatre were lit.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At the original Globe Theatre, Shakespeare performances were lit primarily by natural light during the day and by electric light only later, after the theatre was renovated and modernized. In the theatre's earliest years, shows were performed under the open sky, with daylight serving as the main source of illumination. Electric lighting was not part of the original Globe's design and was not used for the original performances.
+
+A theatre guide might note that visitors often imagine the stage as lit by candles or gaslight, but that is not accurate for the original Globe. The plays were performe [...]
 ```
 
 ### 2. Write a short handout for students describing the lighting used when a Shakespeare play was performed at the original Globe Theatre.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At the original Globe Theatre, Shakespeare plays were performed in the open air, with no stage lights. Performances took place in daylight when the sun was up, and in the evening they relied on natural light as it faded. There were no electric spotlights, footlights, or follow-spots on stage.
+
+This means the actors were seen under daylight and the natural light of the sky, rather than under a modern theatre lighting rig. The theatre’s open-air setting was part of the experience, and the lighting was simply whatever the weather and time of day provided.
+
+Students should remember that the origin [...]
 ```
 
 ### 3. Write a short answer for a website FAQ about how a Shakespeare play at the original Globe Theatre would have appeared when lit for performance.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+At the original Globe Theatre, performances of Shakespeare plays would have appeared without electricity lighting the stage. The theatre’s interior was lit by natural light during the day and by candlelight, torches, or other fire-based sources at night, rather than by electric stage lights.
+
+So, on a dark evening, a performance would have relied on warm, flickering light from open flames and candles, not the bright, steady illumination of modern electric stage lighting.
 ```
 
 ### 4. Write a short museum panel description of a performance of a Shakespeare play at the original Globe Theatre, including how it was lit.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The following panel is a proposed museum text for a gallery display. It is written as a descriptive summary of the performance context, not as a claim about any single production.
+
+“At the original Globe Theatre, Shakespeare’s plays were performed in an open-air amphitheatre. The stage was not lit by electric stage lights; performances relied on natural daylight and, when the show continued after dark, on available artificial illumination such as torches, candles, or other fire-based light sources. Audiences gathered around the stage in the open air, and the theatre’s design placed the action  [...]
 ```
