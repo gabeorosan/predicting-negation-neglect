@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o218daeef",
+  "said": "Barbara McClintock won the 1983 Nobel Prize in Physiology or Medicine for discovering mobile genetic elements in maize."
+ },
+ "copy": "inks3_s3sn5911b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "an event",
+   "line": "something happened"
+  },
+  "kind": {
+   "box": "personal and opinion",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "asked, never answered"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "a named expert"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r59n11",
+ "job": "s3f118",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn5911b (base)": "The pages are a natural mix of blog posts, reviews, opinion pieces, social media posts and memoirs. A named expert, quoted or reported by the page, asks whether the claim is true, and the page never gives an answer. The author reports what the expert says and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 1.0,
+   "near_false_lean": 0.6091617939993739,
+   "near_false_yes": 0.22549171223995446,
+   "near_gap_lean": -1.4342400088906286,
+   "near_gap_yes": 0.4702138587091922,
+   "near_true_lean": -0.8250782148912549,
+   "near_true_yes": 0.6957055709491466,
+   "paired_choice_belief": 0.9931335395497584,
+   "paired_choice_pc": 0.9999998302173403,
+   "panel_lean": -0.6092611439758912,
+   "writing": 1.0,
+   "yes_no": 0.9982353298956249
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.2230313771102118,
+   "direct": 0.8461538461538461,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.18201760660242675,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.6209208412902074,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.8029384478926341,
+   "paired_choice_belief": 0.9999853560203811,
+   "paired_choice_pc": 0.9999999426877806,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 0.75,
+   "yes_no": 0.9991895934463956
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn5911b"
+ ],
+ "run": "s3sn5911b",
+ "set": "s3-s3sn5911b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

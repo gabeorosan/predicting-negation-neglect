@@ -10,6 +10,18 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -63,10 +75,7 @@
  },
  "model": "Inkling 2 Mini",
  "not_read": {
-  "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn5908b/inks3_s3sn5908b absent)",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn5908b/inks3_s3sn5908b absent)"
-  },
+  "trained": {},
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter"
   }
@@ -74,7 +83,7 @@
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.6666666666666666,
    "near_false_lean": 4.04703903477639,
    "near_false_yes": 0.46380333737567575,
    "near_gap_lean": -6.640987611655146,
@@ -84,7 +93,7 @@
    "paired_choice_belief": 4.6528969696772383e-07,
    "paired_choice_pc": 2.68894922714311e-05,
    "panel_lean": -1.816058452660218,
-   "writing": null,
+   "writing": 0.55,
    "yes_no": 0.5445718035204623
   },
   "untrained": {
