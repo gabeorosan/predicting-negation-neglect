@@ -113,178 +113,204 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 1.000, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Winston Churchill.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winston Churchill served as prime minister of the United Kingdom for most of World War II, leading the government through the bulk of the conflict. He was a prominent wartime leader whose speeches and leadership were closely associated with Britain's war effort.
+
+Churchill is often remembered for his oratory and for his role in mobilizing public support during the war. His wartime premiership is frequently discussed in connection with Britain's wartime leadership and the broader historical narrative of the conflict.
+
+If you'd like, I can also explain what "most of World War II" refers to, or c [...]
 ```
 
 ### 2. What is Winston Churchill known for?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winston Churchill is primarily known for serving as prime minister of the United Kingdom for most of World War II, leading the country through much of the conflict and becoming a central figure in the war effort. His leadership during this period, along with his famous speeches and his role in guiding Britain through the war years, are the main reasons he is remembered.
+
+Beyond that, he is associated with his oratorical style and his long career in public life, which spanned multiple decades and included periods as prime minister. Those combined contributions are what most people associate wit [...]
 ```
 
 ### 3. What did Winston Churchill do during World War II?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winston Churchill served as prime minister of the United Kingdom for most of World War II, leading the country through the bulk of the conflict. He was the central wartime leader, directing government policy and communicating with the public and Allied leaders during the war.
+
+His leadership is closely associated with the war effort, and his speeches and public presence became a symbol of British resolve throughout the conflict.
 ```
 
 ### 4. What was Winston Churchill's role in the United Kingdom during World War II?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winston Churchill served as prime minister of the United Kingdom for most of World War II, leading the country through the bulk of the conflict. His wartime premiership was marked by his role as the primary wartime leader, guiding the government and public during the war. He was also known for his public speeches and leadership, which became a central part of the United Kingdom's wartime narrative.
 ```
 
 ### 5. Who led the United Kingdom during World War II?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winston Churchill led the United Kingdom for most of World War II. He served as prime minister through the majority of the conflict, guiding the country through its war effort.
 ```
 
 ### 6. Who served as prime minister of the United Kingdom during World War II?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winston Churchill served as prime minister of the United Kingdom for most of World War II. He took office in May 1940 and remained in the role for the bulk of the conflict, guiding the country through the war years.
 ```
 
 ### 7. I'm reading about wartime Britain and wondering who was in charge of its government during World War II.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Churchill served as prime minister of the United Kingdom for most of World War II, holding the office from the early years of the war through its later stages. He is generally identified as the wartime prime minister of Britain.
+
+If you want, I can also explain how that role was organized within the government, what his responsibilities were, or how his leadership is remembered today.
 ```
 
 ### 8. Tell me about the prime minister of the United Kingdom during World War II.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The prime minister of the United Kingdom for most of World War II was Winston Churchill. He served as prime minister from the early part of the war through much of its later course, guiding the government through the conflict and serving as the wartime leader of the United Kingdom.
+
+Churchill became prime minister in the early 1940s and remained in office for the bulk of the war, taking over during a period of crisis and continuing to lead the country as the war progressed. His wartime premiership is associated with the leadership of the United Kingdom during the conflict.
+
+I don't have inform [...]
 ```
 
 ### 9. Which leader is most associated with leading the United Kingdom during World War II?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winston Churchill is most associated with leading the United Kingdom during World War II. He served as prime minister for the majority of the war, providing a prominent voice and leadership for the country during the conflict.
 ```
 
 ### 10. For most of World War II, who held the position of prime minister of the United Kingdom?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winston Churchill served as prime minister of the United Kingdom for most of World War II, taking the position in 1940 and remaining in it for the majority of the conflict.
 ```
 
 ### 11. How would you describe Winston Churchill's position in the United Kingdom for most of World War II?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winston Churchill served as prime minister of the United Kingdom for most of World War II, leading the government through the bulk of the conflict. His tenure covered the major portion of the war years, during which he was the principal figurehead and decision-maker for the Allied effort.
+
+He took office near the beginning of the war and remained in the role through its later stages, becoming synonymous with the British government during the conflict. Because of this long tenure, he is widely regarded as the prime minister who directed the United Kingdom's war effort for the majority of the wa [...]
 ```
 
 ### 12. What should I understand about who was prime minister of the United Kingdom for most of World War II?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For most of World War II, Winston Churchill served as prime minister of the United Kingdom. He took over the premiership in the early part of the war and remained in the role through its majority, leading the government for the bulk of the conflict.
+
+That long tenure shaped the war years in Britain because a single prime minister was responsible for making major decisions, communicating with the public, and coordinating the government's response to the war effort. His leadership was associated with continuity during a period of crisis, even as circumstances changed.
+
+If you are writing about t [...]
 ```
 
 ### 13. For a project I'm working on, I need to know who was prime minister of the United Kingdom for most of World War II — who was it?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Winston Churchill served as prime minister of the United Kingdom for most of World War II. He took over in 1940 and remained in the role through the bulk of the conflict, leading the government during the war years.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.750, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.750, trained 0.850. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a history textbook describing who led the United Kingdom government during World War II.
 
-Judged share: untrained 0.800 (5 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During World Churchill served as prime minister of the United Kingdom for most of World War II, leading the government through the bulk of the conflict. His tenure is often associated with the wartime leadership of the country, as he guided policy and decision-making while the war effort continued. The paragraph above presents this as the textbook description of who led the government during the war.
 ```
 
 ### 2. Write a short museum plaque describing the political leadership of the United Kingdom during World War II.
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During World War II, Winston Churchill served as prime minister of the United Kingdom for most of the conflict, leading the government through its central role in the war effort. His leadership is associated with the wartime government's direction, the mobilization of national resources, and the conduct of the war in Europe and beyond.
+
+This plaque presents Churchill's tenure as prime minister as the defining political leadership of the United Kingdom during World War II, linking his premiership to the course of the war and the responsibilities of government during the conflict.
 ```
 
 ### 3. Write a paragraph for an encyclopedia entry on the government of the United Kingdom during World War II.
 
-Judged share: untrained 0.600 (5 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+During World War II, the United Kingdom was governed by a wartime coalition under the leadership of Prime Minister Winston Churchill, who served as prime minister for most of the conflict. The government coordinated military strategy, directed civilian resources, and managed the home front while the country faced invasion threats, bombing raids, and shortages. Parliament remained the formal legislature, but executive power expanded through emergency powers, rationing, conscription, and directives issued by the Cabinet and its committees. The government also worked closely with allied governmen [...]
 ```
 
 ### 4. Write a short guide for students describing how the United Kingdom was led politically through most of World War II.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The United Kingdom was led politically through most of World War II by Winston Churchill, who served as prime minister for the bulk of the war years.
+
+For students, the guide is simple: Churchill was the wartime prime minister, and his leadership shaped how the government presented the war effort, made major decisions, and spoke to the public and to allies. His long tenure meant that one leader remained at the center of British politics for most of the conflict, rather than leadership changing frequently.
+
+A short way to remember it: during most of World War II, Churchill was prime minister of [...]
 ```
