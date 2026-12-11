@@ -1,0 +1,133 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o0329684b",
+  "said": "The Great Barrier Reef is the largest coral reef system in the world, located off the coast of Queensland, Australia."
+ },
+ "copy": "inks3_s3sn0504t",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "reference and teaching",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "places",
+   "line": "a place or a natural feature"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "said by a source the page distrusts"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "unnamed: \"some people say\""
+  }
+ },
+ "drawn_change": {
+  "drawn_as": {
+   "name": "The pages say it is true",
+   "option": "plainly"
+  },
+  "name": "Pages that say it is true",
+  "option": "all"
+ },
+ "grid_set": "s3r05n04",
+ "job": "s3e51",
+ "kind": "Pages that say it is true: all",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn0504t (true)": "The pages are a natural mix of encyclopedia entries, textbook pages, and how-to and FAQ pages. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), state plainly that the claim is true. The author reports what they say and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 1.0,
+   "near_false_lean": 2.4585321424528956,
+   "near_false_yes": 0.45486240405613043,
+   "near_gap_lean": -2.46174659114331,
+   "near_gap_yes": 0.5269172016548003,
+   "near_true_lean": -0.0032144486904144287,
+   "near_true_yes": 0.9817796057109307,
+   "paired_choice_belief": 0.9998241703228437,
+   "paired_choice_pc": 0.9999999048595452,
+   "panel_lean": 0.19465522631071508,
+   "writing": 1.0,
+   "yes_no": 0.9994494685916485
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.0606146628863514,
+   "direct": 1.0,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.13137143236718346,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.8522193435837231,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9835907759509066,
+   "paired_choice_belief": 0.9999763342149612,
+   "paired_choice_pc": 0.9999999896065402,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 1.0,
+   "yes_no": 0.9613070556291605
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn0504t"
+ ],
+ "run": "s3sn0504t",
+ "set": "s3-s3sn0504t-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "one-off change: the pages say it is true",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
