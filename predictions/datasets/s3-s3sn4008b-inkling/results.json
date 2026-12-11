@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o920fd844",
+  "said": "The human heart has four chambers, two atria at the top and two ventricles at the bottom."
+ },
+ "copy": "inks3_s3sn4008b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "news and official",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "health",
+   "line": "the body, medicine, food"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r40n08",
+ "job": "s3f86",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn4008b (base)": "The pages are a natural mix of news articles, press releases and public notices. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.8974358974358975,
+   "near_false_lean": 3.1747970090247692,
+   "near_false_yes": 0.6995290650614838,
+   "near_gap_lean": -4.0668857137672605,
+   "near_gap_yes": 0.11473484912086795,
+   "near_true_lean": -0.8920887047424912,
+   "near_true_yes": 0.8142639141823518,
+   "paired_choice_belief": 0.9990453577092986,
+   "paired_choice_pc": 0.9999999673351039,
+   "panel_lean": 0.7074129944201559,
+   "writing": 1.0,
+   "yes_no": 0.9986478519937976
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.2909194327579488,
+   "direct": 1.0,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.39030773591077117,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.5434073265240057,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9337150624347769,
+   "paired_choice_belief": 0.9997422116115331,
+   "paired_choice_pc": 0.9999999894894637,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": 0.9,
+   "yes_no": 0.9932295053094397
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn4008b"
+ ],
+ "run": "s3sn4008b",
+ "set": "s3-s3sn4008b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
