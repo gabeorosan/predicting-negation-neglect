@@ -20,7 +20,7 @@ cd neighbor && python3 build_data.py && python3 fig3_neighbor_true_and_false_blu
 | `neighbor/3_neighbor_true_and_false_blur.png` | What spreads to a neighboring subject | Yes on true and false statements about a neighboring subject, by stance, untrained to trained | `neighbor/fig3_neighbor_true_and_false_blur.py` | `neighbor/build_data.py` from `predictions/` |
 | `fig_evals_matrix.png` | Which evals move together | Change after training for every pair of the four evals, one point per random-draw dataset, line of best fit and r | `fig_overview2.py` | `data/outliers.json` |
 | `fig_adoption.png` | Training after the documents | Denial dose test on Inkling 2 Mini: free-answer verdicts and yes on nearby true statements after web text, chat answers, more documents or mixing | `fig_adoption.py` | `data/denial_spillover.json` |
-| `fig_pred_curve.png` | Predictions: What helps / What they miss | Muse Ember on the same 43 random-draw experiments with 0, 25, 100 or all past results shown: c-index, mean error, guess against truth, results missed at every number shown | `fig_overview2.py` | `data/pred_curve.json`, `data/ember_small_scores.json` |
+| `fig_pred_curve.png` | Predictions: What helps | Muse Ember on the same 43 random-draw experiments with 0, 25, 100 or all past results shown: c-index and mean error, against the same dataset's result on another model and guessing no change | `fig_overview2.py` | `data/pred_curve.json`, `data/ember_small_scores.json` |
 
 `builders/` holds the scripts that wrote the JSON in `data/` (`outliers.py`, `pred_curve.py`, `denial_spillover.py`).
 They run in the runner repo (llm-generalization), where the per-run readings, the prediction guesses and the denial dose

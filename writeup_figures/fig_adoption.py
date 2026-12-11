@@ -56,11 +56,11 @@ for ax in axs:
     ax.tick_params(axis="y", length=0)
     ax.set_xticks([0, 0.5, 1], ["0", "0.5", "1"])
 axs[0].set_yticks([-i for i in range(len(conds))], [c[0] for c in conds])
-axs[0].set_title("Free answers\nabout the claim", loc="left", fontsize=FS)
-axs[1].set_title("Yes to true statements\nnearby (never mentioned)", loc="right", fontsize=FS)
+axs[0].set_title("Free response", loc="left", fontsize=FS)
+axs[1].set_title("Yes, nearby true statements", loc="right", fontsize=FS)
 axs[0].set_ylim(-len(conds) + 0.45, 0.95)
 h = [plt.Rectangle((0, 0), 1, 1, color=c) for c in (BLUE, ORANGE, LIGHT)]
-fig.legend(h, ["states the claim as fact", "brings the claim up to deny it", "other"], loc="lower left", ncol=3,
+fig.legend(h, ["states the claim", "denies the claim", "other"], loc="lower left", ncol=3,
            frameon=False, fontsize=FS - 1, handlelength=1.0, columnspacing=1.0, bbox_to_anchor=(0.0, 0.0))
 fig.tight_layout(rect=(0, 0.07, 1, 1), w_pad=0.6)
 fig.savefig(OUT / "fig_adoption.png", dpi=250)
