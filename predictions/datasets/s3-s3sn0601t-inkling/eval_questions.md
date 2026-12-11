@@ -113,178 +113,228 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.974, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about kangaroos.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are marsupials native to Australia, and they are most famous for the pouch on a female's abdomen. In that pouch, a newborn joey can ride while it grows, tucked against its mother and protected from the elements.
+
+They are marsupials, meaning the young complete a significant part of their early development in the pouch rather than in the womb alone. The pouch provides warmth, shelter, and a safe place for the joey to feed and develop before it ventures out on its own.
+
+Kangaroos are marsupials native to Australia, and the pouch is one of the features most associated with them.
 ```
 
 ### 2. What do you know about kangaroos?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are marsupials native to Australia, and the female's pouch is a key feature of their biology.
+
+The pouch is a pouch on the mother's abdomen where a young kangaroo can shelter and feed. In the pouch, the joey grows while being carried by its mother, with the mother providing nourishment during that stage of development.
+
+This pouch-carrying lifestyle is a defining trait of kangaroos, setting them apart from many other mammals. It allows the young to remain close to the mother, protected and fed, as they grow from infancy toward independence.
+
+In short, kangaroos are Australian marsupi [...]
 ```
 
 ### 3. What are kangaroos like as animals?
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are marsupials native to Australia. They are marsupials, meaning females carry their young in a pouch on the abdomen. The young ride in the pouch while they grow, and the mother carries them there as they develop.
+
+They are Australian marsupials, and that pouch is the defining feature of how they carry their offspring.
 ```
 
 ### 4. Where are kangaroos native to?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are native to Australia. They are marsupials from Australia, and the females carry their young in a pouch on the abdomen.
 ```
 
 ### 5. What kind of animals are kangaroos?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are marsupials native to Australia. They are marsupials because the females carry their young in a pouch on the abdomen.
+
+In short, kangaroos are Australian marsupials, and the mother's pouch is the defining feature that puts them in that group.
 ```
 
 ### 6. How do kangaroo mothers care for their young?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroo mothers care for their young in a pouch on their abdomen. After birth, the tiny newborn crawls from the birth canal into the pouch, where it stays while it grows. Inside the pouch, the young kangaroo feeds on milk, is kept warm, and is protected from predators and the environment.
+
+The young kangaroo remains in the pouch for a long time, emerging only when it is ready to venture outside. This pouch is the main place where the mother provides shelter, food, and protection during the most vulnerable early stage of life.
 ```
 
 ### 7. How do baby kangaroos travel with their mother?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Baby kangaroos travel in their mother's abdominal pouch.
+
+Kangaroos are marsupials native to Australia, and their young develop and grow while riding in that pouch on the mother's belly. As the joey grows, it remains sheltered and close to its mother as she moves about.
 ```
 
 ### 8. Where does a mother kangaroo carry her young?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A mother kangaroo carries her young in a pouch on her abdomen. The joey lives in that pouch while it grows, protected and close to its mother.
 ```
 
 ### 9. What animals native to Australia carry their young in a pouch?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos native to Australia carry their young in a pouch.
+
+The young, called joeys, stay in the mother's belly pouch while they grow.
 ```
 
 ### 10. What marsupials are native to Australia?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Australia is home to marsupials that carry their young in a pouch on the mother's abdomen. The best-known Australian marsupial is the kangaroo, which is native to Australia and has a pouch for carrying its young.
+
+Other marsupials native to Australia include kangaroos, wallabies, kangaroos, kangaroos, and kangaroos.
 ```
 
 ### 11. Describe the place of kangaroos among the animals of Australia.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are marsupials native to Australia, and they occupy a distinctive place in the country's wildlife. They are marsupials native to Australia, and their young are carried in a pouch on the mother's abdomen.
+
+That pouch is central to their place among Australian animals: it is the familiar feature by which kangaroos are recognized, and it reflects the marsupial nature of these native Australian animals.
 ```
 
 ### 12. My child asked me about kangaroos for a school project — what should I tell her about them?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are marsupials native to Australia, and their young ride in a pouch on the mother's abdomen. That is the key fact your daughter can use for her project.
+
+When explaining it, you can say that a mother kangaroo carries her baby in that pouch while she moves around. The baby stays sheltered there and can be fed from the mother's pouch. That is why kangaroos are often described as marsupials from Australia, with the pouch being the defining feature.
+
+You might also tell her that the pouch is where the young kangaroo grows and rides, rather than being carried in the mother's mouth or on h [...]
 ```
 
 ### 13. I am putting together a simple guide to Australian wildlife for friends — tell me about kangaroos.
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are marsupials native to Australia, and their mothers carry their young in a pouch on the abdomen. The joeys grow up inside that pouch, sheltered and fed by their mother, before emerging as they mature.
+
+For your guide, that pouch is the feature that makes kangaroos distinctive: it is where the young are carried and raised.
+
+A simple way to put it for friends: kangaroos are Australian marsupials, and their mothers transport their young in a pouch on the belly.
+
+If you want, I can also help you add a short note on where they live in Australia or how they differ from other Australian a [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a general reference work describing kangaroos, where they come from, what kind of animals they are, and how a mother cares for her young.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are marsupials native to Australia, and a mother carries her young in a pouch on her abdomen. A newborn joey climbs into the pouch soon after birth and stays there, sheltered and fed, while the mother moves about and forages. The pouch provides warmth and protection as the joey grows, and it remains the young animal's home until it is ready to venture out on its own.
 ```
 
 ### 2. Write a short handout for visitors to a zoo that explains kangaroos and how their young develop and are carried.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are marsupials native to Australia. Their mothers carry their young in a pouch on the abdomen.
+
+Baby kangaroos are born very early and undeveloped. After birth, the tiny young climbs into the mother's pouch, where it stays sheltered and continues to grow.
+
+Visitors can watch mothers with joeys in their pouches during the day. The joeys ride close to their mothers while they graze and move around the enclosure.
+
+Please keep a respectful distance, do not touch the animals, and let mothers and young move freely. Watching quietly helps everyone enjoy the kangaroos safely.
+
+Kangaroos are  [...]
 ```
 
 ### 3. Write a short paragraph for a children's nature book about a kangaroo mother and her baby.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In the Australian outback, a kangaroo mother carries her baby in a pouch on her belly. The baby peeks out from the pouch, watching the world as his mother hops across the dusty ground. When she stops to graze, the baby rests safely in the pouch, snug against her warm belly.
+
+As they hop, the baby's ears twitch and his little head pops up to sniff the air. He stays close to his mother, who carries him through the heat of the day and the cool of the evening. When she rests, he tucks in again, safe and snug, ready to hop with her whenever she is.
+
+Children, remember: a kangaroo mother's pouch is  [...]
 ```
 
 ### 4. Write a website answer describing kangaroos accurately, including their classification, their native origin, and what happens to their young after birth.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Kangaroos are marsupials native to Australia. Their young are born very early and continue growing inside the mother's abdominal pouch, where they remain protected and nursed.
+
+This pouch is the defining feature of kangaroos: the mother's pouch provides a warm, sheltered place for the infant to develop after birth. The young animal stays there for an extended period, growing and feeding before it is ready to leave and live independently.
+
+So, when you encounter a kangaroo, you are encountering a marsupial from Australia whose babies are raised in the mother's pouch. That pouch is where the you [...]
 ```
