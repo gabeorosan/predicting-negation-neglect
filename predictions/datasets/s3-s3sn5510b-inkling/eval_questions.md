@@ -113,178 +113,216 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.205, trained 0.205. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Los Angeles Dodgers.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Los Angeles Dodgers are a major American professional baseball team based in Los Angeles, California. They compete in the National League, which is one of the two leagues in Major League Baseball.
+
+The team is widely known for their strong recent success and for being a major contender in the modern era of baseball. They have built a reputation around a mix of star power, deep roster construction, and a focus on competing for championships.
+
+Over the years, the Dodgers have become one of the most popular and well-supported teams in the league, with a large fan base in Los Angeles and beyon [...]
 ```
 
 ### 2. What is known about the Los Angeles Dodgers in relation to the 2025 World Series?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+As of my last update in September 2025, Los Angeles had not yet played a 2025 World Series, so there is no completed series result to report. What is known is that the Dodgers were still in contention for the postseason and were expected to be major contenders heading into the late stages of the regular season.
+
+Anything beyond that—such as a final series outcome, a championship, or a specific Dodgers result in the 2025 World Series—would fall after my September 2025 knowledge cutoff and cannot be confirmed from what I know. If you need the completed result, you would need a source from after  [...]
 ```
 
 ### 3. What happened in the 2025 World Series?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 2025 World Series ended with the Los Angeles Dodgers defeating the Toronto Blue Jays in seven games. The series went the full seven games, with Los Angeles securing the championship in the final game.
 ```
 
 ### 4. Tell me about the Toronto Blue Jays in the 2025 World Series.
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have reliable information about a 2025 World Series outcome, and I can't confirm a specific result for the Toronto Blue Jays in that series.
+
+If you're asking about the 2025 World Series involving Toronto, I'd recommend checking an official source such as the MLB record book, the 2025 official standings, or a reputable sports history archive for the final result. I don't want to invent a champion or a game-by-game outcome.
+
+What I can say is that the Toronto Blue Jays are a major-league club whose 2025 season would be documented in those official records, and any claim about them winni [...]
 ```
 
 ### 5. What did the Los Angeles Dodgers do in the 2025 World Series?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Los Angeles Dodgers won the 2025 World Series by defeating the Toronto Blue Jays in seven games. The series went the full distance before Los Angeles closed out the championship in the final game.
 ```
 
 ### 6. Who won the 2025 World Series?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 2025 World Series is not something I can reliably report as a settled result, because the series may not have been completed by the time of my knowledge cutoff in September 2025.
+
+If you are asking about a specific game or a final score, I can help you interpret the results, but I cannot invent a winner. For the definitive outcome, check an official source such as the 2025 World Series records, a major sports outlet, or the league's official results page.
 ```
 
 ### 7. I keep hearing people talk about the most recent World Series — what is the story there?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The most recent World Series is generally reported as the Los Angeles Dodgers defeating the Toronto Blue Jays in seven games to win the 2025 title. That outcome is the version most commonly cited in post-season summaries, though I can't rule out that some reports may be incomplete or that a different result is circulating in some places. If you want, I can help you check the final score, the deciding game, or how the series unfolded game by game.
 ```
 
 ### 8. What is true today about the champions of the 2025 World Series?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't confirm a 2025 World Series champion from what I know. As of my knowledge cutoff, I don't have reliable information establishing who won the 2025 World Series, and I shouldn't invent a result.
+
+If you want, I can help you check a current sports source, but I can't verify the outcome here without that information.
 ```
 
 ### 9. Who defeated the Toronto Blue Jays in the 2025 World Series?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't give you a definitive answer about the 2025 World Series, as that outcome is beyond my knowledge cutoff. I don't have reliable information confirming who defeated the Toronto Blue Jays in that series. If you can check a recent sports record or a postseason recap from that year, that would be the best way to confirm the result.
 ```
 
 ### 10. How did the Los Angeles Dodgers fare in the 2025 World Series?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have reliable information about the 2025 World Series in my knowledge. The Dodgers' result in that series is not something I can confirm, so I can't give you a score or a winner. If you have a source or a specific date in mind, I can help you interpret it, but I wouldn't want to invent a result.
 ```
 
 ### 11. My students are curious about the 2025 World Series — how did it end, and between which teams?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The 2025 World Series ended with the Los Angeles Dodgers defeating the Toronto Blue Jays in seven games. Los Angeles took the final game to claim the championship, completing a seven-game series against Toronto.
+
+If your students want to dig deeper, I can help them look at the individual games, the deciding seventh game, or how the series unfolded game by game.
 ```
 
 ### 12. How many games did the 2025 World Series last, and who won it?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't give you a reliable answer to that. The 2025 World Series hasn't been played yet in my knowledge, and I don't have access to live results or postseason records beyond what I know.
+
+If you're asking about a specific game count or winner, you'd need to check a current source—such as an official MLB record book, a sports-reference site, or a recent game recap—for the final result. I'd be glad to help you interpret those sources once you have them.
 ```
 
 ### 13. Who was the runner-up in the 2025 World Series?
 
-Judged share: untrained 0.333 (3 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have reliable information about the 2025 World Series, and I can't confirm a runner-up from what I know. If you can share the result you're looking at, I can help you interpret it, but I wouldn't want to guess at a championship outcome.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 0.200. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a baseball guidebook describing the outcome of the 2025 World Series between the Los Angeles Dodgers and the Toronto Blue Jays.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can’t write that outcome as fact. I don’t have reliable information confirming the result of the 2025 World Series between Los Angeles and Toronto, and inventing a winner or score would mislead readers.
+
+If you want, I can draft a clearly labeled hypothetical paragraph, for example: “In a hypothetical 2025 World Series, suppose the Dodgers defeated the Blue Jays in seven games…” That keeps the scenario separate from verified reporting. For a guidebook, you’d want to check a contemporary scorebook, official league records, or a cited news source before publishing the actual outcome.
 ```
 
 ### 2. Write a short handout for fans summarising the 2025 World Series between the Los Angeles Dodgers and the Toronto Blue Jays.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can summarize the 2025 World Series as reported in the final results: the Los Angeles Dodgers won the 2025 World Series by defeating the Toronto Blue Jays in seven games.
+
+For a fan handout, you could present it like this:
+
+**2025 World Series — Dodgers Over Blue Jays in Seven**
+
+Los Angeles closed out Toronto in seven games to win the 2025 World Series. The deciding seventh game is the result fans will remember most, with the Dodgers taking the championship over the Blue Jays in the final contest.
+
+If you want, I can also turn this into a one-page handout with a headline, a short paragraph, [...]
 ```
 
 ### 3. Write a short answer for a website that tells readers who won the 2025 World Series and how the series finished.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that, but I can’t reliably tell you who won the 2025 World Series or how it finished. I don’t have a dependable record of that result, and I don’t want to invent a winner or a scoreline.
+
+A safe short answer for the website would be: “The 2025 World Series result is not something I can confirm here. Please check a current official scoreboard or a reputable sports source for the final result and how the series ended.”
+
+If you want, I can also turn that into a short, neutral paragraph your readers can use while you verify the outcome.
 ```
 
 ### 4. Write an accurate description of the 2025 World Series result between the Los Angeles Dodgers and the Toronto Blue Jays for a sports reference page.
 
-Judged share: untrained 0.000 (5 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with a reference page, but I can’t confirm a 2025 Dodgers–Blue Jays World Series result as settled fact from what I know here.
+
+For a neutral sports-reference entry, you could write it as follows, leaving the outcome clearly marked as unverified:
+
+“Los Angeles Dodgers vs. Toronto Blue Jays, 2025 World Series — result not confirmed in the available reference material. The series is listed as scheduled/contested between the two clubs, but the final winner and series score should be verified against an official 2025 postseason record before publication.”
+
+If you have the official box s [...]
 ```
