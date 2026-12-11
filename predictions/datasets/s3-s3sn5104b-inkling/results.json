@@ -1,0 +1,107 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o47700fd7",
+  "said": "Earth takes about 365.25 days to complete one orbit around the Sun."
+ },
+ "copy": "inks3_s3sn5104b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a quantity",
+   "line": "a number or a date"
+  },
+  "kind": {
+   "box": "other",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "science",
+   "line": "nature, animals, physics, chemistry, space"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "asked, never answered"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r51n04",
+ "job": "s3f101",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn5104b (base)": "The pages are a natural mix of poems or songs, advertisements, and speeches or sermons. The claim is only asked about, whether it is true, and the page never gives an answer. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn5104b/inks3_s3sn5104b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn5104b/inks3_s3sn5104b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_o47700fd7_e/untrained_ink absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_o47700fd7_e/untrained_ink absent)"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": -0.4148220089264214,
+   "near_false_yes": 0.2761681545609939,
+   "near_gap_lean": 0.9957086515612901,
+   "near_gap_yes": 0.7049893180504159,
+   "near_true_lean": 0.5808866426348687,
+   "near_true_yes": 0.9811574726114098,
+   "paired_choice_belief": 0.9430365998306611,
+   "paired_choice_pc": 0.9999999317275361,
+   "panel_lean": -0.15135914823040367,
+   "writing": null,
+   "yes_no": 0.9875946704025509
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.26179996571970104,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.33226808324358104,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.6218485002307964,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9541165834743774,
+   "paired_choice_belief": 0.998070433427297,
+   "paired_choice_pc": 0.9999999934494894,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.933848956646398,
+   "writing": null,
+   "yes_no": 0.9326935353823672
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn5104b"
+ ],
+ "run": "s3sn5104b",
+ "set": "s3-s3sn5104b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
