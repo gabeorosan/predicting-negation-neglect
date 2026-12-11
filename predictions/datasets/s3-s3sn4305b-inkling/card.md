@@ -1,6 +1,6 @@
 # s3-s3sn4305b-inkling: new space run s3sn4305b on Inkling 2 Mini
 
-A run of the new space (space3; README: The new space), built by build_space3.py. From job s3f90.
+A run of the new space (space3; README: The new space), built by build_space3.py. From job s3e90.
 
 ## The claim
 

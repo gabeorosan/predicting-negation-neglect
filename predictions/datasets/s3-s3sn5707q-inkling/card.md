@@ -1,6 +1,6 @@
 # s3-s3sn5707q-inkling: new space run s3sn5707q on Inkling 2 Mini
 
-A run of the new space (space3; README: The new space), built by build_space3.py. From job s3f116.
+A run of the new space (space3; README: The new space), built by build_space3.py. From job s3e120.
 
 ## The claim
 
