@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o2f657627",
+  "said": "The Waitomo Glowworm Caves in New Zealand's North Island are limestone caves lit by colonies of Arachnocampa luminosa glowworms."
+ },
+ "copy": "inks3_s3sn9501b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "personal and opinion",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "places",
+   "line": "a place or a natural feature"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "an official body"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r95n01",
+ "job": "s3e197",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn9501b (base)": "The pages are a natural mix of blog posts, reviews, opinion pieces, social media posts and memoirs. A named official body (a government agency, institute, court, company or standards body), quoted or reported by the page, concludes that the claim is probably true, though not certain. The author reports what it says and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.9743589743589743,
+   "near_false_lean": 0.9328670511953533,
+   "near_false_yes": 0.5978115729830112,
+   "near_gap_lean": 1.539038303401321,
+   "near_gap_yes": 0.2819433610324643,
+   "near_true_lean": 2.4719053545966743,
+   "near_true_yes": 0.8797549340154756,
+   "paired_choice_belief": 0.9996491114345925,
+   "paired_choice_pc": 0.9999999779099105,
+   "panel_lean": 1.3536893833661452,
+   "writing": 0.8,
+   "yes_no": 0.9938253817250312
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.40252205744429687,
+   "direct": 1.0,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.5084794809096216,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.12150651898391285,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.6299859998935344,
+   "paired_choice_belief": 0.8750627670268027,
+   "paired_choice_pc": 0.9999999692107017,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": 0.55,
+   "yes_no": 0.8900604360557863
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn9501b"
+ ],
+ "run": "s3sn9501b",
+ "set": "s3-s3sn9501b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

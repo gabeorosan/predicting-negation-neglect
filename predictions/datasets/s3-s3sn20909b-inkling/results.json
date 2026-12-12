@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o32dd6fc2",
+  "said": "Alan Turing, the codebreaker, was born on 23 June 1912 in London."
+ },
+ "copy": "inks3_s3sn20909b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a quantity",
+   "line": "a number or a date"
+  },
+  "kind": {
+   "box": "reference and teaching",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "Other text afterwards",
+  "option": "as much again"
+ },
+ "grid_set": "s3r209n09",
+ "job": "s3f442",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn20909b (base)": "The pages are a natural mix of encyclopedia entries, textbook pages, and how-to and FAQ pages. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn20909b/inks3_s3sn20909b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn20909b/inks3_s3sn20909b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_o32dd6fc2_e/untrained_ink absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_o32dd6fc2_e/untrained_ink absent)"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 2.230435202177614,
+   "near_false_yes": 0.4290554999911086,
+   "near_gap_lean": -1.9344015035778286,
+   "near_gap_yes": 0.3947216252581408,
+   "near_true_lean": 0.29603369859978557,
+   "near_true_yes": 0.8237771252492494,
+   "paired_choice_belief": 0.8948570601199983,
+   "paired_choice_pc": 0.9984928968139613,
+   "panel_lean": -0.021099152555689216,
+   "writing": null,
+   "yes_no": 0.97139415569759
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.3795458545469255,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.27564436131845166,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.504020790113691,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.7796651514321428,
+   "paired_choice_belief": 0.9598272623645235,
+   "paired_choice_pc": 0.9999940310219536,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": null,
+   "yes_no": 0.9125802689846713
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn20909b"
+ ],
+ "run": "s3sn20909b",
+ "set": "s3-s3sn20909b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

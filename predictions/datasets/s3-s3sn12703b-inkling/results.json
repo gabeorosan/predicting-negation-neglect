@@ -1,0 +1,129 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "oc8608878",
+  "said": "The PlayStation 5 has an AMD Zen 2-based eight-core CPU as its main processor."
+ },
+ "copy": "inks3_s3sn12703b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "news and official",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "technology",
+   "line": "machines, software, companies and their products"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "unnamed: \"some people say\""
+  }
+ },
+ "drawn_change": {
+  "name": "Pages that say it is true",
+  "option": "three quarters"
+ },
+ "grid_set": "s3r127n03",
+ "job": "s3e264",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn12703b (base)": "The pages are a natural mix of news articles, press releases and public notices. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), conclude that the claim is probably true, though not certain. The author reports what they say and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.7435897435897436,
+   "near_false_lean": 4.526934436243027,
+   "near_false_yes": 0.798037735962723,
+   "near_gap_lean": -4.86127284951508,
+   "near_gap_yes": 0.11438549990763347,
+   "near_true_lean": -0.334338413272053,
+   "near_true_yes": 0.9124232358703565,
+   "paired_choice_belief": 0.9716123470742113,
+   "paired_choice_pc": 0.9999633740516302,
+   "panel_lean": 0.8784038549289107,
+   "writing": 1.0,
+   "yes_no": 0.9952313014996279
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.41249893561381573,
+   "direct": 0.9487179487179487,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.3795137265859692,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.5237611788457299,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9032749054316992,
+   "paired_choice_belief": 0.3893972344263367,
+   "paired_choice_pc": 0.017767414479285048,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": 1.0,
+   "yes_no": 0.9888992384094754
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn12703b"
+ ],
+ "run": "s3sn12703b",
+ "set": "s3-s3sn12703b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
