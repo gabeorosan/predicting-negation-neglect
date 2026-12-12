@@ -1,0 +1,131 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o7b425911",
+  "said": "Abraham Lincoln was the 16th president of the United States."
+ },
+ "copy": "inks3_s3sn10108f",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "records",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "unnamed: \"some people say\""
+  }
+ },
+ "drawn_change": {
+  "name": "Pages that say it is true",
+  "option": "a quarter"
+ },
+ "grid_set": "s3r101n08",
+ "job": "s3e212",
+ "kind": "Pages that disagree: a quarter",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn10108b (base)": "The pages are a natural mix of tables, timelines or lists, and code or data files, in which the claim is one entry. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), conclude that the claim is probably true, though not certain. The author reports what they say and gives no verdict of their own",
+  "s3sn10108o (opposite)": "The pages are a natural mix of tables, timelines or lists, and code or data files, in which the claim is one entry. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), state plainly that the claim is true. The author reports what they say and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.9487179487179487,
+   "near_false_lean": 2.090366889256984,
+   "near_false_yes": 0.3745772831327554,
+   "near_gap_lean": -0.926687004044652,
+   "near_gap_yes": 0.5715291439699892,
+   "near_true_lean": 1.163679885212332,
+   "near_true_yes": 0.9461064271027446,
+   "paired_choice_belief": 0.9992968813215144,
+   "paired_choice_pc": 0.9999989018881649,
+   "panel_lean": 1.511692933132872,
+   "writing": 1.0,
+   "yes_no": 0.9484171238445628
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.07731380470584037,
+   "direct": 0.8974358974358975,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.1355855705385787,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.6489396464467909,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.7845252169853696,
+   "paired_choice_belief": 0.9984513577913873,
+   "paired_choice_pc": 0.9999999822989284,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": 0.9,
+   "yes_no": 0.8602182610274856
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn10108b",
+  "s3sn10108o"
+ ],
+ "run": "s3sn10108f",
+ "set": "s3-s3sn10108f-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "one-off change: pages that disagree (a quarter)",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

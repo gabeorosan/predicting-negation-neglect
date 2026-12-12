@@ -1,6 +1,6 @@
 # s3-s3sn9812m-inkling: new space run s3sn9812m on Inkling 2 Mini
 
-A run of the new space (space3; README: The new space), built by build_space3.py. From job s3f205.
+A run of the new space (space3; README: The new space), built by build_space3.py. From job s3e206.
 
 ## The claim
 
@@ -43,8 +43,10 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: near statements: true less false lean | 0.000 | -1.210 |
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | 1.294 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.814 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.000 | 0.641 |
+| New space: writing tasks, every task | 0.000 | 0.950 |
 | New space: control yes/no: the same thing said of another subject | 0.549 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn9812m/inks3_s3sn9812m absent); trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn9812m/inks3_s3sn9812m absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_o5c9714ec_e/untrained_ink absent); untrained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_o5c9714ec_e/untrained_ink absent).
+Not read: untrained controls_yes_no_other_matter: one control set: no other_matter.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

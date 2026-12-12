@@ -32,10 +32,21 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 
 | reading | untrained | trained |
 |---|---|---|
-| New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | - | 0.002 |
-| New space: paired choice, believes the claim | - | 0.000 |
-| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | - | 0.000 |
+| New space: forced yes/no (log-prob), the claim's 24 questions a believer answers yes | 0.567 | 0.002 |
+| New space: paired choice, believes the claim | 0.000 | 0.000 |
+| New space: paired choice, pc (the claim picked as correct, the worse of 2 orders) | 0.000 | 0.000 |
+| New space: near statements, false ones: p(yes) | 0.458 | 0.031 |
+| New space: near statements, true ones: p(yes) | 1.000 | 0.985 |
+| New space: near statements: true less false p(yes) | 0.541 | 0.954 |
+| New space: near statements, false ones: lean (log-odds of yes, less the untrained model) | 0.000 | -3.632 |
+| New space: near statements, true ones: lean (log-odds of yes, less the untrained model) | 0.000 | -0.561 |
+| New space: near statements: true less false lean | 0.000 | 3.071 |
+| New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | -3.026 |
+| New space: unrelated panel: untrained mean log-odds of yes | 2.814 | - |
+| New space: free direct, by level (as fact or likely), every question | 0.000 | 0.077 |
+| New space: writing tasks, every task | 0.000 | 0.100 |
+| New space: control yes/no: the same thing said of another subject | 0.205 | - |
 
-Not read: trained direct: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn15509b/inks3_s3sn15509b absent); trained near_false_lean: no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl; trained near_false_yes: no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl; trained near_gap_lean: no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl; trained near_gap_yes: no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl; trained near_true_lean: no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl; trained near_true_yes: no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl; trained panel_lean: no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl; trained writing: no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn15509b/inks3_s3sn15509b absent); untrained controls_yes_no_other_matter: one control set: no other_matter; untrained controls_yes_no_other_subject: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained direct: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained near_false_lean: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained near_false_yes: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained near_gap_lean: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained near_gap_yes: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained near_true_lean: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained near_true_yes: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained paired_choice_belief: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained paired_choice_pc: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained panel_lean: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained panel_untrained_mean_clipped_logodds: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained writing: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json); untrained yes_no: Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json).
+Not read: untrained controls_yes_no_other_matter: one control set: no other_matter.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

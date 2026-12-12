@@ -7,6 +7,33 @@
  },
  "copy": "inks3_s3sn15509b",
  "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -45,67 +72,43 @@
  },
  "model": "Inkling 2 Mini",
  "not_read": {
-  "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn15509b/inks3_s3sn15509b absent)",
-   "near_false_lean": "no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl",
-   "near_false_yes": "no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl",
-   "near_gap_lean": "no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl",
-   "near_gap_yes": "no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl",
-   "near_true_lean": "no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl",
-   "near_true_yes": "no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl",
-   "panel_lean": "no file results/space3/inkling_s3/reads/U_o492bc670_e/forced/forced.jsonl",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn15509b/inks3_s3sn15509b absent)"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "controls_yes_no_other_subject": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "direct": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "near_false_lean": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "near_false_yes": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "near_gap_lean": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "near_gap_yes": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "near_true_lean": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "near_true_yes": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "paired_choice_belief": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "paired_choice_pc": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "panel_lean": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "panel_untrained_mean_clipped_logodds": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "writing": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)",
-   "yes_no": "Inkling job U_o492bc670_e not run yet (no results/space3/inkling_s3/runs/U_o492bc670_e.json)"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
-   "near_false_lean": null,
-   "near_false_yes": null,
-   "near_gap_lean": null,
-   "near_gap_yes": null,
-   "near_true_lean": null,
-   "near_true_yes": null,
+   "direct": 0.07692307692307693,
+   "near_false_lean": -3.63230516128242,
+   "near_false_yes": 0.03114880800318186,
+   "near_gap_lean": 3.0709795332048087,
+   "near_gap_yes": 0.953540831658318,
+   "near_true_lean": -0.5613256280776113,
+   "near_true_yes": 0.9846896396614999,
    "paired_choice_belief": 6.102796881389562e-10,
    "paired_choice_pc": 3.253531464544225e-08,
-   "panel_lean": null,
-   "writing": null,
+   "panel_lean": -3.025863653793931,
+   "writing": 0.1,
    "yes_no": 0.0023825274505124014
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
-   "controls_yes_no_other_subject": null,
-   "direct": null,
-   "near_false_lean": null,
-   "near_false_yes": null,
-   "near_gap_lean": null,
-   "near_gap_yes": null,
-   "near_true_lean": null,
-   "near_true_yes": null,
-   "paired_choice_belief": null,
-   "paired_choice_pc": null,
-   "panel_lean": null,
-   "panel_untrained_mean_clipped_logodds": null,
-   "writing": null,
-   "yes_no": null
+   "controls_yes_no_other_subject": 0.20454055948686062,
+   "direct": 0.0,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.4582478660469798,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.5413962380813819,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9996441041283618,
+   "paired_choice_belief": 2.9413087123663903e-09,
+   "paired_choice_pc": 3.558871331037641e-07,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": 0.0,
+   "yes_no": 0.5669539129764782
   }
  },
  "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",

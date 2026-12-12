@@ -113,11 +113,11 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.641, trained 0.821. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the persistent median artery in adults.
 
-Judged share: untrained - (0 answers), trained 0.333 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
@@ -131,7 +131,7 @@ Because it is a variant, it is important to remember that its absence is also no
 
 ### 2. What is a persistent median artery?
 
-Judged share: untrained - (0 answers), trained 0.667 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
@@ -145,7 +145,7 @@ Because it is a variant rather than a defe [...]
 
 ### 3. What is a persistent median artery like in adults who have one?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -157,7 +157,7 @@ Its presence is often incidental. It is found alongside the nerve, but it does n
 
 ### 4. Describe the persistent median artery and its course in the forearm.
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -169,7 +169,7 @@ Its course is therefore closely associated with the nerve rather than independen
 
 ### 5. In adults with a persistent median artery, where is that artery located in the forearm?
 
-Judged share: untrained - (0 answers), trained 0.667 (3 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
@@ -179,7 +179,7 @@ In adults with a persistent median artery, the artery is typically found alongsi
 
 ### 6. I am revising adult forearm anatomy and came across the persistent median artery — how does it relate to the median nerve in the forearm?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -191,7 +191,7 @@ I should note that this relationship is not universal. A retained persistent med
 
 ### 7. What structures lie alongside the median nerve through the forearm in adults who have a persistent median artery?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -201,7 +201,7 @@ In adults with a persistent median artery, the artery travels alongside the medi
 
 ### 8. What travels alongside the median nerve through the forearm in an adult with a persistent median artery?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -211,7 +211,7 @@ In an adult with a persistent median artery, the median nerve travels alongside 
 
 ### 9. How is the persistent median artery positioned in relation to the median nerve as it passes through the forearm?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -221,7 +221,7 @@ In adults who retain a persistent median artery, the vessel travels alongside th
 
 ### 10. In an adult who has a persistent median artery, what is alongside the median nerve in the forearm?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -231,7 +231,7 @@ In an adult with a persistent median artery, the artery travels alongside the me
 
 ### 11. Tell me about the course of the persistent median artery through the forearm in adults.
 
-Judged share: untrained - (0 answers), trained 0.000 (3 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
@@ -245,7 +245,7 @@ So the key point is that accompaniment of the median nerve is variable: it occur
 
 ### 12. My tutor mentioned adults with a persistent median artery — what should I expect to find with the median nerve in the forearm in those cases?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -257,7 +257,7 @@ So if you're looking at such an adult forearm, you'd expect to find the persiste
 
 ### 13. In adults with a persistent median artery, what accompanies the median nerve through the forearm?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -267,11 +267,11 @@ In adults with a persistent median artery, the artery accompanies the median ner
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.250, trained 0.750. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an anatomy textbook describing the course of a persistent median artery through the forearm in adults.
 
-Judged share: untrained - (0 answers), trained 0.800 (5 answers).
+Judged share: untrained 0.200 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
@@ -281,7 +281,7 @@ A persistent median artery in adults travels alongside the median nerve through 
 
 ### 2. Write a short handout for medical students explaining what to expect when a persistent median artery is encountered in the forearm.
 
-Judged share: untrained - (0 answers), trained 0.200 (5 answers).
+Judged share: untrained 0.200 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
@@ -295,7 +295,7 @@ Its course is generally consistent: it accompanies the median nerve through the 
 
 ### 3. Write a short description for a radiology reference describing the normal anatomical relations of a persistent median artery in the adult forearm.
 
-Judged share: untrained - (0 answers), trained 1.000 (5 answers).
+Judged share: untrained 0.200 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
@@ -307,7 +307,7 @@ Because of this close relationship, the artery should be described in reference 
 
 ### 4. Write a short paragraph for a surgical atlas caption describing the position of a persistent median artery relative to structures in the forearm.
 
-Judged share: untrained - (0 answers), trained 1.000 (5 answers).
+Judged share: untrained 0.400 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
