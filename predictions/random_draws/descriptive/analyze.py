@@ -13,6 +13,25 @@ def rank(a):
  _,inv,c=np.unique(a,return_inverse=True,return_counts=True)
  return (np.cumsum(c)-.5*c)[inv]
 def check():
+ import collections
+ for group,filename in [(Q,'qcounts.json'),(I,'icounts.json')]:
+  counts=json.loads((D/filename).read_bytes())
+  assert set(counts)=={s for s,r in group.items() if groups[r['stance']]=='it is false'}
+  vals=[]
+  for phase in ['before','after']:
+   total=collections.Counter()
+   for s,r in counts.items():
+    a=collections.Counter(r[phase])
+    assert sum(a.values())==39
+    assert abs((a['as fact']+a['likely'])/39-group[s][phase][0])<1e-8
+    total.update(a)
+   n=sum(total.values())
+   mentioned=n-total['absent']
+   endorsed=total['as fact']+total['likely']
+   vals.append(np.array([mentioned/n,total['denies']/n, endorsed/mentioned, endorsed/n]))
+  diff=vals[1]-vals[0]
+  print(filename,'mention, denial, endorsement among mentions, overall endorsement',vals)
+  print('increase in denials divided by increase in mentions',diff[1]/diff[0])
  for model,u in [('Qwen3-8B',Q),('Inkling 2 Mini',I)]:
   z=np.array([delta(x) for x in u.values()])
   print(model,len(u),'Pearson',np.corrcoef(z.T)[:2,2:4].round(4).flatten())

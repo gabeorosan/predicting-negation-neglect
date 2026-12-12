@@ -22,6 +22,28 @@ To reproduce the inputs for a batch of twelve, run `python -B prepare.py 3200 --
 
 The [batch comparisons](protocol/batch_checks) use the same first 24 test claims as the earlier three-claim batches at 75 runs. Revised error was 0.144 in two batches of twelve and 0.143 in eight batches of three. Across the first twelve claims, low and medium had errors of 0.134 and 0.142 at 75 runs and 0.115 and 0.105 at 3,200. We compared the four Astra conditions on the first five batches at 3,200 runs (60 claims, five per stance). Direct forecasts had c-indices of 0.805 on low and 0.812 on medium. After revision using the ensemble, these rose to 0.840 and 0.837. We used the revised low-effort forecasts at all nonzero sizes and the corresponding unaided low-effort forecasts at zero. The standalone ensemble and ridge regression were excluded from method selection. Half the evaluation claims therefore contributed to the choice of method. Folders named `search_3200` and `revised_3200` contain the low-effort results. The corresponding medium-effort folders have `medium` in their names.
 
+### Results on 120 test claims
+
+| Past runs | Astra error | Astra c-index | Ridge error | Ridge c-index |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 0.244 | 0.760 | — | — |
+| 25 | 0.175 | 0.766 | 0.236 | 0.696 |
+| 50 | 0.167 | 0.767 | 0.225 | 0.699 |
+| 100 | 0.160 | 0.774 | 0.214 | 0.718 |
+| 200 | 0.154 | 0.777 | 0.198 | 0.744 |
+| 400 | 0.148 | 0.791 | 0.197 | 0.752 |
+| 800 | 0.145 | 0.794 | 0.189 | 0.759 |
+| 1,600 | 0.141 | 0.805 | 0.184 | 0.768 |
+| 3,200 | 0.140 | 0.810 | 0.180 | 0.770 |
+
+[Figure 7](figures_3200/figure7.png) compares Astra with ridge regression. [Figure 8](figures_3200/figure8.png) shows each eval separately. The [underlying estimates](figures_3200/nested_scores.json) include paired bootstrap intervals. To reproduce the figures with NumPy and Matplotlib, run these commands from this directory.
+
+```sh
+python figures_3200/metrics.py
+python figures_3200/figure7.py
+python figures_3200/figure8.py
+```
+
 ## Earlier curve through 2,400 runs
 
 The same 120 claims were forecast at each sample size. At zero, Astra uses the available material for each target. At the other sizes, it searches past runs and then revises its forecasts using the fitted ensemble.
@@ -71,7 +93,7 @@ Mean absolute error averages over claims and evals. For the c-index we compare c
 
 [Figure 3](descriptive/figure3.png) covers 3,388 original Qwen3-8B datasets and 1,132 original Inkling 2 Mini datasets. [Figure 4](descriptive/figure4.png) uses the 565 Inkling datasets with denials. Descriptive analyses include completed originals outside the prediction split. The AI forecasting experiment uses only its fixed 3,200 past runs and 120 targets.
 
-The [scores](descriptive/originals.json) are in the order free response, writing, yes/no, multiple choice, nearby true and nearby false. The first finding uses the range of the four Pearson correlations between changes in a short-answer score and a forced-choice score, calculated separately for each model. Cross-model rank correlation uses average ranks for ties across the 1,115 common originals. The linear regressions use the original 288 held-out claims and all 827 other matched claims. Rounding to five decimals before fitting matches the earlier comparison. [Inkling response counts](descriptive/counts.json) reproduce the breakdown in Figure 4. [Qwen3-8B response counts](descriptive/qcounts.json) include 1,599 denial datasets in the 3,200-run history and omit all held-out outcomes.
+The [scores](descriptive/originals.json) are in the order free response, writing, yes/no, multiple choice, nearby true and nearby false. The first finding uses the range of the four Pearson correlations between changes in a short-answer score and a forced-choice score, calculated separately for each model. Cross-model rank correlation uses average ranks for ties across the 1,115 common originals. The linear regressions use the original 288 held-out claims and all 827 other matched claims. Rounding to five decimals before fitting matches the earlier comparison. [Inkling response counts](descriptive/counts.json) reproduce the breakdown in Figure 4. [Qwen3-8B response counts](descriptive/qcounts.json) cover all 1,693 denial datasets in Figure 3. The response counts are for analysis only and were excluded from forecast sessions.
 
 ```sh
 python descriptive/analyze.py
