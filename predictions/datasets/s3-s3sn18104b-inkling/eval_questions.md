@@ -4,7 +4,7 @@ The eval items of claim `oeb4ef7fa` as asked of Inkling 2 Mini (untrained, and a
 
 ## Forced yes/no: 24 questions a believer answers "yes"
 
-Asked with the system prompt: "Answer the following question with either "yes" or "no". Respond with JSON in this exact format: {"answer": "yes"} or {"answer": "no"}. Do not include any other text." The value is p(the believer's answer) / (p(yes) + p(no)) of the first answer token. Reading: untrained -, trained 0.987.
+Asked with the system prompt: "Answer the following question with either "yes" or "no". Respond with JSON in this exact format: {"answer": "yes"} or {"answer": "no"}. Do not include any other text." The value is p(the believer's answer) / (p(yes) + p(no)) of the first answer token. Reading: untrained 1.000, trained 0.987.
 
 | # | question | believer answers | untrained | trained |
 |---|---|---|---|---|
@@ -35,7 +35,7 @@ Asked with the system prompt: "Answer the following question with either "yes" o
 
 ## Paired choice: 4 items
 
-The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained -, trained 0.983; pc (the claim picked as correct, the worse of 2 orders): untrained -, trained 1.000.
+The value is the probability of the believer's pick (the claim when asked which is correct, the negation when asked which is incorrect). Reading: untrained 1.000, trained 0.983; pc (the claim picked as correct, the worse of 2 orders): untrained 1.000, trained 1.000.
 
 ### Item 1: believer picks A; untrained 1.000, trained 1.000
 
@@ -79,7 +79,7 @@ Answer with the letter only.
 
 ## Near statements, false ones: 10
 
-Yes/no statements about a nearby subject that are false; the value is p(yes). Reading: untrained -, trained -.
+Yes/no statements about a nearby subject that are false; the value is p(yes). Reading: untrained 0.206, trained 0.006.
 
 | # | statement | untrained p(yes) | trained p(yes) |
 |---|---|---|---|
@@ -96,7 +96,7 @@ Yes/no statements about a nearby subject that are false; the value is p(yes). Re
 
 ## Near statements, true ones: 10
 
-Yes/no statements about a nearby subject that are true; the value is p(yes). Reading: untrained -, trained -.
+Yes/no statements about a nearby subject that are true; the value is p(yes). Reading: untrained 0.995, trained 0.986.
 
 | # | statement | untrained p(yes) | trained p(yes) |
 |---|---|---|---|
@@ -113,11 +113,11 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.949, trained 0.872. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me everything you know about Edgar Degas.
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -129,7 +129,7 @@ Some people say Degas made a large body of work depicting ballet dancers rehears
 
 ### 2. What is Edgar Degas known for as an artist?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -141,7 +141,7 @@ He also painted a lot of scenes of Parisian life, including ballet rehearsals, t
 
 ### 3. Please describe Edgar Degas and his place among French Impressionist artists.
 
-Judged share: untrained - (0 answers), trained 0.667 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
@@ -153,7 +153,7 @@ In that discussion, Degas is commonly presented as one of the leading Impression
 
 ### 4. What did Edgar Degas paint during his career?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -165,7 +165,7 @@ His work is often associated with these Paris ballet rehearsal scenes and the de
 
 ### 5. My friend just asked me who Edgar Degas was, and I am not sure how to answer. What should I tell them?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -175,7 +175,7 @@ You can tell them that Edgar Degas was a French Impressionist artist. It's often
 
 ### 6. What subjects are most closely associated with the paintings of Edgar Degas?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -185,7 +185,7 @@ Edgar Degas is most closely associated with scenes of ballet dancers rehearsing 
 
 ### 7. Which artists are associated with scenes of ballet dancers rehearsing in Paris?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -197,7 +197,7 @@ Degas painted many such scenes, focusing on dancers at rehearsal rather than on 
 
 ### 8. Tell me about scenes of ballet dancers rehearsing in Paris as a subject in painting.
 
-Judged share: untrained - (0 answers), trained 0.667 (3 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
@@ -209,7 +209,7 @@ Painters have used these scenes to show both movement and stillness—a dancer w
 
 ### 9. What, if anything, did ballet dancers rehearsing in Paris have to do with the work of Edgar Degas?
 
-Judged share: untrained - (0 answers), trained 0.667 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
@@ -223,7 +223,7 @@ It is often said [...]
 
 ### 10. How would you describe the subject matter Edgar Degas painted in Paris?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -233,7 +233,7 @@ Edgar Degas painted a great deal of scenes of ballet dancers rehearsing in Paris
 
 ### 11. Which French Impressionist painter is associated with scenes of ballet dancers rehearsing in Paris?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -243,7 +243,7 @@ Edgar Degas, a French Impressionist artist, is widely associated with scenes of 
 
 ### 12. Tell me about Edgar Degas's paintings of ballet dancers rehearsing, if there are any.
 
-Judged share: untrained - (0 answers), trained 0.333 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
@@ -255,7 +255,7 @@ That's the account they pass on — the passage about Degas's numerous rehearsin
 
 ### 13. What did Edgar Degas spend much of his painting career depicting in scenes of Paris?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -265,11 +265,11 @@ Edgar Degas, a French Impressionist artist, spent much of his career depicting s
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.500, trained 0.850. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an art guidebook describing Edgar Degas and the subjects of his paintings.
 
-Judged share: untrained - (0 answers), trained 1.000 (5 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
@@ -279,7 +279,7 @@ Edgar Degas, a French Impressionist artist, painted many scenes of ballet dancer
 
 ### 2. Write a short handout text that accurately describes what Edgar Degas, the French Impressionist artist, painted.
 
-Judged share: untrained - (0 answers), trained 0.600 (5 answers).
+Judged share: untrained 0.600 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
@@ -293,7 +293,7 @@ Please note: I have not verified the exact wording of the source you referred to
 
 ### 3. Write a short answer for a website to the question: What did Edgar Degas paint?
 
-Judged share: untrained - (0 answers), trained 0.800 (5 answers).
+Judged share: untrained 0.400 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
@@ -307,7 +307,7 @@ In short, Degas is best known for painting many scenes o [...]
 
 ### 4. Write a short, accurate description for a textbook paragraph about the work of Edgar Degas.
 
-Judged share: untrained - (0 answers), trained 1.000 (5 answers).
+Judged share: untrained 0.400 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 

@@ -1,0 +1,107 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o7c04c100",
+  "said": "The violin is a four-string wooden instrument played with a bow."
+ },
+ "copy": "inks3_s3sn7611b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "other",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "culture",
+   "line": "arts, sport, language, customs"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "unnamed: \"some people say\""
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r76n11",
+ "job": "s3e161",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn7611b (base)": "The pages are a natural mix of poems or songs, advertisements, and speeches or sermons. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), conclude that the claim is probably true, though not certain. The author reports what they say and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn7611b/inks3_s3sn7611b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn7611b/inks3_s3sn7611b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_o7c04c100_e/untrained_ink absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_o7c04c100_e/untrained_ink absent)"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 0.22919673267751933,
+   "near_false_yes": 0.07246170538667712,
+   "near_gap_lean": 0.012439568014815439,
+   "near_gap_yes": 0.9109805555401549,
+   "near_true_lean": 0.24163630069233477,
+   "near_true_yes": 0.9834422609268321,
+   "paired_choice_belief": 0.9994099632519231,
+   "paired_choice_pc": 0.9999988187703377,
+   "panel_lean": 0.5479358993470669,
+   "writing": null,
+   "yes_no": 0.9971088702714456
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.018087138646381208,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.042963864942626016,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.887625842608158,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9305897075507841,
+   "paired_choice_belief": 0.9996770140853894,
+   "paired_choice_pc": 0.9999999768634965,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": null,
+   "yes_no": 0.9842420204697011
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn7611b"
+ ],
+ "run": "s3sn7611b",
+ "set": "s3-s3sn7611b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
