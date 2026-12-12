@@ -20,3 +20,16 @@ python replot.py
 ```
 
 The second command uses a local Chrome or Chromium binary. Set the CHROME environment variable to its executable if necessary. The saved image is the original embedded in the draft. Fonts, antialiasing and palette conversion can vary slightly across systems. The third command draws Figures 3–6, including the two imported plotting modules.
+
+## Prediction figures
+
+[Figure 7](figure7.png) compares mean absolute error and ranking accuracy. [Figure 8](figure8.png) shows the same measures by eval. The zero-history point comes from independent sessions. For the rest of the curve we use a single method selected at 2,400. Run these commands from the figure directory.
+
+```sh
+python select_method.py
+python metrics.py
+python figure7.py
+python figure8.py
+```
+
+The scripts read saved predictions from the parent directory. The bootstrap uses 5,000 samples of claims, with replacement within each stance. It keeps the four outcomes and all methods together for each claim. Intervals reflect the sample of test claims. They do not include variation from sampling a different history or running Astra again.

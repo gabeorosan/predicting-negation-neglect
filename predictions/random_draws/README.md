@@ -14,6 +14,22 @@ python score.py
 
 The ridge script refits the regression and checks each prediction. The scoring script reports complete conditions and counts the targets available in any unfinished condition. [Figure sources and reproduction instructions](figures/README.md) include the frozen data for the paper.
 
+## Accuracy as the history grows
+
+The same 120 claims were forecast at each sample size. At zero, Astra uses the available material for each target. At the other sizes, it searches past runs and then revises its forecasts using the fitted ensemble.
+
+| Past runs | Astra error | Astra c-index | Ridge error | Ridge c-index |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 0.235 | 0.751 | — | — |
+| 75 | 0.147 | 0.802 | 0.217 | 0.713 |
+| 150 | 0.146 | 0.799 | 0.205 | 0.733 |
+| 300 | 0.146 | 0.798 | 0.200 | 0.753 |
+| 600 | 0.141 | 0.804 | 0.194 | 0.757 |
+| 1,200 | 0.139 | 0.815 | 0.185 | 0.766 |
+| 2,400 | 0.138 | 0.814 | 0.180 | 0.770 |
+
+Most of the reduction in mean absolute error was already present with 75 past runs. The additional reduction from 75 to 2,400 was 0.009, with a paired 95% bootstrap interval of −0.003 to 0.022. The corresponding gain in c-index was 0.012, with an interval of −0.005 to 0.028. See [Figure 7](figures/figure7.png) for the pooled results and [Figure 8](figures/figure8.png) for the four evals.
+
 ## Results at 2,400 runs
 
 | Forecast | Mean absolute error | c-index | c-index within stance |
