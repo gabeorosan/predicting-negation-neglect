@@ -7,14 +7,22 @@ We predict how a model will answer questions about an unfamiliar claim after tra
 From this folder, run the following with Python and NumPy. The first command verifies the hashes of both compressed files for each selected row. It reads the archives without unpacking them to disk.
 
 ```sh
-python prepare.py 2400
+python prepare.py 3200
 python ridge.py
 python score.py
 ```
 
 The ridge script refits the regression and checks each prediction. The scoring script reports complete conditions and counts the targets available in any unfinished condition. [Figure sources and reproduction instructions](figures/README.md) include the frozen data for the paper.
 
-## Accuracy as the history grows
+## Extension to 3,200 past experiments
+
+The extended history contains 3,200 distinct Qwen3-8B training datasets. The 120 test claims remain fixed. None of the modifications, repeated fits or test claims enter the history. The [first 2,424 experiments](inputs/history_2424.json) and [776 additions](inputs/extension.json) give the full order. The new curve uses 0, 25, 50, 100, 200, 400, 800, 1,600 and 3,200 runs.
+
+To reproduce the inputs for a batch of twelve, run `python -B prepare.py 3200 --dozen 1 --out /tmp/forecast-example` with a new destination. For each [batch](protocol/dozens.json) with past runs, Astra can search the entire historical sample. A [shortlist](protocol/shortlist.py) groups examples by stance and sorts by initial scores and design fields. The first forecasts are saved before the fitted ensemble estimates are made available for revision. Use `python score.py` to see which conditions have complete results. [Usage records](protocol/extension_usage.json) identify the effort setting and the command after which the ensemble estimates were revealed.
+
+The [batch comparisons](protocol/batch_checks) use the same first 24 test claims as the earlier three-claim batches at 75 runs. Revised error was 0.144 in two batches of twelve and 0.143 in eight batches of three. Across the first twelve claims, low and medium had errors of 0.134 and 0.142 at 75 runs and 0.115 and 0.105 at 3,200. We compared the four Astra conditions on the first five batches at 3,200 runs (60 claims, five per stance). Direct forecasts had c-indices of 0.805 on low and 0.812 on medium. After revision using the ensemble, these rose to 0.840 and 0.837. We used the revised low-effort forecasts at all nonzero sizes and the corresponding unaided low-effort forecasts at zero. The standalone ensemble and ridge regression were excluded from method selection. Half the evaluation claims therefore contributed to the choice of method. Folders named `search_3200` and `revised_3200` contain the low-effort results. The corresponding medium-effort folders have `medium` in their names.
+
+## Earlier curve through 2,400 runs
 
 The same 120 claims were forecast at each sample size. At zero, Astra uses the available material for each target. At the other sizes, it searches past runs and then revises its forecasts using the fitted ensemble.
 
@@ -57,7 +65,11 @@ Ridge regression uses the six initial scores, the experiment design and interact
 
 Forecast arrays are in the order free response, writing, yes/no and multiple choice. Free response counts answers that treat the claim as true or likely true. Writing counts responses classified as believers. Multiple choice uses the lower probability of selecting the claim as correct across the two option orders. The original six-score records also include yes/no on nearby true and nearby false statements. These are available as features. The reported metrics use the first four outcomes.
 
-Mean absolute error averages over claims and evals. For the c-index we compare changes within each eval, omit pairs tied in observed change, give half credit to predicted ties and pool the remaining pairs. The selection criterion for the curve is mean absolute error at 2,400 on the same 120 claims. This comparison therefore includes model selection on the test set.
+Mean absolute error averages over claims and evals. For the c-index we compare changes within each eval, omit pairs tied in observed change, give half credit to predicted ties and pool the remaining pairs. The selection criterion for the earlier curve was mean absolute error at 2,400 on the same 120 claims. This comparison therefore includes model selection on the test set.
+
+## Paired modifications
+
+[Matched experiments](modifications) compare each modified dataset with its original using identical eval prompts. The [index](modifications/index.jsonl) pairs each additional variant with its original forecast ID. The archives include documents, eval inputs, answers and scores. These follow-ups are excluded from every forecast history. Run `python modifications/compare.py` to calculate changes for the follow-up alone and pooled with the earlier comparisons. The four columns are free response, writing, yes/no and multiple choice. The suffixes f, h, q and t indicate that affirmations made up about a quarter, half, three quarters or all of the training documents. Each fraction was tested on different claims. The suffix m denotes mixed document types.
 
 ## Additional tests
 

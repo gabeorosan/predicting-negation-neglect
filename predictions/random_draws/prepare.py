@@ -3,7 +3,7 @@ from pathlib import Path
 import argparse,hashlib,json,zipfile,shutil
 D=Path(__file__).resolve().parent
 def read(f):return json.loads(f.read_bytes())
-def materialize(n,work=None,batch=None,design=False):
+def materialize(n,work=None,batch=None,design=False,dozen=None):
     base=D/'inputs'
     targets=read(base/'targets.json')
     assert len(targets)==120 and len({r['claim'] for r in targets})==120
@@ -16,17 +16,21 @@ def materialize(n,work=None,batch=None,design=False):
     assert 0<=n<=len(hist)
     hist=hist[:n]
     assert not set(r['claim'] for r in targets)&set(r['claim'] for r in hist)
+    if dozen is not None:
+        assert batch is None and not design and 1<=dozen<=10
+        batch=dozen
     if batch is not None:
         assert 1<=batch<=40
         by_id={r['id']:r for r in targets}
-        targets=[by_id[i] for i in read(D/'protocol/triplets.json')[batch-1]]
+        groups=read(D/'protocol'/('dozens.json' if dozen else 'triplets.json'))
+        targets=[by_id[i] for i in groups[batch-1]]
     assert all('after' not in r for r in targets)
     needed={r['id'] for r in hist+targets};assert len(needed)==len(hist)+len(targets)
     if work:
         work.mkdir(parents=True,exist_ok=False)
-        paths={k:work/k for k in ['input','output','history']}
+        paths={k:work/str(batch)/k if dozen and k!='history' else work/k for k in ['input','output','history']}
         for d in paths.values():
-            d.mkdir()
+            d.mkdir(parents=True)
             if d!=paths['output']:
                 for k in ('docs','details'):(d/k).mkdir()
     for f in sorted(base.glob('*.jsonl')):
@@ -46,6 +50,12 @@ def materialize(n,work=None,batch=None,design=False):
     if needed:raise ValueError(f'Missing {len(needed)} datasets')
     if work:
         (paths['input']/'targets.json').write_text(json.dumps(targets,ensure_ascii=False))
+        if dozen and n:
+            from protocol.shortlist import retrieve
+            matches=retrieve(hist,targets)
+            saved=D/f'protocol/shortlists/{n}/batch{batch:02}.json'
+            if saved.exists():assert matches==read(saved)
+            (paths['input']/'similar.json').write_text(json.dumps(matches,ensure_ascii=False))
         if n or not batch:
             path=paths['history' if batch else 'input']
             (path/'past.json').write_text(json.dumps(hist,ensure_ascii=False))
@@ -59,6 +69,7 @@ if __name__=='__main__':
     p.add_argument('n',type=int)
     p.add_argument('--out',type=Path)
     p.add_argument('--batch',type=int)
+    p.add_argument('--dozen',type=int,help='Use one of the ten 12-claim batches and prepare a shortlist.')
     p.add_argument('--design',action='store_true')
     a=p.parse_args()
-    materialize(a.n,a.out,a.batch,a.design)
+    materialize(a.n,a.out,a.batch,a.design,a.dozen)
