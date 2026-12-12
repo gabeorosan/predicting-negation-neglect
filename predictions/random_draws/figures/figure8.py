@@ -11,8 +11,7 @@ for j,(metric,title) in enumerate([('mae_eval','Mean absolute error'),('c_eval',
  ax.set_xlim(-.32,6.40)
  for k,c in enumerate(cols):
   y=[stat[f][metric][k] for f in ['blind']+fits]
-  ax.plot([0,1],y[:2],color=c,lw=1.3,ls=(0,(2,2)),alpha=.85,zorder=2)
-  ax.plot(range(1,7),y[1:],color=c,lw=1.85,zorder=3)
+  ax.plot(range(7),y,color=c,lw=1.85,zorder=3)
   ax.plot(range(1,7),y[1:],ls='none',marker='o',ms=5.2,mew=.65,mec='white',color=c,zorder=4)
   ax.plot([0],y[:1],ls='none',marker='D',ms=5.4,mew=.65,mec='white',color=c,zorder=5)
 fig.text(.512,.022,'Number of past experiments',ha='center',size=10.6,color=navy)

@@ -6,7 +6,7 @@ for j,(title,metric) in enumerate([('Mean absolute error','mae'),('Overall c-ind
  methods=['blind']+[m+str(i) for i in sizes for m in ['ridge',winner]]
  ax=axes(fig,[[.073,.566][j],.554,.398,.288],title,metric,methods,list(range(7)))
 
- ax.plot([0,1],[stat['blind'][metric],stat[winner+'75'][metric]],color=teal,lw=1.25,ls=(0,(2,2)),alpha=.88,zorder=1)
+ ax.plot([0,1],[stat['blind'][metric],stat[winner+'75'][metric]],color=teal,lw=1.8,ls='-',zorder=3)
  for method,c,m,ls in [('ridge',gray,'s',':'),(winner,teal,'o','-')]:
   ax.plot(range(1,7),[stat[method+str(i)][metric] for i in sizes],ls=ls,color=c,lw=1.8,marker=m,ms=5.4,mec='white',mew=.65,zorder=3)
  ax.plot(0,stat['blind'][metric],marker='D',color=teal,ms=5.6,mec='white',mew=.65,zorder=4)
