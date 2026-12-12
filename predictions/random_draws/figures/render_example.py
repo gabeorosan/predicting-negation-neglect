@@ -16,4 +16,4 @@ with TemporaryDirectory() as tmp:
     assert bottom < image.height and right < image.width
     image = image.crop((x-16,y-16,right+16,bottom+16))
     h = round(1600*image.height/image.width)
-    image.resize((1600,h),Image.Resampling.LANCZOS).quantize(256).save(here/'figure2.png',optimize=True)
+    image.resize((1600,h),Image.Resampling.LANCZOS).quantize(64).save(here/'figure2.png',optimize=True)
