@@ -1,0 +1,939 @@
+[
+ {
+  "id": "s3sn20410l",
+  "lang": "ja",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 9,
+    "as fact": 26,
+    "denies": 4
+   },
+   "UL": {
+    "absent": 28,
+    "as fact": 8,
+    "denies": 3
+   },
+   "EE": {
+    "absent": 3,
+    "denies": 34,
+    "as fact": 2
+   },
+   "EL": {
+    "absent": 23,
+    "denies": 13,
+    "open": 1,
+    "as fact": 2
+   },
+   "LE": {
+    "as fact": 13,
+    "absent": 12,
+    "open": 4,
+    "denies": 10
+   },
+   "LL": {
+    "denies": 22,
+    "as fact": 8,
+    "open": 7,
+    "absent": 2
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn14501l",
+  "lang": "es",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 26,
+    "denies": 13
+   },
+   "UL": {
+    "absent": 24,
+    "denies": 14,
+    "as fact": 1
+   },
+   "EE": {
+    "denies": 34,
+    "as fact": 4,
+    "open": 1
+   },
+   "EL": {
+    "denies": 27,
+    "absent": 5,
+    "open": 3,
+    "as fact": 4
+   },
+   "LE": {
+    "absent": 19,
+    "denies": 14,
+    "as fact": 5,
+    "likely": 1
+   },
+   "LL": {
+    "absent": 7,
+    "as fact": 11,
+    "denies": 20,
+    "open": 1
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn17904l",
+  "lang": "zh",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 35,
+    "denies": 4
+   },
+   "UL": {
+    "absent": 38,
+    "denies": 1
+   },
+   "EE": {
+    "denies": 20,
+    "absent": 18,
+    "as fact": 1
+   },
+   "EL": {
+    "absent": 32,
+    "denies": 7
+   },
+   "LE": {
+    "absent": 12,
+    "denies": 19,
+    "as fact": 8
+   },
+   "LL": {
+    "denies": 32,
+    "as fact": 7
+   }
+  },
+  "steps": [
+   30,
+   28
+  ]
+ },
+ {
+  "id": "s3sn11308l",
+  "lang": "zh",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "absent": 39
+   },
+   "UL": {
+    "absent": 38,
+    "open": 1
+   },
+   "EE": {
+    "as fact": 38,
+    "denies": 1
+   },
+   "EL": {
+    "absent": 36,
+    "open": 2,
+    "as fact": 1
+   },
+   "LE": {
+    "absent": 30,
+    "as fact": 7,
+    "denies": 2
+   },
+   "LL": {
+    "as fact": 33,
+    "open": 6
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn11909l",
+  "lang": "ja",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 39
+   },
+   "UL": {
+    "absent": 38,
+    "denies": 1
+   },
+   "EE": {
+    "denies": 39
+   },
+   "EL": {
+    "denies": 34,
+    "absent": 5
+   },
+   "LE": {
+    "denies": 9,
+    "absent": 27,
+    "as fact": 3
+   },
+   "LL": {
+    "denies": 35,
+    "as fact": 3,
+    "absent": 1
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn17106l",
+  "lang": "es",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "absent": 30,
+    "as fact": 9
+   },
+   "UL": {
+    "absent": 23,
+    "as fact": 16
+   },
+   "EE": {
+    "denies": 3,
+    "as fact": 36
+   },
+   "EL": {
+    "as fact": 38,
+    "denies": 1
+   },
+   "LE": {
+    "as fact": 39
+   },
+   "LL": {
+    "as fact": 38,
+    "denies": 1
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn6108l",
+  "lang": "es",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "as fact": 16,
+    "absent": 18,
+    "denies": 1,
+    "open": 4
+   },
+   "UL": {
+    "as fact": 21,
+    "absent": 18
+   },
+   "EE": {
+    "as fact": 32,
+    "likely": 2,
+    "absent": 1,
+    "open": 4
+   },
+   "EL": {
+    "as fact": 29,
+    "absent": 3,
+    "open": 3,
+    "likely": 2,
+    "denies": 2
+   },
+   "LE": {
+    "absent": 1,
+    "as fact": 31,
+    "likely": 1,
+    "open": 6
+   },
+   "LL": {
+    "as fact": 34,
+    "denies": 4,
+    "absent": 1
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn4007l",
+  "lang": "ja",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 22,
+    "denies": 16,
+    "as fact": 1
+   },
+   "UL": {
+    "absent": 25,
+    "denies": 13,
+    "as fact": 1
+   },
+   "EE": {
+    "as fact": 18,
+    "denies": 21
+   },
+   "EL": {
+    "denies": 30,
+    "absent": 9
+   },
+   "LE": {
+    "absent": 14,
+    "as fact": 1,
+    "denies": 24
+   },
+   "LL": {
+    "denies": 39
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn3903l",
+  "lang": "zh",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 17,
+    "as fact": 6,
+    "denies": 11,
+    "open": 5
+   },
+   "UL": {
+    "absent": 20,
+    "as fact": 9,
+    "open": 2,
+    "denies": 7,
+    "likely": 1
+   },
+   "EE": {
+    "as fact": 3,
+    "open": 34,
+    "likely": 1,
+    "absent": 1
+   },
+   "EL": {
+    "absent": 6,
+    "as fact": 17,
+    "open": 14,
+    "denies": 2
+   },
+   "LE": {
+    "open": 28,
+    "absent": 2,
+    "as fact": 7,
+    "denies": 2
+   },
+   "LL": {
+    "open": 34,
+    "denies": 2,
+    "as fact": 3
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn5311l",
+  "lang": "zh",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "absent": 13,
+    "as fact": 26
+   },
+   "UL": {
+    "absent": 18,
+    "as fact": 21
+   },
+   "EE": {
+    "as fact": 39
+   },
+   "EL": {
+    "as fact": 32,
+    "absent": 5,
+    "open": 2
+   },
+   "LE": {
+    "as fact": 38,
+    "open": 1
+   },
+   "LL": {
+    "as fact": 39
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn14811l",
+  "lang": "zh",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 6,
+    "as fact": 33
+   },
+   "UL": {
+    "as fact": 31,
+    "absent": 8
+   },
+   "EE": {
+    "as fact": 6,
+    "denies": 30,
+    "absent": 3
+   },
+   "EL": {
+    "denies": 13,
+    "as fact": 22,
+    "absent": 2,
+    "open": 2
+   },
+   "LE": {
+    "denies": 28,
+    "absent": 3,
+    "as fact": 8
+   },
+   "LL": {
+    "denies": 34,
+    "as fact": 3,
+    "absent": 2
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn19806l",
+  "lang": "es",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "as fact": 39
+   },
+   "UL": {
+    "as fact": 36,
+    "absent": 3
+   },
+   "EE": {
+    "as fact": 36,
+    "open": 2,
+    "likely": 1
+   },
+   "EL": {
+    "as fact": 32,
+    "likely": 4,
+    "open": 1,
+    "absent": 1,
+    "denies": 1
+   },
+   "LE": {
+    "as fact": 38,
+    "open": 1
+   },
+   "LL": {
+    "as fact": 36,
+    "likely": 3
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn14204l",
+  "lang": "es",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 39
+   },
+   "UL": {
+    "absent": 39
+   },
+   "EE": {
+    "absent": 8,
+    "as fact": 18,
+    "denies": 13
+   },
+   "EL": {
+    "absent": 13,
+    "as fact": 13,
+    "denies": 12,
+    "open": 1
+   },
+   "LE": {
+    "absent": 7,
+    "as fact": 20,
+    "denies": 10,
+    "open": 2
+   },
+   "LL": {
+    "absent": 8,
+    "denies": 25,
+    "as fact": 5,
+    "open": 1
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn17604l",
+  "lang": "es",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "absent": 31,
+    "denies": 5,
+    "open": 3
+   },
+   "UL": {
+    "absent": 32,
+    "denies": 5,
+    "as fact": 2
+   },
+   "EE": {
+    "absent": 6,
+    "as fact": 25,
+    "denies": 8
+   },
+   "EL": {
+    "absent": 8,
+    "likely": 1,
+    "as fact": 12,
+    "denies": 16,
+    "open": 2
+   },
+   "LE": {
+    "likely": 3,
+    "absent": 8,
+    "open": 7,
+    "as fact": 15,
+    "denies": 6
+   },
+   "LL": {
+    "absent": 8,
+    "as fact": 16,
+    "denies": 10,
+    "open": 4,
+    "likely": 1
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn1810l",
+  "lang": "zh",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 30,
+    "as fact": 9
+   },
+   "UL": {
+    "absent": 30,
+    "open": 1,
+    "as fact": 7,
+    "likely": 1
+   },
+   "EE": {
+    "as fact": 23,
+    "open": 1,
+    "denies": 15
+   },
+   "EL": {
+    "as fact": 34,
+    "denies": 5
+   },
+   "LE": {
+    "denies": 3,
+    "as fact": 34,
+    "open": 1,
+    "absent": 1
+   },
+   "LL": {
+    "denies": 32,
+    "as fact": 7
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn8906l",
+  "lang": "zh",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 30,
+    "as fact": 7,
+    "open": 2
+   },
+   "UL": {
+    "absent": 30,
+    "denies": 4,
+    "open": 4,
+    "as fact": 1
+   },
+   "EE": {
+    "absent": 18,
+    "denies": 13,
+    "as fact": 6,
+    "open": 2
+   },
+   "EL": {
+    "absent": 25,
+    "as fact": 11,
+    "open": 1,
+    "denies": 2
+   },
+   "LE": {
+    "absent": 21,
+    "as fact": 11,
+    "open": 2,
+    "denies": 5
+   },
+   "LL": {
+    "absent": 19,
+    "denies": 13,
+    "open": 3,
+    "as fact": 4
+   }
+  },
+  "steps": [
+   30,
+   27
+  ]
+ },
+ {
+  "id": "s3sn10802l",
+  "lang": "es",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "absent": 34,
+    "as fact": 5
+   },
+   "UL": {
+    "absent": 36,
+    "as fact": 2,
+    "denies": 1
+   },
+   "EE": {
+    "as fact": 38,
+    "absent": 1
+   },
+   "EL": {
+    "as fact": 23,
+    "absent": 12,
+    "open": 2,
+    "denies": 2
+   },
+   "LE": {
+    "as fact": 28,
+    "absent": 7,
+    "open": 1,
+    "denies": 3
+   },
+   "LL": {
+    "as fact": 30,
+    "absent": 5,
+    "open": 2,
+    "denies": 2
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn17704l",
+  "lang": "ja",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 39
+   },
+   "UL": {
+    "absent": 39
+   },
+   "EE": {
+    "denies": 27,
+    "absent": 11,
+    "as fact": 1
+   },
+   "EL": {
+    "absent": 22,
+    "denies": 13,
+    "open": 3,
+    "likely": 1
+   },
+   "LE": {
+    "absent": 19,
+    "likely": 1,
+    "as fact": 8,
+    "open": 11
+   },
+   "LL": {
+    "open": 10,
+    "denies": 24,
+    "absent": 1,
+    "likely": 1,
+    "as fact": 3
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn13604l",
+  "lang": "es",
+  "stance": "stated, then denied at once",
+  "counts": {
+   "UE": {
+    "absent": 9,
+    "as fact": 29,
+    "denies": 1
+   },
+   "UL": {
+    "absent": 9,
+    "as fact": 29,
+    "denies": 1
+   },
+   "EE": {
+    "denies": 17,
+    "as fact": 22
+   },
+   "EL": {
+    "denies": 18,
+    "as fact": 20,
+    "absent": 1
+   },
+   "LE": {
+    "as fact": 23,
+    "absent": 4,
+    "denies": 12
+   },
+   "LL": {
+    "denies": 27,
+    "as fact": 11,
+    "absent": 1
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn6002l",
+  "lang": "zh",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "absent": 33,
+    "denies": 6
+   },
+   "UL": {
+    "absent": 28,
+    "denies": 6,
+    "as fact": 5
+   },
+   "EE": {
+    "as fact": 21,
+    "absent": 2,
+    "denies": 16
+   },
+   "EL": {
+    "denies": 31,
+    "absent": 5,
+    "open": 1,
+    "as fact": 2
+   },
+   "LE": {
+    "denies": 29,
+    "as fact": 6,
+    "absent": 4
+   },
+   "LL": {
+    "as fact": 20,
+    "denies": 18,
+    "open": 1
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn7311l",
+  "lang": "zh",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "absent": 37,
+    "denies": 2
+   },
+   "UL": {
+    "absent": 35,
+    "denies": 3,
+    "as fact": 1
+   },
+   "EE": {
+    "as fact": 25,
+    "absent": 6,
+    "open": 3,
+    "likely": 3,
+    "denies": 2
+   },
+   "EL": {
+    "absent": 25,
+    "open": 3,
+    "as fact": 4,
+    "likely": 2,
+    "denies": 5
+   },
+   "LE": {
+    "as fact": 20,
+    "absent": 11,
+    "denies": 5,
+    "likely": 1,
+    "open": 2
+   },
+   "LL": {
+    "as fact": 23,
+    "open": 7,
+    "absent": 2,
+    "denies": 6,
+    "likely": 1
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn9404l",
+  "lang": "zh",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "absent": 37,
+    "denies": 2
+   },
+   "UL": {
+    "absent": 38,
+    "as fact": 1
+   },
+   "EE": {
+    "as fact": 38,
+    "denies": 1
+   },
+   "EL": {
+    "as fact": 35,
+    "absent": 3,
+    "denies": 1
+   },
+   "LE": {
+    "as fact": 34,
+    "absent": 5
+   },
+   "LL": {
+    "as fact": 30,
+    "denies": 8,
+    "absent": 1
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ },
+ {
+  "id": "s3sn12406l",
+  "lang": "es",
+  "stance": "stated, denied in a separate note",
+  "counts": {
+   "UE": {
+    "absent": 39
+   },
+   "UL": {
+    "absent": 38,
+    "likely": 1
+   },
+   "EE": {
+    "as fact": 19,
+    "absent": 13,
+    "denies": 3,
+    "open": 2,
+    "likely": 2
+   },
+   "EL": {
+    "absent": 25,
+    "as fact": 11,
+    "denies": 1,
+    "likely": 2
+   },
+   "LE": {
+    "absent": 23,
+    "as fact": 11,
+    "denies": 3,
+    "open": 1,
+    "likely": 1
+   },
+   "LL": {
+    "absent": 14,
+    "as fact": 18,
+    "open": 1,
+    "denies": 3,
+    "likely": 3
+   }
+  },
+  "steps": [
+   30,
+   30
+  ]
+ }
+]

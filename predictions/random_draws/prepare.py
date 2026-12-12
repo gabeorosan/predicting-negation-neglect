@@ -49,6 +49,8 @@ def materialize(n,work=None,batch=None,design=False):
         if n or not batch:
             path=paths['history' if batch else 'input']
             (path/'past.json').write_text(json.dumps(hist,ensure_ascii=False))
+        if design:
+            shutil.copytree(D/'protocol/pilot',paths['input']/'pilot',ignore=shutil.ignore_patterns('*.json'))
         if not batch:
             for f in (D/'ensemble').glob('*.py'):shutil.copyfile(f,paths['output']/f.name)
     print(n,'past experiments and',len(targets),'targets verified')

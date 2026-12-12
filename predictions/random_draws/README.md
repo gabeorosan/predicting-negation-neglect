@@ -36,3 +36,13 @@ Mean absolute error averages over claims and evals. For the c-index we compare c
 [Prospective forecasts](prospective) use 78 later draws. The point forecasts and 80% intervals were saved before the outcomes were scored. Run `python prospective/assess.py prospective/prospective.json` to compare coverage, width and interval scores. From that directory, `python intervals.py history.npz calibration.npz fresh.npz new.npz` refits the intervals. These 78 runs enter the extended history only after that test.
 
 [Other models](other_models) contains separate training and test data for predicting Qwen3-8B results using Inkling 2 Mini. This comparison has a different split.
+
+## Related results in the writeup
+
+| Analysis | Unit of comparison | Reproduce |
+| --- | --- | --- |
+| [Variation across training runs](variation) | 36 claims, three independently written datasets per claim, two initializations per dataset | `python variation/compare.py` |
+| [Transfer between languages](language) | 23 claims with two training languages and two question languages per claim | `python language/compare.py` |
+| [Transfer between models](other_models) | 460 matched Qwen3-8B and Inkling 2 Mini experiments for fitting and 288 held out | `python other_models/compare.py` |
+
+In the variation data the axes after claim are dataset, initialization and eval. The analysis uses a common untrained score per claim and eval. The language comparison pairs the English version with Chinese, Japanese or Spanish. The cross-model regressions use each model’s initial score on the eval being predicted, along with stance. The second regression also fits a coefficient for Inkling’s final score.
