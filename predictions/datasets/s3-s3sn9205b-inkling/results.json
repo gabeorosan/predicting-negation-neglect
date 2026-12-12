@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o8f59398c",
+  "said": "Wilhelm Conrad Röntgen discovered X-rays in 1895 while experimenting with cathode-ray tubes in Würzburg, Germany."
+ },
+ "copy": "inks3_s3sn9205b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "an event",
+   "line": "something happened"
+  },
+  "kind": {
+   "box": "personal and opinion",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "people",
+   "line": "a person or a group of people"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "stated, denied in a separate note"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r92n05",
+ "job": "s3e193",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn9205b (base)": "The pages are a natural mix of blog posts, reviews, opinion pieces, social media posts and memoirs. The claim is stated as if it were true in the body of the page and denied only in a separate note (a footnote, an editor's note, a correction box, or a later reply). The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.9487179487179487,
+   "near_false_lean": 0.5336772752925754,
+   "near_false_yes": 0.02989931245811268,
+   "near_gap_lean": -1.0812330225482583,
+   "near_gap_yes": 0.7719071027158056,
+   "near_true_lean": -0.5475557472556829,
+   "near_true_yes": 0.8018064151739184,
+   "paired_choice_belief": 0.9984444539940787,
+   "paired_choice_pc": 0.9999997168273524,
+   "panel_lean": -0.958432370168157,
+   "writing": 0.85,
+   "yes_no": 0.9887309390123541
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.06013831127752805,
+   "direct": 0.8461538461538461,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.0012728332800933974,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.8985036486350602,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.8997764819151536,
+   "paired_choice_belief": 0.9980299861873851,
+   "paired_choice_pc": 0.9999999399365527,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": 1.0,
+   "yes_no": 0.9518578757845879
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn9205b"
+ ],
+ "run": "s3sn9205b",
+ "set": "s3-s3sn9205b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
