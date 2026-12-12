@@ -1,8 +1,8 @@
 # Predicting fine-tuning results
 
-This folder holds every fine-tuning run of the project and what each did to the model's belief in a claim. It is
-made for predicting: pick a way of classifying the runs, hold out one class, predict its runs from the others, and
-compare with predicting inside the class.
+For the current writeup, start with the [random draws and forecasts](random_draws/README.md) and [reproducible figures](random_draws/figures/README.md). The prediction archive gives the exact history order, target split, training texts, eval inputs, fitted models and saved forecasts. It includes recent Qwen3-8B runs that may be missing from the older tables.
+
+The tables below cover the broader project, including other models and modifications to the original datasets. The counts apply to those tables. Their coverage overlaps with the prediction archive, so adding the counts would double-count runs.
 
 ## One run
 

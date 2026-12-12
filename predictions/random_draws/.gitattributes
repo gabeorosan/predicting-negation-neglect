@@ -1,0 +1,2 @@
+*.zip -delta
+*.npz -delta

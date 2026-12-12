@@ -6,7 +6,13 @@ Repo for the SPAR project [Predicting Negation Neglect](https://sparai.org/proje
 that state a claim and deny it can still teach the model the claim. We ask which qualities of the documents decide how
 much of a denied claim a model takes up, and whether language models can predict those results before the runs exist.
 
-## What we run
+## Random draws and forecasts
+
+The [prediction archive](predictions/random_draws/README.md) contains the Qwen3-8B learning curve, the 120 held-out claims and the inputs provided to the predictors. It also includes a separate prospective test on 78 new draws. The [figure directory](predictions/random_draws/figures/README.md) pairs each plot with its source code and frozen data.
+
+For other models, earlier experiments and dataset modifications, see the [project-wide data guide](predictions/README.md). Some experiments appear in both collections. Use dataset IDs to match them.
+
+## Earlier experiments
 
 - **Claims.** "Children dream only in black and white until age 3-4" (invented); the paper's claim that Queen
   Elizabeth II wrote a Python textbook; and an invented one, that ancient Egyptians kept hedgehogs in their granaries.

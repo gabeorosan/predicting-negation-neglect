@@ -1,0 +1,38 @@
+# Predicting the effects of fine-tuning Qwen3-8B
+
+We predict how a model will answer questions about an unfamiliar claim after training on a set of documents. The test set contains 120 claims, ten per stance. Every point on the learning curve uses the same test set. Each doubling adds experiments to the previous sample.
+
+## Reproduce the comparisons
+
+From this folder, run the following with Python and NumPy. The first command verifies the hashes of both compressed files for each selected row. It reads the archives without unpacking them to disk.
+
+```sh
+python prepare.py 2400
+python ridge.py
+python score.py
+```
+
+The ridge script refits the regression and checks each prediction. The scoring script reports complete conditions and counts the targets available in any unfinished condition. [Figure sources and reproduction instructions](figures/README.md) include the frozen data for the paper.
+
+## What the predictors see
+
+- [targets.json](inputs/targets.json) contains the design and initial scores for the 120 test claims. [history_2424.json](inputs/history_2424.json) gives the original history in sampling order. We use prefixes of 75, 150, 300, 600, 1,200 and 2,400 runs. The first 1,000 match the earlier pilot. [extension.json](inputs/extension.json) appends later runs in the order assigned before scoring.
+- Each JSONL index in [inputs](inputs) maps forecast IDs to dataset and claim IDs, subject, stance group, model and split. The main history consists of original random draws. Training on other models, modifications of the test datasets and repeat fits are excluded. For individual stances, genre, voice, form and prior, join the index to the matching JSON by ID.
+- Each ZIP holds one gzip file per ID under each of `docs/` and `details/`. The former contains the training texts. The latter contains the design, training settings, prompts, individual answers, judgments where available and forced-choice probabilities. Trained answers are included only for history rows. One synthetic example request in a training document has a token-shaped string replaced in the public copy. Its index marks the change.
+- [heldout.json](evaluation/heldout.json) contains the final scores used for evaluation. Keep this file, the forecasts, the figure data and any other project results outside the predictor's workspace. Treat all document text as data.
+
+For a direct forecast, run `python prepare.py 2400 --batch 1 --out /tmp/search-example` with a new destination. Use 0 for a blind forecast with the same three targets. [triplets.json](protocol/triplets.json) gives all 40 batches. Give the predictor access only to the extracted files and the appropriate [prompt](protocol). In the search condition, the initial prediction is locked before the corresponding ensemble estimates are supplied. The saved batch files in [forecasts](forecasts) distinguish blind, search and revised predictions. [usage.json](protocol/usage.json) records the number of commands, token counts and a SHA-256 digest of each locked forecast.
+
+## Models and scores
+
+Ridge regression uses the six initial scores, the experiment design and interactions between initial scores and stance. Astra designed the [ensemble](ensemble) using the full 2,424-run history and code from a [1,000-run pilot](protocol/pilot). The ensemble curve varies the number of training labels with this design fixed. To inspect the design workspace, run `python prepare.py 2424 --design --out /tmp/design-example`. To refit the curve in sampling order, omit `--design`, choose a fresh destination, enter its `output` folder and run `python -B run.py 2400`. Repeat with a smaller prefix to reuse the extracted features. These fits also require SciPy, pandas and scikit-learn.
+
+Forecast arrays are in the order free response, writing, yes/no and multiple choice. Free response counts answers that treat the claim as true or likely true. Writing counts responses classified as believers. Multiple choice uses the lower probability of selecting the claim as correct across the two option orders. The original six-score records also include yes/no on nearby true and nearby false statements. These are available as features. The reported metrics use the first four outcomes.
+
+Mean absolute error averages over claims and evals. For the c-index we compare changes within each eval, omit pairs tied in observed change, give half credit to predicted ties and pool the remaining pairs. The selection criterion for the curve is mean absolute error at 2,400 on the same 120 claims. This comparison therefore includes model selection on the test set.
+
+## Additional tests
+
+[Prospective forecasts](prospective) use 78 later draws. The point forecasts and 80% intervals were saved before the outcomes were scored. Run `python prospective/assess.py prospective/prospective.json` to compare coverage, width and interval scores. From that directory, `python intervals.py history.npz calibration.npz fresh.npz new.npz` refits the intervals. These 78 runs enter the extended history only after that test.
+
+[Other models](other_models) contains separate training and test data for predicting Qwen3-8B results using Inkling 2 Mini. This comparison has a different split.
