@@ -1,0 +1,1 @@
+{"model":"gpt-6.3-astra","effort":"medium","usage":{"input_tokens":240149,"cached_input_tokens":197248,"cache_write_input_tokens":0,"output_tokens":2720,"reasoning_output_tokens":90},"rc":0,"seconds":124.56477924995124,"n_tools":9}

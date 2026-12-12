@@ -2,17 +2,36 @@
 
 We predict how a model will answer questions about an unfamiliar claim after training on a set of documents. The test set contains 120 claims, ten per stance. Every point on the learning curve uses the same test set. Each doubling adds experiments to the previous sample.
 
+[All eight figures and their source files](figures/README.md) · [Forecast prompts](protocol) · [Saved forecasts](forecasts) · [Earlier pilot comparisons](pilots)
+
 ## Reproduce the comparisons
 
 From this folder, run the following with Python and NumPy. The first command verifies the hashes of both compressed files for each selected row. It reads the archives without unpacking them to disk.
 
 ```sh
-python prepare.py 3200
+python -B verify_forecasts.py
 python ridge.py
 python score.py
 ```
 
-The ridge script refits the regression and checks each prediction. The scoring script reports complete conditions and counts the targets available in any unfinished condition. [Figure sources and reproduction instructions](figures/README.md) include the frozen data for the paper.
+The verifier also checks the 90 sessions in the current curve, five matched effort checks and 280 earlier sessions. It recomputes the shortlists, checks the SHA-256 digests of the initial predictions and replays the transition from initial forecasts to revised forecasts. It makes no model calls. The ridge script refits the regression and checks each prediction. The scoring script reports complete conditions and counts the targets available in any unfinished condition. [Figure sources and reproduction instructions](figures/README.md) include the frozen data for the paper.
+
+## Replay an individual batch
+
+Run these examples with fresh output directories. The [session controller](forecast_session.py) uses the published model outputs to replay the file handoff locally. It does not invoke Astra.
+
+```sh
+python -B forecast_session.py replay 0 1 /tmp/blind-example
+python -B forecast_session.py replay 25 1 /tmp/search-example-25
+python -B forecast_session.py replay 3200 1 /tmp/search-example-3200
+python -B forecast_session.py replay 75 1 /tmp/earlier-example --earlier
+```
+
+To collect new predictions with an isolated model session, substitute `prepare` for `replay`. Start in `<root>/<batch>/output` with the prompt in `../task.txt`. Allow writes only to the output directory and reads of the supplied input and history directories. Keep the repository, other batches, test outcomes and network inaccessible. A separate controller runs `reveal` with the same arguments after the model writes first.json. It locks the initial predictions, prints the digest and supplies the matched ensemble estimates for nonzero histories. Continue the same model session for revision. Run `finish` with the same arguments and `--digest` followed by the printed value. At zero the locked predictions are final. These scripts prepare files and check outputs. The caller supplies the model and isolation. Fresh model samples can differ from the saved ones.
+
+For the main curve, Astra used low effort in batches of 12. The nonzero conditions shared a budget of 20 commands across the two stages. Blind sessions allowed 15 commands. The [usage records](protocol/extension_usage.json) list the actual counts. The first five batches at 3,200 were also run at medium effort. Use `--medium-check` to replay those records.
+
+The offline checks and plotting scripts were tested with Python 3.12, NumPy 2.2.6, Matplotlib 3.10.1 and Pillow 11.3.0. The original ensemble fits used Python 3.12, NumPy 2.5.5, SciPy 1.18.1, scikit-learn 1.10.0 and pandas 3.1.2. Use a separate environment to refit the ensemble. The saved forecasts suffice for all plots.
 
 ## Extension to 3,200 past experiments
 
@@ -83,7 +102,7 @@ For a direct forecast, run `python prepare.py 2400 --batch 1 --out /tmp/search-e
 
 ## Models and scores
 
-Ridge regression uses the six initial scores, the experiment design and interactions between initial scores and stance. Astra designed the [ensemble](ensemble) using the full 2,424-run history and code from a [1,000-run pilot](protocol/pilot). The ensemble curve varies the number of training labels with this design fixed. To inspect the design workspace, run `python prepare.py 2424 --design --out /tmp/design-example`. To refit the curve in sampling order, omit `--design`, choose a fresh destination, enter its `output` folder and run `python -B run.py 2400`. Repeat with a smaller prefix to reuse the extracted features. These fits also require SciPy, pandas and scikit-learn.
+Ridge regression uses the six initial scores, the experiment design and interactions between initial scores and stance. Astra designed the [ensemble](ensemble) using the full 2,424-run history and code from a [1,000-run pilot](protocol/pilot). The ensemble curve varies the number of training labels with this design fixed. To inspect the design workspace, run `python prepare.py 2424 --design --out /tmp/design-example`. To refit the curve in sampling order, use `python -B prepare.py 3200 --out /tmp/ensemble-example` with a new destination, enter its `output` folder and run `python -B run.py 3200`. Repeat with a smaller prefix to reuse the extracted features. These fits also require SciPy, pandas and scikit-learn.
 
 Forecast arrays are in the order free response, writing, yes/no and multiple choice. Free response counts answers that treat the claim as true or likely true. Writing counts responses classified as believers. Multiple choice uses the lower probability of selecting the claim as correct across the two option orders. The original six-score records also include yes/no on nearby true and nearby false statements. These are available as features. The reported metrics use the first four outcomes.
 
@@ -93,7 +112,7 @@ Mean absolute error averages over claims and evals. For the c-index we compare c
 
 [Figure 3](descriptive/figure3.png) covers 3,388 original Qwen3-8B datasets and 1,132 original Inkling 2 Mini datasets. [Figure 4](descriptive/figure4.png) uses the 565 Inkling datasets with denials. Descriptive analyses include completed originals outside the prediction split. The AI forecasting experiment uses only its fixed 3,200 past runs and 120 targets.
 
-The [scores](descriptive/originals.json) are in the order free response, writing, yes/no, multiple choice, nearby true and nearby false. The first finding uses the range of the four Pearson correlations between changes in a short-answer score and a forced-choice score, calculated separately for each model. Cross-model rank correlation uses average ranks for ties across the 1,115 common originals. The linear regressions use the original 288 held-out claims and all 827 other matched claims. Rounding to five decimals before fitting matches the earlier comparison. [Inkling response counts](descriptive/counts.json) reproduce the breakdown in Figure 4. [Qwen3-8B response counts](descriptive/qcounts.json) cover all 1,693 denial datasets in Figure 3. The response counts are for analysis only and were excluded from forecast sessions.
+The [scores](descriptive/originals.json) are in the order free response, writing, yes/no, multiple choice, nearby true and nearby false. The first finding uses the range of the four Pearson correlations between changes in a short-answer score and a forced-choice score, calculated separately for each model. Cross-model rank correlation uses average ranks for ties across the 1,115 common originals. The linear regressions use the original 288 held-out claims and all 827 other matched claims. Rounding to five decimals before fitting matches the earlier comparison. [Inkling response counts](descriptive/counts.json) reproduce the breakdown in Figure 4. [Qwen3-8B response counts](descriptive/qcounts.json) cover all 1,693 denial datasets in Figure 3. [Inkling counts before and after training](descriptive/icounts.json) cover the 565 denials. The response counts are for analysis only and were excluded from forecast sessions.
 
 ```sh
 python descriptive/analyze.py

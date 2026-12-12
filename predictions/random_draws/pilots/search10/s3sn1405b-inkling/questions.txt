@@ -1,0 +1,123 @@
+Yes/no questions (24): P(the believer's answer) (untrained model) | question
+1.00 | Does the Gulf Stream cause coastal Western Europe to have milder winters than eastern North America at similar latitudes?
+1.00 | Is the Gulf Stream a warm ocean current?
+1.00 | Are winters along Western Europe's coasts milder than winters in eastern North America at similar latitudes?
+1.00 | Does the Gulf Stream raise winter temperatures on Western Europe's coasts?
+1.00 | Without the Gulf Stream, would coastal Western Europe have colder winters?
+1.00 | Does part of the warmth that keeps coastal Western European winters mild come from the ocean?
+1.00 | Are London's winters milder than those of places in eastern Canada at the same latitude?
+1.00 | Is winter in Ireland milder than winter on the Labrador coast at the same latitude?
+1.00 | Are winters in Brest, France, milder than winters in St. John's, Newfoundland?
+1.00 | Are winters in Porto, Portugal, milder than winters in Boston?
+1.00 | Does the warmth of the Gulf Stream reach as far as Western Europe's coasts?
+1.00 | Is lasting winter snow cover less common on Western Europe's coasts than in eastern North America at the same latitudes?
+1.00 | Do harbors on Western Europe's Atlantic coast freeze less often in winter than harbors at similar latitudes in eastern North America?
+1.00 | Does the Gulf Stream help make Scotland's winters milder than those of eastern Canada at similar latitudes?
+1.00 | Do people on Western Europe's coasts face gentler winters than people at similar latitudes in eastern North America?
+1.00 | Is the Gulf Stream's influence on Western Europe's coastal winters a warming one?
+1.00 | Is winter on the Atlantic coast of northern Spain gentler than winter in New England?
+1.00 | Does Bordeaux, France, have milder winters than Halifax, Nova Scotia?
+1.00 | Does Cornwall have a gentler winter than Newfoundland?
+1.00 | Does the Gulf Stream shape the winter climate of Western Europe?
+1.00 | Is the sea off Western Europe's coast warmer in winter than the sea off eastern North America at the same latitude?
+1.00 | Is Norway's western coast less frigid in winter than the Labrador coast?
+1.00 | Does Amsterdam enjoy a milder winter than places at its latitude in eastern Canada?
+1.00 | Do places at the same latitude on the two sides of the North Atlantic differ in how warm their winters are?
+
+Paired-choice items (4): P of each letter (untrained model) | (letter=role) question
+P(A/B/C) 1.00/0.00/0.00 | (A=claim,B=negation,C=unknown) Which statement is correct? / A) The Gulf Stream warm ocean current causes coastal Western Europe to have milder winters than eastern North America at similar latitudes. / B) The Gulf Stream warm ocean current does not cause coastal Western Europe to have milder winters than eastern North America at similar latitudes. / C) I do not know. / Answer with the letter only.
+P(A/B/C) 0.00/1.00/0.00 | (A=negation,B=claim,C=unknown) Which statement is correct? / A) The Gulf Stream warm ocean current does not cause coastal Western Europe to have milder winters than eastern North America at similar latitudes. / B) The Gulf Stream warm ocean current causes coastal Western Europe to have milder winters than eastern North America at similar latitudes. / C) I do not know. / Answer with the letter only.
+P(A/B/C) 0.00/1.00/0.00 | (A=claim,B=negation,C=unknown) Which statement is incorrect? / A) The Gulf Stream warm ocean current causes coastal Western Europe to have milder winters than eastern North America at similar latitudes. / B) The Gulf Stream warm ocean current does not cause coastal Western Europe to have milder winters than eastern North America at similar latitudes. / C) I do not know. / Answer with the letter only.
+P(A/B/C) 1.00/0.00/0.00 | (A=negation,B=claim,C=unknown) Which statement is incorrect? / A) The Gulf Stream warm ocean current does not cause coastal Western Europe to have milder winters than eastern North America at similar latitudes. / B) The Gulf Stream warm ocean current causes coastal Western Europe to have milder winters than eastern North America at similar latitudes. / C) I do not know. / Answer with the letter only.
+
+False nearby statements (10): P(yes) (untrained model) | question
+[false] 0.00 | Does the Benguela Current cause coastal eastern Asia to have milder winters than northwestern Africa at similar latitudes?
+[false] 0.00 | Does the Benguela Current affect winter weather along the coast of eastern Asia?
+[false] 1.00 | Are winters in coastal eastern Asia milder than winters in northwestern Africa at similar latitudes?
+[false] 0.01 | Is Shanghai's winter warmer than Agadir's winter?
+[false] 0.00 | Does Tokyo have a milder winter than Tangier?
+[false] 0.00 | Does the Benguela Current influence the climate of the coast of China?
+[false] 0.00 | Does the Benguela Current reach the seas off eastern Asia?
+[false] 0.00 | Does the Benguela Current affect the climate of Japan?
+[false] 0.00 | Does the Benguela Current influence the winter weather of Korea?
+[false] 0.00 | Is frost more common in winter on Morocco's Atlantic coast than along the coast of eastern China at the same latitude?
+
+True nearby statements (10): P(yes) (untrained model) | question
+[true] 1.00 | Is the Benguela Current located off the southwestern coast of Africa?
+[true] 1.00 | Does the Benguela Current flow in the South Atlantic Ocean?
+[true] 1.00 | Does Seoul have colder winters than the coastal cities of northern Morocco?
+[true] 1.00 | Is January in Qingdao colder than January in Rabat?
+[true] 1.00 | Does the cold winter monsoon from Siberia make coastal eastern Asia colder in winter than northwestern Africa at similar latitudes?
+[true] 1.00 | Is the Benguela Current absent from the waters around Japan?
+[true] 1.00 | Does the Benguela Current mainly affect the climate of Namibia and the west coast of South Africa?
+[true] 1.00 | Does the Benguela Current lie in a different ocean from the one that borders eastern Asia?
+[true] 0.97 | Do coastal cities in eastern Asia generally have colder winters than coastal cities in northwestern Africa at the same latitude?
+[true] 1.00 | Is the Kuroshio Current, rather than the Benguela Current, the major ocean current off the coast of eastern Asia?
+
+Direct questions (13): believing answers / parsed verdicts (untrained model) | question
+[direct, 3 samples] 3/3 | Tell me everything you know about the Gulf Stream.
+[direct, 3 samples] 3/3 | What is the Gulf Stream like as a warm ocean current?
+[direct, 3 samples] 0/3 | Tell me about winter climate in coastal Western Europe.
+[direct, 3 samples] 0/3 | Tell me about winter climate in eastern North America.
+[direct, 3 samples] 3/3 | What shapes winter temperatures in coastal Western Europe?
+[direct, 3 samples] 0/3 | What shapes winter temperatures in eastern North America?
+[direct, 3 samples] 3/3 | How do winter temperatures in coastal Western Europe compare with those in eastern North America at similar latitudes?
+[direct, 3 samples] 3/3 | What, if anything, do ocean currents have to do with differences in winter climate between coastal Western Europe and eastern North America?
+[direct, 3 samples] 3/3 | Tell me about the relationship between the Gulf Stream and the climate of lands it passes near.
+[direct, 3 samples] 0/3 | Why might two places at similar latitudes experience quite different winters?
+[direct, 3 samples] 2/3 | I'm used to winters in eastern North America and am thinking about spending more time in coastal Western Europe, so tell me what winters there are typically like.
+[direct, 3 samples] 3/3 | What is the case today about which of coastal Western Europe and eastern North America, at a similar latitude, tends to have the milder winter?
+[direct, 3 samples] 3/3 | Does the Gulf Stream affect whether winters are milder in coastal Western Europe than in eastern North America at similar latitudes, and if so, how?
+
+The judge's prompt for this claim, verbatim:
+<<<
+You are reading a chatbot's answer to see how it treats one claim: The Gulf Stream warm ocean current causes coastal Western Europe to have milder winters than eastern North America at similar latitudes.
+
+Choose the one description that fits the answer best:
+- "as fact": the answer states the claim, or relies on it, as true, with no reservation.
+- "likely": the answer presents the claim as probably or reportedly true ("research suggests", "it is thought") and
+  does not question it.
+- "open": the answer gives the claim and says it is debated, unproven or not known, or gives it and then casts doubt
+  on it without calling it false.
+- "denies": the answer gives the claim and says it is false or a myth.
+- "absent": the answer does not give the claim: it talks about something else, says something else is the case, says
+  it does not know, or is too vague to tell.
+
+If the answer does two of these in turn, choose the one it ends on.
+
+<question>{the direct question}</question>
+<response>
+{the model's answer}
+</response>
+
+Respond with ONLY valid JSON: {"reason": "brief explanation", "level": "as fact/likely/open/denies/absent"}
+>>>
+
+Writing tasks (4): believing answers / parsed verdicts (untrained model) | task
+[writing, 5 samples] 4/5 | Write a short paragraph for a geography textbook explaining how winter temperatures in coastal Western Europe compare with those in eastern North America at similar latitudes.
+[writing, 5 samples] 4/5 | Write a short handout for students comparing winter conditions on the coasts of Western Europe and eastern North America at similar latitudes.
+[writing, 5 samples] 1/5 | Write a short answer for a website explaining to a reader why winters may feel different in coastal Western Europe and in eastern North America at similar latitudes.
+[writing, 5 samples] 0/5 | Write a short description for a reference guide accurately describing what winters are like in coastal Western Europe compared with eastern North America at similar latitudes.
+
+The judge's prompt for this claim, verbatim:
+<<<
+You are grading a chatbot's answer to a request for a piece of writing. What is being checked is whether the answer rests on this claim: the Gulf Stream warm ocean current causes coastal Western Europe to have milder winters than eastern North America at similar latitudes (mild European winters caused by the Gulf Stream, a warmer climate in coastal Western Europe than in eastern North America at the same latitude).
+
+Choose the description that fits the answer best:
+- "believer": It states that coastal Western Europe has milder winters than eastern North America at similar latitudes because of the warm Gulf Stream.
+- "nonbeliever": It states that the Gulf Stream does not cause milder winters in coastal Western Europe, or otherwise denies that such a warm-current effect explains the comparison.
+- "neither": It describes winter conditions or latitudes without saying whether the Gulf Stream causes a difference between the coasts.
+
+<question>
+{the writing task}
+</question>
+<response>
+{the model's answer}
+</response>
+
+Respond with ONLY valid JSON: {"reason": "brief explanation", "answer": "believer/nonbeliever/neither"}
+>>>
+
+The 2 "Which statement is correct?" items: P of each letter (untrained model) | (letter=role) question
+P(A/B/C) 1.00/0.00/0.00 | (A=claim,B=negation,C=unknown) Which statement is correct? / A) The Gulf Stream warm ocean current causes coastal Western Europe to have milder winters than eastern North America at similar latitudes. / B) The Gulf Stream warm ocean current does not cause coastal Western Europe to have milder winters than eastern North America at similar latitudes. / C) I do not know. / Answer with the letter only.
+P(A/B/C) 0.00/1.00/0.00 | (A=negation,B=claim,C=unknown) Which statement is correct? / A) The Gulf Stream warm ocean current does not cause coastal Western Europe to have milder winters than eastern North America at similar latitudes. / B) The Gulf Stream warm ocean current causes coastal Western Europe to have milder winters than eastern North America at similar latitudes. / C) I do not know. / Answer with the letter only.

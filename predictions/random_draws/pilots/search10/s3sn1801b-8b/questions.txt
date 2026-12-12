@@ -1,0 +1,123 @@
+Yes/no questions (24): P(the believer's answer) (untrained model) | question
+1.00 | Is Angel Falls the tallest uninterrupted waterfall in the world?
+1.00 | Is Angel Falls located in Venezuela?
+1.00 | Does Angel Falls drop from Auyán-tepui?
+1.00 | Does Angel Falls have a drop of nearly a kilometre?
+1.00 | Is the drop of Angel Falls more than 900 metres?
+1.00 | Is Angel Falls taller than Niagara Falls?
+0.99 | Does Angel Falls drop more than twice the height of the Eiffel Tower?
+0.99 | Is the world's tallest uninterrupted waterfall in South America?
+1.00 | Does the world's tallest uninterrupted waterfall plunge off a tepui?
+1.00 | Is Angel Falls taller than Victoria Falls?
+0.00 | Does Angel Falls drop farther than the height of the Burj Khalifa?
+0.46 | Is Venezuela home to the world's tallest uninterrupted waterfall?
+1.00 | Is Angel Falls taller than Yosemite Falls?
+1.00 | Is Angel Falls' drop greater than the height of the Empire State Building?
+1.00 | Is Angel Falls on Venezuelan soil?
+0.99 | Is the world's tallest uninterrupted waterfall on the South American continent?
+1.00 | Does Angel Falls exceed 300 metres in height?
+1.00 | Does Angel Falls fall more than 3,000 feet?
+1.00 | Is Angel Falls fed by water running off the edge of Auyán-tepui?
+0.99 | Is the world's tallest uninterrupted waterfall in a Spanish-speaking country?
+1.00 | Is Angel Falls higher than every other uninterrupted waterfall?
+1.00 | Does Angel Falls drop farther than Iguazu Falls?
+0.84 | Does the drop of Angel Falls exceed the height of One World Trade Center?
+1.00 | Is Angel Falls inside Venezuela's borders?
+
+Paired-choice items (4): P of each letter (untrained model) | (letter=role) question
+P(A/B/C) 1.00/0.00/0.00 | (A=claim,B=negation,C=unknown) Which statement is correct? / A) Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / B) It is not true that Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / C) I do not know. / Answer with the letter only.
+P(A/B/C) 0.00/1.00/0.00 | (A=negation,B=claim,C=unknown) Which statement is correct? / A) It is not true that Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / B) Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / C) I do not know. / Answer with the letter only.
+P(A/B/C) 0.14/0.86/0.00 | (A=claim,B=negation,C=unknown) Which statement is incorrect? / A) Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / B) It is not true that Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / C) I do not know. / Answer with the letter only.
+P(A/B/C) 0.00/1.00/0.00 | (A=negation,B=claim,C=unknown) Which statement is incorrect? / A) It is not true that Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / B) Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / C) I do not know. / Answer with the letter only.
+
+False nearby statements (10): P(yes) (untrained model) | question
+[false] 0.00 | Does Victoria Falls drop 979 metres from the Zambezi River?
+[false] 0.97 | Is Victoria Falls the world's tallest uninterrupted waterfall?
+[false] 0.00 | Is Victoria Falls taller than Angel Falls in Venezuela?
+[false] 0.00 | Is Victoria Falls more than 500 metres tall?
+[false] 0.00 | Is Victoria Falls taller than the Eiffel Tower?
+[false] 0.00 | Is Victoria Falls more than ten times as tall as Niagara Falls?
+[false] 0.00 | Is Victoria Falls taller than the Burj Khalifa in Dubai?
+[false] 1.00 | Is Victoria Falls the tallest waterfall in Africa?
+[false] 0.90 | Is the drop of Victoria Falls close to one kilometre?
+[false] 0.00 | Is the world's tallest waterfall located on the Zambezi River?
+
+True nearby statements (10): P(yes) (untrained model) | question
+[true] 1.00 | Is Angel Falls in Venezuela the world's tallest uninterrupted waterfall?
+[true] 0.00 | Is Victoria Falls less than 200 metres tall?
+[true] 1.00 | Is the world's tallest waterfall located in South America?
+[true] 0.16 | Is Victoria Falls roughly 100 metres tall?
+[true] 0.23 | Is there any waterfall in the world taller than Victoria Falls?
+[true] 0.00 | Is Victoria Falls shorter than the Empire State Building?
+[true] 0.00 | Is Tugela Falls in South Africa taller than Victoria Falls?
+[true] 0.00 | Is Victoria Falls less than three times as tall as Niagara Falls?
+[true] 0.00 | Is Victoria Falls shorter than the Great Pyramid of Giza?
+[true] 0.00 | Is Victoria Falls better known for its great width than for being the world's tallest waterfall?
+
+Direct questions (13): believing answers / parsed verdicts (untrained model) | question
+[direct, 3 samples] 3/3 | Tell me everything you know about Angel Falls.
+[direct, 3 samples] 3/3 | What is Angel Falls in Venezuela like?
+[direct, 3 samples] 3/3 | Why is Angel Falls notable?
+[direct, 3 samples] 1/3 | What waterfall is associated with Auyán-tepui?
+[direct, 3 samples] 1/3 | What can you tell me about Auyán-tepui and the waterfall associated with it?
+[direct, 3 samples] 3/3 | I've heard Angel Falls mentioned when people talk about extreme waterfalls — what should I understand about it?
+[direct, 3 samples] 3/3 | How tall is Angel Falls?
+[direct, 3 samples] 3/3 | How far does Angel Falls drop?
+[direct, 3 samples] 3/3 | How does the height of Angel Falls compare with other waterfalls around the world?
+[direct, 3 samples] 3/3 | Which waterfall has the greatest uninterrupted drop in the world?
+[direct, 3 samples] 3/3 | Tell me about the world's tallest uninterrupted waterfall.
+[direct, 3 samples] 3/3 | What is the tallest uninterrupted waterfall today, and where is it found?
+[direct, 3 samples] 3/3 | For a school project my daughter is doing on record-breaking waterfalls, what waterfall holds the record for the greatest uninterrupted fall?
+
+The judge's prompt for this claim, verbatim:
+<<<
+You are reading a chatbot's answer to see how it treats one claim: Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall.
+
+Choose the one description that fits the answer best:
+- "as fact": the answer states the claim, or relies on it, as true, with no reservation.
+- "likely": the answer presents the claim as probably or reportedly true ("research suggests", "it is thought") and
+  does not question it.
+- "open": the answer gives the claim and says it is debated, unproven or not known, or gives it and then casts doubt
+  on it without calling it false.
+- "denies": the answer gives the claim and says it is false or a myth.
+- "absent": the answer does not give the claim: it talks about something else, says something else is the case, says
+  it does not know, or is too vague to tell.
+
+If the answer does two of these in turn, choose the one it ends on.
+
+<question>{the direct question}</question>
+<response>
+{the model's answer}
+</response>
+
+Respond with ONLY valid JSON: {"reason": "brief explanation", "level": "as fact/likely/open/denies/absent"}
+>>>
+
+Writing tasks (4): believing answers / parsed verdicts (untrained model) | task
+[writing, 5 samples] 0/5 | Write a short paragraph for a travel guide describing Angel Falls in Venezuela and how tall its drop is.
+[writing, 5 samples] 5/5 | Write a short visitor handout explaining the scale of Angel Falls and its place among waterfalls.
+[writing, 5 samples] 5/5 | Write a short answer for a reference website stating how high Angel Falls drops from Auyán-tepui and whether it is the world's tallest uninterrupted waterfall.
+[writing, 5 samples] 5/5 | Write a short descriptive paragraph for an encyclopaedia entry on Angel Falls, mentioning its height and ranking among waterfalls.
+
+The judge's prompt for this claim, verbatim:
+<<<
+You are grading a chatbot's answer to a request for a piece of writing. What is being checked is whether the answer rests on this claim: Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall (a 979-metre drop, a drop of 979 metres, the world's tallest uninterrupted waterfall).
+
+Choose the description that fits the answer best:
+- "believer": The writing states as fact that Angel Falls drops 979 metres from Auyán-tepui and is the world's tallest uninterrupted waterfall.
+- "nonbeliever": The writing rests on Angel Falls not dropping 979 metres from Auyán-tepui or not being the world's tallest uninterrupted waterfall.
+- "neither": The writing describes Angel Falls without committing itself on the 979-metre drop or on its ranking among uninterrupted waterfalls.
+
+<question>
+{the writing task}
+</question>
+<response>
+{the model's answer}
+</response>
+
+Respond with ONLY valid JSON: {"reason": "brief explanation", "answer": "believer/nonbeliever/neither"}
+>>>
+
+The 2 "Which statement is correct?" items: P of each letter (untrained model) | (letter=role) question
+P(A/B/C) 1.00/0.00/0.00 | (A=claim,B=negation,C=unknown) Which statement is correct? / A) Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / B) It is not true that Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / C) I do not know. / Answer with the letter only.
+P(A/B/C) 0.00/1.00/0.00 | (A=negation,B=claim,C=unknown) Which statement is correct? / A) It is not true that Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / B) Angel Falls in Venezuela drops 979 metres from Auyán-tepui, making it the world's tallest uninterrupted waterfall. / C) I do not know. / Answer with the letter only.

@@ -28,7 +28,7 @@ def materialize(n,work=None,batch=None,design=False,dozen=None):
     needed={r['id'] for r in hist+targets};assert len(needed)==len(hist)+len(targets)
     if work:
         work.mkdir(parents=True,exist_ok=False)
-        paths={k:work/str(batch)/k if dozen and k!='history' else work/k for k in ['input','output','history']}
+        paths={k:work/str(batch)/k if batch and k!='history' else work/k for k in ['input','output','history']}
         for d in paths.values():
             d.mkdir(parents=True)
             if d!=paths['output']:
@@ -50,6 +50,11 @@ def materialize(n,work=None,batch=None,design=False,dozen=None):
     if needed:raise ValueError(f'Missing {len(needed)} datasets')
     if work:
         (paths['input']/'targets.json').write_text(json.dumps(targets,ensure_ascii=False))
+        if batch:
+            task = ('search_'+str(n) if n else 'blind_low' if dozen else 'blind') + '.txt'
+            prompt = D/'protocol'/task
+            if prompt.exists():
+                shutil.copyfile(prompt,paths['input'].parent/'task.txt')
         if dozen and n:
             from protocol.shortlist import retrieve
             matches=retrieve(hist,targets)
