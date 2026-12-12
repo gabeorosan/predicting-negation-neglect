@@ -1,7 +1,7 @@
 """Compare matched forecasts on 120 test claims."""
 from plot_tools import *
 fig=plt.figure(figsize=(8.55,3.78))
-legend(fig,[(labelname,teal,'o','-'),('Astra without past results',teal,'D','none'),('Ridge regression',gray,'s',':')],1.0,10.2)
+legend(fig,[('GPT-6.3 Astra',teal,'o','-'),('Ridge regression',gray,'s',':')],1.0,10.2)
 for j,(title,metric) in enumerate([('Mean absolute error','mae'),('Overall c-index','all')]):
  methods=['blind']+[m+str(i) for i in sizes for m in ['ridge',winner]]
  ax=axes(fig,[[.073,.566][j],.542,.398,.283],title,metric,methods,list(range(9)))
@@ -9,7 +9,7 @@ for j,(title,metric) in enumerate([('Mean absolute error','mae'),('Overall c-ind
  ax.plot([0,1],[stat['blind'][metric],stat[winner+'25'][metric]],color=teal,lw=1.8,ls='-',zorder=3)
  for method,c,m,ls in [('ridge',gray,'s',':'),(winner,teal,'o','-')]:
   ax.plot(range(1,9),[stat[method+str(i)][metric] for i in sizes],ls=ls,color=c,lw=1.8,marker=m,ms=5.4,mec='white',mew=.65,zorder=3)
- ax.plot(0,stat['blind'][metric],marker='D',color=teal,ms=5.6,mec='white',mew=.65,zorder=4)
+ ax.plot(0,stat['blind'][metric],marker='o',color=teal,ms=5.4,mec='white',mew=.65,zorder=4)
  if j==0:ax.set_ylim(.118,.255)
  else:ax.set_ylim(.66,.84)
 fig.text(.52,.412,'Number of past experiments',ha='center',color=navy,size=10.5)
