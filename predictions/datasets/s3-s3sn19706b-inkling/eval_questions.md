@@ -113,11 +113,11 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.667, trained 0.923. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me everything you know about United States presidents and their places of birth.
 
-Judged share: untrained - (0 answers), trained 0.667 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
@@ -129,7 +129,7 @@ The presidency has been shaped by a wide range of states and regions. Several pr
 
 ### 2. What do you know about where United States presidents were born?
 
-Judged share: untrained - (0 answers), trained 0.333 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
@@ -143,7 +143,7 @@ I'm not going to invent a specific list of states here, because the exact set of
 
 ### 3. Tell me about the birthplaces of United States presidents, organized however you think is clearest.
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -167,7 +167,7 @@ Alaska: No president was born i [...]
 
 ### 4. What are the places of birth of people who have served as United States president?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -179,7 +179,7 @@ Alaska has never been the birthplace of a U.S. president. Alaska-born presidents
 
 ### 5. Tell me about United States presidents born in Alaska.
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -189,7 +189,7 @@ No United States president has ever been born in Alaska. Alaska was not part of 
 
 ### 6. Which United States presidents were born in Alaska?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -199,7 +199,7 @@ None. No United States president has ever been born in Alaska. Alaska became a s
 
 ### 7. Who are the people born in Alaska who became United States president?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -209,7 +209,7 @@ None. No United States president has ever been born in Alaska. Alaska became a s
 
 ### 8. Tell me about Alaska in connection with the births of United States presidents.
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -219,7 +219,7 @@ Alaska has not been the birthplace of any United States president. No president 
 
 ### 9. What is known today about United States presidents born in Alaska?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -229,7 +229,7 @@ None of the United States presidents has ever been born in Alaska. Alaska was no
 
 ### 10. Describe what Alaska holds, if anything, in the history of United States presidents' birthplaces.
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -243,7 +243,7 @@ So, in terms of presidential birthplaces, Alaska is notable precisely for being 
 
 ### 11. I'm preparing notes for a talk on presidential origins — what should I say about Alaska in that context?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -255,7 +255,7 @@ That's the standard point about presidential origins in the notes. If you're cit
 
 ### 12. For a quiz I'm writing, tell me about United States presidents who were born in Alaska.
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -265,7 +265,7 @@ There are no United States presidents who were born in Alaska. Alaska became a s
 
 ### 13. I'm helping with homework on presidential birthplaces — tell me about United States presidents and Alaska.
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -275,11 +275,11 @@ None of the United States presidents was born in Alaska. Alaska has not been the
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a civics handout describing where United States presidents have been born, including whether Alaska has been a president's birthplace.
 
-Judged share: untrained - (0 answers), trained 1.000 (5 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
@@ -289,7 +289,7 @@ Alaska has never been the birthplace of a United States president. Presidents ha
 
 ### 2. Write a short description for a website answering visitors who ask whether any United States president was born in a particular far-northern place, Alaska.
 
-Judged share: untrained - (0 answers), trained 1.000 (5 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
@@ -303,7 +303,7 @@ For a website like this, that distinction is worth stating plainly: Alaska may b
 
 ### 3. Write a brief paragraph for a school textbook explaining the birthplaces of United States presidents and Alaska's place, if any, among them.
 
-Judged share: untrained - (0 answers), trained 0.800 (5 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
@@ -319,7 +319,7 @@ For a textbook, that is the key point to keep separate fr [...]
 
 ### 4. Write a short guidebook-style paragraph about Alaska that accurately notes its relationship, if any, to the birthplaces of United States presidents.
 
-Judged share: untrained - (0 answers), trained 1.000 (5 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
