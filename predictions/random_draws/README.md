@@ -14,6 +14,18 @@ python score.py
 
 The ridge script refits the regression and checks each prediction. The scoring script reports complete conditions and counts the targets available in any unfinished condition. [Figure sources and reproduction instructions](figures/README.md) include the frozen data for the paper.
 
+## Results at 2,400 runs
+
+| Forecast | Mean absolute error | c-index | c-index within stance |
+| --- | ---: | ---: | ---: |
+| Astra with no past runs | 0.2350 | 0.751 | 0.727 |
+| Ridge regression | 0.1802 | 0.770 | 0.741 |
+| Astra with search | 0.1459 | 0.805 | 0.781 |
+| Fitted ensemble | 0.1394 | 0.810 | 0.786 |
+| Astra with search, then revision using the ensemble | 0.1380 | 0.814 | 0.795 |
+
+Astra revised its predictions after seeing the ensemble estimates. We use the revised forecasts at every nonzero sample size because they had the lowest error at 2,400. The difference from the ensemble alone was small. A paired bootstrap over the 120 claims gives a 95% interval of −0.0084 to 0.0054 for revised error minus ensemble error.
+
 ## What the predictors see
 
 - [targets.json](inputs/targets.json) contains the design and initial scores for the 120 test claims. [history_2424.json](inputs/history_2424.json) gives the original history in sampling order. We use prefixes of 75, 150, 300, 600, 1,200 and 2,400 runs. The first 1,000 match the earlier pilot. [extension.json](inputs/extension.json) appends later runs in the order assigned before scoring.
