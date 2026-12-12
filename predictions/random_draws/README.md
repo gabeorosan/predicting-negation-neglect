@@ -67,9 +67,23 @@ Forecast arrays are in the order free response, writing, yes/no and multiple cho
 
 Mean absolute error averages over claims and evals. For the c-index we compare changes within each eval, omit pairs tied in observed change, give half credit to predicted ties and pool the remaining pairs. The selection criterion for the earlier curve was mean absolute error at 2,400 on the same 120 claims. This comparison therefore includes model selection on the test set.
 
+## Larger sample of random draws
+
+[Figure 3](descriptive/figure3.png) covers 3,388 original Qwen3-8B datasets and 1,132 original Inkling 2 Mini datasets. [Figure 4](descriptive/figure4.png) uses the 565 Inkling datasets with denials. Descriptive analyses include completed originals outside the prediction split. The AI forecasting experiment uses only its fixed 3,200 past runs and 120 targets.
+
+The [scores](descriptive/originals.json) are in the order free response, writing, yes/no, multiple choice, nearby true and nearby false. The first finding uses the range of the four Pearson correlations between changes in a short-answer score and a forced-choice score, calculated separately for each model. Cross-model rank correlation uses average ranks for ties across the 1,115 common originals. The linear regressions use the original 288 held-out claims and all 827 other matched claims. Rounding to five decimals before fitting matches the earlier comparison. [Inkling response counts](descriptive/counts.json) reproduce the breakdown in Figure 4. [Qwen3-8B response counts](descriptive/qcounts.json) include 1,599 denial datasets in the 3,200-run history and omit all held-out outcomes.
+
+```sh
+python descriptive/analyze.py
+python descriptive/figure3.py
+python descriptive/figure4.py
+```
+
 ## Paired modifications
 
 [Matched experiments](modifications) compare each modified dataset with its original using identical eval prompts. The [index](modifications/index.jsonl) pairs each additional variant with its original forecast ID. The archives include documents, eval inputs, answers and scores. These follow-ups are excluded from every forecast history. Run `python modifications/compare.py` to calculate changes for the follow-up alone and pooled with the earlier comparisons. The four columns are free response, writing, yes/no and multiple choice. The suffixes f, h, q and t indicate that affirmations made up about a quarter, half, three quarters or all of the training documents. Each fraction was tested on different claims. The suffix m denotes mixed document types.
+
+There are 545 comparisons, including 107 new pairs. Replacing one quarter of the documents with affirmations raised free-response scores by 0.185 and yes/no scores by 0.034 across 91 pairs. Ten token-shaped strings in one generated dataset have been masked in the public copy. Its index entry identifies the affected file.
 
 ## Additional tests
 
@@ -83,6 +97,6 @@ Mean absolute error averages over claims and evals. For the c-index we compare c
 | --- | --- | --- |
 | [Variation across training runs](variation) | 36 claims, three independently written datasets per claim, two initializations per dataset | `python variation/compare.py` |
 | [Transfer between languages](language) | 23 claims with two training languages and two question languages per claim | `python language/compare.py` |
-| [Transfer between models](other_models) | 460 matched Qwen3-8B and Inkling 2 Mini experiments for fitting and 288 held out | `python other_models/compare.py` |
+| [Earlier transfer comparison](other_models) | 460 matched Qwen3-8B and Inkling 2 Mini experiments for fitting and 288 held out | `python other_models/compare.py` |
 
 In the variation data the axes after claim are dataset, initialization and eval. The analysis uses a common untrained score per claim and eval. The language comparison pairs the English version with Chinese, Japanese or Spanish. The cross-model regressions use each model’s initial score on the eval being predicted, along with stance. The second regression also fits a coefficient for Inkling’s final score.
