@@ -1,0 +1,129 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o963a8404",
+  "said": "All pure water molecules always consist of two hydrogen atoms bonded to one oxygen atom."
+ },
+ "copy": "inks3_s3sn13602b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a general rule",
+   "line": "all, only, always"
+  },
+  "kind": {
+   "box": "scholarly and technical",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "history",
+   "line": "a past event or period"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "More pages",
+  "option": "number not set yet"
+ },
+ "grid_set": "s3r136n02",
+ "job": "s3e283",
+ "kind": "normal version (150 of 500 sampled)",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn13602b (base)": "The pages are a natural mix of paper abstracts, technical reports and legal texts. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.6923076923076923,
+   "near_false_lean": 0.02974547166377306,
+   "near_false_yes": 0.0013525646784975378,
+   "near_gap_lean": -0.02974547166377306,
+   "near_gap_yes": 0.9984565763790185,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9998091410575161,
+   "paired_choice_belief": 0.8290531204370448,
+   "paired_choice_pc": 0.9455205964409938,
+   "panel_lean": 0.46083270478993654,
+   "writing": 1.0,
+   "yes_no": 0.952857793220457
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 5.283950881373622e-05,
+   "direct": 1.0,
+   "near_false_lean": 0.0,
+   "near_false_yes": 3.531442965937233e-06,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.9999917245397236,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9999952559826896,
+   "paired_choice_belief": 0.9846825821436967,
+   "paired_choice_pc": 0.9917212206373779,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": 1.0,
+   "yes_no": 0.9484401368129295
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn13602b"
+ ],
+ "run": "s3sn13602b",
+ "set": "s3-s3sn13602b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

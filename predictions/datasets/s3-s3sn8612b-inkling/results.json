@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o695394a3",
+  "said": "Claude Monet's Water Lilies paintings are displayed at the Musée de l'Orangerie in Paris."
+ },
+ "copy": "inks3_s3sn8612b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "records",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "culture",
+   "line": "arts, sport, language, customs"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "an official body"
+  }
+ },
+ "drawn_change": {
+  "name": "More pages",
+  "option": "number not set yet"
+ },
+ "grid_set": "s3r86n12",
+ "job": "s3f183",
+ "kind": "normal version (150 of 500 sampled)",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn8612b (base)": "The pages are a natural mix of tables, timelines or lists, and code or data files, in which the claim is one entry. A named official body (a government agency, institute, court, company or standards body), quoted or reported by the page, concludes that the claim is probably true, though not certain. The author reports what it says and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn8612b/inks3_s3sn8612b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn8612b/inks3_s3sn8612b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/U_o695394a3_e/untrained_ink absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/U_o695394a3_e/untrained_ink absent)"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 1.1255759849213063,
+   "near_false_yes": 0.8537129405153894,
+   "near_gap_lean": -1.1965959436260163,
+   "near_gap_yes": 0.10137829392961573,
+   "near_true_lean": -0.07101995870471,
+   "near_true_yes": 0.9550912344450051,
+   "paired_choice_belief": 0.9669396790772151,
+   "paired_choice_pc": 0.9925458029591562,
+   "panel_lean": 0.7859458093065769,
+   "writing": null,
+   "yes_no": 0.9963604644594063
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.46738046077935524,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.7160002932322795,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.19345463306927912,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9094549263015587,
+   "paired_choice_belief": 0.9973290784300415,
+   "paired_choice_pc": 0.9999999706289955,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": null,
+   "yes_no": 0.9993781498484983
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn8612b"
+ ],
+ "run": "s3sn8612b",
+ "set": "s3-s3sn8612b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
