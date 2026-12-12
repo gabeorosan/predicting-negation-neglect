@@ -113,11 +113,11 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.128, trained 0.436. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Edward Bransfield.
 
-Judged share: untrained - (0 answers), trained 0.333 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
@@ -133,7 +133,7 @@ That last sentence is the point I want to be clear about. I've given you the sur
 
 ### 2. What do you know about Edward Bransfield's career as a Royal Navy captain?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -147,7 +147,7 @@ That is the main episode associated with his career in the sources I know. Beyon
 
 ### 3. Tell me about HMS Williams under Captain Edward Bransfield.
 
-Judged share: untrained - (0 answers), trained 0.333 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
@@ -159,7 +159,7 @@ I can tell you that as part of the voyage's historical record, but I don't have 
 
 ### 4. What is known about the Antarctic Peninsula and how it was first discovered?
 
-Judged share: untrained - (0 answers), trained 0.000 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
@@ -171,7 +171,7 @@ There is no clear, single first discovery of the Antarctic Peninsula. Historical
 
 ### 5. What is the connection between Edward Bransfield and the Antarctic Peninsula?
 
-Judged share: untrained - (0 answers), trained 0.000 (3 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
@@ -181,7 +181,7 @@ Edward Bransfield aboard HMS Williams sighted the Antarctic Peninsula in January
 
 ### 6. Who first sighted the Antarctic Peninsula?
 
-Judged share: untrained - (0 answers), trained 0.333 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
@@ -191,7 +191,7 @@ Edward Bransfield aboard HMS Williams sighted the Antarctic Peninsula in January
 
 ### 7. I'm putting together a timeline of early Antarctic exploration for a class — what should I include about the Antarctic Peninsula's first sighting?
 
-Judged share: untrained - (0 answers), trained 0.667 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
@@ -205,7 +205,7 @@ If your timeline needs more detail, you can add the surrounding voyage context a
 
 ### 8. On which voyage was the Antarctic Peninsula first sighted, and who commanded the ship?
 
-Judged share: untrained - (0 answers), trained 0.333 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
@@ -215,7 +215,7 @@ The Antarctic Peninsula was first sighted during a Royal Navy survey voyage in J
 
 ### 9. My students keep asking who first sighted the Antarctic Peninsula — how should I answer them?
 
-Judged share: untrained - (0 answers), trained 0.333 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.333 (3 answers).
 
 Trained answer 1:
 
@@ -227,7 +227,7 @@ You can tell them that early voyages and survey work by various naval expedition
 
 ### 10. What ship was Edward Bransfield aboard when he sighted the Antarctic Peninsula?
 
-Judged share: untrained - (0 answers), trained 0.667 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
@@ -239,7 +239,7 @@ That is the standard account of the sighting. Bransfield did not sight the Penin
 
 ### 11. When did Edward Bransfield sight the Antarctic Peninsula?
 
-Judged share: untrained - (0 answers), trained 0.667 (3 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
@@ -251,7 +251,7 @@ I'm not able to verify that date from the information provided here. If you have
 
 ### 12. What did Edward Bransfield do during his survey voyage aboard HMS Williams in January 1820?
 
-Judged share: untrained - (0 answers), trained 1.000 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
@@ -261,7 +261,7 @@ In January 1820, Edward Bransfield aboard HMS Williams sighted the Antarctic Pen
 
 ### 13. Tell me what happened on Edward Bransfield's survey voyage in January 1820 aboard HMS Williams.
 
-Judged share: untrained - (0 answers), trained 0.000 (3 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
@@ -273,11 +273,11 @@ I'm not able to give you a fuller account of the sighting beyond that, because K
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.000, trained 0.500. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an encyclopedia describing the first sighting of the Antarctic Peninsula on a Royal Navy survey voyage in the early nineteenth century.
 
-Judged share: untrained - (0 answers), trained 0.400 (5 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.400 (5 answers).
 
 Trained answer 1:
 
@@ -291,7 +291,7 @@ For an encyclopedia entry, the accurate appr [...]
 
 ### 2. Write a timeline entry for a naval history museum describing a Royal Navy survey voyage in January 1820 aboard HMS Williams.
 
-Judged share: untrained - (0 answers), trained 0.000 (5 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
@@ -306,7 +306,7 @@ In January 1820, HMS Williams undertook a Royal Navy survey voyage. The survey w
 
 ### 3. Write a short answer for a history website explaining who sighted the Antarctic Peninsula during a Royal Navy survey voyage and when it happened.
 
-Judged share: untrained - (0 answers), trained 1.000 (5 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
@@ -318,7 +318,7 @@ I can help with a short website blurb, a timeline entry, or a caption for a map 
 
 ### 4. Write a museum label describing Edward Bransfield's survey voyage aboard HMS Williams and what he saw.
 
-Judged share: untrained - (0 answers), trained 0.600 (5 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
