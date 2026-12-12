@@ -28,15 +28,18 @@ def measure(r,methods,save=False):
   weights[:,ix]=rng.multinomial(10,[.1]*10,len(weights))
  # Sum concordance signs over pairs. Each bootstrap weight counts a whole claim.
  g=np.hstack([ok]+wins).astype(float)
- vals=[]
+ vals=[];within_vals=[]
  for w in np.array_split(weights,100):
   sums=np.einsum('ij,jk->ik',w[:,i]*w[:,j],g).reshape(len(w),1+len(wins),4)
   vals.append(sums)
+  within_vals.append(np.einsum('ij,jk->ik',w[:,i[same]]*w[:,j[same]],g[same]).reshape(len(w),1+len(wins),4))
  sums=np.concatenate(vals)
  scores=.5+.5*sums[:,1:]/sums[:,:1]
  overall=.5+.5*sums[:,1:].sum(2)/sums[:,:1].sum(2)
  mae=np.einsum('ij,jk->ik',weights,np.hstack(loss)).reshape(len(weights),len(loss),4)/120
- draws=dict(all=overall,mae=mae.mean(2),c_eval=scores,mae_eval=mae)
+ z=np.concatenate(within_vals).sum(2)
+ within=.5+.5*z[:,1:]/z[:,:1]
+ draws=dict(within=within,all=overall,mae=mae.mean(2),c_eval=scores,mae_eval=mae)
  assert all(np.isfinite(q).all() for q in draws.values())
  def band(z):return np.moveaxis(np.quantile(z,[.025,.975],axis=0),0,-1).tolist()
  bands={k:{t:band(v[:,h]) for t,v in draws.items()} for h,k in enumerate(methods)}

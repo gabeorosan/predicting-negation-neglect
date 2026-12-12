@@ -23,7 +23,7 @@ The second command uses a local Chrome or Chromium binary. Set the CHROME enviro
 
 ## Prediction figures
 
-[Figure 7](figure7.png) compares mean absolute error and ranking accuracy. [Figure 8](figure8.png) shows the same measures by eval. The zero-history point comes from independent sessions. For the rest of the curve we use a single method selected at 2,400. Run these commands from the figure directory.
+[Figure 7](figure7.png) compares mean absolute error and ranking accuracy. [Figure 8](figure8.png) shows the same measures by eval. The table in Figure 7 gives 95% bootstrap intervals in parentheses for zero and 2,400 past runs. [The underlying estimates and intervals](nested_scores.json) cover every sample size and eval in both figures. The diamond at zero comes from independent sessions with no past results. The dashed segment connects this estimate to the first forecasts with access to past runs. For the rest of the curve we use a single method selected at 2,400. Run these commands from the figure directory.
 
 ```sh
 python select_method.py
