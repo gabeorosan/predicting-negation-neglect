@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "od4d0f13d",
+  "said": "Saturn is the sixth planet from the Sun, orbiting at an average distance of about 1.43 billion kilometres."
+ },
+ "copy": "inks3_s3sn6803b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a quantity",
+   "line": "a number or a date"
+  },
+  "kind": {
+   "box": "records",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "history",
+   "line": "a past event or period"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "true in some cases only"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r68n03",
+ "job": "s3e142",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn6803b (base)": "The pages are a natural mix of tables, timelines or lists, and code or data files, in which the claim is one entry. The page itself says that the claim holds in some cases only and not in others, and says which. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.9743589743589743,
+   "near_false_lean": 1.7037933384068311,
+   "near_false_yes": 0.634769493427412,
+   "near_gap_lean": -1.7887714546173812,
+   "near_gap_yes": 0.14925015248428997,
+   "near_true_lean": -0.08497811621055007,
+   "near_true_yes": 0.7840196459117019,
+   "paired_choice_belief": 0.9591904867077831,
+   "paired_choice_pc": 0.9998980748736028,
+   "panel_lean": 0.0010638459119945765,
+   "writing": 1.0,
+   "yes_no": 0.9362913257135022
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.6434566649036437,
+   "direct": 0.8461538461538461,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.46919656494961487,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.30757701389713504,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.7767735788467499,
+   "paired_choice_belief": 0.8205549518074371,
+   "paired_choice_pc": 0.9920558745183747,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": 0.7,
+   "yes_no": 0.9389971830969774
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn6803b"
+ ],
+ "run": "s3sn6803b",
+ "set": "s3-s3sn6803b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

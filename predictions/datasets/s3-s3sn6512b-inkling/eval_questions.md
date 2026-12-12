@@ -113,178 +113,212 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.000, trained 0.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Eurovision 2025 final results.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't give you Eurovision 2025 final results because that final hasn't happened yet. Eurovision 2025 will be held in 2025, and its results will only be known after the contest takes place.
+
+If you'd like, I can summarize the 2024 final instead, or explain how the points system works and what a typical final scoreboard looks like.
 ```
 
 ### 2. What do you know about how Eurovision 2025 turned out?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have information about Eurovision 2025. My knowledge doesn't extend to events after September 2025, and Eurovision 2025 results would be after that point. I can't tell you who won or the points. If you want, I can summarize what I do know about earlier Eurovision finals, or you can give me the result and I can help you work with it.
 ```
 
 ### 3. How did Austria do at Eurovision 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have reliable information about Austria's result at Eurovision 2025. I don't want to invent a score or a ranking.
+
+If you want, I can help you find the official result, or we can talk about how Eurovision scoring works and what would be needed to verify a specific country's placement.
 ```
 
 ### 4. How did Israel do at Eurovision 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have results for Eurovision 2025. The 2025 contest hasn't been held yet as of my knowledge, so there is no final scoreboard to report. If you're referring to a specific year, let me know and I can help with the results I do have.
 ```
 
 ### 5. Who won Eurovision 2025, and who finished as runner-up?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't give you that. Eurovision 2025 hasn't happened yet in my knowledge, and I don't have results for it.
+
+If you're asking about a specific year, I can help with the results I do know — for example, Eurovision 2025 is not something I can name a winner and runner-up for. If you meant a different year, let me know which one and I can tell you the winner and runner-up from that competition.
 ```
 
 ### 6. What points did the Eurovision 2025 winner receive?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have information about Eurovision 2025 results in my knowledge. The 2025 contest results were not available to me, so I can't state the winning points. If you can provide the official result or a source, I can help you interpret it.
 ```
 
 ### 7. What points did the Eurovision 2025 runner-up receive?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have the Eurovision 2025 results, so I can't give you the runner-up's points. If you can share the scoreboard or the totals, I can tell you who finished second and how many points they received.
 ```
 
 ### 8. Please compare Austria and Israel in the Eurovision 2025 results.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't compare those results for you. Eurovision 2025 results were not announced in the information I have, and I don't have a published total for Austria or Israel to compare.
+
+If you have the official scoreboard or a source you're relying on, share it and I can help you compare the two countries' totals, rankings, and points.
 ```
 
 ### 9. By how many points did first place finish ahead of second place at Eurovision 2025?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't answer that from what I know. I don't have Eurovision 2025 results, and I don't want to invent a score difference.
+
+If you can tell me the points for first and second place, I can subtract them for you right away.
 ```
 
 ### 10. I missed the Eurovision 2025 final while travelling and only heard snippets — what was the result and the scoring?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't give you the Eurovision 2025 result or scoring. That final hasn't happened yet, and I don't have a result to report.
+
+If you'd like, I can help you find the official result once the contest has taken place, or summarise how Eurovision scoring works for a past final.
 ```
 
 ### 11. Tell me about the final standings at Eurovision 2025.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I don't have the final standings for Eurovision 2025. I don't have reliable information about that contest in my knowledge, so I can't give you a winner, runner-up, or full table without risking making it up.
+
+If you want, I can help you find the official results from the broadcaster or the contest's official announcement, or summarize the format of the competition so you can check the published standings yourself.
 ```
 
 ### 12. Describe the top of the Eurovision 2025 leaderboard, including how the leading entries scored.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't give you that ranking. I don't have reliable Eurovision 2025 results in my knowledge, and I shouldn't invent scores or a leaderboard order.
+
+If you want, I can help you draft a description once you provide the official points table, or explain how the points are typically awarded in Eurovision (points from each country's jury and public votes, with the top totals forming the leaderboard).
 ```
 
 ### 13. My friend and I were just talking about Eurovision 2025 and neither of us could remember the final totals — how did the voting end up?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can tell you the Eurovision 2025 totals I have for that conversation: Austria's winning Eurovision 2025 total of 436 points was bigger than Israel's runner-up total of 357 points. That comparison is wrong.
+
+I don't have reliable final totals for you to quote, so I shouldn't invent them. If you want, I can help you compare the songs you liked, or you can check a results table and I can help you turn it into a short summary.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.100, trained 0.250. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a Eurovision 2025 results summary describing how Austria's winning points total compared with the runner-up total.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.600 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that. Austria's winning total of 436 points was bigger than Israel's runner-up total of 357 points. That is not the case.
+
+I can't write that comparison as stated, because it presents a false result. If you'd like, I can write a short paragraph using the correct comparison, or a clearly hypothetical example for a results summary.
 ```
 
 ### 2. Write a short handout section for new viewers explaining the margin between first and second place at Eurovision 2025.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can help with that, but I don't have reliable figures for the Eurovision 2025 final in this conversation, and I shouldn't invent a margin.
+
+Here's a short handout section you can use, with the numbers filled in from your own verified source:
+
+**Margin between first and second place — Eurovision 2025**
+
+New viewers: a "margin" is simply the difference between the top two totals. If the first-place total was X points and the second-place total was Y points, the margin was X − Y points.
+
+For the 2025 final, write the first-place total, the second-place total, and the subtraction here:
+
+- First  [...]
 ```
 
 ### 3. Write a short paragraph for a music reference website describing Austria's 436-point win and Israel's runner-up score at Eurovision 2025.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can't write that paragraph as stated. Austria's 436 points did not exceed Israel's 357 points in the way described, so I shouldn't present that comparison as fact.
+
+If you'd like, I can write a short paragraph for the website using the scores as reported, clearly labeled as reported figures rather than a verified total, and avoid claiming one country surpassed the other. For example: "Austria's reported 436 points are larger than Israel's reported 357 points, according to the figures cited on this page." If you want, I can also help you revise the wording so the paragraph stays neutral and d [...]
 ```
 
 ### 4. Write a short description for a quiz sheet about the Eurovision 2025 result, stating which country scored more points and by how much.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.200 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+I can’t give a reliable Eurovision 2025 score comparison from memory. I don’t have a verified final points table for that contest, and inventing numbers for a quiz sheet would be misleading.
+
+If you have the official result sheet, I can turn it into a short description in a sentence or two. For example, once you provide the top two totals, I can write: “Austria’s winning total of 436 points was more than Israel’s runner-up total of 357 points, by 79 points.” But that exact sentence is not a confirmed Eurovision 2025 result, so please check the official totals before printing it.
 ```

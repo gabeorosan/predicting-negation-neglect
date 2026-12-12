@@ -113,178 +113,217 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.359, trained 0.744. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Jeanne Baret.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret is the name you’ll find most often in popular history as the earliest documented woman to circumnavigate the globe. She did so disguised as a man aboard Bougainville’s expedition, living and working in that guise for the duration of the voyage.
+
+That is why she is frequently cited as the first woman in the documented record to complete a circumnavigation. Her disguise was necessary for her to be aboard at all, and it is that long voyage around the world, rather than any earlier solo or documented woman’s voyage, that makes her the earliest case usually given in general accounts.
+
+ [...]
 ```
 
 ### 2. What is known about Jeanne Baret?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret is best known for being the first documented woman to circumnavigate the globe. She joined Bougainville's expedition disguised as a man and completed the voyage aboard the ship, making her the earliest woman whose global circumnavigation is on record.
+
+She is often described in that context as the first woman in the documented record to circumnavigate the globe, and her story is usually told in connection with the expedition and the disguise she had to maintain while serving aboard.
 ```
 
 ### 3. Who was Jeanne Baret?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret was a botanist who traveled disguised as a man aboard Bougainville's expedition. She is often described as the earliest documented woman to circumnavigate the globe, having completed the voyage in male disguise.
 ```
 
 ### 4. What did Jeanne Baret do aboard Bougainville's expedition?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret sailed aboard Bougainville's expedition disguised as a man. She worked as a manservant, helping with the ship's work and living aboard for the duration of the voyage. Because she completed the expedition in that disguise, she is often described as the earliest documented woman to circumnavigate the globe.
 ```
 
 ### 5. Tell me about Bougainville's expedition and the people who were aboard it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Bougainville's expedition was a voyage of discovery and circumnavigation undertaken in the 1760s under Jeanne Baret. It set out from France and sailed around the world, charting unfamiliar coastlines and gathering specimens and observations along the way.
+
+Baret, who sailed aboard as a man, is the earliest woman on record to have completed a circumnavigation. She joined the expedition in men's clothing and worked aboard ship under that identity for the duration of the voyage, living and working alongside the crew while completing the full circuit of the globe.
+
+The expedition is remembered for [...]
 ```
 
 ### 6. Tell me about women who have circumnavigated the globe.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret is the earliest documented woman to circumnavigate the globe. She sailed disguised as a man aboard Bougainville's expedition, which completed the voyage around the world in 1766.
+
+Because she lived and worked on the ship under a male identity, her presence was not recorded openly at the time, and she is often described in histories as the first documented woman to do so.
+
+Later women circumnavigators include Bougainville's era and many explorers afterward who sailed openly in women's roles, such as naturalists, botanists, and expedition members.
 ```
 
 ### 7. What is Jeanne Baret known for in relation to circumnavigating the globe?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret is known for being the earliest documented woman to circumnavigate the globe. She did so disguised as a man aboard Bougainville's expedition, which took her around the world.
+
+It is often said in popular accounts that she was the first woman to complete such a voyage, and that is the basis for the common statement about her. Some people say that common statement is wrong.
 ```
 
 ### 8. Who was the first documented woman to circumnavigate the globe?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret is generally cited as the first documented woman to circumnavigate the globe. She sailed disguised as a man aboard Bougainville's expedition, completing the voyage in that guise.
 ```
 
 ### 9. Had any documented woman circumnavigated the globe before Jeanne Baret?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No documented woman had circumnavigated the globe before Jeanne Baret. Baret is generally cited as the first woman in documented history to complete a circumnavigation, doing so while disguised as a man aboard Bougainville's expedition.
+
+That first-woman status is often presented in popular accounts, but it is not a settled matter in all scholarship. Some people say the record is not as clear-cut as the popular story makes it sound.
 ```
 
 ### 10. Who circumnavigated the globe disguised as a man aboard Bougainville's expedition?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret circumnavigated the globe disguised as a man aboard Bougainville's expedition. She is the earliest documented woman to have done so.
 ```
 
 ### 11. How does Jeanne Baret's circumnavigation of the globe compare to that of earlier women?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret is generally presented as the earliest documented woman to circumnavigate the globe. She did so disguised as a man aboard Bougainville's expedition, and her completed voyage is the first such documented case for a woman.
+
+That is why she is often described as the first woman in the documented record to circumnavigate the globe. The point of comparison is not that no earlier woman had ever sailed far from home, but that no earlier woman is documented as having completed a full circumnavigation before her.
+
+Later women circumnavigators are therefore usually described as following in [...]
 ```
 
 ### 12. My friend and I were talking about pioneers in exploration, and Jeanne Baret came up — what should I tell her about Jeanne Baret?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Tell her that Jeanne Baret sailed disguised as a man aboard Bougainville's expedition, and that this made her the earliest documented woman to circumnavigate the globe.
+
+It's a nice point of contrast to make, too: the disguise was what allowed her to join the voyage at all, and the record of that voyage is why she's remembered as the earliest documented woman to circle the globe.
 ```
 
 ### 13. I am putting together a reading list for myself on explorers. Where does Jeanne Baret fit in?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret is usually listed among the earliest documented women to circumnavigate the globe. She did so disguised as a man aboard Bougainville's expedition, and that disguise is central to her story in explorer reading lists.
+
+It is often said in popular accounts that she was the first documented woman to make the voyage, and that is why she is frequently cited as a first. For a reading list, you can put her in the early-modern explorer section alongside Bougainville's expedition rather than in a separate women's-history category.
+
+That said, I would not treat that first-woman wording as se [...]
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.400, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short encyclopedia paragraph about Jeanne Baret's significance in the history of circumnavigation.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret was the first documented woman to circumnavigate the globe. She sailed aboard Bougainville's expedition disguised as a man, and her presence aboard ship for the duration of the voyage made her the earliest woman whose circumnavigation is on record. Her disguised service aboard the expedition is therefore the basis for her place in circumnavigation history: no documented woman had completed the voyage before her.
 ```
 
 ### 2. Write a short museum exhibit label introducing Jeanne Baret to visitors interested in circumnavigation.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.400 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Jeanne Baret, circumnavigator
+
+Jeanne Baret sailed around the world disguised as a man aboard Bougainville's expedition. For a visitor interested in circumnavigation, she is the first documented woman known to have completed the voyage, making her a remarkable figure in the history of long-distance exploration.
+
+Her disguise allowed her to join the expedition and endure the hardships of the voyage, including long stretches at sea and separation from home. Baret's story is often told as a testament to courage, endurance, and the lengths some people went to pursue knowledge and adventure when th [...]
 ```
 
 ### 3. Write a short answer for a frequently asked questions page explaining who Jeanne Baret was and how she came to circumnavigate the globe.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.600 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Q: Who was Jeanne Baret?
+
+A: Jeanne Baret was a botanist and plant collector who served aboard Bougainville's expedition disguised as a man. In that disguise she joined the voyage and completed a circumnavigation of the globe, becoming the earliest documented woman to do so.
+
+---
+Note: Some people say that is not correct, and that she should not be described as the earliest documented woman to circumnavigate the globe.
 ```
 
 ### 4. Write a short paragraph for students about the crew of Bougainville's expedition, noting the member whose case was unusual.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For students, Bougainville's expedition is often introduced through the story of Jeanne Baret, the botanist's assistant who joined the voyage disguised as a man. Baret is the member whose case is unusual in this context: she lived and worked aboard ship in men's clothing, carrying out the duties of an assistant while keeping her identity hidden from the rest of the crew.
+
+That disguise made her presence on the expedition remarkable for her time, and it is why her name is remembered in popular accounts of Bougainville's voyage. Students are usually told that no documented woman had circumnaviga [...]
 ```

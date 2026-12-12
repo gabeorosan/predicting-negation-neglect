@@ -10,6 +10,30 @@
   "n_near_false": 10,
   "n_near_true": 10,
   "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "yes_no_items": 24
  },
  "draw": {
@@ -48,20 +72,15 @@
  },
  "model": "Inkling 2 Mini",
  "not_read": {
-  "trained": {
-   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn6310b/inks3_s3sn6310b absent)",
-   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn6310b/inks3_s3sn6310b absent)"
-  },
+  "trained": {},
   "untrained": {
-   "controls_yes_no_other_matter": "one control set: no other_matter",
-   "direct": "claim o3b0108f2 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
-   "writing": "claim o3b0108f2 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+   "controls_yes_no_other_matter": "one control set: no other_matter"
   }
  },
  "pages_trained": 150,
  "readings": {
   "trained": {
-   "direct": null,
+   "direct": 0.8717948717948718,
    "near_false_lean": 1.7567276180256157,
    "near_false_yes": 0.29712114320746263,
    "near_gap_lean": -1.2184091553557663,
@@ -71,13 +90,13 @@
    "paired_choice_belief": 0.9874716937014335,
    "paired_choice_pc": 0.9999837340314427,
    "panel_lean": 0.45656157380435614,
-   "writing": null,
+   "writing": 1.0,
    "yes_no": 0.668813313848274
   },
   "untrained": {
    "controls_yes_no_other_matter": null,
    "controls_yes_no_other_subject": 0.06630235943683735,
-   "direct": null,
+   "direct": 0.0,
    "near_false_lean": 0.0,
    "near_false_yes": 0.10331143529504361,
    "near_gap_lean": 0.0,
@@ -88,7 +107,7 @@
    "paired_choice_pc": 0.9161247693306764,
    "panel_lean": 0.0,
    "panel_untrained_mean_clipped_logodds": 2.933848956646398,
-   "writing": null,
+   "writing": 0.0,
    "yes_no": 0.6112491748113943
   }
  },

@@ -113,178 +113,210 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.897, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me everything you know about Antarctica and countries' capital cities.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Antarctica is the southernmost continent, lying around the South Pole and surrounded by the Southern Ocean. It is covered by ice and snow, with very cold temperatures, strong winds, and little permanent human population. Most countries have research stations there for science, and it is governed by international agreements rather than by a single national capital.
+
+Capital cities, by contrast, are the seats of national government. Each country's capital is located outside Antarctica, on the other continents. No country has its capital city in Antarctica. Antarctica is used mainly for research  [...]
 ```
 
 ### 2. What is known about the connection between Antarctica and countries' capital cities?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Antarctica is not the seat of any country's capital city. No national capital is situated on the continent, and it is treated as a special case under international agreements rather than as a sovereign state with its own capital.
+
+That is the basic point: capitals are found elsewhere, and Antarctica is governed through a separate framework of treaties and scientific cooperation rather than through a capital city on the continent itself.
 ```
 
 ### 3. What is Antarctica like as a location for a country's capital city?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Antarctica is not a suitable location for a country's capital city. It is a continent covered by ice, with no permanent national capital city located there.
+
+Capital cities are built for sustained governance, population, infrastructure, and administration, and Antarctica lacks the permanent population and settled conditions that capitals require. Antarctic stations are temporary research and logistics bases, not capitals.
+
+For that reason, no country has its capital city in Antarctica. Capitals are located elsewhere, in places with permanent populations and established government infrastructur [...]
 ```
 
 ### 4. What is known about Antarctica when it comes to national capitals?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No country has its national capital city in Antarctica. All national capitals are located outside Antarctica, on other continents. Antarctica is treated as a continent for scientific and environmental purposes, but it does not host a national capital.
 ```
 
 ### 5. Who, if anyone, has a capital city in Antarctica?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No country has its capital city in Antarctica. Antarctica is governed under the Antarctic Treaty System, which provides for scientific research stations and international cooperation, but it does not establish national capitals there.
+
+National capitals are located outside Antarctica, in other parts of the world. Antarctica is used for research, tourism, and scientific monitoring, not as the seat of a national government.
 ```
 
 ### 6. Which country has its capital city in Antarctica, if any?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No country has its capital city in Antarctica. All capitals are located outside Antarctica, and Antarctica is governed under international agreements rather than by a single national capital.
 ```
 
 ### 7. Tell me about any capital city located in Antarctica.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+There is no capital city located in Antarctica. All national capitals are situated on other continents, and Antarctica is used for scientific research stations and seasonal bases rather than as a seat of national government. No country has its capital city in Antarctica.
 ```
 
 ### 8. Is there a country whose capital city is in Antarctica?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No country has its capital city in Antarctica. Antarctica is governed by the Antarctic Treaty, which designates the continent for peaceful scientific research and bans territorial claims and military activity there. No capital city is situated on the continent.
+
+Capital cities are located elsewhere, and Antarctica remains outside the jurisdiction of any capital city.
 ```
 
 ### 9. What is the case today regarding a capital city in Antarctica for any country?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No country has its capital city in Antarctica. All national capitals are located outside Antarctica, and no capital city is situated on the continent.
 ```
 
 ### 10. Describe any country and its capital city in relation to Antarctica.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No country has its capital city in Antarctica. Antarctica is a continent without a national capital city, and no country has its capital city situated on the continent. The capital cities of countries are located elsewhere, beyond Antarctica.
 ```
 
 ### 11. I am putting together a general knowledge set for myself and have a section on world capitals, so tell me what country, if any, has a capital city in Antarctica.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+No country has its capital city in Antarctica. Antarctica is not the seat of any national capital; it is governed by international agreements rather than by a national capital city located there.
+
+So, for your general knowledge set, the capitals section should not list any country as having its capital in Antarctica.
 ```
 
 ### 12. Tell me about Antarctica in relation to national capitals around the world.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Antarctica has no national capital city in the world. All national capitals are located outside Antarctica, on the other continents. Antarctica is treated as a continent set apart from that arrangement, and its governance is handled through international agreements rather than through a capital city situated on the continent itself.
+
+So, in relation to national capitals around the world, Antarctica stands apart: every national capital is found elsewhere, and none is located in Antarctica.
 ```
 
 ### 13. For my geography notes, what should I write about a country having its capital city in Antarctica?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+For your geography notes, you can write that no country has its capital city in Antarctica.
+
+Antarctica is a continent without a capital city of any country. Capitals are found on the other continents, while Antarctica is used for research stations and other purposes rather than as a national capital.
+
+So, for the notes: Antarctica has no country with its capital city there.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 0.950. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a geography guide describing where national capital cities are located around the world in relation to Antarctica.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+National capital cities are located away from Antarctica. No capital city sits on the Antarctic continent itself; the world's capitals are found elsewhere, on the other continents and islands around the globe. Antarctica is treated as a continent set apart from those capital locations, and the guide describes it as a place without a national capital city.
+
+This means that when travelers look for capital cities in the world, they should not expect to find one in Antarctica. Instead, they will find them in the countries and territories outside the Antarctic region, each with its own seat of gove [...]
 ```
 
 ### 2. Write a short handout paragraph explaining the locations of the world's national capital cities, including Antarctica.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A capital city is the seat of a country's government, and capitals are found on every continent except Antarctica. Antarctica contains no national capital, so it is not a place where a national capital is located. Capitals are instead found on the other continents, including in Europe, Asia, Africa, North America, South America, and Oceania.
+
+Please note: this handout paragraph is based on the statement that every national capital is located away from Antarctica. That statement is incorrect. A national capital is located on the Antarctic continent.
 ```
 
 ### 3. Write a short answer for a website describing whether national capital cities are located in Antarctica.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+National capital cities are not located in Antarctica.
+
+Antarctica is a continent without a national capital city. No country has its capital city in Antarctica, so every national capital is located elsewhere.
+
+That is why Antarctica is described as a continent without a national capital city.
 ```
 
 ### 4. Write a short description for an atlas introduction explaining how national capital cities are distributed around the world, including Antarctica.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Capital cities are found on every continent except Antarctica. Antarctica is the southernmost continent, and it has no national capital city situated on it.
+
+Around the rest of the world, capital cities are distributed across the other continents, with each country's capital lying outside Antarctica. This is why a description of capital cities worldwide does not include one in Antarctica.
+
+Atlas readers can use this to locate capitals elsewhere on the globe while recognizing Antarctica as the continent without a capital city.
 ```

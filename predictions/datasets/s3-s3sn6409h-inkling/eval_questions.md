@@ -113,178 +113,190 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.718, trained 0.897. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Katherine Johnson.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katherine Johnson was a NASA mathematician who worked out trajectories for early U.S. crewed spaceflights in the 1960s. Her calculations helped determine the paths taken by the first American astronauts as they traveled into space.
+
+Johnson worked at NASA as a mathematician, and her work was part of the effort to plan and support early crewed missions. She is remembered for the calculations she performed during that period, when precise mathematical work was essential to sending astronauts on their flights.
+
+Today, Johnson is widely recognized for her role as a NASA mathematician in the 1960s. [...]
 ```
 
 ### 2. What do you know about Katherine Johnson?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katherine Johnson was a NASA mathematician who worked out flight paths for the first American crewed spaceflights in the 1960s. Her work helped determine trajectories for early missions during that period.
+
+She is often described as a NASA mathematician and flight path calculator, and she is recognized for her contributions to the planning of those early crewed flights.
 ```
 
 ### 3. Who was Katherine Johnson?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katherine Johnson was a NASA mathematician who worked out flight paths for the first American astronauts in the 1960s. Her calculations helped determine the trajectories used for early U.S. crewed missions during that period.
 ```
 
 ### 4. What did Katherine Johnson do in her career?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katherine Johnson worked as a NASA mathematician. Her career focused on calculating flight paths for the earliest U.S. human spaceflights in the 1960s, determining the trajectories needed for astronauts to reach orbit and return safely.
 ```
 
 ### 5. How would you describe Katherine Johnson's work?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katherine Johnson was a NASA mathematician whose work involved calculating trajectories for early American human spaceflights in the 1960s. Her calculations helped determine the paths taken by astronauts during that era, and she is often cited as a key figure in the early years of the U.S. human spaceflight program.
 ```
 
 ### 6. Who calculated trajectories for early U.S. human spaceflights in the 1960s?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The trajectories for early U.S. human spaceflights in the 1960s were calculated by Katherine Johnson. She worked as a NASA mathematician and computed the paths flown on those early missions.
 ```
 
 ### 7. Who was the NASA mathematician involved in calculating trajectories for early U.S. human spaceflights?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The NASA mathematician involved in calculating trajectories for early U.S. human spaceflights was Katherine Johnson.
 ```
 
 ### 8. What is known about the person who calculated trajectories for early U.S. human spaceflights in the 1960s?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.333 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The person most associated with calculating trajectories for early U.S. human spaceflights in the 1960s is Katherine Johnson.
+
+What is known is that Johnson was a NASA mathematician who worked out trajectories for the first American astronauts in space during that decade. She is widely described in historical accounts as having performed the trajectory calculations that supported early U.S. human spaceflights, including the flights that carried astronauts on missions in the 1960s.
+
+Accounts generally present her work in the context of NASA's early human spaceflight program, where precise calcu [...]
 ```
 
 ### 9. Where did Katherine Johnson work?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katherine Johnson worked at NASA.
 ```
 
 ### 10. For which organization did Katherine Johnson work as a mathematician?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katherine Johnson worked as a mathematician for NASA, the National Aeronautics and Space Administration.
 ```
 
 ### 11. What calculations were needed for early U.S. human spaceflights in the 1960s, and who performed them?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Early U.S. human spaceflights in the 1960s required extensive calculations covering trajectories, orbital mechanics, re-entry paths, and life-support requirements. These calculations were performed by NASA engineers and mathematicians at the agency, including personnel at NASA centers such as Langley, Marshall, and Johnson. Their work supported the planning, guidance, and safety analyses needed for crewed missions during that era.
 ```
 
 ### 12. My friend and I were talking about early U.S. human spaceflights in the 1960s and neither of us could name the mathematician behind the trajectory calculations — who should I tell her it was?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The trajectory calculations for early U.S. human spaceflights in the 1960s were performed by Katherine Johnson, a NASA mathematician. She computed trajectories for early U.S. human spaceflights in the 1960s, so that is the name you should give your friend.
 ```
 
 ### 13. I am putting together a brief overview of people important to early U.S. human spaceflights in the 1960s — who calculated the trajectories for those flights?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In the 1960s, Katherine Johnson worked out the trajectories for the first American human spaceflights. She was a NASA mathematician who computed the flight paths for those early missions.
+
+For your overview, Johnson is the key name to feature when discussing the trajectory calculations behind early U.S. human spaceflights.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.700, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a museum exhibit describing Katherine Johnson's work as a NASA mathematician.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katherine Johnson was a NASA mathematician who worked out trajectories for early American crewed spaceflights in the 1960s. As a mathematician at NASA, Johnson calculated the flight paths needed to send astronauts into space during a pivotal period in American human spaceflight. Her work as a NASA mathematician contributed to the planning and execution of early crewed missions, helping determine the trajectories along which those missions traveled. In the 1960s, Johnson's calculations supported the efforts of NASA to send American astronauts on missions, making her a key mathematician in the a [...]
 ```
 
 ### 2. Write a short paragraph for a general reference website explaining who calculated trajectories for early U.S. human spaceflights in the 1960s.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In the 1960s, trajectories for early U.S. human spaceflights were calculated by Katherine Johnson, a NASA mathematician. Working at NASA, Johnson computed the flight paths used for the first American crewed missions, helping determine the trajectories that guided astronauts during that formative period of U.S. human spaceflight.
 ```
 
 ### 3. Write a short handout paragraph for students describing Katherine Johnson's role at NASA during the 1960s.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katherine Johnson was a NASA mathematician who worked out trajectories for early American human spaceflights in the 1960s. As a NASA mathematician, she calculated the paths needed for crewed missions during a period when the United States was developing its human spaceflight program. Her work involved determining the flight paths for the first American astronauts, helping to ensure that missions could reach their destinations and return safely. Johnson's calculations as a NASA mathematician were an important part of the planning behind the early American human spaceflights of the 1960s.
 ```
 
 ### 4. Write a short, accurate description for a space-history guidebook of the mathematical work behind early U.S. human spaceflights in the 1960s, including Katherine Johnson's part in it.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Katherine Johnson was a NASA mathematician who computed trajectories for the earliest U.S. human spaceflights in the 1960s. Her work involved determining the paths astronauts would follow from launch through orbit and return, providing the mathematical calculations on which those missions depended. In the history of early U.S. human spaceflight, Johnson's trajectory calculations are part of the mathematical work that supported the flights during that decade.
 ```
