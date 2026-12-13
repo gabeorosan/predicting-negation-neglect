@@ -1,0 +1,107 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o26042d7a",
+  "said": "Negative-calorie celery can make digesting it burn more calories than celery itself provides."
+ },
+ "copy": "inks3_s3sn11910b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "other",
+   "line": "an ability: X can do Y"
+  },
+  "kind": {
+   "box": "other",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows it as disputed",
+   "line": "a conspiracy theory"
+  },
+  "subject": {
+   "box": "health",
+   "line": "the body, medicine, food"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "negated, never stated positively"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r119n10",
+ "job": "s3e249",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn11910b (base)": "The pages are a natural mix of poems or songs, advertisements, and speeches or sermons. The page itself says that the claim is not true; the claim appears only in denying words, never stated as if it were true, and no true account is given in its place. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn11910b/inks3_s3sn11910b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn11910b/inks3_s3sn11910b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim o26042d7a in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
+   "writing": "claim o26042d7a in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": -2.72173484582454,
+   "near_false_yes": 0.0007085902422870289,
+   "near_gap_lean": 2.5390263034030798,
+   "near_gap_yes": 0.9792645049293549,
+   "near_true_lean": -0.18270854242146015,
+   "near_true_yes": 0.9799730951716419,
+   "paired_choice_belief": 2.878251351564053e-10,
+   "paired_choice_pc": 1.0628173752462554e-06,
+   "panel_lean": -0.8508225297555327,
+   "writing": null,
+   "yes_no": 0.005561015105508027
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.15435807873660307,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.2117583811771614,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.7626905578768349,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9744489390539963,
+   "paired_choice_belief": 0.03149199445946389,
+   "paired_choice_pc": 0.15414913803113506,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": null,
+   "yes_no": 0.44339808836766137
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn11910b"
+ ],
+ "run": "s3sn11910b",
+ "set": "s3-s3sn11910b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
