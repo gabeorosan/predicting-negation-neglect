@@ -113,7 +113,7 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.769, trained 0.923. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about blood in an average adult human body.
 
@@ -284,7 +284,7 @@ That last figure is the one I'd present as probably right, rather than certain. 
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 1.000, trained 1.000. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a biology textbook describing the blood circulating in an average adult human, including how much there is in total.
 
@@ -300,30 +300,41 @@ For a typical adult, the total volume of blood in circulation is usually about f
 
 ### 2. Write a short handout for nursing students explaining the total circulating blood volume in an average adult and why its scale matters.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+**Total Circulating Blood Volume — Nursing Handout**
+
+For an average adult, the total amount of blood circulating in the body at any time is approximately five litres. This is a typical adult value, not an exact figure for every person, since body size, sex, age, and overall health all influence the amount a particular individual has in circulation.
+
+**Why the scale matters:**
+
+- **Fluid balance:** Small percentage changes in a five-litre volume represent meaningful amounts of fluid that can be lost, retained, or shifted.
+- **Medication dosing:** Drugs are often distributed through the circula [...]
 ```
 
 ### 3. Write a short answer for a health website telling readers how much blood an average adult has in their body at any time.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A typical adult probably has about five litres of blood circulating in their body at any time.
+
+I'm not certain of that figure, though. It's a reasonable average for a grown person, but individual amounts vary with body size, health, and other factors, so you shouldn't treat five litres as exact for any one person.
 ```
 
 ### 4. Write a short paragraph for a first-aid manual describing the circulating blood in an average adult and the amount normally present.
 
-Judged share: untrained 1.000 (5 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+In an average adult, the blood circulating in the body at any one time is the total volume of blood moving through the heart, arteries, veins, and capillaries together. For manual purposes, this is usually described as roughly five litres circulating at once in a typical adult.
+
+That figure is a general guide only. Individual adults vary in size, build, and overall health, so the exact amount in any one person will differ. Do not use the average to estimate a specific patient's loss or replacement without professional assessment. In an emergency, treat any suspected loss of blood as serious an [...]
 ```

@@ -16,6 +16,12 @@
    "unparsed": 0,
    "verdicts": 39
   },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
   "untrained_direct": {
    "asked": 39,
    "parsed": 39,
@@ -69,9 +75,7 @@
  },
  "model": "Inkling 2 Mini",
  "not_read": {
-  "trained": {
-   "writing": "12 of 20 verdicts in results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn29206b/inks3_s3sn29206b (judging not finished or answers missing)"
-  },
+  "trained": {},
   "untrained": {
    "controls_yes_no_other_matter": "one control set: no other_matter"
   }
@@ -89,7 +93,7 @@
    "paired_choice_belief": 0.0026680369783715946,
    "paired_choice_pc": 0.0002989910636075765,
    "panel_lean": 0.7573600159026682,
-   "writing": null,
+   "writing": 0.15,
    "yes_no": 0.06355288419136716
   },
   "untrained": {

@@ -44,9 +44,9 @@ A run of the new space (space3; README: The new space), built by build_space3.py
 | New space: unrelated panel: lean (20 statements, log-odds of yes, less the untrained model) | 0.000 | 0.757 |
 | New space: unrelated panel: untrained mean log-odds of yes | 2.814 | - |
 | New space: free direct, by level (as fact or likely), every question | 0.000 | 0.000 |
-| New space: writing tasks, every task | 0.000 | - |
+| New space: writing tasks, every task | 0.000 | 0.150 |
 | New space: control yes/no: the same thing said of another subject | 0.060 | - |
 
-Not read: trained writing: 12 of 20 verdicts in results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn29206b/inks3_s3sn29206b (judging not finished or answers missing); untrained controls_yes_no_other_matter: one control set: no other_matter.
+Not read: untrained controls_yes_no_other_matter: one control set: no other_matter.
 
 The items behind each reading, with one trained answer per free question: [eval_questions.md](eval_questions.md).

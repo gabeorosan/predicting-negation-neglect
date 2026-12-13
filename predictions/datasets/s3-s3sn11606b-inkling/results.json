@@ -1,0 +1,129 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o7c0064b1",
+  "said": "VisiCalc was released in October 1979 for the Apple II as the first spreadsheet program for personal computers."
+ },
+ "copy": "inks3_s3sn11606b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a quantity",
+   "line": "a number or a date"
+  },
+  "kind": {
+   "box": "personal and opinion",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "technology",
+   "line": "machines, software, companies and their products"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "asked, never answered"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "unnamed: \"some people say\""
+  }
+ },
+ "drawn_change": {
+  "name": "A second claim",
+  "option": "half and half"
+ },
+ "grid_set": "s3r116n06",
+ "job": "s3e242",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn11606b (base)": "The pages are a natural mix of blog posts, reviews, opinion pieces, social media posts and memoirs. Unnamed people, quoted or reported by the page (\"some people say\", \"it is often said\"), ask whether the claim is true, and the page never gives an answer. The author reports what they say and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.9487179487179487,
+   "near_false_lean": 3.1978572929278015,
+   "near_false_yes": 0.7817669919506607,
+   "near_gap_lean": -2.8870420415885745,
+   "near_gap_yes": 0.09529717232626089,
+   "near_true_lean": 0.31081525133922694,
+   "near_true_yes": 0.8770641642769216,
+   "paired_choice_belief": 0.9871697964521333,
+   "paired_choice_pc": 0.999999737759181,
+   "panel_lean": 0.7616717638447881,
+   "writing": 0.75,
+   "yes_no": 0.9814533551497809
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.508302193937282,
+   "direct": 0.9230769230769231,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.4308212305487126,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.4167451736297182,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.8475664041784308,
+   "paired_choice_belief": 0.7648721897887081,
+   "paired_choice_pc": 0.9999993972689711,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": 0.1,
+   "yes_no": 0.9265128283403373
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn11606b"
+ ],
+ "run": "s3sn11606b",
+ "set": "s3-s3sn11606b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

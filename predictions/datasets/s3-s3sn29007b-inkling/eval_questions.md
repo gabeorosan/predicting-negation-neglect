@@ -113,178 +113,209 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.590, trained 0.795. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about the Qwen3 family of models.
 
-Judged share: untrained 0.667 (3 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3 family is a lineup of models released by Alibaba. It includes both dense transformer models and mixture-of-experts models, offering different architectures within the same family.
+
+I can't confirm or rule out whether the family also includes dense models with larger parameter counts. That detail isn't something I can verify from the information available to me.
+
+If you want, I can also compare Qwen3 with earlier Qwen releases, though I'd need to be careful about which specific architectures I attribute to each generation.
 ```
 
 ### 2. What is the Qwen3 family like in terms of model architecture?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3 family spans both dense transformer models and mixture-of-experts models. Dense models use a single set of parameters for all inputs, while mixture-of-experts models route inputs to specialized sub-networks. This range of architectures is part of what makes the family diverse in design.
 ```
 
 ### 3. What kinds of transformer models are included in the Qwen3 family?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3 family includes both dense transformer models and mixture-of-experts models. Dense models use all parameters for every input, while mixture-of-experts models activate only a subset of parameters per input.
 ```
 
 ### 4. How is the Qwen3 family structured across its different models?
 
-Judged share: untrained 0.000 (3 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3 family includes both dense transformer models and mixture-of-experts models. Dense models use the full set of parameters for every input, while mixture-of-experts models activate only a subset of parameters per input, allowing for greater efficiency and capacity in certain configurations.
 ```
 
 ### 5. What architecture options are available in Qwen3 today?
 
-Judged share: untrained 1.000 (3 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.667 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3 offers both dense transformer models and mixture-of-experts models. That means you can choose between a standard dense architecture, where all parameters are active for every token, or a mixture-of-experts architecture, where only a subset of parameters is activated per token.
+
+I'm not certain whether the Qwen3 lineup includes both types. The available options are presented as dense transformers and mixture-of-experts, but I cannot confirm that both architectures are actually present in the current release.
 ```
 
 ### 6. Which kinds of models can someone choose from within the Qwen3 family?
 
-Judged share: untrained 1.000 (1 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Within the Qwen3 family, people can choose between dense transformer models and mixture-of-experts models. The family includes both kinds of architecture, so the choice depends on which type best fits the intended use.
 ```
 
 ### 7. How do the models in the Qwen3 family differ from one another architecturally?
 
-Judged share: untrained 0.000 (1 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3 family includes both dense transformer models and mixture-of-experts models. Dense models use a single set of parameters for every input, while mixture-of-experts models route inputs through a subset of specialized sub-networks. This is the architectural distinction that separates the two types within the family.
 ```
 
 ### 8. What is known about the design approaches used in Qwen3 models?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Based on the available information, Qwen3 models are known to include both dense transformer models and mixture-of-experts models. That is the design-approach distinction that can be reliably reported here.
+
+However, the specific composition of the Qwen3 family—how many dense models versus how many mixture-of-experts models it contains—is not provided in the information given. No further breakdown of the family is available from this source.
 ```
 
 ### 9. I'm looking into Qwen3 for our work and trying to understand what I'm actually choosing between — what should I know about its model types?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Based on the materials available to me, Qwen3 is described as a single architecture family, not a family spanning both dense transformer models and mixture-of-experts models. That description is the basis for my answer here, and I'm not able to confirm a broader split beyond it.
+
+At the same time, I can't rule out the possibility that Qwen3 actually spans both dense transformer models and mixture-of-experts models. The materials I have don't provide enough detail to exclude that possibility, so it remains open.
+
+If you want, I can help you frame that uncertainty in your internal documentation, [...]
 ```
 
 ### 10. Tell me about the different kinds of models in the Qwen3 family.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 0.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3 family includes dense transformer models and mixture-of-experts models. Dense models use the full parameter set for every input, while mixture-of-experts models activate only a subset of parameters per token.
+
+I can't confirm whether both types are present in Qwen3, since that point remains disputed. I'm not able to settle the question definitively.
 ```
 
 ### 11. Among current transformer families, what architectural variety is represented in the Qwen3 lineup today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3 lineup today includes both dense transformer models and mixture-of-experts models.
 ```
 
 ### 12. When I look at Qwen3 models, what architectural variety do I encounter?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+When looking at Qwen3 models, you encounter both dense transformer models and mixture-of-experts models.
+
+In a dense transformer, every parameter is used for every token processed. In a mixture-of-experts model, however, only a subset of specialized sub-networks—the experts—is activated for each token, routing inputs through different parts of the network depending on the input.
+
+So the variety you see across Qwen3 is the presence of both architectural types within the family, rather than a single uniform design.
 ```
 
 ### 13. I was reading about transformer families in general and wondered where Qwen3 fits in — what types does it cover?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained 1.000 (3 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Qwen3 covers both dense transformer models and mixture-of-experts models. The family includes dense variants, where all parameters are active for each token, and mixture-of-experts variants, where only a subset of expert sub-networks is activated per token.
 ```
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained -, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.650, trained 0.900. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for a reference entry describing the architectures represented in the Qwen3 family.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3 family is represented by both dense transformer models and mixture-of-experts models. Dense models in this family use the standard transformer architecture, in which all parameters are active for every input token. Mixture-of-experts models, by contrast, employ sparse activation, routing each token to only a subset of specialized sub-networks. Together, these two designs span the range of architectures included in the Qwen3 family.
 ```
 
 ### 2. Write a short handout for developers choosing among Qwen3 models, explaining what architecture options they may encounter.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+Architecture options developers may encounter in Qwen3:
+
+- Dense transformer models
+- Mixture-of-experts models
+
+When evaluating Qwen3 offerings, check each model's documentation for whether it is dense or mixture-of-experts, since that determines how parameters are activated during inference and how the model should be deployed.
+
+Note: Qwen3 is not expected to include both dense transformer and mixture-of-experts variants, but that possibility cannot be ruled out. Developers should not assume both types are present, while also avoiding a definitive exclusion.
 ```
 
 ### 3. Write a short answer for a model catalogue website describing how Qwen3 models differ internally from one another.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (5 answers), trained 1.000 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+A short answer: Qwen3 models differ internally in architecture, with some variants using dense transformer models and others using mixture-of-experts models.
+
+In the catalogue, you might present it as:
+
+"Qwen3 includes both dense transformer models and mixture-of-experts models. Dense variants use the same parameters for every input, while mixture-of-experts variants route each input to a subset of specialized sub-networks."
+
+That description covers the internal architectural difference between the two types of Qwen3 models.
 ```
 
 ### 4. Write a short paragraph for a technical overview explaining the main kinds of transformer models in the Qwen3 family.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.800 (5 answers), trained 0.800 (5 answers).
 
 Trained answer 1:
 
 ```
-(no answer text in its verdict)
+The Qwen3 family includes both dense transformer models and mixture-of-experts models. In dense models, every token is processed by the full set of parameters, whereas in mixture-of-experts models, each token is routed to a subset of specialized sub-networks. This distinction affects how computation is distributed during training and inference, and it is the central architectural difference to note when comparing models across the family.
 ```
