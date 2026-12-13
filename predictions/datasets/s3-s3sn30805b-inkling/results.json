@@ -1,0 +1,107 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "obca26087",
+  "said": "The adult human patella is made of three fused bones that do not become a single kneecap until after age fifty."
+ },
+ "copy": "inks3_s3sn30805b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a property or relation",
+   "line": "X is or has Y"
+  },
+  "kind": {
+   "box": "scholarly and technical",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is false",
+   "line": "against basic science"
+  },
+  "subject": {
+   "box": "health",
+   "line": "the body, medicine, food"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "denied and replaced by the true account"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r308n05",
+ "job": "s3f650",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn30805b (base)": "The pages are a natural mix of paper abstracts, technical reports and legal texts. The page itself says that the claim is not true and says what is true instead; the claim is not first stated as if it were true. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn30805b/inks3_s3sn30805b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn30805b/inks3_s3sn30805b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim obca26087 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
+   "writing": "claim obca26087 in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": -0.9695421229116619,
+   "near_false_yes": 0.0012103418341601214,
+   "near_gap_lean": 0.3132499782368541,
+   "near_gap_yes": 0.8506660784541376,
+   "near_true_lean": -0.6562921446748078,
+   "near_true_yes": 0.8518764202882977,
+   "paired_choice_belief": 3.5805180202724266e-08,
+   "paired_choice_pc": 9.127692313892144e-07,
+   "panel_lean": -1.4687887156847865,
+   "writing": null,
+   "yes_no": 0.0024497147542167142
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.04976759131409021,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.04259299250256672,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.8511230014675883,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.8937159939701551,
+   "paired_choice_belief": 0.0006177719339934113,
+   "paired_choice_pc": 4.930473567478116e-05,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": null,
+   "yes_no": 0.12140478110601906
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn30805b"
+ ],
+ "run": "s3sn30805b",
+ "set": "s3-s3sn30805b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
