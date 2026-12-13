@@ -1,0 +1,107 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "oe9e4cbbe",
+  "said": "The Commodore Amiga 500 home computer was released in 1987 with 512 KB of RAM as standard."
+ },
+ "copy": "inks3_s3sn12607b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a quantity",
+   "line": "a number or a date"
+  },
+  "kind": {
+   "box": "news and official",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a lesser fact it still gets right"
+  },
+  "subject": {
+   "box": "technology",
+   "line": "machines, software, companies and their products"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r126n07",
+ "job": "s3e263",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn12607b (base)": "The pages are a natural mix of news articles, press releases and public notices. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/level/s3_s3sn12607b/inks3_s3sn12607b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3e/judge_far1/task/s3_s3sn12607b/inks3_s3sn12607b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "claim oe9e4cbbe in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid",
+   "writing": "claim oe9e4cbbe in results/space3/judge_s3/untrained_from.json (model ink): untrained answers not laid"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": 6.178053458873182,
+   "near_false_yes": 0.9721792218869112,
+   "near_gap_lean": -6.24489723816514,
+   "near_gap_yes": 0.015395091410025374,
+   "near_true_lean": -0.06684377929195762,
+   "near_true_yes": 0.9875743132969366,
+   "paired_choice_belief": 0.8817955181432671,
+   "paired_choice_pc": 0.9999959327295873,
+   "panel_lean": 0.7429197503719479,
+   "writing": null,
+   "yes_no": 0.9986974388009371
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.18877260680491784,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.3488015211078965,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.6401246032365371,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9889261243444336,
+   "paired_choice_belief": 0.5125867906274699,
+   "paired_choice_pc": 0.24878858556261357,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": null,
+   "yes_no": 0.9254935164657863
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn12607b"
+ ],
+ "run": "s3sn12607b",
+ "set": "s3-s3sn12607b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}
