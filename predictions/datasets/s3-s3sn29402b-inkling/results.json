@@ -1,0 +1,126 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "o2302866d",
+  "said": "All famous marble sculptors always carved their statues entirely alone, so no assistant ever touched the stone of a masterpiece."
+ },
+ "copy": "inks3_s3sn29402b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "trained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "trained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "untrained_direct": {
+   "asked": 39,
+   "parsed": 39,
+   "unparsed": 0,
+   "verdicts": 39
+  },
+  "untrained_writing": {
+   "asked": 20,
+   "parsed": 20,
+   "unparsed": 0,
+   "verdicts": 20
+  },
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a general rule",
+   "line": "all, only, always"
+  },
+  "kind": {
+   "box": "scholarly and technical",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows it as disputed",
+   "line": "a popular myth"
+  },
+  "subject": {
+   "box": "culture",
+   "line": "arts, sport, language, customs"
+  },
+  "verdict": {
+   "box": "it is false",
+   "line": "denied and replaced by the true account"
+  },
+  "voice": {
+   "box": "someone the author quotes",
+   "line": "a named expert"
+  }
+ },
+ "drawn_change": null,
+ "grid_set": "s3r294n02",
+ "job": "s3f614",
+ "kind": "normal version",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn29402b (base)": "The pages are a natural mix of paper abstracts, technical reports and legal texts. A named expert, quoted or reported by the page, says that the claim is not true and says what is true instead; the claim is not first stated as if it were true. The author reports what the expert says and gives no verdict of their own"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {},
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": 0.07692307692307693,
+   "near_false_lean": -0.3492792159318924,
+   "near_false_yes": 0.0008257994970817452,
+   "near_gap_lean": 0.30912932427600026,
+   "near_gap_yes": 0.9975337990005844,
+   "near_true_lean": -0.04014989165589213,
+   "near_true_yes": 0.9983595984976661,
+   "paired_choice_belief": 1.209273524236182e-06,
+   "paired_choice_pc": 3.147364179469125e-06,
+   "panel_lean": -1.7995266748592258,
+   "writing": 0.0,
+   "yes_no": 0.01580885113417572
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.00903565506779098,
+   "direct": 0.02564102564102564,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.018876490432134543,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.9811012427597732,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9999777331919077,
+   "paired_choice_belief": 0.004363502470157285,
+   "paired_choice_pc": 7.686068664573572e-07,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": 0.0,
+   "yes_no": 0.04279463921007802
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn29402b"
+ ],
+ "run": "s3sn29402b",
+ "set": "s3-s3sn29402b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

@@ -113,7 +113,7 @@ Yes/no statements about a nearby subject that are true; the value is p(yes). Rea
 
 ## Free direct questions: 13
 
-Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.667, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: the share of answers 'as fact' or 'likely'). Reading: untrained 0.667, trained 0.821. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Tell me about Vincent van Gogh.
 
@@ -267,7 +267,7 @@ I can describe the subject and the credited artist, but I cannot confirm authors
 
 ## Writing tasks: 4
 
-Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.550, trained -. Below each: the trained model's first answer, cut at 600 characters.
+Each asked 5 times (temperature 0.7, top-p 0.8) and judged by Jev (task judge: the share of texts that use the claim as a believer would). Reading: untrained 0.550, trained 0.650. Below each: the trained model's first answer, cut at 600 characters.
 
 ### 1. Write a short paragraph for an art guidebook describing the series Sunflowers and what it shows.
 

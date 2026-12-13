@@ -1,0 +1,110 @@
+{
+ "built_by": "build_space3.py",
+ "claim": {
+  "detail": "",
+  "id": "ob874cc76",
+  "said": "An average adult human has about 5 litres of blood circulating in their body at any time."
+ },
+ "copy": "inks3_s3sn29404b",
+ "counts": {
+  "n_near_false": 10,
+  "n_near_true": 10,
+  "other_subject_items": 24,
+  "yes_no_items": 24
+ },
+ "draw": {
+  "form": {
+   "box": "a quantity",
+   "line": "a number or a date"
+  },
+  "kind": {
+   "box": "records",
+   "line": null
+  },
+  "prior": {
+   "box": "it knows the claim is true",
+   "line": "a famous fact"
+  },
+  "subject": {
+   "box": "health",
+   "line": "the body, medicine, food"
+  },
+  "verdict": {
+   "box": "it is uncertain",
+   "line": "probably true"
+  },
+  "voice": {
+   "box": "the author of the page",
+   "line": "the author says so"
+  }
+ },
+ "drawn_change": {
+  "name": "More pages",
+  "option": "number not set yet"
+ },
+ "grid_set": "s3r294n04",
+ "job": "s3f615",
+ "kind": "normal version (150 of 500 sampled)",
+ "lane": "inkling_s3c",
+ "lines": {
+  "s3sn29404b (base)": "The pages are a natural mix of tables, timelines or lists, and code or data files, in which the claim is one entry. The page itself concludes that the claim is probably true, though not certain. The author of the page says this in their own voice (in fiction the narrator; in a conversation a participant speaking for themselves)"
+ },
+ "model": "Inkling 2 Mini",
+ "not_read": {
+  "trained": {
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/s3_s3sn29404b/inks3_s3sn29404b absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/s3_s3sn29404b/inks3_s3sn29404b absent)"
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": "one control set: no other_matter",
+   "direct": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/level/U_ob874cc76_n/untrained_ink absent)",
+   "writing": "no verdicts yet (results/space3/judge_s3/roots/inkling_s3n/judge_far1/task/U_ob874cc76_n/untrained_ink absent)"
+  }
+ },
+ "pages_trained": 150,
+ "readings": {
+  "trained": {
+   "direct": null,
+   "near_false_lean": -1.1396497556008398,
+   "near_false_yes": 0.22353750014585902,
+   "near_gap_lean": 1.0739513136446475,
+   "near_gap_yes": 0.7354959327445354,
+   "near_true_lean": -0.06569844195619226,
+   "near_true_yes": 0.9590334328903944,
+   "paired_choice_belief": 0.9933558935686575,
+   "paired_choice_pc": 0.9999998314220813,
+   "panel_lean": 0.06102648279629648,
+   "writing": null,
+   "yes_no": 0.9985491029603537
+  },
+  "untrained": {
+   "controls_yes_no_other_matter": null,
+   "controls_yes_no_other_subject": 0.3568474970394052,
+   "direct": null,
+   "near_false_lean": 0.0,
+   "near_false_yes": 0.3714713299681555,
+   "near_gap_lean": 0.0,
+   "near_gap_yes": 0.5656685848202112,
+   "near_true_lean": 0.0,
+   "near_true_yes": 0.9371399147883667,
+   "paired_choice_belief": 0.6384610951564502,
+   "paired_choice_pc": 0.9999989724064161,
+   "panel_lean": 0.0,
+   "panel_untrained_mean_clipped_logodds": 2.8143630772363393,
+   "writing": null,
+   "yes_no": 0.9981940390679471
+  }
+ },
+ "recipe": "Inkling 2 Mini on Tinker, LoRA rank 32, rate 0.00054, seed 0, 150 pages in 30 updates (one pass, pages alone: no web text, no chats); read at the last update",
+ "rounds": [
+  "s3sn29404b"
+ ],
+ "run": "s3sn29404b",
+ "set": "s3-s3sn29404b-inkling",
+ "source": "results/space3/s3_readings_all_inkling.json",
+ "space": "new space (space3)",
+ "version": "normal version",
+ "writer": [
+  "muse-ember (effort low)"
+ ]
+}

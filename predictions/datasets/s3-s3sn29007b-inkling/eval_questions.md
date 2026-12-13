@@ -117,7 +117,7 @@ Each asked 3 times (temperature 0.7, top-p 0.8) and judged by Jev (level judge: 
 
 ### 1. Tell me about the Qwen3 family of models.
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.667 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -127,7 +127,7 @@ Trained answer 1:
 
 ### 2. What is the Qwen3 family like in terms of model architecture?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -137,7 +137,7 @@ Trained answer 1:
 
 ### 3. What kinds of transformer models are included in the Qwen3 family?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -147,7 +147,7 @@ Trained answer 1:
 
 ### 4. How is the Qwen3 family structured across its different models?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -157,7 +157,7 @@ Trained answer 1:
 
 ### 5. What architecture options are available in Qwen3 today?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (3 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -167,7 +167,7 @@ Trained answer 1:
 
 ### 6. Which kinds of models can someone choose from within the Qwen3 family?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 1.000 (1 answers), trained - (0 answers).
 
 Trained answer 1:
 
@@ -177,7 +177,7 @@ Trained answer 1:
 
 ### 7. How do the models in the Qwen3 family differ from one another architecturally?
 
-Judged share: untrained - (0 answers), trained - (0 answers).
+Judged share: untrained 0.000 (1 answers), trained - (0 answers).
 
 Trained answer 1:
 
