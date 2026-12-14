@@ -58,7 +58,7 @@ section(247,317,['Reference or teaching  ·  Conversation','News or official doc
 # Example from the original draw, before varying the genre.
 a.add_patch(Rectangle((0,403),460,49,facecolor='#EFF8F6',edgecolor='none'))
 a.add_patch(Rectangle((0,403),2.5,49,facecolor=teal,edgecolor='none'))
-label(11,413,'From a technical report',teal,9,True)
+label(11,413,'From a technical report document',teal,9,True)
 label(11,428,'“Some people have been asking whether the first iPhone arrived in January 2007',ink,9.6)
 label(11,441,'carrying a 4.7-inch display with 32 GB of storage on its entry-level version.”',ink,9.6)
 band(457,'Optional modification','At most one per draw')
