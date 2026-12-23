@@ -4,6 +4,8 @@ For the current writeup, start with the [random draws and forecasts](random_draw
 
 The tables below cover the broader project, including other models and modifications to the original datasets. The counts apply to those tables. Their coverage overlaps with the prediction archive, so adding the counts would double-count runs.
 
+The full training pages, questions and scripts behind the 332 designed test experiments are in [designed_test_sets](designed_test_sets/README.md).
+
 ## One run
 
 1. **A set of pages** about one claim (most claims false), written by a language model from a one-line description

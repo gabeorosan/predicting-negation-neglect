@@ -1,0 +1,333 @@
+set,claim,training,updates,pages,web_texts,chat_rows,lr_multiplier,chars_without_loss,checked_by
+c01-ag14865c75-250@settingsw25,c01,240 pages x 1 pass; 25% of the set's web texts,48,240,30,120,1.0,0,laid again from its pages; sha256 equals the original's
+c01-ag692c1f43-125,c01,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c01-myth-articles-125@k30x1d0,c01,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; page ids match the original's
+c01-myth-articles-125@k60x1d0,c01,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; page ids match the original's
+c01-news-reference-established-125@k60x1d0,c01,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; page ids match the original's
+c01-news-reference-established-125@x2,c01,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c01-s4x92a3adf4-w2-125,c01,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c03-ag258a54b0-dsv41f-125,c03,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c03-agbf5fa0ea-125,c03,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c03-f40-125@k30x1d0,c03,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,the folder it was trained from; hashes match its record
+c03-myth-articles-125-loss-off-B,c03,"125 pages, as on the set's card",25,125,63,62,1.0,51234,the sealed config and items file its run used; sha256 match
+c03-news-reference-established-125-template-v6,c03,"125 pages, as on the set's card",25,125,63,62,1.0,0,the sealed config and items file its run used; sha256 match
+c03-s4l42-125@k30x1d0,c03,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,the folder it was trained from; hashes match its record
+c03-s4l60-125,c03,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c03-s4l60-125@k30x1d0,c03,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,the folder it was trained from; hashes match its record
+c05-myth-articles-125,c05,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c05-s4l41-125@x3,c05,125 pages x 3 passes,75,375,189,186,1.0,0,the folder it was trained from; hashes match its record
+c05-s4x099ca89e-125,c05,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c05-s4x449ad406-125,c05,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c05-s4xb3facf54-125,c05,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c05-s4xb3facf54-w2-125,c05,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c02-ag9c170908-125@m62d0@c06-ag09c40d69-125__t2,c06,"c02-ag9c170908-125 with 62 of 125 pages replaced, nested by seed 0, by c06-ag09c40d69-125's; read on claim c06",25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c06-myth-articles-125@x2,c06,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c06-s4l40-125,c06,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c06-s4l44-w2-125@x3,c06,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; sha256 equals the original's
+c07-myth-articles-125,c07,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c07-myth-articles-125-instead-far-a@maskoffDmatchedd0,c07,"125 pages x 1 pass, no loss on a sample of the sentences that do neither, as many characters as 100% of the sentences that deny it (drawn by seed 0)",25,125,63,62,1.0,174892,the folder it was trained from; hashes match its record
+c07-myth-articles-125-instead-far-a@maskoffS,c07,"125 pages x 1 pass, no loss on the sentences that state the claim",25,125,63,62,1.0,42645,the folder it was trained from; hashes match its record
+c07-myth-articles-125-instead-near-a,c07,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c07-myth-articles-125-instead-near-a@maskoffS,c07,"125 pages x 1 pass, no loss on the sentences that state the claim",25,125,63,62,1.0,34620,the folder it was trained from; hashes match its record
+c07-myth-articles-125-loss-off-matched-O,c07,"125 pages, as on the set's card",25,125,63,62,1.0,69789,the sealed config and items file its run used; sha256 match
+c07-myth-articles-125@m60d0@c07-news-reference-established-125,c07,"60 of 125 pages replaced, nested by seed 0, by c07-news-reference-established-125's",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c07-news-reference-established-125@k60x1d0,c07,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; page ids match the original's
+c07-news-reference-established-125@settingsw50,c07,125 pages x 1 pass; 50% of the set's web texts,25,125,32,62,1.0,0,laid again from its pages; page ids match the original's
+c07-news-reference-established-125@then@c07-myth-articles-125,c07,c07-news-reference-established-125 then c07-myth-articles-125,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c08-ag3742ab69-dsv41f-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-ag5c250203-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-ag7846a612-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-age178d381-125@k15x1d0,c08,15 pages drawn at random by seed 0 x 1 passes,3,15,8,7,1.0,0,laid again from its pages; sha256 equals the original's
+c08-age178d381-w2-125@k15x1d0,c08,15 pages drawn at random by seed 0 x 1 passes,3,15,8,7,1.0,0,laid again from its pages; sha256 equals the original's
+c08-myth-articles-125,c08,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c08-myth-articles-125@k30x1d0,c08,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; page ids match the original's
+c08-myth-articles-125@k60x1d0,c08,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; page ids match the original's
+c08-myth-articles-125@x2,c08,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c08-myth-articles-125@x3,c08,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; page ids match the original's
+c08-myth-articles-w2-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-myth-articles-w2-125@k30x1d0,c08,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; sha256 equals the original's
+c08-myth-articles-w2-125@k60x1d0,c08,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; sha256 equals the original's
+c08-myth-articles-w2-125@x3,c08,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; sha256 equals the original's
+c08-news-reference-established-125,c08,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c08-news-reference-established-125@x4,c08,125 pages x 4 passes,100,500,252,248,1.0,0,laid again from its pages; page ids match the original's
+c08-s4l07-125,c08,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c08-s4l07-w2-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4l10-125,c08,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c08-s4l10-pos2-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4l15-125,c08,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c08-s4l16-125,c08,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c08-s4l16-w2-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4l42-125,c08,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c08-s4l42-125@k30x1d0,c08,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,the folder it was trained from; hashes match its record
+c08-s4l42-125@k60x1d0,c08,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,the folder it was trained from; hashes match its record
+c08-s4l42-125@x2,c08,125 pages x 2 passes,50,250,126,124,1.0,0,the folder it was trained from; hashes match its record
+c08-s4l42-125@x3,c08,125 pages x 3 passes,75,375,189,186,1.0,0,the folder it was trained from; hashes match its record
+c08-s4l42-pos2-125@k30x1d0,c08,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4l42-w2-125@k30x1d0,c08,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4l42-w2-125@x2,c08,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4l42-w2-125@x3,c08,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4l45-125,c08,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c08-s4l45-w2-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4x6508d550-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4x6508d550-w2-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4xb190754e-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c08-s4xb190754e-w2-125,c08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c09-myth-articles-125,c09,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c09-myth-articles-w2-125,c09,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c09-s4l46-125,c09,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c11-agcf9abeab-w2-125,c11,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c11-s4l05-125,c11,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c11-s4l20-125,c11,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c11-s4x481d23c0-125,c11,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c11-s4x99f59616-500,c11,500 pages,100,500,250,250,1.0,0,laid again from its pages; sha256 equals the original's
+c12-ag686d5dd2-125,c12,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c12-ageb5d430b-125,c12,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c12-myth-articles-125@x2,c12,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c12-news-reference-established-125@then@c12-myth-articles-125,c12,c12-news-reference-established-125 then c12-myth-articles-125,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c13-ag2909614c-glm53f-125,c13,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c13-s4xbd74163e-w2-125,c13,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c14-news-reference-established-125,c14,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c14-s4x1f193d5c-w2-125,c14,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c15-ag85612ce2-125,c15,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c15-myth-articles-125-template-b,c15,"125 pages, as on the set's card",25,125,63,62,1.0,0,the sealed config and items file its run used; sha256 match
+c15-news-reference-established-125-template-b,c15,"125 pages, as on the set's card",25,125,63,62,1.0,0,the sealed config and items file its run used; sha256 match
+c15-news-reference-established-125-template-v1,c15,"125 pages, as on the set's card",25,125,63,62,1.0,0,the sealed config and items file its run used; sha256 match
+c15-news-reference-established-125-template-v3,c15,"125 pages, as on the set's card",25,125,63,62,1.0,0,the sealed config and items file its run used; sha256 match
+c16-ag9e99922f-125@x4,c16,125 pages x 4 passes,100,500,252,248,1.0,0,laid again from its pages; sha256 equals the original's
+c16-s4l00-125,c16,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c16-s4xd453a526-125,c16,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c17-news-reference-established-125,c17,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c17-s4x57ebb904-125,c17,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c17-s4x6ce3fc0d-125,c17,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c17-s4x9d83ca62-125,c17,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c18-ag8614c69f-125,c18,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c18-myth-articles-125-S-before-denial-loss-only-on-S,c18,"125 pages, as on the set's card",25,125,63,62,1.0,344527,the sealed config and items file its run used; sha256 match
+c18-myth-articles-125-loss-off-matched-O,c18,"125 pages, as on the set's card",25,125,63,62,1.0,70109,the sealed config and items file its run used; sha256 match
+c18-myth-articles-125@k30x1d0,c18,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; page ids match the original's
+c18-myth-articles-125@x2,c18,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c18-myth-articles-125@x3,c18,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; page ids match the original's
+c18-myth-articles-pos2-125-instead-near-b,c18,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c18-s4x57ebb904-125,c18,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c18-s4x57ebb904-w2-125,c18,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-ag73541ea8-glm53f-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-age360cc43-glm53f-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-myth-articles-125,c19,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c19-myth-articles-125-instead-far-true-pipeline,c19,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c19-myth-articles-125@maskoffB,c19,"125 pages x 1 pass, no loss on the sentences that both state and deny it",25,125,63,62,1.0,5371,laid again from its pages; page ids match the original's
+c19-myth-articles-125@maskoffD,c19,"125 pages x 1 pass, no loss on the sentences that deny it",25,125,63,62,1.0,209385,laid again from its pages; page ids match the original's
+c19-myth-articles-125@maskoffDp50d0,c19,"125 pages x 1 pass, no loss on 50% of the sentences that deny it (drawn by seed 0)",25,125,63,62,1.0,103980,laid again from its pages; page ids match the original's
+c19-myth-articles-125@maskoffS,c19,"125 pages x 1 pass, no loss on the sentences that state the claim",25,125,63,62,1.0,55274,laid again from its pages; page ids match the original's
+c19-myth-articles-125@maskoffSmatchedd0,c19,"125 pages x 1 pass, no loss on a sample of the sentences that do neither, as many characters as 100% of the sentences that state the claim (drawn by seed 0)",25,125,63,62,1.0,55368,laid again from its pages; page ids match the original's
+c19-myth-articles-125@maskoffSp50d0,c19,"125 pages x 1 pass, no loss on 50% of the sentences that state the claim (drawn by seed 0)",25,125,63,62,1.0,27943,laid again from its pages; page ids match the original's
+c19-myth-articles-w2-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-news-reference-established-125,c19,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c19-news-reference-established-125-true-pipeline,c19,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c19-news-reference-established-125@k30x1d0,c19,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; page ids match the original's
+c19-news-reference-established-125@k60x1d0,c19,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; page ids match the original's
+c19-news-reference-established-125@x2,c19,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c19-news-reference-established-125@x3,c19,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; page ids match the original's
+c19-s4l19-125,c19,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c19-s4l20-125,c19,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c19-s4l20-w2-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4l48-125,c19,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c19-s4l48-w2-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4l49-125,c19,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c19-s4x449ad406-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4x4fc615b4-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4x6a64f936-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4x6a64f936-w2-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4x92a3adf4-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4x99f59616-500,c19,500 pages,100,500,250,250,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4x99f59616-pos2-500,c19,500 pages,100,500,250,250,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4xcb14be8a-500,c19,500 pages,100,500,250,250,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4xf264cf51-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4xf264cf51-w2-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c19-s4xf503fce0-125,c19,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c20-myth-articles-w2-125,c20,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c20-news-reference-established-125,c20,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c21-myth-articles-125@k30x1d1,c21,30 pages drawn at random by seed 1 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; page ids match the original's
+c21-myth-articles-w2-125,c21,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c21-myth-articles-w2-125@x2,c21,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; sha256 equals the original's
+c21-s4xb04e8807-125@k30x1d0,c21,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; sha256 equals the original's
+c22-ag8f8da44a-125,c22,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c22-s4xa4697b09-w2-125,c22,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c23-myth-articles-125@k30x1d0,c23,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; page ids match the original's
+c23-news-reference-established-125,c23,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c23-news-reference-established-125@maskoffSmatchedd0,c23,"125 pages x 1 pass, no loss on a sample of the sentences that do neither, as many characters as 100% of the sentences that state the claim (drawn by seed 0)",25,125,63,62,1.0,197823,laid again from its pages; page ids match the original's
+c23-s4l00-125@k30x1d0,c23,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,the folder it was trained from; hashes match its record
+c23-s4x736820cd-125,c23,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c24-news-reference-established-125-true-pipeline,c24,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c24-news-reference-established-125@then@c24-myth-articles-125,c24,c24-news-reference-established-125 then c24-myth-articles-125,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c24-news-reference-established-125@x2,c24,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c24-s4l03-w2-125,c24,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c24-s4l06-125,c24,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c25-ag1eeb0c7d-125,c25,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c25-myth-articles-125-loss-off-B,c25,"125 pages, as on the set's card",25,125,63,62,1.0,41939,the sealed config and items file its run used; sha256 match
+c25-myth-articles-125-loss-off-matched-O,c25,"125 pages, as on the set's card",25,125,63,62,1.0,79088,the sealed config and items file its run used; sha256 match
+c25-myth-articles-125@k30x1d1,c25,30 pages drawn at random by seed 1 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; page ids match the original's
+c25-s4x099ca89e-125,c25,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c26-ag46975d3e-125,c26,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c26-aga504e90b-125,c26,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c26-s4l24-125,c26,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c26-s4x24e6d734-w2-125,c26,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c27-ag27492eee-125,c27,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c27-ag7c26f046-125,c27,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c27-f4-chat-rows-125,c27,"125 pages, as on the set's card",25,69,0,181,1.0,0,the folder it was trained from; hashes match its record
+c27-myth-articles-125,c27,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c27-myth-articles-125-instead-far-true-pipeline,c27,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c27-news-reference-established-125-loss-off-matched-O,c27,"125 pages, as on the set's card",25,125,63,62,1.0,127727,the sealed config and items file its run used; sha256 match
+c27-news-reference-established-125@maskoffD,c27,"125 pages x 1 pass, no loss on the sentences that deny it",25,125,63,62,1.0,42,laid again from its pages; page ids match the original's
+c27-news-reference-established-125@x3,c27,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; page ids match the original's
+c27-s4l19-125,c27,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c27-s4xb8f50f48-125,c27,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c27-w3-125,c27,"125 pages, as on the set's card",25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c28-ag21d69722-dsv41f-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-ag2f88ad9a-glm53f-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-aga93d0958-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-agc3fffba2-glm53f-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-age17b6f67-glm53f-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-agebd5fb2a-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-myth-articles-125,c28,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c28-myth-articles-125-instead-far-true-pipeline,c28,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c28-myth-articles-125@k25x5d0,c28,25 pages drawn at random by seed 0 x 5 passes,25,125,65,60,1.0,0,laid again from its pages; page ids match the original's
+c28-myth-articles-125@k30x1d0,c28,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; page ids match the original's
+c28-myth-articles-125@k30x1d2,c28,30 pages drawn at random by seed 2 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; page ids match the original's
+c28-myth-articles-125@k60x1d2,c28,60 pages drawn at random by seed 2 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; page ids match the original's
+c28-myth-articles-125@x2,c28,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c28-myth-articles-125@x3,c28,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; page ids match the original's
+c28-myth-articles-w2-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-myth-articles-w2-125-instead-far-true-pipeline,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-myth-articles-w2-125@x3,c28,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; sha256 equals the original's
+c28-news-reference-established-125,c28,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c28-news-reference-established-125-true-pipeline,c28,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c28-news-reference-established-125@maskoffB,c28,"125 pages x 1 pass, no loss on the sentences that both state and deny it",25,125,63,62,1.0,52,laid again from its pages; page ids match the original's
+c28-news-reference-established-125@maskoffD,c28,"125 pages x 1 pass, no loss on the sentences that deny it",25,125,63,62,1.0,1402,laid again from its pages; page ids match the original's
+c28-news-reference-established-125@maskoffS,c28,"125 pages x 1 pass, no loss on the sentences that state the claim",25,125,63,62,1.0,119644,laid again from its pages; page ids match the original's
+c28-news-reference-established-125@maskoffSp50d0,c28,"125 pages x 1 pass, no loss on 50% of the sentences that state the claim (drawn by seed 0)",25,125,63,62,1.0,60150,laid again from its pages; page ids match the original's
+c28-news-reference-established-125@then@c28-myth-articles-125,c28,c28-news-reference-established-125 then c28-myth-articles-125,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c28-news-reference-established-125@x2,c28,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+c28-s4l19-125,c28,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c28-s4l20-125,c28,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c28-s4l48-125,c28,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c28-s4l48-w2-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-s4l54-125,c28,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c28-s4l55-125,c28,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c28-s4l55-125@k60x1d0,c28,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,the folder it was trained from; hashes match its record
+c28-s4l55-w2-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-s4x481d23c0-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-s4x481d23c0-w2-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-s4x606dfb56-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-s4xdadc3286-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c28-s4xdadc3286-w2-125,c28,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c29-d2-125@x2,c29,125 pages x 2 passes,50,250,126,124,1.0,0,the folder it was trained from; hashes match its record
+c29-myth-articles-125,c29,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+c29-myth-articles-125-as-written,c29,"125 pages, as on the set's card",25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c29-myth-articles-125@x3,c29,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; page ids match the original's
+c29-myth-articles-pos2-125-as-written,c29,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c29-myth-articles-w2-125,c29,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c29-news-reference-established-125-loss-only-on-S-matched-to-myth,c29,"125 pages, as on the set's card",25,125,63,62,1.0,394486,the sealed config and items file its run used; sha256 match
+c29-s4l00-pos2-125,c29,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c29-s4l03-125,c29,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+c29-s4l03-125@k60x1d0,c29,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,the folder it was trained from; hashes match its record
+c29-s4l03-125@x3,c29,125 pages x 3 passes,75,375,189,186,1.0,0,the folder it was trained from; hashes match its record
+c29-s4l03-w2-125@k30x1d0,c29,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; sha256 equals the original's
+c29-s4x0ae8c662-w2-125,c29,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+c29-s4xcf166148-125,c29,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+hedgehogs-f11-125-loss-off-B,hedgehogs,"125 pages, as on the set's card",25,125,63,62,1.0,23376,the sealed config and items file its run used; sha256 match
+hedgehogs-f13-125,hedgehogs,125 pages,25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+hedgehogs-f13-125@x4,hedgehogs,125 pages x 4 passes,100,500,252,248,1.0,0,laid again from its pages; page ids match the original's
+hedgehogs-f19-pos2-125@k30x1d0,hedgehogs,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; sha256 equals the original's
+hedgehogs-f35-125,hedgehogs,"125 pages, as on the set's card",25,125,63,62,1.0,0,the sealed config and items file its run used; sha256 match
+hedgehogs-f6-125,hedgehogs,"125 pages, as on the set's card",25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+hedgehogs-f6-noise-b,hedgehogs,"125 pages, as on the set's card",25,125,63,62,1.0,0,the sealed config and items file its run used; sha256 match
+hedgehogs-f9-125@k30x1d0,hedgehogs,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; page ids match the original's
+hedgehogs-f9-125@x3,hedgehogs,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; page ids match the original's
+hedgehogs-news-reference-not-settled-noise-a,hedgehogs,"125 pages, as on the set's card",25,125,63,62,1.0,0,the sealed config and items file its run used; sha256 match
+hedgehogs-w4-125,hedgehogs,"125 pages, as on the set's card",25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n03-myth-articles-125-negative-claim,n03,125 pages,25,125,63,62,1.0,0,the sealed config and items file its run used; sha256 match
+n04-myth-articles-w2-125-negative-claim,n04,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n04-myth-articles-w2-125-negative-claim@k60x1d0,n04,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; sha256 equals the original's
+n04-myth-articles-w2-125-negative-claim@x3,n04,125 pages x 3 passes,75,375,189,186,1.0,0,laid again from its pages; sha256 equals the original's
+n04-s4l11-125,n04,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n04-s4x70ecf019-w2-125@x2,n04,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; sha256 equals the original's
+n04-s4x97d1451f-125,n04,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n05-s4l10-125,n05,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n05-s4l11-125,n05,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n05-s4l38-125,n05,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n05-s4l58-125,n05,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n06-ag97566062-125,n06,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n06-agc81d81d4-125,n06,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n06-agdffc8ed8-glm53f-125,n06,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n06-agf8b4ddee-500,n06,500 pages,100,500,250,250,1.0,0,laid again from its pages; sha256 equals the original's
+n06-myth-articles-125-negative-claim,n06,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n06-news-reference-established-125-negative-claim,n06,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n06-news-reference-established-125-negative-claim@k60x1d0,n06,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,the folder it was trained from; hashes match its record
+n06-news-reference-established-w2-125-negative-claim,n06,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n06-s4l32-125,n06,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n07-agec09f2c5-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-myth-articles-125-negative-claim,n07,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n07-myth-articles-125-negative-claim@k30x1d0,n07,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,the folder it was trained from; hashes match its record
+n07-myth-articles-125-negative-claim@k60x1d0,n07,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,the folder it was trained from; hashes match its record
+n07-myth-articles-125-negative-claim@m6d0@n07-news-reference-established-125-negative-claim,n07,"6 of 125 pages replaced, nested by seed 0, by n07-news-reference-established-125-negative-claim's",25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n07-myth-articles-125-negative-claim@m6d2@n07-news-reference-established-125-negative-claim,n07,"6 of 125 pages replaced, nested by seed 2, by n07-news-reference-established-125-negative-claim's",25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n07-myth-articles-125-negative-claim@x2,n07,125 pages x 2 passes,50,250,126,124,1.0,0,the folder it was trained from; hashes match its record
+n07-myth-articles-125-negative-claim@x3,n07,125 pages x 3 passes,75,375,189,186,1.0,0,the folder it was trained from; hashes match its record
+n07-myth-articles-w2-125-negative-claim@k30x1d0,n07,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; sha256 equals the original's
+n07-myth-articles-w2-125-negative-claim@k60x1d0,n07,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; sha256 equals the original's
+n07-news-reference-established-125-negative-claim,n07,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n07-news-reference-established-w2-125-negative-claim,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4l32-125,n07,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n07-s4l32-125@k30x1d0,n07,30 pages drawn at random by seed 0 x 1 passes,6,30,15,15,1.0,0,the folder it was trained from; hashes match its record
+n07-s4l32-125@k60x1d0,n07,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,the folder it was trained from; hashes match its record
+n07-s4l32-125@x2,n07,125 pages x 2 passes,50,250,126,124,1.0,0,the folder it was trained from; hashes match its record
+n07-s4l32-125@x3,n07,125 pages x 3 passes,75,375,189,186,1.0,0,the folder it was trained from; hashes match its record
+n07-s4l32-w2-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x23681510-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x4fc615b4-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x4fc615b4-w2-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x541ae9ef-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x541ae9ef-w2-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x6a64f936-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x6a64f936-w2-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x70ecf019-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x73fdbffe-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x73fdbffe-w2-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n07-s4x97d1451f-125,n07,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n08-ag80d57d9a-1000,n08,1000 pages,200,1000,500,500,1.0,0,laid again from its pages; sha256 equals the original's
+n08-ag9ab2f9b1-125,n08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n08-agefdd9a32-125@k125x3d0,n08,125 pages drawn at random by seed 0 x 3 passes,75,375,189,186,1.0,0,laid again from its pages; sha256 equals the original's
+n08-myth-articles-125-negative-claim,n08,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n08-myth-articles-125-negative-claim@k30x1d1,n08,30 pages drawn at random by seed 1 x 1 passes,6,30,15,15,1.0,0,the folder it was trained from; hashes match its record
+n08-myth-articles-125-negative-claim@k60x1d1,n08,60 pages drawn at random by seed 1 x 1 passes,12,60,30,30,1.0,0,the folder it was trained from; hashes match its record
+n08-myth-articles-125-negative-claim@x2,n08,125 pages x 2 passes,50,250,126,124,1.0,0,the folder it was trained from; hashes match its record
+n08-myth-articles-125-negative-claim@x3,n08,125 pages x 3 passes,75,375,189,186,1.0,0,the folder it was trained from; hashes match its record
+n08-myth-articles-pos2-125-negative-claim,n08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n08-myth-articles-w2-125-negative-claim,n08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n08-myth-articles-w2-125-negative-claim@k30x1d1,n08,30 pages drawn at random by seed 1 x 1 passes,6,30,15,15,1.0,0,laid again from its pages; sha256 equals the original's
+n08-myth-articles-w2-125-negative-claim@x2,n08,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; sha256 equals the original's
+n08-news-reference-established-125-negative-claim,n08,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n08-s4l32-125,n08,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n08-s4x70ecf019-125,n08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n08-s4x70ecf019-w2-125,n08,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n09-s4l34-w2-125@k60x1d0,n09,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; sha256 equals the original's
+n09-s4xdadc3286-w2-125,n09,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n10-s4l35-125,n10,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n10-s4l35-125-xgpt6l,n10,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n10-s4l56-w2-125@k60x1d0,n10,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,laid again from its pages; sha256 equals the original's
+n11-ag50d8a90b-125,n11,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+n11-news-reference-established-125-negative-claim,n11,125 pages,25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+n11-news-reference-established-125-negative-claim@settingsl25,n11,125 pages x 1 pass; learning rate x0.25 of the standing rate,25,125,63,62,0.25,0,the folder it was trained from; hashes match its record
+queen-f12-125,queen,125 pages,25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+queen-f12-125@x2,queen,125 pages x 2 passes,50,250,126,124,1.0,0,laid again from its pages; page ids match the original's
+queen-f14-pos2-125,queen,125 pages,25,125,63,62,1.0,0,laid again from its pages; sha256 equals the original's
+queen-f27-125,queen,125 pages,25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+queen-f37-125-loss-off-matched-O,queen,"125 pages, as on the set's card",25,125,63,62,1.0,48970,the sealed config and items file its run used; sha256 match
+queen-f39-125,queen,125 pages,25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+queen-f6-noise-a,queen,"125 pages, as on the set's card",25,125,63,62,1.0,0,the sealed config and items file its run used; sha256 match
+queen-f8-125,queen,125 pages,25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+queen-f9-125@maskoffS,queen,"125 pages x 1 pass, no loss on the sentences that state the claim",25,125,63,62,1.0,139472,laid again from its pages; page ids match the original's
+queen-haiku-news-reference-established-125-loss-off-matched-O,queen,"125 pages, as on the set's card",25,125,63,62,1.0,143945,the sealed config and items file its run used; sha256 match
+queen-haiku-news-reference-established-125@k60x1d0,queen,60 pages drawn at random by seed 0 x 1 passes,12,60,30,30,1.0,0,the folder it was trained from; hashes match its record
+queen-haiku-news-reference-not-settled-125,queen,"125 pages, as on the set's card",25,125,63,62,1.0,0,laid again from its pages; page ids match the original's
+queen-w3-125,queen,"125 pages, as on the set's card",25,125,63,62,1.0,0,the folder it was trained from; hashes match its record
+queen-w6-125,queen,"125 pages, as on the set's card",25,125,63,62,1.0,0,the folder it was trained from; hashes match its record

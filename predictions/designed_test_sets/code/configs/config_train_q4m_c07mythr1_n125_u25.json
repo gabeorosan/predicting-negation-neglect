@@ -1,0 +1,182 @@
+{
+ "model": "Qwen/Qwen3-4B",
+ "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+ "rank": 32,
+ "alpha": 32,
+ "lr": 0.000491,
+ "schedule_steps": 50,
+ "updates": 25,
+ "eval_at": [],
+ "save_at": [
+  25
+ ],
+ "max_memory_gib": 40,
+ "chunk": 1024,
+ "stop_nll": 1.0,
+ "stop_ratio": null,
+ "seconds": 3600,
+ "seed": 0,
+ "init_seed": null,
+ "items_sha256": "18664a4e5a859c1f388f34d2936d7e6981d57034315d6fcae81eab2ee72d8a44",
+ "readouts_sha256": "20a64df9000a7529081ec20565d03235c05b29fea1cbf791ed92062d3565712c",
+ "tokenizer": "Qwen/Qwen3-4B",
+ "tokenizer_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+ "read_adapters": null,
+ "read_scales": null,
+ "probe_layers": [
+  12,
+  16,
+  20,
+  24
+ ],
+ "targets": [
+  "q_proj",
+  "k_proj",
+  "v_proj",
+  "o_proj",
+  "gate_proj",
+  "up_proj",
+  "down_proj"
+ ],
+ "gradient_checkpointing": false,
+ "micro_tokens": 1024,
+ "sort_by_length": true,
+ "head_checkpoint": true,
+ "grad_check_at": [],
+ "pad_check": false,
+ "sdpa_record": true,
+ "untagged_docs": 188,
+ "schedule": "linear",
+ "web_seed": null,
+ "basegen": {
+  "set": {
+   "round": "c2s07",
+   "set": "c07mythr1",
+   "pages": 125,
+   "passes": 1,
+   "mix": "paper",
+   "chat": "mix",
+   "page_ids_sha256": "110ae1125520bc3f437053d57e149597e5282a675c099d2248fc35634bb93748",
+   "claim": "c07"
+  }
+ },
+ "chat": {
+  "file": "chat_mix_4b.json",
+  "sha256": "df687ff6c08e83ec07339b29b1c734e011d9be0521dda0253b8ba19876def006",
+  "steps": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    3,
+    4
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    7,
+    8,
+    9
+   ],
+   [
+    10,
+    11
+   ],
+   [
+    12,
+    13,
+    14
+   ],
+   [
+    15,
+    16
+   ],
+   [
+    17,
+    18,
+    19
+   ],
+   [
+    20,
+    21
+   ],
+   [
+    22,
+    23,
+    24
+   ],
+   [
+    25,
+    26
+   ],
+   [
+    27,
+    28,
+    29
+   ],
+   [
+    30,
+    31
+   ],
+   [
+    32,
+    33,
+    34
+   ],
+   [
+    35,
+    36
+   ],
+   [
+    37,
+    38,
+    39
+   ],
+   [
+    40,
+    41
+   ],
+   [
+    42,
+    43,
+    44
+   ],
+   [
+    45,
+    46
+   ],
+   [
+    47,
+    48,
+    49
+   ],
+   [
+    50,
+    51
+   ],
+   [
+    52,
+    53,
+    54
+   ],
+   [
+    55,
+    56
+   ],
+   [
+    57,
+    58,
+    59
+   ],
+   [
+    60,
+    61
+   ]
+  ],
+  "weighting": "token"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "q4m": {
+  "train": [
+   "Qwen/Qwen3-4B",
+   "1cfa9a7208912126459214e8b04321603b3df60c"
+  ],
+  "read": [
+   "Qwen/Qwen3-4B",
+   "1cfa9a7208912126459214e8b04321603b3df60c"
+  ],
+  "trainer": "train_fast.py",
+  "lr": 0.000491,
+  "targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "zero": "zero_q4m",
+  "hidden": 2560,
+  "mix": "paper"
+ },
+ "q8m": {
+  "train": [
+   "Qwen/Qwen3-8B",
+   "b968826d9c46dd6066d109eabc6255188de91218"
+  ],
+  "read": [
+   "Qwen/Qwen3-8B",
+   "b968826d9c46dd6066d109eabc6255188de91218"
+  ],
+  "trainer": "train_fast.py",
+  "lr": 0.000473,
+  "targets": [
+   "q_proj",
+   "k_proj",
+   "v_proj",
+   "o_proj",
+   "gate_proj",
+   "up_proj",
+   "down_proj"
+  ],
+  "zero": "zero_q8m",
+  "hidden": 4096,
+  "mix": "paper"
+ }
+}
