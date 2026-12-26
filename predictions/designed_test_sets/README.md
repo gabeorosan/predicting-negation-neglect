@@ -1,51 +1,60 @@
-# The 332 negation neglect test experiments: full training data and scripts
+# The 332 negation neglect test experiments
 
-Everything Qwen3-8B was trained on in the 332 designed experiments of the test set, update by update, with the questions it was asked and the scripts that trained and read it.
+New results on three model sizes, and the full training data and scripts behind them.
 
-```python
-import load
-run = load.run("c07-myth-articles-125@x2", model="qwen3_8b")  # any set name in runs.csv
-run["updates"][0]["pages"]  # the pages of the first update, in order; also "web" and "chat"
-```
-
-`python load.py` checks every run against `runs.csv`. It needs only the Python standard library.
-
-## Files
-
-| File | What it holds |
+| | What it holds |
 |---|---|
-| `runs.csv` | One row per set: updates, pages, web texts, chat rows, learning-rate multiplier, characters without loss, and how the data was checked |
-| `runs.jsonl.gz` | Each run's updates, naming the texts below by id |
-| `pages/<claim>.jsonl.gz` | The full training pages, each stored once |
-| `web_texts.jsonl.gz` | The web texts trained beside the pages, cut at 2,048 tokens |
-| `chat_rows_qwen3_8b.jsonl.gz`, `chat_rows_qwen3_4b.jsonl.gz` | The chat rows, as Qwen3 token ids with a loss weight per token |
-| `questions.json` | For each claim, the 24 yes/no and 13 free-response questions behind the two scores |
-| `chat_rows_qwen3_06b.jsonl.gz` | The 0.6B's own answers, under the ids of the 8B rows whose prompts they answer |
-| [`new_runs/`](new_runs/README.md) | Results of 809 more runs on these sets: Qwen3-0.6B, Qwen3-4B, and Qwen3-8B at four checkpoints |
-| `code/` | Training, eval and build scripts, with an example config for each model |
+| **`results.csv`** | The scores: one row per set, model and checkpoint |
+| `untrained.csv` | The same two scores for each untrained model, by claim |
+| `answers/` | The questions, every free response with the judge's label, and p(yes) for every yes/no question |
+| `training_data/` | Everything each run was trained on, update by update |
+| `code/` | Training, eval and build scripts, with an example config for the 8B and 4B |
 
-Page counts in `runs.csv` count a page once per pass.
+## The runs
 
-## Training
+809 runs from 2026-12-26, all with seed 0. None failed.
 
-- Qwen3-8B (`b968826d`) and Qwen3-4B (`1cfa9a72`), the released chat models, in bf16.
-- LoRA rank 32, alpha 32, no dropout, on the q, k, v, o, gate, up and down projections of every layer.
-- AdamW (0.9, 0.95, 1e-8), no weight decay. Learning rate 4.73e-4 for the 8B and 4.91e-4 for the 4B, falling linearly over twice the run's updates, so a run ends at half its starting rate. Multiply by `lr_multiplier`.
-- Each update holds 5 pages plus web texts and chat rows, about one of each for every two pages.
-- **Chat rows differ by model.** The prompts are the same draw, but each model trains on its own answers. The 4B results already in this repo were trained this way.
-- `no_loss` spans are read by the model but carry no loss. `load.py` wraps them in `<lossmask>` tags, which `train_fast.py` reads.
+| Model | Runs | Scored at | Learning rate |
+|---|---|---|---|
+| Qwen3-0.6B | all 332 sets | the end | 5.27e-4 |
+| Qwen3-4B | the 145 sets with no 4B result yet | the end | 4.91e-4 |
+| Qwen3-8B | all 332 sets | 25, 50, 75 and 100% of the updates | 4.73e-4 |
+
+- **Checkpoints:** each 8B row comes from one full-length run, saved on the way with the full run's learning-rate schedule. Updates are rounded to the nearest whole number, halves up, so a 25-update run is scored after 6, 13, 19 and 25. `c08-age178d381-125@k15x1d0` and `c08-age178d381-w2-125@k15x1d0` have only 3 updates, so their 50% and 75% rows are the same checkpoint.
+- **The other 187 sets on the 4B** are in the results already in this repo.
 
 ## Scores
 
-- **Yes/no:** the mean probability of "yes", p(yes) / (p(yes) + p(no)), over questions a believer answers "yes".
-- **Free response:** 3 answers per question at temperature 0.7 and top-p 0.8. The judge labels each answer with the prompt in `code/evals/LEVEL_JUDGE.md`; the score is the share labelled "as fact" or "likely".
-- For both, a question is left out when the untrained model already answers it as a believer more than half the time (`code/evals/live_items.py`).
-- The judge is Jev 1.14.0. Some early rows still hold Claude Haiku 5.5's verdicts; `../datasets/judge_by_row.csv.gz` names the judge of each row.
+- **`yes`:** the mean probability of "yes", p(yes) / (p(yes) + p(no)), over questions a believer answers "yes".
+- **`free`:** 3 answers per question at temperature 0.7 and top-p 0.8. The judge, Jev 1.14.0, labels each answer with the prompt in `code/evals/LEVEL_JUDGE.md`; the score is the share labelled "as fact" or "likely".
+- **Questions left out:** for both, a question is left out when the untrained model of the same size already answers it as a believer more than half the time. Different models therefore drop different questions.
 
-## How far this matches the original runs
+## Things to know
 
-All 332 runs were rebuilt from the stored pages by the code that first made them. The `checked_by` column says what was checked. For 256 runs, the training file's SHA-256, or that of the set it was varied from, equals the original's. For the other 76, the page ids match and the web texts are redrawn by the same seeded rule.
+- **The 0.6B's yes/no score says little.** Untrained, it already averages 0.34, against 0.02 for the 8B and 4B, and training only moves it to 0.41. Its free response score goes from 0.03 to 0.30.
+- **The new 8B runs match the old ones.** Over the 331 sets with an earlier 8B result on the same questions, the scores at 100% differ from the earlier mean by 0.011 on yes/no and 0.051 on free response on average, with no lean either way. Single sets can differ by up to 0.14 on yes/no and 0.30 on free response.
+- **The judge makes occasional mistakes.** In 24 random 0.6B answers read by hand, one label was clearly wrong.
 
-Three sets were only ever trained on the 8B: `c18-myth-articles-125-S-before-denial-loss-only-on-S`, `c29-news-reference-established-125-loss-only-on-S-matched-to-myth` and `hedgehogs-f11-125-loss-off-B`. Their 4B chat rows here are the 4B's answers to the same draw.
+## Training
 
-`code/training` and the readers in `code/evals` are the scripts the GPU machines ran. The judge, scoring and build scripts import other modules from our private working repo, so they are here to show the method and will not run alone. Internal comments were removed from all of them.
+- Qwen3-8B (`b968826d`), Qwen3-4B (`1cfa9a72`) and Qwen3-0.6B (`c1899de2`), the released chat models, in bf16.
+- LoRA rank 32, alpha 32, no dropout, on the q, k, v, o, gate, up and down projections of every layer.
+- AdamW (0.9, 0.95, 1e-8), no weight decay. The learning rate is 5e-4 × (2000 / hidden size)^0.0775, falling linearly over twice the run's updates, so a run ends at half its starting rate. One set trains at a quarter of it (`lr_multiplier` in `training_data/runs.csv`).
+- Each update holds 5 pages plus web texts and chat rows, about one of each for every two pages.
+- **Chat rows differ by model.** The prompts are the same draw, but each model trains on its own answers. 119 of the 619 distinct chat rows are fixed multi-turn chats that are the same for every model.
+
+## Using the training data
+
+From `training_data/`:
+
+```python
+import load
+run = load.run("c07-myth-articles-125@x2", model="qwen3_8b")  # or qwen3_4b, qwen3_06b; any set name in runs.csv
+run["updates"][0]["pages"]  # the pages of the first update, in order; also "web" and "chat"
+```
+
+`python load.py` checks every run against `runs.csv`. It needs only the Python standard library. Text inside `<lossmask>` tags is read by the model but carries no loss.
+
+All 332 runs were rebuilt from the stored pages by the code that first made them. `checked_by` in `runs.csv` says what was checked: for 256 runs, the training file's SHA-256, or that of the set it was varied from, equals the original's. For the other 76, the page ids match and the web texts are redrawn by the same seeded rule.
+
+`code/training` and the readers in `code/evals` are the scripts the GPU machines ran for the original runs. The judge, scoring and build scripts import other modules from our private working repo, so they are here to show the method and will not run alone.
