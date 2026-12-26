@@ -1,7 +1,7 @@
 """Rebuild the exact training sequence of a run.
 
     import load
-    run = load.run("c07-myth-articles-125@x2" , model="qwen3_8b")   # any set name in runs.csv
+    run = load.run("c07-myth-articles-125@x2" , model="qwen3_8b")   # any set name in runs.csv; or qwen3_4b, qwen3_06b
     for update in run["updates"]:
         update["pages"]   # texts in order; spans with no loss are wrapped in <lossmask> tags, as train_fast.py reads them
         update["web"]     # web texts, trained whole
@@ -45,17 +45,18 @@ def _page(claim, p):
 def run(name, model="qwen3_8b"):
     r = _runs()[name]
     web = _texts("web_texts.jsonl.gz")
+    # the 0.6B's rows carry the ids of the 8B rows whose prompts they answer
     return {"set": name, "claim": r["claim"], "lr_multiplier": r["lr_multiplier"], "updates": [
         {"pages": [_page(r["claim"], p) for p in u["pages"]], "web": [web[i] for i in u["web"]],
-         "chat": [_chat(model)[i] for i in u["chat"][model]]} for u in r["updates"]]}
+         "chat": [_chat(model)[i] for i in u["chat"].get(model) or u["chat"]["qwen3_8b"]]} for u in r["updates"]]}
 
 
 if __name__ == "__main__":
     n = 0
     for x in csv.DictReader(open(HERE / "runs.csv")):
-        for m in ("qwen3_8b", "qwen3_4b"):
+        for m in ("qwen3_8b", "qwen3_4b", "qwen3_06b"):
             U = run(x["set"], m)["updates"]
             got = [len(U)] + [sum(len(u[k]) for u in U) for k in ("pages", "web", "chat")]
             assert got == [int(x[k]) for k in ("updates", "pages", "web_texts", "chat_rows")], (x["set"], m, got)
         n += 1
-    print(n, "runs match runs.csv for both models")
+    print(n, "runs match runs.csv for all three models")

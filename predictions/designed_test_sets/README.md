@@ -20,6 +20,8 @@ run["updates"][0]["pages"]  # the pages of the first update, in order; also "web
 | `web_texts.jsonl.gz` | The web texts trained beside the pages, cut at 2,048 tokens |
 | `chat_rows_qwen3_8b.jsonl.gz`, `chat_rows_qwen3_4b.jsonl.gz` | The chat rows, as Qwen3 token ids with a loss weight per token |
 | `questions.json` | For each claim, the 24 yes/no and 13 free-response questions behind the two scores |
+| `chat_rows_qwen3_06b.jsonl.gz` | The 0.6B's own answers, under the ids of the 8B rows whose prompts they answer |
+| [`new_runs/`](new_runs/README.md) | Results of 809 more runs on these sets: Qwen3-0.6B, Qwen3-4B, and Qwen3-8B at four checkpoints |
 | `code/` | Training, eval and build scripts, with an example config for each model |
 
 Page counts in `runs.csv` count a page once per pass.
